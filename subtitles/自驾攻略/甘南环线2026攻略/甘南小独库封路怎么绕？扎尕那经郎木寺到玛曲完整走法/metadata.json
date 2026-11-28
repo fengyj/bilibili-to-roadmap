@@ -1,0 +1,68 @@
+{
+  "bvid": "BV1SR8u6HEeC",
+  "url": "https://www.bilibili.com/video/BV1SR8u6HEeC",
+  "title": "甘南小独库封路怎么绕？扎尕那经郎木寺到玛曲完整走法",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "甘南环线2026攻略",
+  "part": null,
+  "duration_s": 430.801,
+  "upload_date": "20260818",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-11-28T10:43:16+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 220,
+  "files": [
+    "_audit/num_norm.jsonl",
+    "metadata.json",
+    "snap/0001_000020.jpg",
+    "snap/0002_000025.jpg",
+    "snap/0003_000040.jpg",
+    "snap/0005_000070.jpg",
+    "snap/0006_000075.jpg",
+    "snap/0007_000085.jpg",
+    "snap/0008_000145.jpg",
+    "snap/0009_000150.jpg",
+    "snap/0010_000190.jpg",
+    "snap/0011_000225.jpg",
+    "snap/0012_000230.jpg",
+    "snap/0013_000255.jpg",
+    "snap/0014_000295.jpg",
+    "snap/0015_000325.jpg",
+    "snap/0016_000355.jpg",
+    "snap/0017_000365.jpg",
+    "snap/0018_000385.jpg",
+    "snap/0019_000405.jpg",
+    "snap/shots.jsonl",
+    "snap/shots.md",
+    "甘南小独库封路怎么绕？扎尕那经郎木寺到玛曲完整走法.jsonl",
+    "甘南小独库封路怎么绕？扎尕那经郎木寺到玛曲完整走法.srt"
+  ],
+  "shots": 18,
+  "shot_step_s": 5.0,
+  "shot_height": 1080,
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  }
+}

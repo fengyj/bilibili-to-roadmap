@@ -1,0 +1,53 @@
+{
+  "bvid": "BV1jWHP6fEnY",
+  "url": "https://www.bilibili.com/video/BV1jWHP6fEnY",
+  "title": "【秦岭环线自驾游】留坝到汉中怎么安排？高江路、褒河沿线与勉县武侯墓",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "秦岭攻略2026",
+  "part": null,
+  "duration_s": 278.175,
+  "upload_date": "20261024",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-11-28T11:10:50+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 140,
+  "files": [
+    "metadata.json",
+    "snap/0001_000070.jpg",
+    "snap/0002_000100.jpg",
+    "snap/0003_000190.jpg",
+    "snap/0004_000205.jpg",
+    "snap/shots.jsonl",
+    "snap/shots.md",
+    "【秦岭环线自驾游】留坝到汉中怎么安排？高江路、褒河沿线与勉县武侯墓.jsonl",
+    "【秦岭环线自驾游】留坝到汉中怎么安排？高江路、褒河沿线与勉县武侯墓.srt"
+  ],
+  "shots": 4,
+  "shot_step_s": 5.0,
+  "shot_height": 1080,
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  }
+}

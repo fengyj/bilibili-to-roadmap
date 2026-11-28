@@ -1,0 +1,53 @@
+{
+  "bvid": "BV1WVMqzmEDs",
+  "url": "https://www.bilibili.com/video/BV1WVMqzmEDs",
+  "title": "蒙东草原自驾路书攻略，第五天进入满洲里，沿途G331国道美如画",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "蒙东大环线自驾游攻略",
+  "part": null,
+  "duration_s": 368.593,
+  "upload_date": "20250616",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-11-28T11:55:51+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 185,
+  "files": [
+    "_audit/num_norm.jsonl",
+    "metadata.json",
+    "snap/0001_000025.jpg",
+    "snap/0002_000095.jpg",
+    "snap/0003_000130.jpg",
+    "snap/shots.jsonl",
+    "snap/shots.md",
+    "蒙东草原自驾路书攻略，第五天进入满洲里，沿途G331国道美如画.jsonl",
+    "蒙东草原自驾路书攻略，第五天进入满洲里，沿途G331国道美如画.srt"
+  ],
+  "shots": 3,
+  "shot_step_s": 5.0,
+  "shot_height": 1080,
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  }
+}

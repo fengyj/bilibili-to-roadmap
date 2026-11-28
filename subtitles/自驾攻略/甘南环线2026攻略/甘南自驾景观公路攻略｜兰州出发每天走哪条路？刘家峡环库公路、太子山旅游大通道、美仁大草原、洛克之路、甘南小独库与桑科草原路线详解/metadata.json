@@ -1,0 +1,63 @@
+{
+  "bvid": "BV1EqNR6NECc",
+  "url": "https://www.bilibili.com/video/BV1EqNR6NECc",
+  "title": "甘南自驾景观公路攻略｜兰州出发每天走哪条路？刘家峡环库公路、太子山旅游大通道、美仁大草原、洛克之路、甘南小独库与桑科草原路线详解",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "甘南环线2026攻略",
+  "part": null,
+  "duration_s": 371.31,
+  "upload_date": "20260719",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-11-28T10:34:05+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 165,
+  "files": [
+    "metadata.json",
+    "snap/0001_000025.jpg",
+    "snap/0002_000055.jpg",
+    "snap/0003_000070.jpg",
+    "snap/0004_000080.jpg",
+    "snap/0005_000115.jpg",
+    "snap/0006_000125.jpg",
+    "snap/0007_000155.jpg",
+    "snap/0008_000190.jpg",
+    "snap/0009_000215.jpg",
+    "snap/0010_000240.jpg",
+    "snap/0011_000270.jpg",
+    "snap/0012_000325.jpg",
+    "snap/0013_000340.jpg",
+    "snap/0014_000355.jpg",
+    "snap/shots.jsonl",
+    "snap/shots.md",
+    "甘南自驾景观公路攻略｜兰州出发每天走哪条路？刘家峡环库公路、太子山旅游大通道、美仁大草原、洛克之路、甘南小独库与桑科草原路线详解.jsonl",
+    "甘南自驾景观公路攻略｜兰州出发每天走哪条路？刘家峡环库公路、太子山旅游大通道、美仁大草原、洛克之路、甘南小独库与桑科草原路线详解.srt"
+  ],
+  "shots": 14,
+  "shot_step_s": 5.0,
+  "shot_height": 1080,
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  }
+}

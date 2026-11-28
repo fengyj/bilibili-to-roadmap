@@ -1,0 +1,53 @@
+{
+  "bvid": "BV1df421B7DL",
+  "url": "https://www.bilibili.com/video/BV1df421B7DL",
+  "title": "天边草原乌拉盖自驾游攻略，沿途的免费游玩点，小众景点不要错过",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "蒙东大环线自驾游攻略",
+  "part": null,
+  "duration_s": 239.35,
+  "upload_date": "20240626",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-11-28T11:32:01+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 128,
+  "files": [
+    "metadata.json",
+    "snap/0001_000050.jpg",
+    "snap/0002_000165.jpg",
+    "snap/0003_000220.jpg",
+    "snap/0004_000225.jpg",
+    "snap/shots.jsonl",
+    "snap/shots.md",
+    "天边草原乌拉盖自驾游攻略，沿途的免费游玩点，小众景点不要错过.jsonl",
+    "天边草原乌拉盖自驾游攻略，沿途的免费游玩点，小众景点不要错过.srt"
+  ],
+  "shots": 4,
+  "shot_step_s": 5.0,
+  "shot_height": 1080,
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  }
+}

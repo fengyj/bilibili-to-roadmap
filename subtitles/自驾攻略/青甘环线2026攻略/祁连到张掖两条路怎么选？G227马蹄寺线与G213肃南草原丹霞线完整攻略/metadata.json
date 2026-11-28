@@ -1,0 +1,64 @@
+{
+  "bvid": "BV1v8uz6tEqm",
+  "url": "https://www.bilibili.com/video/BV1v8uz6tEqm",
+  "title": "祁连到张掖两条路怎么选？G227马蹄寺线与G213肃南草原丹霞线完整攻略",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "青甘环线2026攻略",
+  "part": null,
+  "duration_s": 606.505,
+  "upload_date": "20260811",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-11-28T11:18:24+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 293,
+  "files": [
+    "_audit/num_norm.jsonl",
+    "metadata.json",
+    "snap/0001_000030.jpg",
+    "snap/0002_000035.jpg",
+    "snap/0003_000070.jpg",
+    "snap/0004_000115.jpg",
+    "snap/0005_000145.jpg",
+    "snap/0006_000175.jpg",
+    "snap/0007_000250.jpg",
+    "snap/0008_000265.jpg",
+    "snap/0009_000360.jpg",
+    "snap/0010_000430.jpg",
+    "snap/0011_000500.jpg",
+    "snap/0012_000505.jpg",
+    "snap/0013_000535.jpg",
+    "snap/0014_000580.jpg",
+    "snap/shots.jsonl",
+    "snap/shots.md",
+    "祁连到张掖两条路怎么选？G227马蹄寺线与G213肃南草原丹霞线完整攻略.jsonl",
+    "祁连到张掖两条路怎么选？G227马蹄寺线与G213肃南草原丹霞线完整攻略.srt"
+  ],
+  "shots": 14,
+  "shot_step_s": 5.0,
+  "shot_height": 1080,
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  }
+}

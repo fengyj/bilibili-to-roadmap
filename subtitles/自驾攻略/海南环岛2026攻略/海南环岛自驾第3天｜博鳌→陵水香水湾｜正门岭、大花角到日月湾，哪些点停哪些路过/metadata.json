@@ -1,0 +1,59 @@
+{
+  "bvid": "BV13tWv65EjC",
+  "url": "https://www.bilibili.com/video/BV13tWv65EjC",
+  "title": "海南环岛自驾第3天｜博鳌→陵水香水湾｜正门岭、大花角到日月湾，哪些点停哪些路过",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "海南环岛2026攻略",
+  "part": null,
+  "duration_s": 796.514,
+  "upload_date": "20261114",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-11-28T12:17:26+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 395,
+  "files": [
+    "_audit/num_norm.jsonl",
+    "metadata.json",
+    "snap/0001_000100.jpg",
+    "snap/0002_000135.jpg",
+    "snap/0003_000140.jpg",
+    "snap/0005_000310.jpg",
+    "snap/0006_000740.jpg",
+    "snap/0007_000755.jpg",
+    "snap/0008_000760.jpg",
+    "snap/0009_000765.jpg",
+    "snap/0010_000770.jpg",
+    "snap/shots.jsonl",
+    "snap/shots.md",
+    "海南环岛自驾第3天｜博鳌→陵水香水湾｜正门岭、大花角到日月湾，哪些点停哪些路过.jsonl",
+    "海南环岛自驾第3天｜博鳌→陵水香水湾｜正门岭、大花角到日月湾，哪些点停哪些路过.srt"
+  ],
+  "shots": 9,
+  "shot_step_s": 5.0,
+  "shot_height": 1080,
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  }
+}

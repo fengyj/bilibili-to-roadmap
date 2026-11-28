@@ -1,0 +1,53 @@
+{
+  "bvid": "BV1qJ4m1A7r3",
+  "url": "https://www.bilibili.com/video/BV1qJ4m1A7r3",
+  "title": "内蒙古草原自驾游，是呼伦贝尔草原，还是锡林郭勒草原，如何选择？",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "蒙东大环线自驾游攻略",
+  "part": null,
+  "duration_s": 259.041,
+  "upload_date": "20240517",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-11-28T11:27:32+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 119,
+  "files": [
+    "metadata.json",
+    "snap/0001_000070.jpg",
+    "snap/0002_000150.jpg",
+    "snap/0003_000245.jpg",
+    "snap/0004_000250.jpg",
+    "snap/shots.jsonl",
+    "snap/shots.md",
+    "内蒙古草原自驾游，是呼伦贝尔草原，还是锡林郭勒草原，如何选择？.jsonl",
+    "内蒙古草原自驾游，是呼伦贝尔草原，还是锡林郭勒草原，如何选择？.srt"
+  ],
+  "shots": 4,
+  "shot_step_s": 5.0,
+  "shot_height": 1080,
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  }
+}

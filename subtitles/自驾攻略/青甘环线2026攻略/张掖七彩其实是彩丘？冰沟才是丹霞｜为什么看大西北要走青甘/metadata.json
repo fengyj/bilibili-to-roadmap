@@ -1,0 +1,52 @@
+{
+  "bvid": "BV1dEbe6FEpe",
+  "url": "https://www.bilibili.com/video/BV1dEbe6FEpe",
+  "title": "张掖七彩其实是彩丘？冰沟才是丹霞｜为什么看大西北要走青甘",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "青甘环线2026攻略",
+  "part": null,
+  "duration_s": 180.906,
+  "upload_date": "20260817",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-11-28T11:20:48+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 85,
+  "files": [
+    "metadata.json",
+    "snap/0001_000100.jpg",
+    "snap/0002_000115.jpg",
+    "snap/0003_000160.jpg",
+    "snap/shots.jsonl",
+    "snap/shots.md",
+    "张掖七彩其实是彩丘？冰沟才是丹霞｜为什么看大西北要走青甘.jsonl",
+    "张掖七彩其实是彩丘？冰沟才是丹霞｜为什么看大西北要走青甘.srt"
+  ],
+  "shots": 3,
+  "shot_step_s": 5.0,
+  "shot_height": 1080,
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "bvid": "BV1dMKh6fEAN",
+  "url": "https://www.bilibili.com/video/BV1dMKh6fEAN",
+  "title": "蒙东自驾第一天完整攻略：赤峰到巴林左旗，玉龙沙湖、辽庆州白塔、辽上京怎么取舍？",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "蒙东大环线2026攻略",
+  "part": null,
+  "duration_s": 500.877,
+  "upload_date": "20260721",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-11-28T10:16:35+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 236,
+  "files": [
+    "_audit/num_norm.jsonl",
+    "metadata.json",
+    "snap/0001_000025.jpg",
+    "snap/0002_000055.jpg",
+    "snap/0003_000085.jpg",
+    "snap/0004_000100.jpg",
+    "snap/0005_000205.jpg",
+    "snap/0006_000265.jpg",
+    "snap/0007_000355.jpg",
+    "snap/0008_000385.jpg",
+    "snap/0009_000400.jpg",
+    "snap/0010_000430.jpg",
+    "snap/0011_000445.jpg",
+    "snap/0012_000475.jpg",
+    "snap/0013_000490.jpg",
+    "snap/shots.jsonl",
+    "snap/shots.md",
+    "蒙东自驾第一天完整攻略：赤峰到巴林左旗，玉龙沙湖、辽庆州白塔、辽上京怎么取舍？.jsonl",
+    "蒙东自驾第一天完整攻略：赤峰到巴林左旗，玉龙沙湖、辽庆州白塔、辽上京怎么取舍？.srt"
+  ],
+  "shots": 13,
+  "shot_step_s": 5.0,
+  "shot_height": 1080,
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  }
+}

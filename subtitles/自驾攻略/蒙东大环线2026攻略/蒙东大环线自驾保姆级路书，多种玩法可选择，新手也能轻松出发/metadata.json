@@ -1,0 +1,69 @@
+{
+  "bvid": "BV14XKo6REDZ",
+  "url": "https://www.bilibili.com/video/BV14XKo6REDZ",
+  "title": "蒙东大环线自驾保姆级路书，多种玩法可选择，新手也能轻松出发",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "蒙东大环线2026攻略",
+  "part": null,
+  "duration_s": 657.792,
+  "upload_date": "20260630",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-11-28T10:12:02+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 345,
+  "files": [
+    "_audit/num_norm.jsonl",
+    "metadata.json",
+    "snap/0001_000070.jpg",
+    "snap/0002_000100.jpg",
+    "snap/0003_000160.jpg",
+    "snap/0004_000205.jpg",
+    "snap/0006_000230.jpg",
+    "snap/0007_000235.jpg",
+    "snap/0008_000250.jpg",
+    "snap/0009_000280.jpg",
+    "snap/0010_000325.jpg",
+    "snap/0011_000340.jpg",
+    "snap/0012_000415.jpg",
+    "snap/0013_000460.jpg",
+    "snap/0014_000470.jpg",
+    "snap/0015_000520.jpg",
+    "snap/0016_000570.jpg",
+    "snap/0017_000575.jpg",
+    "snap/0018_000580.jpg",
+    "snap/0019_000605.jpg",
+    "snap/0020_000640.jpg",
+    "snap/shots.jsonl",
+    "snap/shots.md",
+    "蒙东大环线自驾保姆级路书，多种玩法可选择，新手也能轻松出发.jsonl",
+    "蒙东大环线自驾保姆级路书，多种玩法可选择，新手也能轻松出发.srt"
+  ],
+  "shots": 19,
+  "shot_step_s": 5.0,
+  "shot_height": 1080,
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  }
+}

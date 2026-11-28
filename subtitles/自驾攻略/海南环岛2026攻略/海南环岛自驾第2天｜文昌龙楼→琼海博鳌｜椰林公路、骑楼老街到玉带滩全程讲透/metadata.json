@@ -1,0 +1,58 @@
+{
+  "bvid": "BV1g1WR6eEYw",
+  "url": "https://www.bilibili.com/video/BV1g1WR6eEYw",
+  "title": "海南环岛自驾第2天｜文昌龙楼→琼海博鳌｜椰林公路、骑楼老街到玉带滩全程讲透",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "海南环岛2026攻略",
+  "part": null,
+  "duration_s": 800.507,
+  "upload_date": "20261112",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-11-28T12:15:35+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 397,
+  "files": [
+    "_audit/num_norm.jsonl",
+    "metadata.json",
+    "snap/0001_000025.jpg",
+    "snap/0002_000035.jpg",
+    "snap/0003_000040.jpg",
+    "snap/0005_000070.jpg",
+    "snap/0006_000085.jpg",
+    "snap/0007_000655.jpg",
+    "snap/0008_000745.jpg",
+    "snap/0009_000775.jpg",
+    "snap/shots.jsonl",
+    "snap/shots.md",
+    "海南环岛自驾第2天｜文昌龙楼→琼海博鳌｜椰林公路、骑楼老街到玉带滩全程讲透.jsonl",
+    "海南环岛自驾第2天｜文昌龙楼→琼海博鳌｜椰林公路、骑楼老街到玉带滩全程讲透.srt"
+  ],
+  "shots": 8,
+  "shot_step_s": 5.0,
+  "shot_height": 1080,
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  }
+}

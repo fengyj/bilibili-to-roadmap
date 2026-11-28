@@ -1,0 +1,58 @@
+{
+  "bvid": "BV1Ax4y1b7dH",
+  "url": "https://www.bilibili.com/video/BV1Ax4y1b7dH",
+  "title": "暑期前往阿勒泰，就别头铁的去人挤人了，小众秘境青河县十分推荐",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "北疆自驾出行攻略",
+  "part": null,
+  "duration_s": 268.608,
+  "upload_date": "20240612",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-11-28T10:51:44+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 122,
+  "files": [
+    "metadata.json",
+    "snap/0001_000055.jpg",
+    "snap/0002_000085.jpg",
+    "snap/0003_000175.jpg",
+    "snap/0004_000205.jpg",
+    "snap/0005_000220.jpg",
+    "snap/0006_000225.jpg",
+    "snap/0007_000230.jpg",
+    "snap/0008_000240.jpg",
+    "snap/0009_000250.jpg",
+    "snap/shots.jsonl",
+    "snap/shots.md",
+    "暑期前往阿勒泰，就别头铁的去人挤人了，小众秘境青河县十分推荐.jsonl",
+    "暑期前往阿勒泰，就别头铁的去人挤人了，小众秘境青河县十分推荐.srt"
+  ],
+  "shots": 9,
+  "shot_step_s": 5.0,
+  "shot_height": 1080,
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  }
+}

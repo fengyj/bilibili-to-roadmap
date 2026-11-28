@@ -1,0 +1,52 @@
+{
+  "bvid": "BV1z2421Z7j7",
+  "url": "https://www.bilibili.com/video/BV1z2421Z7j7",
+  "title": "呼伦贝尔的呼伦湖人人知晓，锡林郭勒的乌兰盖高壁，竟然不能导航",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "蒙东大环线自驾游攻略",
+  "part": null,
+  "duration_s": 284.165,
+  "upload_date": "20240719",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-11-28T11:40:44+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 143,
+  "files": [
+    "metadata.json",
+    "snap/0001_000130.jpg",
+    "snap/0002_000235.jpg",
+    "snap/0003_000265.jpg",
+    "snap/shots.jsonl",
+    "snap/shots.md",
+    "呼伦贝尔的呼伦湖人人知晓，锡林郭勒的乌兰盖高壁，竟然不能导航.jsonl",
+    "呼伦贝尔的呼伦湖人人知晓，锡林郭勒的乌兰盖高壁，竟然不能导航.srt"
+  ],
+  "shots": 3,
+  "shot_step_s": 5.0,
+  "shot_height": 1080,
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  }
+}

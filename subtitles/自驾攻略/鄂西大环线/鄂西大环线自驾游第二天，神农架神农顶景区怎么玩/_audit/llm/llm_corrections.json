@@ -1,0 +1,166 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "小闯王",
+   "new": "小闯王",
+   "level": "L",
+   "evidence": "00:33 烧录字幕作小间王，疑为小闯王李来亨，但字幕原样为小闯王，存疑不改",
+   "line": 3,
+   "t": 33.99,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "历来亨",
+   "new": "李来亨",
+   "level": "H",
+   "evidence": "00:33 上下文与烧录字幕均为李来亨",
+   "line": 3,
+   "t": 33.99,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "新山",
+   "new": "兴山",
+   "level": "H",
+   "evidence": "00:33 上下文兴山县",
+   "line": 3,
+   "t": 33.99,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "客普馆",
+   "new": "科普馆",
+   "level": "H",
+   "evidence": "00:33 一线天水利科普馆",
+   "line": 3,
+   "t": 33.99,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "神龙洞",
+   "new": "神农洞",
+   "level": "H",
+   "evidence": "00:51 神农架地名统一用神农",
+   "line": 4,
+   "t": 51.17,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "神农潭",
+   "new": "神农坛",
+   "level": "H",
+   "evidence": "01:06 标准写法神农坛景区",
+   "line": 5,
+   "t": 66.91,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "神农市",
+   "new": "神农氏",
+   "level": "H",
+   "evidence": "01:06 炎帝神农氏",
+   "line": 5,
+   "t": 66.91,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "神龙潭",
+   "new": "神农坛",
+   "level": "H",
+   "evidence": "01:23 上下文指神农坛景区",
+   "line": 6,
+   "t": 83.25,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "神龙架",
+   "new": "神农架",
+   "level": "H",
+   "evidence": "01:23 标准写法神农架",
+   "line": 6,
+   "t": 83.25,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "神龙顶",
+   "new": "神农顶",
+   "level": "H",
+   "evidence": "01:39 标准写法神农顶",
+   "line": 7,
+   "t": 99.37,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "神龙架",
+   "new": "神农架",
+   "level": "H",
+   "evidence": "01:39 标准写法神农架",
+   "line": 7,
+   "t": 99.37,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "神龙岩",
+   "new": "神农营",
+   "level": "M",
+   "evidence": "01:39 烧录字幕景点序列为神农营",
+   "line": 7,
+   "t": 99.37,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "神龙谷",
+   "new": "神农谷",
+   "level": "H",
+   "evidence": "01:39 标准写法神农谷",
+   "line": 7,
+   "t": 99.37,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "太子崖",
+   "new": "太子垭",
+   "level": "H",
+   "evidence": "01:39 标准写法太子垭",
+   "line": 7,
+   "t": 99.37,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "乌集",
+   "new": "屋脊",
+   "level": "H",
+   "evidence": "01:56 华中屋脊",
+   "line": 8,
+   "t": 116.67,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "酒壶坪",
+   "new": "酒壶坪",
+   "level": "L",
+   "evidence": "03:01 烧录字幕作九湖宴柴火土灶，酒壶坪为地名，存疑",
+   "line": 12,
+   "t": 181.1,
+   "valid": false,
+   "reject_reason": "空或未变"
+  }
+ ]
+}

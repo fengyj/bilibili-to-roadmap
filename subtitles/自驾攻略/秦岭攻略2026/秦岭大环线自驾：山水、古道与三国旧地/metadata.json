@@ -1,0 +1,57 @@
+{
+  "bvid": "BV1fapE6kEoP",
+  "url": "https://www.bilibili.com/video/BV1fapE6kEoP",
+  "title": "秦岭大环线自驾：山水、古道与三国旧地",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "秦岭攻略2026",
+  "part": null,
+  "duration_s": 336.712,
+  "upload_date": "20261011",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-11-28T11:02:37+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 153,
+  "files": [
+    "metadata.json",
+    "snap/0001_000065.jpg",
+    "snap/0002_000085.jpg",
+    "snap/0003_000110.jpg",
+    "snap/0004_000145.jpg",
+    "snap/0005_000190.jpg",
+    "snap/0006_000250.jpg",
+    "snap/0007_000295.jpg",
+    "snap/0008_000310.jpg",
+    "snap/shots.jsonl",
+    "snap/shots.md",
+    "秦岭大环线自驾：山水、古道与三国旧地.jsonl",
+    "秦岭大环线自驾：山水、古道与三国旧地.srt"
+  ],
+  "shots": 8,
+  "shot_step_s": 5.0,
+  "shot_height": 1080,
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  }
+}

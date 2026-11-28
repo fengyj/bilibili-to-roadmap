@@ -1,0 +1,53 @@
+{
+  "bvid": "BV1d7b36hEcJ",
+  "url": "https://www.bilibili.com/video/BV1d7b36hEcJ",
+  "title": "北疆为什么像瑞士？先看懂喀纳斯变色湖",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "北疆自驾出行攻略",
+  "part": null,
+  "duration_s": 164.722,
+  "upload_date": "20260907",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-11-28T11:01:12+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 66,
+  "files": [
+    "metadata.json",
+    "snap/0001_000120.jpg",
+    "snap/0002_000125.jpg",
+    "snap/0003_000130.jpg",
+    "snap/0004_000145.jpg",
+    "snap/shots.jsonl",
+    "snap/shots.md",
+    "北疆为什么像瑞士？先看懂喀纳斯变色湖.jsonl",
+    "北疆为什么像瑞士？先看懂喀纳斯变色湖.srt"
+  ],
+  "shots": 4,
+  "shot_step_s": 5.0,
+  "shot_height": 1080,
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  }
+}

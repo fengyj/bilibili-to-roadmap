@@ -1,0 +1,55 @@
+{
+  "bvid": "BV1ftg46NEnP",
+  "url": "https://www.bilibili.com/video/BV1ftg46NEnP",
+  "title": "巴林左旗到霍林郭勒攻略：330公里山地草原公路怎么安排",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "蒙东大环线2026攻略",
+  "part": null,
+  "duration_s": 455.97,
+  "upload_date": "20260723",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-11-28T10:18:07+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 215,
+  "files": [
+    "_audit/num_norm.jsonl",
+    "metadata.json",
+    "snap/0001_000110.jpg",
+    "snap/0002_000190.jpg",
+    "snap/0003_000210.jpg",
+    "snap/0004_000235.jpg",
+    "snap/0005_000370.jpg",
+    "snap/shots.jsonl",
+    "snap/shots.md",
+    "巴林左旗到霍林郭勒攻略：330公里山地草原公路怎么安排.jsonl",
+    "巴林左旗到霍林郭勒攻略：330公里山地草原公路怎么安排.srt"
+  ],
+  "shots": 5,
+  "shot_step_s": 5.0,
+  "shot_height": 1080,
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  }
+}

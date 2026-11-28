@@ -1,0 +1,61 @@
+{
+  "bvid": "BV1yQT6zsEom",
+  "url": "https://www.bilibili.com/video/BV1yQT6zsEom",
+  "title": "阿尔山往满洲里方向，沿途看呼伦贝尔大草原，蒙东自驾第四天攻略",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "蒙东大环线自驾游攻略",
+  "part": null,
+  "duration_s": 401.147,
+  "upload_date": "20250610",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-11-28T11:53:46+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 205,
+  "files": [
+    "metadata.json",
+    "snap/0001_000010.jpg",
+    "snap/0002_000030.jpg",
+    "snap/0003_000035.jpg",
+    "snap/0004_000055.jpg",
+    "snap/0005_000070.jpg",
+    "snap/0006_000075.jpg",
+    "snap/0007_000080.jpg",
+    "snap/0008_000085.jpg",
+    "snap/0009_000130.jpg",
+    "snap/0010_000300.jpg",
+    "snap/0011_000380.jpg",
+    "snap/0012_000385.jpg",
+    "snap/shots.jsonl",
+    "snap/shots.md",
+    "阿尔山往满洲里方向，沿途看呼伦贝尔大草原，蒙东自驾第四天攻略.jsonl",
+    "阿尔山往满洲里方向，沿途看呼伦贝尔大草原，蒙东自驾第四天攻略.srt"
+  ],
+  "shots": 12,
+  "shot_step_s": 5.0,
+  "shot_height": 1080,
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  }
+}

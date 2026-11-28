@@ -1,0 +1,68 @@
+{
+  "bvid": "BV1TcNd6UEKn",
+  "url": "https://www.bilibili.com/video/BV1TcNd6UEKn",
+  "title": "甘南自驾攻略｜第一次去甘南从哪里进入｜兰州出发7天大环线，成都、天水、西宁、岷县入口和洛克之路、扎尕那玩法详解",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "甘南环线2026攻略",
+  "part": null,
+  "duration_s": 270.001,
+  "upload_date": "20260717",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-11-28T10:30:49+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 119,
+  "files": [
+    "metadata.json",
+    "snap/0001_000045.jpg",
+    "snap/0002_000050.jpg",
+    "snap/0003_000055.jpg",
+    "snap/0004_000080.jpg",
+    "snap/0005_000085.jpg",
+    "snap/0006_000100.jpg",
+    "snap/0007_000115.jpg",
+    "snap/0008_000120.jpg",
+    "snap/0009_000130.jpg",
+    "snap/0010_000160.jpg",
+    "snap/0011_000175.jpg",
+    "snap/0012_000185.jpg",
+    "snap/0013_000190.jpg",
+    "snap/0014_000200.jpg",
+    "snap/0015_000210.jpg",
+    "snap/0016_000220.jpg",
+    "snap/0017_000230.jpg",
+    "snap/0018_000240.jpg",
+    "snap/0019_000265.jpg",
+    "snap/shots.jsonl",
+    "snap/shots.md",
+    "甘南自驾攻略｜第一次去甘南从哪里进入｜兰州出发7天大环线，成都、天水、西宁、岷县入口和洛克之路、扎尕那玩法详解.jsonl",
+    "甘南自驾攻略｜第一次去甘南从哪里进入｜兰州出发7天大环线，成都、天水、西宁、岷县入口和洛克之路、扎尕那玩法详解.srt"
+  ],
+  "shots": 19,
+  "shot_step_s": 5.0,
+  "shot_height": 1080,
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  }
+}

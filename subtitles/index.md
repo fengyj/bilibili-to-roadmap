@@ -1,6 +1,6 @@
 # 字幕索引
 
-共 398 个视频 / 6 个分组；机器可读版见 `index.json`（主键 BV 号）。重跑同一合集只会处理新增条目。
+共 475 个视频 / 14 个分组；机器可读版见 `index.json`（主键 BV 号）。重跑同一合集只会处理新增条目。
 
 ## 开元心旅行 / -
 
@@ -373,6 +373,45 @@
 | 详解系列，青海甘肃青甘大环线的8种主要变化和景点组合-青甘路书 | 13:58 | 56 | asr-paraformer | 2026-11-16 | https://www.bilibili.com/video/BV1XE421w7ip |
 | 黑神话悟空山西路书，9天，6城，34个关联性景点推荐，大同、朔州、忻州、晋中、临汾、运城 | 13:47 | 53 | asr-paraformer | 2026-11-16 | https://www.bilibili.com/video/BV1Si421h7hw |
 
+## 自驾攻略 / 北疆自驾出行攻略
+来源合集：https://space.bilibili.com/353700880/lists/2751967?type=season （5 条，最近枚举 2026-11-28T11:01:58+00:00）
+
+| 标题 | 时长 | 段数 | 来源 | 处理时间 | 链接 |
+|---|---|---|---|---|---|
+| 前往新疆自驾，总要知道北疆有四大游玩区域吧，最后一个今年最火 | 5:27 | 143 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1mE4m1R71J |
+| 北疆为什么像瑞士？先看懂喀纳斯变色湖 | 2:44 | 66 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1d7b36hEcJ |
+| 北疆自驾游中的两条景观大道，阿禾公路+铁贾公路自驾游攻略 | 4:01 | 112 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1QJ4m1u7zt |
+| 可可托海没有牧羊人，但是北疆大环线自驾时，依然值得前往游玩 | 6:18 | 179 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV15E421A7wB |
+| 暑期前往阿勒泰，就别头铁的去人挤人了，小众秘境青河县十分推荐 | 4:28 | 122 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1Ax4y1b7dH |
+
+## 自驾攻略 / 海南环岛2026攻略
+来源合集：https://space.bilibili.com/353700880/lists/9562377?type=season （6 条，最近枚举 2026-11-28T12:22:41+00:00）
+
+| 标题 | 时长 | 段数 | 来源 | 处理时间 | 链接 |
+|---|---|---|---|---|---|
+| 海南中线自驾攻略｜环热带雨林国家公园旅游公路466公里｜东线接中线、中线接西线，两个五指山怎么分 | 10:38 | 309 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1QbyWz2EcF |
+| 海南环岛8天自驾｜东线、西线怎么安排？三亚留一天，第六天两种走法 | 10:59 | 328 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV19asf6QECy |
+| 海南环岛海口至文昌段｜铺前、木兰湾、铜鼓岭，155公里怎么选？ | 13:33 | 406 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV12VW36iE7z |
+| 海南环岛自驾第2天｜文昌龙楼→琼海博鳌｜椰林公路、骑楼老街到玉带滩全程讲透 | 13:20 | 397 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1g1WR6eEYw |
+| 海南环岛自驾第3天｜博鳌→陵水香水湾｜正门岭、大花角到日月湾，哪些点停哪些路过 | 13:16 | 395 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV13tWv65EjC |
+| 海南环岛自驾第4天｜陵水香水湾→三亚海棠湾｜南湾猴岛、新村渔排、自由灯塔、免税城怎么安排 | 11:03 | 301 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1yssg6AE3y |
+
+## 自驾攻略 / 甘南环线2026攻略
+来源合集：https://space.bilibili.com/353700880/lists/8686868?type=season （10 条，最近枚举 2026-11-28T10:50:52+00:00）
+
+| 标题 | 时长 | 段数 | 来源 | 处理时间 | 链接 |
+|---|---|---|---|---|---|
+| 2026 甘南自驾第二天完整攻略｜临夏到合作 296 公里，为何会开到天黑？太子山、冶力关和美仁草原怎么取舍 | 9:01 | 248 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1FJGA63ER3 |
+| 2026甘南自驾第一天完整攻略｜兰州到临夏：炳灵寺四个码头怎么选，黄洮交汇和奔驰沟如何安排 | 10:27 | 272 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1AW326YE42 |
+| 7 天甘南大环线自驾保姆级路书，兰州落地，新手也能轻松出发 | 11:24 | 356 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1NB7866Eo8 |
+| 洛克之路穿过扎尕那要买门票吗？合作到扎尕那自驾、住宿与过境规则详解 | 8:44 | 233 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1HWun6SEA7 |
+| 甘南小独库封路怎么绕？扎尕那经郎木寺到玛曲完整走法 | 7:10 | 220 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1SR8u6HEeC |
+| 甘南第六天｜玛曲到夏河怎么走 | 9:52 | 298 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1S6t36QEYu |
+| 甘南自驾D7｜拉卜楞寺留半天，夏河回兰州3种走法 | 7:40 | 232 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV15utd6QED2 |
+| 甘南自驾攻略｜第一次去甘南从哪里进入｜兰州出发7天大环线，成都、天水、西宁、岷县入口和洛克之路、扎尕那玩法详解 | 4:30 | 119 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1TcNd6UEKn |
+| 甘南自驾景观公路攻略｜兰州出发每天走哪条路？刘家峡环库公路、太子山旅游大通道、美仁大草原、洛克之路、甘南小独库与桑科草原路线详解 | 6:11 | 165 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1EqNR6NECc |
+| 第一次去甘南，洛克之路和甘南小独库怎么选？C102管制与合法绕行讲清楚 | 3:36 | 92 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1FPuh65ELx |
+
 ## 自驾攻略 / 福建山海玩法自驾游攻略
 来源合集：https://space.bilibili.com/353700880/lists/2139020?type=season （56 条，最近枚举 2026-11-28T05:45:35+00:00）
 
@@ -434,3 +473,89 @@
 | 闽西解锁客家史诗档案，2天自驾未被定义的山野，体验发夹弯 | 3:16 | 97 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1zLX5YCE5i |
 | 霞浦东海1号公路自驾全攻略！串联多个核心景点与小众点位 | 6:11 | 167 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1HQUaBmE59 |
 | 鼓浪屿环岛游玩攻略，如何错开人流，少走回头路 | 3:39 | 117 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1nC411p7Bo |
+
+## 自驾攻略 / 秦岭攻略2026
+来源合集：https://space.bilibili.com/353700880/lists/9322297?type=season （9 条，最近枚举 2026-11-28T11:11:27+00:00）
+
+| 标题 | 时长 | 段数 | 来源 | 处理时间 | 链接 |
+|---|---|---|---|---|---|
+| 9月30日秦岭小众公路推荐（7号） | 3:31 | 95 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1W7YA6PEQB |
+| 【秦岭环线自驾游】留坝到汉中怎么安排？高江路、褒河沿线与勉县武侯墓 | 4:38 | 140 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1jWHP6fEnY |
+| 凤县到留坝自驾｜三座垭口串起张良庙和狮子沟｜情人谷、太子岭怎么安排 | 4:19 | 139 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV13qnC68EGt |
+| 宝鸡到凤县自驾下篇｜秦岭站、嘉陵江与灵官峡｜铁路历史和沿途山水怎么选 | 3:29 | 104 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV15nnj6xE4Q |
+| 秦岭四个入口，自驾赏秋的时候顺路还能玩什么 | 4:52 | 140 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1Sqpg6TEpH |
+| 秦岭大环线自驾：山水、古道与三国旧地 | 5:36 | 153 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1fapE6kEoP |
+| 秦岭环线自驾游｜7天主线和15条小众玩法｜纸质地图、路书与导航演示 | 1:59 | 59 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1KHJe6REjv |
+| 秦岭环线自驾游｜太白山与五丈原的游玩取舍｜任家山神树观景和上山路况 | 3:59 | 124 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1rrpm6FE2S |
+| 秦岭顶、柴关岭、蜀门秦关，一路看懂川陕界 | 3:22 | 104 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1hrpx6SEUs |
+
+## 自驾攻略 / 蒙东大环线2026攻略
+来源合集：https://space.bilibili.com/353700880/lists/8873001?type=season （7 条，最近枚举 2026-11-28T10:25:03+00:00）
+
+| 标题 | 时长 | 段数 | 来源 | 处理时间 | 链接 |
+|---|---|---|---|---|---|
+| 为什么看大草原要去蒙东？新疆、川西、青海草原到底有什么不同 | 3:08 | 90 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1kcgN6VEg1 |
+| 巴林左旗到霍林郭勒攻略：330公里山地草原公路怎么安排 | 7:35 | 215 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1ftg46NEnP |
+| 暑期蒙东区域自驾游攻略概览篇，清凉避暑好去处，游客没有新疆多 | 2:17 | 82 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1o9N76oE5a |
+| 蒙东大环线自驾保姆级路书，多种玩法可选择，新手也能轻松出发 | 10:57 | 345 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV14XKo6REDZ |
+| 蒙东自驾第一天完整攻略：赤峰到巴林左旗，玉龙沙湖、辽庆州白塔、辽上京怎么取舍？ | 8:20 | 236 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1dMKh6fEAN |
+| 贝尔湖进不去？去宝格德乌拉山 | 9:01 | 281 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1LE8J6oE2B |
+| 霍林郭勒到阿尔山只有310公里，为什么这一天反而最容易玩不完？ | 10:49 | 281 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1TpuP6jEVL |
+
+## 自驾攻略 / 蒙东大环线自驾游攻略
+来源合集：https://space.bilibili.com/353700880/lists/1513294?type=season （25 条，最近枚举 2026-11-28T12:06:18+00:00）
+
+| 标题 | 时长 | 段数 | 来源 | 处理时间 | 链接 |
+|---|---|---|---|---|---|
+| 一周时间游玩内蒙古草原，呼伦贝尔和锡林郭勒选择一个就可以 | 3:22 | 88 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV13U411S71j |
+| 七天时间，感受夏天最美草原，呼伦贝尔自驾游攻略 | 5:00 | 146 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV14i421h7SL |
+| 从草原过度到林海，内蒙古东部自驾游第三天，进入阿尔山自驾攻略 | 7:09 | 209 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1GCTYzmETR |
+| 俄罗斯林区的大火会影响呼伦贝尔的旅游体验，建议先前往锡林郭勒 | 1:53 | 52 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1LS421R71c |
+| 内蒙古东部草原森林景观自驾游，梦境草原和扎鲁特山地草原攻略 | 5:08 | 148 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1C3T7zWESj |
+| 内蒙古东部草原自驾游路书，推荐赤峰开启环线，第一天感受辽文化 | 3:45 | 108 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1fu7az7E6Q |
+| 内蒙古自驾游一定不要错过最美草原公路，热阿线达达线自驾游攻略 | 3:34 | 110 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV13i421i76d |
+| 内蒙古自驾游出行建议，大草原自驾的正确打开方式 | 3:52 | 110 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV11H4y1F7xi |
+| 内蒙古自驾游最美草原公路，热阿线自驾游攻略 | 3:54 | 117 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1gE421P7zS |
+| 内蒙古草原自驾游，是呼伦贝尔草原，还是锡林郭勒草原，如何选择？ | 4:19 | 119 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1qJ4m1A7r3 |
+| 博克图前往柴河自驾攻略，一条铁路线上六处国保，沿G301全能看到 | 6:35 | 197 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1aV3uzRENt |
+| 呼伦湖的这两个地方，不仅不收门票，景色比呼伦湖景区更好 | 4:32 | 133 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1eS42197Vv |
+| 呼伦贝尔的呼伦湖人人知晓，锡林郭勒的乌兰盖高壁，竟然不能导航 | 4:44 | 143 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1z2421Z7j7 |
+| 夏天最美的草原公路，还是在呼伦贝尔，前往呼伦贝尔的小建议 | 3:23 | 105 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1Zx4y1p7oR |
+| 大兴安岭阿尔山赏秋自驾游，蘑阿公路不能走？绕行方案不影响行程 | 5:00 | 137 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1LPh9zuEDn |
+| 天边草原乌拉盖自驾游攻略，推荐乌拉盖环湖游玩，全程不要免费 | 4:51 | 154 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1U4421S718 |
+| 天边草原乌拉盖自驾游攻略，沿途的免费游玩点，小众景点不要错过 | 3:59 | 128 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1df421B7DL |
+| 暑期前往蒙东看呼伦贝尔大草原，和大兴安岭林海，根河段自驾攻略 | 8:20 | 228 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1AoKozAENq |
+| 最近几天前往内蒙古热阿线自驾游的朋友注意了！ | 2:13 | 61 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1v1421k7pc |
+| 蒙东大环线路书实拍｜约4200公里、13天，主线支线怎么用 | 4:56 | 152 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1dJx46eEHp |
+| 蒙东大草原自驾游攻略，第六天满洲里至额尔古纳，走331国道游玩 | 5:53 | 183 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV11oKPzHEs7 |
+| 蒙东草原自驾路书攻略，第五天进入满洲里，沿途G331国道美如画 | 6:08 | 185 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1WVMqzmEDs |
+| 锡林郭勒草原99号公路自驾游攻略，如何导航，如何游玩，一目了然 | 5:16 | 170 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1Vw4m1i76x |
+| 阿尔山前往满洲里，穿越呼伦贝尔大草原，国道G331自驾游攻略 | 4:15 | 129 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1K4421S7Dz |
+| 阿尔山往满洲里方向，沿途看呼伦贝尔大草原，蒙东自驾第四天攻略 | 6:41 | 205 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1yQT6zsEom |
+
+## 自驾攻略 / 鄂西大环线
+来源合集：https://space.bilibili.com/353700880/lists/8164123?type=season （7 条，最近枚举 2026-11-28T10:11:23+00:00）
+
+| 标题 | 时长 | 段数 | 来源 | 处理时间 | 链接 |
+|---|---|---|---|---|---|
+| 暑期带娃避暑不想跑太远？中部家庭可以看看鄂西，恩施、神农架、三峡5-8天怎么取舍 | 2:06 | 63 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1HuJH6LENv |
+| 自驾去宜昌，想免费看三峡大坝全景？盘点不花钱的8处观景台攻略 | 6:05 | 160 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV138yUBAEhw |
+| 这片适合自驾的区域，有神农架、长江三峡风光、恩施天坑地缝 | 7:25 | 218 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1DiBeBgEGh |
+| 鄂西大环线Day3：大九湖早起看晨雾，130公里自驾到巫山小三峡 | 2:44 | 94 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV19kG86uETF |
+| 鄂西大环线自驾游第一天玩法，宜昌到兴山，路线规划与避坑指南 | 3:37 | 113 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1Cm5e6uETV |
+| 鄂西大环线自驾游第二天，神农架神农顶景区怎么玩 | 3:23 | 13 | asr-paraformer | 2026-11-28 | https://www.bilibili.com/video/BV1crLm6yEdH |
+| 鄂西自驾秘境！1800公里串联三峡神农架恩施武当山，10天环线人少景美 | 2:29 | 80 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1u35g62EwT |
+
+## 自驾攻略 / 青甘环线2026攻略
+来源合集：https://space.bilibili.com/353700880/lists/8686893?type=season （8 条，最近枚举 2026-11-28T11:24:54+00:00）
+
+| 标题 | 时长 | 段数 | 来源 | 处理时间 | 链接 |
+|---|---|---|---|---|---|
+| 2026青甘大环线最新走法：九天行程4处重排，达坂山绕行、祁连改经肃南、冷湖分车型 | 6:38 | 174 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1mxgv6BEv1 |
+| 2026青甘大环线第一天完整攻略：西宁到祁连，G227封闭后门源、岗什卡怎么走？ | 8:39 | 226 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV19E3F6JEGF |
+| 张掖七彩其实是彩丘？冰沟才是丹霞｜为什么看大西北要走青甘 | 3:00 | 85 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1dEbe6FEpe |
+| 祁连到张掖两条路怎么选？G227马蹄寺线与G213肃南草原丹霞线完整攻略 | 10:06 | 293 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1v8uz6tEqm |
+| 自驾青甘大环线2026最新版攻略，看完不走冤枉路不踩坑！ | 7:03 | 220 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1brT46yECe |
+| 青甘大环线区域总览：8到10天，河西走廊和青海怎么取舍？ | 3:05 | 94 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1meNb6gEFX |
+| 青甘大环线路书到货｜3500公里按9天规划｜纸质书、地图和手机怎么配合？ | 5:24 | 171 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1VJnZ6MEpU |
+| 青甘第三天｜冰沟丹霞和巴尔斯怎么选 | 6:11 | 182 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1chYt6aEwo |

@@ -1,0 +1,60 @@
+{
+  "bvid": "BV15E421A7wB",
+  "url": "https://www.bilibili.com/video/BV15E421A7wB",
+  "title": "可可托海没有牧羊人，但是北疆大环线自驾时，依然值得前往游玩",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "北疆自驾出行攻略",
+  "part": null,
+  "duration_s": 378.484,
+  "upload_date": "20240618",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-11-28T10:53:05+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 179,
+  "files": [
+    "metadata.json",
+    "snap/0001_000040.jpg",
+    "snap/0002_000055.jpg",
+    "snap/0003_000130.jpg",
+    "snap/0004_000135.jpg",
+    "snap/0005_000140.jpg",
+    "snap/0006_000145.jpg",
+    "snap/0007_000150.jpg",
+    "snap/0008_000160.jpg",
+    "snap/0009_000190.jpg",
+    "snap/0011_000295.jpg",
+    "snap/0012_000340.jpg",
+    "snap/shots.jsonl",
+    "snap/shots.md",
+    "可可托海没有牧羊人，但是北疆大环线自驾时，依然值得前往游玩.jsonl",
+    "可可托海没有牧羊人，但是北疆大环线自驾时，依然值得前往游玩.srt"
+  ],
+  "shots": 11,
+  "shot_step_s": 5.0,
+  "shot_height": 1080,
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  }
+}

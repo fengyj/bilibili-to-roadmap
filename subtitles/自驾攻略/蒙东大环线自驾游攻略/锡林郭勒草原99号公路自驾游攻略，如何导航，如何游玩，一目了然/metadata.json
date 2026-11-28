@@ -1,0 +1,55 @@
+{
+  "bvid": "BV1Vw4m1i76x",
+  "url": "https://www.bilibili.com/video/BV1Vw4m1i76x",
+  "title": "锡林郭勒草原99号公路自驾游攻略，如何导航，如何游玩，一目了然",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "蒙东大环线自驾游攻略",
+  "part": null,
+  "duration_s": 316.673,
+  "upload_date": "20240613",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-11-28T11:28:25+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 170,
+  "files": [
+    "metadata.json",
+    "snap/0001_000125.jpg",
+    "snap/0002_000130.jpg",
+    "snap/0003_000190.jpg",
+    "snap/0004_000280.jpg",
+    "snap/0005_000300.jpg",
+    "snap/0006_000305.jpg",
+    "snap/shots.jsonl",
+    "snap/shots.md",
+    "锡林郭勒草原99号公路自驾游攻略，如何导航，如何游玩，一目了然.jsonl",
+    "锡林郭勒草原99号公路自驾游攻略，如何导航，如何游玩，一目了然.srt"
+  ],
+  "shots": 6,
+  "shot_step_s": 5.0,
+  "shot_height": 1080,
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  }
+}

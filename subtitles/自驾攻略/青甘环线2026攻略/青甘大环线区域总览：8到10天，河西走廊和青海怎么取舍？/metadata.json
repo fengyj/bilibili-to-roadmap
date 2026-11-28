@@ -1,0 +1,55 @@
+{
+  "bvid": "BV1meNb6gEFX",
+  "url": "https://www.bilibili.com/video/BV1meNb6gEFX",
+  "title": "青甘大环线区域总览：8到10天，河西走廊和青海怎么取舍？",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "青甘环线2026攻略",
+  "part": null,
+  "duration_s": 185.806,
+  "upload_date": "20260714",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-11-28T11:15:54+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 94,
+  "files": [
+    "_audit/num_norm.jsonl",
+    "metadata.json",
+    "snap/0001_000085.jpg",
+    "snap/0002_000105.jpg",
+    "snap/0003_000110.jpg",
+    "snap/0005_000175.jpg",
+    "snap/0006_000185.jpg",
+    "snap/shots.jsonl",
+    "snap/shots.md",
+    "青甘大环线区域总览：8到10天，河西走廊和青海怎么取舍？.jsonl",
+    "青甘大环线区域总览：8到10天，河西走廊和青海怎么取舍？.srt"
+  ],
+  "shots": 5,
+  "shot_step_s": 5.0,
+  "shot_height": 1080,
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  }
+}

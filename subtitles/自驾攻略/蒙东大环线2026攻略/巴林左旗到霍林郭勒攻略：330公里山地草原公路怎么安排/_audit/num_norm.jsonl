@@ -1,0 +1,3 @@
+{"rule": "approx2", "from": "两三", "to": "2-3"}
+{"rule": "time", "from": "九点", "to": "9点"}
+{"rule": "time", "from": "三点", "to": "3点"}

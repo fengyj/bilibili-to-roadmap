@@ -1,0 +1,64 @@
+{
+  "bvid": "BV1TpuP6jEVL",
+  "url": "https://www.bilibili.com/video/BV1TpuP6jEVL",
+  "title": "霍林郭勒到阿尔山只有310公里，为什么这一天反而最容易玩不完？",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "蒙东大环线2026攻略",
+  "part": null,
+  "duration_s": 649.113,
+  "upload_date": "20260804",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-11-28T10:19:27+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 281,
+  "files": [
+    "_audit/num_norm.jsonl",
+    "metadata.json",
+    "snap/0001_000010.jpg",
+    "snap/0002_000025.jpg",
+    "snap/0003_000070.jpg",
+    "snap/0004_000085.jpg",
+    "snap/0005_000120.jpg",
+    "snap/0006_000125.jpg",
+    "snap/0007_000175.jpg",
+    "snap/0008_000230.jpg",
+    "snap/0009_000250.jpg",
+    "snap/0010_000265.jpg",
+    "snap/0011_000280.jpg",
+    "snap/0012_000445.jpg",
+    "snap/0013_000595.jpg",
+    "snap/0014_000625.jpg",
+    "snap/shots.jsonl",
+    "snap/shots.md",
+    "霍林郭勒到阿尔山只有310公里，为什么这一天反而最容易玩不完？.jsonl",
+    "霍林郭勒到阿尔山只有310公里，为什么这一天反而最容易玩不完？.srt"
+  ],
+  "shots": 14,
+  "shot_step_s": 5.0,
+  "shot_height": 1080,
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  }
+}
