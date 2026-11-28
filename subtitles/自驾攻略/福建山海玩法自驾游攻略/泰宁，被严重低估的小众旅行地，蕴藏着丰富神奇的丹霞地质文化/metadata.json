@@ -1,0 +1,61 @@
+{
+  "bvid": "BV1Jt6HYvECc",
+  "url": "https://www.bilibili.com/video/BV1Jt6HYvECc",
+  "title": "泰宁，被严重低估的小众旅行地，蕴藏着丰富神奇的丹霞地质文化",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "福建山海玩法自驾游攻略",
+  "part": null,
+  "duration_s": 329.49,
+  "upload_date": "20250101",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-11-28T05:21:38+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 161,
+  "files": [
+    "_audit/num_norm.jsonl",
+    "metadata.json",
+    "snap/0001_000040.jpg",
+    "snap/0002_000050.jpg",
+    "snap/0003_000055.jpg",
+    "snap/0004_000060.jpg",
+    "snap/0005_000070.jpg",
+    "snap/0006_000100.jpg",
+    "snap/0008_000125.jpg",
+    "snap/0009_000160.jpg",
+    "snap/0011_000255.jpg",
+    "snap/0012_000265.jpg",
+    "snap/0013_000310.jpg",
+    "snap/shots.jsonl",
+    "snap/shots.md",
+    "泰宁，被严重低估的小众旅行地，蕴藏着丰富神奇的丹霞地质文化.jsonl",
+    "泰宁，被严重低估的小众旅行地，蕴藏着丰富神奇的丹霞地质文化.srt"
+  ],
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  },
+  "shots": 11,
+  "shot_step_s": 5.0,
+  "shot_height": 1080
+}

@@ -1,0 +1,53 @@
+{
+  "bvid": "BV11unizyEAc",
+  "url": "https://www.bilibili.com/video/BV11unizyEAc",
+  "title": "十一自驾，浙江+福建8天山路+海景，避开人群，拒绝审美疲劳",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "福建山海玩法自驾游攻略",
+  "part": null,
+  "duration_s": 211.719,
+  "upload_date": "20250929",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-11-28T05:24:38+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 104,
+  "files": [
+    "metadata.json",
+    "snap/0001_000050.jpg",
+    "snap/0002_000075.jpg",
+    "snap/0003_000145.jpg",
+    "snap/0004_000175.jpg",
+    "snap/shots.jsonl",
+    "snap/shots.md",
+    "十一自驾，浙江+福建8天山路+海景，避开人群，拒绝审美疲劳.jsonl",
+    "十一自驾，浙江+福建8天山路+海景，避开人群，拒绝审美疲劳.srt"
+  ],
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  },
+  "shots": 4,
+  "shot_step_s": 5.0,
+  "shot_height": 1080
+}

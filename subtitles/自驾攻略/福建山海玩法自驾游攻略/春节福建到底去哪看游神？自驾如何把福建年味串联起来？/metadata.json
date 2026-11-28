@@ -1,0 +1,55 @@
+{
+  "bvid": "BV1qdzfB4Exr",
+  "url": "https://www.bilibili.com/video/BV1qdzfB4Exr",
+  "title": "春节福建到底去哪看游神？自驾如何把福建年味串联起来？",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "福建山海玩法自驾游攻略",
+  "part": null,
+  "duration_s": 333.74,
+  "upload_date": "20260129",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-11-28T05:44:13+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 162,
+  "files": [
+    "metadata.json",
+    "snap/0001_000010.jpg",
+    "snap/0002_000040.jpg",
+    "snap/0003_000145.jpg",
+    "snap/0004_000280.jpg",
+    "snap/0005_000315.jpg",
+    "snap/0006_000320.jpg",
+    "snap/shots.jsonl",
+    "snap/shots.md",
+    "春节福建到底去哪看游神？自驾如何把福建年味串联起来？.jsonl",
+    "春节福建到底去哪看游神？自驾如何把福建年味串联起来？.srt"
+  ],
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  },
+  "shots": 6,
+  "shot_step_s": 5.0,
+  "shot_height": 1080
+}

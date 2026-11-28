@@ -1,0 +1,58 @@
+{
+  "bvid": "BV1NiUjBCEX4",
+  "url": "https://www.bilibili.com/video/BV1NiUjBCEX4",
+  "title": "世界文化遗产福建土楼，永定区、南靖县两大核心区，第一次去怎么玩？",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "福建山海玩法自驾游攻略",
+  "part": null,
+  "duration_s": 389.212,
+  "upload_date": "20251121",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-11-28T05:41:33+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 179,
+  "files": [
+    "metadata.json",
+    "snap/0001_000055.jpg",
+    "snap/0002_000175.jpg",
+    "snap/0003_000205.jpg",
+    "snap/0004_000220.jpg",
+    "snap/0005_000280.jpg",
+    "snap/0006_000320.jpg",
+    "snap/0007_000340.jpg",
+    "snap/0008_000370.jpg",
+    "snap/0009_000385.jpg",
+    "snap/shots.jsonl",
+    "snap/shots.md",
+    "世界文化遗产福建土楼，永定区、南靖县两大核心区，第一次去怎么玩？.jsonl",
+    "世界文化遗产福建土楼，永定区、南靖县两大核心区，第一次去怎么玩？.srt"
+  ],
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  },
+  "shots": 9,
+  "shot_step_s": 5.0,
+  "shot_height": 1080
+}

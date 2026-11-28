@@ -1,6 +1,6 @@
 # 字幕索引
 
-共 342 个视频 / 5 个分组；机器可读版见 `index.json`（主键 BV 号）。重跑同一合集只会处理新增条目。
+共 398 个视频 / 6 个分组；机器可读版见 `index.json`（主键 BV 号）。重跑同一合集只会处理新增条目。
 
 ## 开元心旅行 / -
 
@@ -372,3 +372,65 @@
 | 详解系列，滇东南小城，建水、元阳、蒙自...,11种主要玩法-路书 | 17:35 | 70 | asr-paraformer | 2026-11-16 | https://www.bilibili.com/video/BV1W3bK6cECa |
 | 详解系列，青海甘肃青甘大环线的8种主要变化和景点组合-青甘路书 | 13:58 | 56 | asr-paraformer | 2026-11-16 | https://www.bilibili.com/video/BV1XE421w7ip |
 | 黑神话悟空山西路书，9天，6城，34个关联性景点推荐，大同、朔州、忻州、晋中、临汾、运城 | 13:47 | 53 | asr-paraformer | 2026-11-16 | https://www.bilibili.com/video/BV1Si421h7hw |
+
+## 自驾攻略 / 福建山海玩法自驾游攻略
+来源合集：https://space.bilibili.com/353700880/lists/2139020?type=season （56 条，最近枚举 2026-11-28T05:45:35+00:00）
+
+| 标题 | 时长 | 段数 | 来源 | 处理时间 | 链接 |
+|---|---|---|---|---|---|
+| 《国家地理》“中国最美海岛”之一，妈祖信仰，湄洲岛自驾总览 | 5:17 | 159 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1qJ4m1H7Y5 |
+| 一个环线，包含福建全境，十二条经典玩法推荐你这样玩 | 7:23 | 218 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1wJ4m1b7d7 |
+| 一条环线即可走完福建，全省九市精华如何选择，看这一期视频 | 3:09 | 86 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1Jc411v7nQ |
+| 世界文化遗产福建土楼，永定区、南靖县两大核心区，第一次去怎么玩？ | 6:29 | 179 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1NiUjBCEX4 |
+| 东南沿海最闪亮的海岛，平潭岛蓝眼泪环岛自驾游攻略 | 3:33 | 103 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1fM4m1Q72q |
+| 东山岛，自驾福建第二大岛，比霞浦、平潭、湄洲岛更小众 | 3:52 | 109 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1iuygBAEqr |
+| 兼顾到气候、海景以及综合性价比，这个季节最推荐的自驾线路 | 4:06 | 111 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1iZ4y1J7xS |
+| 十一自驾，浙江+福建8天山路+海景，避开人群，拒绝审美疲劳 | 3:31 | 104 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV11unizyEAc |
+| 吃正宗的沙县小吃，看原生的中国丹霞，三明自驾总览篇 | 3:42 | 102 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1EFCWYVEMx |
+| 平潭自驾反向走法，拒绝人挤人！2 天自驾全攻略,躺平追蓝眼泪 | 1:57 | 55 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV14p5x6WEC9 |
+| 很难找全的福建全境自驾，全网超详细的环线，景点、美食、住宿、避坑点等 | 4:19 | 136 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1rJCqBjERZ |
+| 推荐福建山海景观自驾游线路，春节期间气候温暖，民俗氛围浓厚 | 2:44 | 80 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1CokMBvEk5 |
+| 既有名山大川，又有蔚蓝大海，华东地区自驾游经典玩法 | 4:02 | 124 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1LipgezEWj |
+| 春节旅行别只盯海南！这些山海暖地民俗超热闹 | 2:53 | 83 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1v4zMB5EVQ |
+| 春节期间，小众自驾旅行目的地推荐，这里有年味也有温暖的气候 | 4:13 | 117 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV17T4y1b7Sf |
+| 春节福建到底去哪看游神？自驾如何把福建年味串联起来？ | 5:33 | 162 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1qdzfB4Exr |
+| 春节自驾看这篇！福建沿海民俗大赏，沉浸式玩转闽地地道新年 | 6:25 | 191 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1RSFUzVEK7 |
+| 春节自驾福建必码！福建民俗大盘点，沉浸式解锁地道闽地新春年味 | 5:45 | 167 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1EJFSzXE1Y |
+| 春节自驾线路推荐，8天时间，福建的精彩丰富热闹，真没法比 | 5:17 | 146 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1zgFCzvEFX |
+| 武夷山2天1晚自驾导航攻略，第一次来住宿、美食、景点如何选择 | 6:04 | 173 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1MLkmY4ELn |
+| 武夷山免门票到年底，计划前往游玩，总该知道自驾线路应该怎么走 | 5:34 | 164 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1ir421F7nf |
+| 泰宁，被严重低估的小众旅行地，蕴藏着丰富神奇的丹霞地质文化 | 5:29 | 161 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1Jt6HYvECc |
+| 独家避世自驾，福建闽西2日秘境，全程295公里，探秘多重景观 | 5:57 | 183 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1x4oMY2EPg |
+| 现在淡季必去福建东山岛，众多电影取景地、远离工业污染的东山海鲜 | 5:48 | 178 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1PiSCBHEJ3 |
+| 看够了江浙“黄海“，推荐这三条沿海公路，可以看到最真实的大海 | 4:22 | 125 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1B1421R7X7 |
+| 福建9市，山路+沿海公路自驾，闽南闽北最佳串联环线 | 2:30 | 84 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1Au6PYREew |
+| 福建全省12条沿海、山路自驾路线盘点，2-30天多种丰富玩法 | 8:06 | 244 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV18CBNYYEFy |
+| 福建冷门的海滨小城连江县，游玩全攻略它来了，收藏起来一定要去 | 5:26 | 142 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV11gynBGEsZ |
+| 福建南平武夷山核心腹地桐木关，不能轻易进入该如何自驾 | 5:52 | 181 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1hfCAYGEYr |
+| 福建南平，只知道武夷山国家公园1号风景道就白来了 | 5:04 | 151 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1KikcY4EVK |
+| 福建土楼怎么选？南靖还是永定？带家人自驾避坑指南 | 4:29 | 133 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1k47k6iEE1 |
+| 福建宝藏渔村连江，复刻里约热内卢、好望角大片，自驾最佳玩法 | 5:50 | 185 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1VhRKYEEVh |
+| 福建平潭岛超详细环岛路线，自驾一圈，感受东部海岛的极致体验 | 5:29 | 162 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1Xm411B79p |
+| 福建平潭岛超详细环岛路线，自驾核心环岛北段一定要注意 | 5:37 | 171 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1rE421u7Jq |
+| 福建年味天花板，体验震撼的游神氛围，闽南自驾环线 | 3:14 | 96 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1jBcJekEcg |
+| 福建最佳自驾时间就是现在！人少、景美、价格低，2-30天超详细路书攻略 | 5:33 | 156 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV15HCMBpEYQ |
+| 福建最美山海自驾串联攻略，全国少有的蓝色大海与人文圣地，包括平潭、霞浦、武夷山、泰宁、连江经典及小众玩法 | 3:19 | 101 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV12xpteuErS |
+| 福建武夷山桐木村，核心保护区中的核心，自驾前往需要提前报备 | 3:48 | 119 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1o1421C74o |
+| 福建泰宁自驾，绝对小众，上清溪、大金湖体验中国最美丹霞 | 4:19 | 129 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1un6zYPEkp |
+| 福建游神天花板，世子天团+错峰自驾山海景观 | 5:53 | 164 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1Qr421W7XZ |
+| 福建湄洲岛自驾，错过这些攻略就只能踩坑了 | 4:54 | 145 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1UF4m1A7wi |
+| 福建版的里约热内卢，就藏在连江的奇达村，登上山顶的一刻美翻了 | 3:06 | 88 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1uD2xBME9s |
+| 福建省福州市连江县黄岐半岛旅游攻略，一路从不同角度看山海景观 | 6:40 | 180 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1oqU6BFEC2 |
+| 福建自驾大环线，一次走遍全省经典、小众最美景观公路 | 3:52 | 121 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1JQc8eCEtG |
+| 福建自驾游 闽江闽清段自驾攻略：串联山海与古韵的一日游线路 | 7:31 | 208 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV15nzLBaERu |
+| 福建藏着暖冬山海！春节自驾路线超精华 | 2:26 | 73 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1HhzTBXEty |
+| 福建连江，你只知道里约热内卢？无人村以及蓝眼泪也同样惊艳！ | 5:06 | 155 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1dk99YHEjy |
+| 福建闽南小环线，春节年味最浓郁的7天自驾山海、人文、美食攻略 | 4:18 | 136 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1ZiqUYAESm |
+| 福建，全宇宙最魔幻的过年大省，自驾串联闽南年味最浓郁的路线 | 6:46 | 205 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1hGcHeMEfz |
+| 福建，全网都找不到的超详细保姆级自驾路书，美食、住宿、避坑等 | 1:44 | 52 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1sFwmeKEK2 |
+| 福建，适合春节全家自驾出游，过年气氛第一名！ | 3:41 | 111 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1wccze6Edf |
+| 要想去厦门旅游不留遗憾，这两件事一定要提前准备！ | 3:48 | 110 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1MS421P7g4 |
+| 闽浙边界的光影城，霞浦全域自驾游攻略含东海1号公路+列岛秘境 | 8:06 | 30 | asr-paraformer | 2026-11-28 | https://www.bilibili.com/video/BV1GcywBiEqs |
+| 闽西解锁客家史诗档案，2天自驾未被定义的山野，体验发夹弯 | 3:16 | 97 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1zLX5YCE5i |
+| 霞浦东海1号公路自驾全攻略！串联多个核心景点与小众点位 | 6:11 | 167 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1HQUaBmE59 |
+| 鼓浪屿环岛游玩攻略，如何错开人流，少走回头路 | 3:39 | 117 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1nC411p7Bo |

@@ -1,0 +1,244 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "北岐滩头",
+   "new": "北岐滩涂",
+   "level": "H",
+   "evidence": "01:18 上下文与标准写法均为北岐滩涂",
+   "line": 6,
+   "t": 78.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "西南镇",
+   "new": "溪南镇",
+   "level": "H",
+   "evidence": "01:18 霞浦乡镇名，前文烧录字幕作溪南镇",
+   "line": 6,
+   "t": 78.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "七十码头",
+   "new": "积石码头",
+   "level": "H",
+   "evidence": "01:34 烧录字幕作积石码头，同音近音误写",
+   "line": 7,
+   "t": 94.88,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大金沙滩",
+   "new": "大京沙滩",
+   "level": "H",
+   "evidence": "03:15 霞浦景点标准写法为大京沙滩",
+   "line": 13,
+   "t": 195.16,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "吕霞灯塔",
+   "new": "吕峡灯塔",
+   "level": "H",
+   "evidence": "03:15 标准写法为吕峡",
+   "line": 13,
+   "t": 195.16,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "峨湾",
+   "new": "涵江",
+   "level": "L",
+   "evidence": "03:50 西线点位，疑为涵江，拿不准",
+   "line": 15,
+   "t": 230.89,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "涉族古村",
+   "new": "畲族古村",
+   "level": "H",
+   "evidence": "04:09 半月里为畲族古村，涉族为同音误写",
+   "line": 16,
+   "t": 249.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "台江村",
+   "new": "涵江村",
+   "level": "L",
+   "evidence": "04:09 疑为涵江村，拿不准",
+   "line": 16,
+   "t": 249.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四双列岛",
+   "new": "四礵列岛",
+   "level": "H",
+   "evidence": "05:00 标准写法为四礵列岛",
+   "line": 19,
+   "t": 300.82,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "基石村",
+   "new": "积石村",
+   "level": "H",
+   "evidence": "05:00 同音误写，应为积石",
+   "line": 19,
+   "t": 300.82,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "计时码头",
+   "new": "积石码头",
+   "level": "H",
+   "evidence": "05:00 同音误写，应为积石码头",
+   "line": 19,
+   "t": 300.82,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "瑜伽生活",
+   "new": "渔家生活",
+   "level": "H",
+   "evidence": "05:18 上下文为海岛渔村，应为渔家生活",
+   "line": 20,
+   "t": 318.9,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "北霜之星",
+   "new": "北礵之星",
+   "level": "H",
+   "evidence": "05:36 四礵列岛之北礵，霜为同音误写",
+   "line": 21,
+   "t": 336.22,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "北霜",
+   "new": "北礵",
+   "level": "H",
+   "evidence": "05:57 四礵列岛岛屿名",
+   "line": 23,
+   "t": 357.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "蓝霜",
+   "new": "南礵",
+   "level": "M",
+   "evidence": "05:57 四礵列岛含南礵岛，蓝霜为近音误写",
+   "line": 23,
+   "t": 357.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "东双西霜",
+   "new": "东礵西礵",
+   "level": "H",
+   "evidence": "05:57 四礵列岛岛屿名，双/霜为同音误写",
+   "line": 23,
+   "t": 357.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "崖城",
+   "new": "牙城",
+   "level": "H",
+   "evidence": "06:15 霞浦乡镇名牙城",
+   "line": 24,
+   "t": 375.67,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "九里",
+   "new": "九鲤",
+   "level": "H",
+   "evidence": "06:33 杨家溪九鲤溪景区，九里为同音误写",
+   "line": 25,
+   "t": 393.99,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "西铺景区",
+   "new": "溪瀑景区",
+   "level": "L",
+   "evidence": "06:33 疑为九鲤溪瀑景区，拿不准",
+   "line": 25,
+   "t": 393.99,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小高沙滩",
+   "new": "小皓沙滩",
+   "level": "H",
+   "evidence": "06:33 霞浦摄影点小皓",
+   "line": 25,
+   "t": 393.99,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四tes列岛",
+   "new": "四礵列岛",
+   "level": "H",
+   "evidence": "07:23 英文误判垃圾，应为四礵列岛",
+   "line": 28,
+   "t": 443.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "传班时间",
+   "new": "船班时间",
+   "level": "H",
+   "evidence": "07:39 上下文为乘船，传班为同音误写",
+   "line": 29,
+   "t": 459.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "必堵",
+   "new": "必读",
+   "level": "M",
+   "evidence": "07:39 疑为必读玩法，拿不准",
+   "line": 29,
+   "t": 459.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "南湖",
+   "new": "南糊",
+   "level": "L",
+   "evidence": "07:39 三沙小吃名，疑为南糊，拿不准",
+   "line": 29,
+   "t": 459.65,
+   "valid": true
+  }
+ ]
+}

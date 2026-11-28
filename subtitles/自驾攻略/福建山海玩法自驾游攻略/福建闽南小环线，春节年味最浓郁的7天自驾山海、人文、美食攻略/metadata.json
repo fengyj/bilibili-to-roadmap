@@ -1,0 +1,52 @@
+{
+  "bvid": "BV1ZiqUYAESm",
+  "url": "https://www.bilibili.com/video/BV1ZiqUYAESm",
+  "title": "福建闽南小环线，春节年味最浓郁的7天自驾山海、人文、美食攻略",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "福建山海玩法自驾游攻略",
+  "part": null,
+  "duration_s": 258.298,
+  "upload_date": "20241211",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-11-28T05:19:56+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 136,
+  "files": [
+    "metadata.json",
+    "snap/0001_000025.jpg",
+    "snap/0002_000105.jpg",
+    "snap/0003_000115.jpg",
+    "snap/shots.jsonl",
+    "snap/shots.md",
+    "福建闽南小环线，春节年味最浓郁的7天自驾山海、人文、美食攻略.jsonl",
+    "福建闽南小环线，春节年味最浓郁的7天自驾山海、人文、美食攻略.srt"
+  ],
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  },
+  "shots": 3,
+  "shot_step_s": 5.0,
+  "shot_height": 1080
+}

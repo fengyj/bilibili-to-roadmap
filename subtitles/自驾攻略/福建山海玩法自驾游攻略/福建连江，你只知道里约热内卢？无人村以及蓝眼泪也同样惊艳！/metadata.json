@@ -1,0 +1,55 @@
+{
+  "bvid": "BV1dk99YHEjy",
+  "url": "https://www.bilibili.com/video/BV1dk99YHEjy",
+  "title": "福建连江，你只知道里约热内卢？无人村以及蓝眼泪也同样惊艳！",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "福建山海玩法自驾游攻略",
+  "part": null,
+  "duration_s": 306.967,
+  "upload_date": "20250308",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-11-28T05:23:49+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 155,
+  "files": [
+    "_audit/num_norm.jsonl",
+    "metadata.json",
+    "snap/0001_000115.jpg",
+    "snap/0002_000145.jpg",
+    "snap/0003_000160.jpg",
+    "snap/0004_000180.jpg",
+    "snap/0005_000220.jpg",
+    "snap/shots.jsonl",
+    "snap/shots.md",
+    "福建连江，你只知道里约热内卢？无人村以及蓝眼泪也同样惊艳！.jsonl",
+    "福建连江，你只知道里约热内卢？无人村以及蓝眼泪也同样惊艳！.srt"
+  ],
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  },
+  "shots": 5,
+  "shot_step_s": 5.0,
+  "shot_height": 1080
+}

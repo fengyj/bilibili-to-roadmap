@@ -1,0 +1,54 @@
+{
+  "bvid": "BV1iZ4y1J7xS",
+  "url": "https://www.bilibili.com/video/BV1iZ4y1J7xS",
+  "title": "兼顾到气候、海景以及综合性价比，这个季节最推荐的自驾线路",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "福建山海玩法自驾游攻略",
+  "part": null,
+  "duration_s": 246.78,
+  "upload_date": "20240125",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-11-28T05:15:20+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 111,
+  "files": [
+    "metadata.json",
+    "snap/0002_000055.jpg",
+    "snap/0003_000120.jpg",
+    "snap/0004_000175.jpg",
+    "snap/0005_000220.jpg",
+    "snap/0006_000235.jpg",
+    "snap/shots.jsonl",
+    "snap/shots.md",
+    "兼顾到气候、海景以及综合性价比，这个季节最推荐的自驾线路.jsonl",
+    "兼顾到气候、海景以及综合性价比，这个季节最推荐的自驾线路.srt"
+  ],
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  },
+  "shots": 5,
+  "shot_step_s": 5.0,
+  "shot_height": 1080
+}

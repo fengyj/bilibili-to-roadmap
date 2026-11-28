@@ -1,0 +1,54 @@
+{
+  "bvid": "BV1rJCqBjERZ",
+  "url": "https://www.bilibili.com/video/BV1rJCqBjERZ",
+  "title": "很难找全的福建全境自驾，全网超详细的环线，景点、美食、住宿、避坑点等",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "福建山海玩法自驾游攻略",
+  "part": null,
+  "duration_s": 259.714,
+  "upload_date": "20251117",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-11-28T05:25:15+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 136,
+  "files": [
+    "metadata.json",
+    "snap/0001_000040.jpg",
+    "snap/0002_000085.jpg",
+    "snap/0003_000105.jpg",
+    "snap/0004_000145.jpg",
+    "snap/0005_000220.jpg",
+    "snap/shots.jsonl",
+    "snap/shots.md",
+    "很难找全的福建全境自驾，全网超详细的环线，景点、美食、住宿、避坑点等.jsonl",
+    "很难找全的福建全境自驾，全网超详细的环线，景点、美食、住宿、避坑点等.srt"
+  ],
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  },
+  "shots": 5,
+  "shot_step_s": 5.0,
+  "shot_height": 1080
+}

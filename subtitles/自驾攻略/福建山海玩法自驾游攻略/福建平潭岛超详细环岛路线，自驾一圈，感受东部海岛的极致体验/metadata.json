@@ -1,0 +1,52 @@
+{
+  "bvid": "BV1Xm411B79p",
+  "url": "https://www.bilibili.com/video/BV1Xm411B79p",
+  "title": "福建平潭岛超详细环岛路线，自驾一圈，感受东部海岛的极致体验",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "福建山海玩法自驾游攻略",
+  "part": null,
+  "duration_s": 329.026,
+  "upload_date": "20240415",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-11-28T05:17:15+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 162,
+  "files": [
+    "metadata.json",
+    "snap/0002_000240.jpg",
+    "snap/0003_000295.jpg",
+    "snap/0004_000315.jpg",
+    "snap/shots.jsonl",
+    "snap/shots.md",
+    "福建平潭岛超详细环岛路线，自驾一圈，感受东部海岛的极致体验.jsonl",
+    "福建平潭岛超详细环岛路线，自驾一圈，感受东部海岛的极致体验.srt"
+  ],
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  },
+  "shots": 3,
+  "shot_step_s": 5.0,
+  "shot_height": 1080
+}

@@ -1,0 +1,48 @@
+{
+  "bvid": "BV12xpteuErS",
+  "url": "https://www.bilibili.com/video/BV12xpteuErS",
+  "title": "福建最美山海自驾串联攻略，全国少有的蓝色大海与人文圣地，包括平潭、霞浦、武夷山、泰宁、连江经典及小众玩法",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "福建山海玩法自驾游攻略",
+  "part": null,
+  "duration_s": 199.18,
+  "upload_date": "20240907",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-11-28T05:19:22+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 101,
+  "files": [
+    "metadata.json",
+    "snap/shots.jsonl",
+    "福建最美山海自驾串联攻略，全国少有的蓝色大海与人文圣地，包括平潭、霞浦、武夷山、泰宁、连江经典及小众玩法.jsonl",
+    "福建最美山海自驾串联攻略，全国少有的蓝色大海与人文圣地，包括平潭、霞浦、武夷山、泰宁、连江经典及小众玩法.srt"
+  ],
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  },
+  "shots": 0,
+  "shot_step_s": 5.0,
+  "shot_height": 1080
+}

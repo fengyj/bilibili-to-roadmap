@@ -1,0 +1,62 @@
+{
+  "bvid": "BV1o1421C74o",
+  "url": "https://www.bilibili.com/video/BV1o1421C74o",
+  "title": "福建武夷山桐木村，核心保护区中的核心，自驾前往需要提前报备",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "福建山海玩法自驾游攻略",
+  "part": null,
+  "duration_s": 228.623,
+  "upload_date": "20240625",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-11-28T05:18:45+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 119,
+  "files": [
+    "metadata.json",
+    "snap/0001_000010.jpg",
+    "snap/0002_000025.jpg",
+    "snap/0003_000040.jpg",
+    "snap/0004_000045.jpg",
+    "snap/0005_000055.jpg",
+    "snap/0006_000070.jpg",
+    "snap/0007_000115.jpg",
+    "snap/0008_000125.jpg",
+    "snap/0009_000130.jpg",
+    "snap/0010_000145.jpg",
+    "snap/0011_000160.jpg",
+    "snap/0012_000165.jpg",
+    "snap/0013_000190.jpg",
+    "snap/shots.jsonl",
+    "snap/shots.md",
+    "福建武夷山桐木村，核心保护区中的核心，自驾前往需要提前报备.jsonl",
+    "福建武夷山桐木村，核心保护区中的核心，自驾前往需要提前报备.srt"
+  ],
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  },
+  "shots": 13,
+  "shot_step_s": 5.0,
+  "shot_height": 1080
+}

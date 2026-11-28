@@ -1,0 +1,54 @@
+{
+  "bvid": "BV1wJ4m1b7d7",
+  "url": "https://www.bilibili.com/video/BV1wJ4m1b7d7",
+  "title": "一个环线，包含福建全境，十二条经典玩法推荐你这样玩",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "福建山海玩法自驾游攻略",
+  "part": null,
+  "duration_s": 443.407,
+  "upload_date": "20240202",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-11-28T05:15:42+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 218,
+  "files": [
+    "metadata.json",
+    "snap/0001_000025.jpg",
+    "snap/0002_000135.jpg",
+    "snap/0003_000205.jpg",
+    "snap/0006_000400.jpg",
+    "snap/0007_000430.jpg",
+    "snap/shots.jsonl",
+    "snap/shots.md",
+    "一个环线，包含福建全境，十二条经典玩法推荐你这样玩.jsonl",
+    "一个环线，包含福建全境，十二条经典玩法推荐你这样玩.srt"
+  ],
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  },
+  "shots": 5,
+  "shot_step_s": 5.0,
+  "shot_height": 1080
+}

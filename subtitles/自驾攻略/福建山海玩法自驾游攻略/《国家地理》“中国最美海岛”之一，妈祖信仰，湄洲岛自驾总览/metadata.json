@@ -1,0 +1,61 @@
+{
+  "bvid": "BV1qJ4m1H7Y5",
+  "url": "https://www.bilibili.com/video/BV1qJ4m1H7Y5",
+  "title": "《国家地理》“中国最美海岛”之一，妈祖信仰，湄洲岛自驾总览",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "福建山海玩法自驾游攻略",
+  "part": null,
+  "duration_s": 317.74,
+  "upload_date": "20240417",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-11-28T05:17:41+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 159,
+  "files": [
+    "_audit/num_norm.jsonl",
+    "metadata.json",
+    "snap/0001_000040.jpg",
+    "snap/0002_000090.jpg",
+    "snap/0003_000095.jpg",
+    "snap/0004_000130.jpg",
+    "snap/0005_000135.jpg",
+    "snap/0006_000145.jpg",
+    "snap/0007_000175.jpg",
+    "snap/0008_000205.jpg",
+    "snap/0009_000250.jpg",
+    "snap/0010_000285.jpg",
+    "snap/0011_000305.jpg",
+    "snap/shots.jsonl",
+    "snap/shots.md",
+    "《国家地理》“中国最美海岛”之一，妈祖信仰，湄洲岛自驾总览.jsonl",
+    "《国家地理》“中国最美海岛”之一，妈祖信仰，湄洲岛自驾总览.srt"
+  ],
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  },
+  "shots": 11,
+  "shot_step_s": 5.0,
+  "shot_height": 1080
+}

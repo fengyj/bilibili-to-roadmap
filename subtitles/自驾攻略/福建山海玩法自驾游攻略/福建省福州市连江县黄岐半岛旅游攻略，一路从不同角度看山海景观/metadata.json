@@ -1,0 +1,54 @@
+{
+  "bvid": "BV1oqU6BFEC2",
+  "url": "https://www.bilibili.com/video/BV1oqU6BFEC2",
+  "title": "福建省福州市连江县黄岐半岛旅游攻略，一路从不同角度看山海景观",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "福建山海玩法自驾游攻略",
+  "part": null,
+  "duration_s": 400.915,
+  "upload_date": "20251124",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-11-28T05:41:55+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 180,
+  "files": [
+    "_audit/num_norm.jsonl",
+    "metadata.json",
+    "snap/0001_000085.jpg",
+    "snap/0002_000325.jpg",
+    "snap/0003_000370.jpg",
+    "snap/0004_000400.jpg",
+    "snap/shots.jsonl",
+    "snap/shots.md",
+    "福建省福州市连江县黄岐半岛旅游攻略，一路从不同角度看山海景观.jsonl",
+    "福建省福州市连江县黄岐半岛旅游攻略，一路从不同角度看山海景观.srt"
+  ],
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  },
+  "shots": 4,
+  "shot_step_s": 5.0,
+  "shot_height": 1080
+}

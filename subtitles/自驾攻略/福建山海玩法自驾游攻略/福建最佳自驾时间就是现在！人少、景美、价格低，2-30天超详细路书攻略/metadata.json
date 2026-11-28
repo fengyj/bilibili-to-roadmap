@@ -1,0 +1,54 @@
+{
+  "bvid": "BV15HCMBpEYQ",
+  "url": "https://www.bilibili.com/video/BV15HCMBpEYQ",
+  "title": "福建最佳自驾时间就是现在！人少、景美、价格低，2-30天超详细路书攻略",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "福建山海玩法自驾游攻略",
+  "part": null,
+  "duration_s": 333.182,
+  "upload_date": "20251114",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-11-28T05:24:58+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 156,
+  "files": [
+    "metadata.json",
+    "snap/0001_000100.jpg",
+    "snap/0002_000135.jpg",
+    "snap/0003_000140.jpg",
+    "snap/0004_000145.jpg",
+    "snap/0005_000265.jpg",
+    "snap/shots.jsonl",
+    "snap/shots.md",
+    "福建最佳自驾时间就是现在！人少、景美、价格低，2-30天超详细路书攻略.jsonl",
+    "福建最佳自驾时间就是现在！人少、景美、价格低，2-30天超详细路书攻略.srt"
+  ],
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  },
+  "shots": 5,
+  "shot_step_s": 5.0,
+  "shot_height": 1080
+}

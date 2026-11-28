@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-11-27T06:08:02+00:00",
-  "video_count": 342,
+  "updated_at": "2026-11-28T05:45:35+00:00",
+  "video_count": 398,
   "videos": {
     "BV11W421R7VR": {
       "bvid": "BV11W421R7VR",
@@ -39,6 +39,42 @@
         }
       }
     },
+    "BV11gynBGEsZ": {
+      "bvid": "BV11gynBGEsZ",
+      "url": "https://www.bilibili.com/video/BV11gynBGEsZ",
+      "title": "福建冷门的海滨小城连江县，游玩全攻略它来了，收藏起来一定要去",
+      "uploader": "自驾攻略",
+      "collection": "福建山海玩法自驾游攻略",
+      "duration_s": 326.286,
+      "subtitle_source": "ai-zh",
+      "segments": 142,
+      "ocr_frames": null,
+      "path": "自驾攻略/福建山海玩法自驾游攻略/福建冷门的海滨小城连江县，游玩全攻略它来了，收藏起来一定要去",
+      "processed_at": "2026-11-28T05:26:01+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV11h4y1d7dg": {
       "bvid": "BV11h4y1d7dg",
       "url": "https://www.bilibili.com/video/BV11h4y1d7dg",
@@ -72,6 +108,42 @@
           "completion_tokens": 1817,
           "total_tokens": 7102,
           "cost": 0.0016617
+        }
+      }
+    },
+    "BV11unizyEAc": {
+      "bvid": "BV11unizyEAc",
+      "url": "https://www.bilibili.com/video/BV11unizyEAc",
+      "title": "十一自驾，浙江+福建8天山路+海景，避开人群，拒绝审美疲劳",
+      "uploader": "自驾攻略",
+      "collection": "福建山海玩法自驾游攻略",
+      "duration_s": 211.719,
+      "subtitle_source": "ai-zh",
+      "segments": 104,
+      "ocr_frames": null,
+      "path": "自驾攻略/福建山海玩法自驾游攻略/十一自驾，浙江+福建8天山路+海景，避开人群，拒绝审美疲劳",
+      "processed_at": "2026-11-28T05:24:41+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
         }
       }
     },
@@ -288,6 +360,42 @@
           "completion_tokens": 1420,
           "total_tokens": 5792,
           "cost": 0.00125895
+        }
+      }
+    },
+    "BV12xpteuErS": {
+      "bvid": "BV12xpteuErS",
+      "url": "https://www.bilibili.com/video/BV12xpteuErS",
+      "title": "福建最美山海自驾串联攻略，全国少有的蓝色大海与人文圣地，包括平潭、霞浦、武夷山、泰宁、连江经典及小众玩法",
+      "uploader": "自驾攻略",
+      "collection": "福建山海玩法自驾游攻略",
+      "duration_s": 199.18,
+      "subtitle_source": "ai-zh",
+      "segments": 101,
+      "ocr_frames": null,
+      "path": "自驾攻略/福建山海玩法自驾游攻略/福建最美山海自驾串联攻略，全国少有的蓝色大海与人文圣地，包括平潭、霞浦、武夷山、泰宁、连江经典及小众玩法",
+      "processed_at": "2026-11-28T05:19:24+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
         }
       }
     },
@@ -795,6 +903,42 @@
         }
       }
     },
+    "BV14p5x6WEC9": {
+      "bvid": "BV14p5x6WEC9",
+      "url": "https://www.bilibili.com/video/BV14p5x6WEC9",
+      "title": "平潭自驾反向走法，拒绝人挤人！2 天自驾全攻略,躺平追蓝眼泪",
+      "uploader": "自驾攻略",
+      "collection": "福建山海玩法自驾游攻略",
+      "duration_s": 117.934,
+      "subtitle_source": "ai-zh",
+      "segments": 55,
+      "ocr_frames": null,
+      "path": "自驾攻略/福建山海玩法自驾游攻略/平潭自驾反向走法，拒绝人挤人！2 天自驾全攻略,躺平追蓝眼泪",
+      "processed_at": "2026-11-28T05:45:17+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1534y1M7C8": {
       "bvid": "BV1534y1M7C8",
       "url": "https://www.bilibili.com/video/BV1534y1M7C8",
@@ -828,6 +972,42 @@
           "completion_tokens": 1590,
           "total_tokens": 5951,
           "cost": 0.00132079
+        }
+      }
+    },
+    "BV15HCMBpEYQ": {
+      "bvid": "BV15HCMBpEYQ",
+      "url": "https://www.bilibili.com/video/BV15HCMBpEYQ",
+      "title": "福建最佳自驾时间就是现在！人少、景美、价格低，2-30天超详细路书攻略",
+      "uploader": "自驾攻略",
+      "collection": "福建山海玩法自驾游攻略",
+      "duration_s": 333.182,
+      "subtitle_source": "ai-zh",
+      "segments": 156,
+      "ocr_frames": null,
+      "path": "自驾攻略/福建山海玩法自驾游攻略/福建最佳自驾时间就是现在！人少、景美、价格低，2-30天超详细路书攻略",
+      "processed_at": "2026-11-28T05:25:01+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
         }
       }
     },
@@ -972,6 +1152,42 @@
           "completion_tokens": 2074,
           "total_tokens": 7625,
           "cost": 0.001857
+        }
+      }
+    },
+    "BV15nzLBaERu": {
+      "bvid": "BV15nzLBaERu",
+      "url": "https://www.bilibili.com/video/BV15nzLBaERu",
+      "title": "福建自驾游 闽江闽清段自驾攻略：串联山海与古韵的一日游线路",
+      "uploader": "自驾攻略",
+      "collection": "福建山海玩法自驾游攻略",
+      "duration_s": 451.0,
+      "subtitle_source": "ai-zh",
+      "segments": 208,
+      "ocr_frames": null,
+      "path": "自驾攻略/福建山海玩法自驾游攻略/福建自驾游 闽江闽清段自驾攻略：串联山海与古韵的一日游线路",
+      "processed_at": "2026-11-28T05:43:26+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
         }
       }
     },
@@ -1443,6 +1659,42 @@
         }
       }
     },
+    "BV17T4y1b7Sf": {
+      "bvid": "BV17T4y1b7Sf",
+      "url": "https://www.bilibili.com/video/BV17T4y1b7Sf",
+      "title": "春节期间，小众自驾旅行目的地推荐，这里有年味也有温暖的气候",
+      "uploader": "自驾攻略",
+      "collection": "福建山海玩法自驾游攻略",
+      "duration_s": 253.932,
+      "subtitle_source": "ai-zh",
+      "segments": 117,
+      "ocr_frames": null,
+      "path": "自驾攻略/福建山海玩法自驾游攻略/春节期间，小众自驾旅行目的地推荐，这里有年味也有温暖的气候",
+      "processed_at": "2026-11-28T05:15:56+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV17r421E7xD": {
       "bvid": "BV17r421E7xD",
       "url": "https://www.bilibili.com/video/BV17r421E7xD",
@@ -1512,6 +1764,42 @@
           "completion_tokens": 1714,
           "total_tokens": 6152,
           "cost": 0.0014886
+        }
+      }
+    },
+    "BV18CBNYYEFy": {
+      "bvid": "BV18CBNYYEFy",
+      "url": "https://www.bilibili.com/video/BV18CBNYYEFy",
+      "title": "福建全省12条沿海、山路自驾路线盘点，2-30天多种丰富玩法",
+      "uploader": "自驾攻略",
+      "collection": "福建山海玩法自驾游攻略",
+      "duration_s": 486.829,
+      "subtitle_source": "ai-zh",
+      "segments": 244,
+      "ocr_frames": null,
+      "path": "自驾攻略/福建山海玩法自驾游攻略/福建全省12条沿海、山路自驾路线盘点，2-30天多种丰富玩法",
+      "processed_at": "2026-11-28T05:20:16+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
         }
       }
     },
@@ -2127,6 +2415,78 @@
         }
       }
     },
+    "BV1Au6PYREew": {
+      "bvid": "BV1Au6PYREew",
+      "url": "https://www.bilibili.com/video/BV1Au6PYREew",
+      "title": "福建9市，山路+沿海公路自驾，闽南闽北最佳串联环线",
+      "uploader": "自驾攻略",
+      "collection": "福建山海玩法自驾游攻略",
+      "duration_s": 150.557,
+      "subtitle_source": "ai-zh",
+      "segments": 84,
+      "ocr_frames": null,
+      "path": "自驾攻略/福建山海玩法自驾游攻略/福建9市，山路+沿海公路自驾，闽南闽北最佳串联环线",
+      "processed_at": "2026-11-28T05:19:44+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
+    "BV1B1421R7X7": {
+      "bvid": "BV1B1421R7X7",
+      "url": "https://www.bilibili.com/video/BV1B1421R7X7",
+      "title": "看够了江浙“黄海“，推荐这三条沿海公路，可以看到最真实的大海",
+      "uploader": "自驾攻略",
+      "collection": "福建山海玩法自驾游攻略",
+      "duration_s": 262.338,
+      "subtitle_source": "ai-zh",
+      "segments": 125,
+      "ocr_frames": null,
+      "path": "自驾攻略/福建山海玩法自驾游攻略/看够了江浙“黄海“，推荐这三条沿海公路，可以看到最真实的大海",
+      "processed_at": "2026-11-28T05:18:11+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1BeEq6JEk7": {
       "bvid": "BV1BeEq6JEk7",
       "url": "https://www.bilibili.com/video/BV1BeEq6JEk7",
@@ -2523,6 +2883,42 @@
         }
       }
     },
+    "BV1CokMBvEk5": {
+      "bvid": "BV1CokMBvEk5",
+      "url": "https://www.bilibili.com/video/BV1CokMBvEk5",
+      "title": "推荐福建山海景观自驾游线路，春节期间气候温暖，民俗氛围浓厚",
+      "uploader": "自驾攻略",
+      "collection": "福建山海玩法自驾游攻略",
+      "duration_s": 164.606,
+      "subtitle_source": "ai-zh",
+      "segments": 80,
+      "ocr_frames": null,
+      "path": "自驾攻略/福建山海玩法自驾游攻略/推荐福建山海景观自驾游线路，春节期间气候温暖，民俗氛围浓厚",
+      "processed_at": "2026-11-28T05:43:12+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1Cy411q73v": {
       "bvid": "BV1Cy411q73v",
       "url": "https://www.bilibili.com/video/BV1Cy411q73v",
@@ -2772,6 +3168,78 @@
           "completion_tokens": 1173,
           "total_tokens": 6029,
           "cost": 0.0012048
+        }
+      }
+    },
+    "BV1EFCWYVEMx": {
+      "bvid": "BV1EFCWYVEMx",
+      "url": "https://www.bilibili.com/video/BV1EFCWYVEMx",
+      "title": "吃正宗的沙县小吃，看原生的中国丹霞，三明自驾总览篇",
+      "uploader": "自驾攻略",
+      "collection": "福建山海玩法自驾游攻略",
+      "duration_s": 222.188,
+      "subtitle_source": "ai-zh",
+      "segments": 102,
+      "ocr_frames": null,
+      "path": "自驾攻略/福建山海玩法自驾游攻略/吃正宗的沙县小吃，看原生的中国丹霞，三明自驾总览篇",
+      "processed_at": "2026-11-28T05:21:25+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
+    "BV1EJFSzXE1Y": {
+      "bvid": "BV1EJFSzXE1Y",
+      "url": "https://www.bilibili.com/video/BV1EJFSzXE1Y",
+      "title": "春节自驾福建必码！福建民俗大盘点，沉浸式解锁地道闽地新春年味",
+      "uploader": "自驾攻略",
+      "collection": "福建山海玩法自驾游攻略",
+      "duration_s": 345.443,
+      "subtitle_source": "ai-zh",
+      "segments": 167,
+      "ocr_frames": null,
+      "path": "自驾攻略/福建山海玩法自驾游攻略/春节自驾福建必码！福建民俗大盘点，沉浸式解锁地道闽地新春年味",
+      "processed_at": "2026-11-28T05:44:48+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
         }
       }
     },
@@ -3135,6 +3603,42 @@
         }
       }
     },
+    "BV1GcywBiEqs": {
+      "bvid": "BV1GcywBiEqs",
+      "url": "https://www.bilibili.com/video/BV1GcywBiEqs",
+      "title": "闽浙边界的光影城，霞浦全域自驾游攻略含东海1号公路+列岛秘境",
+      "uploader": "自驾攻略",
+      "collection": "福建山海玩法自驾游攻略",
+      "duration_s": 486.341,
+      "subtitle_source": "asr-paraformer",
+      "segments": 30,
+      "ocr_frames": 0,
+      "path": "自驾攻略/福建山海玩法自驾游攻略/闽浙边界的光影城，霞浦全域自驾游攻略含东海1号公路+列岛秘境",
+      "processed_at": "2026-11-28T05:41:21+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 1,
+          "prompt_tokens": 488,
+          "completion_tokens": 239,
+          "total_tokens": 727,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 1,
+          "prompt_tokens": 3732,
+          "completion_tokens": 1141,
+          "total_tokens": 4873,
+          "cost": 0.0012444
+        },
+        "total": {
+          "calls": 2,
+          "prompt_tokens": 4220,
+          "completion_tokens": 1380,
+          "total_tokens": 5600,
+          "cost": 0.0012444
+        }
+      }
+    },
     "BV1GhN2zjEk1": {
       "bvid": "BV1GhN2zjEk1",
       "url": "https://www.bilibili.com/video/BV1GhN2zjEk1",
@@ -3312,6 +3816,78 @@
           "completion_tokens": 9456,
           "total_tokens": 35915,
           "cost": 0.00941145
+        }
+      }
+    },
+    "BV1HQUaBmE59": {
+      "bvid": "BV1HQUaBmE59",
+      "url": "https://www.bilibili.com/video/BV1HQUaBmE59",
+      "title": "霞浦东海1号公路自驾全攻略！串联多个核心景点与小众点位",
+      "uploader": "自驾攻略",
+      "collection": "福建山海玩法自驾游攻略",
+      "duration_s": 371.913,
+      "subtitle_source": "ai-zh",
+      "segments": 167,
+      "ocr_frames": null,
+      "path": "自驾攻略/福建山海玩法自驾游攻略/霞浦东海1号公路自驾全攻略！串联多个核心景点与小众点位",
+      "processed_at": "2026-11-28T05:42:17+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
+    "BV1HhzTBXEty": {
+      "bvid": "BV1HhzTBXEty",
+      "url": "https://www.bilibili.com/video/BV1HhzTBXEty",
+      "title": "福建藏着暖冬山海！春节自驾路线超精华",
+      "uploader": "自驾攻略",
+      "collection": "福建山海玩法自驾游攻略",
+      "duration_s": 146.889,
+      "subtitle_source": "ai-zh",
+      "segments": 73,
+      "ocr_frames": null,
+      "path": "自驾攻略/福建山海玩法自驾游攻略/福建藏着暖冬山海！春节自驾路线超精华",
+      "processed_at": "2026-11-28T05:44:03+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
         }
       }
     },
@@ -3567,6 +4143,42 @@
         }
       }
     },
+    "BV1JQc8eCEtG": {
+      "bvid": "BV1JQc8eCEtG",
+      "url": "https://www.bilibili.com/video/BV1JQc8eCEtG",
+      "title": "福建自驾大环线，一次走遍全省经典、小众最美景观公路",
+      "uploader": "自驾攻略",
+      "collection": "福建山海玩法自驾游攻略",
+      "duration_s": 232.059,
+      "subtitle_source": "ai-zh",
+      "segments": 121,
+      "ocr_frames": null,
+      "path": "自驾攻略/福建山海玩法自驾游攻略/福建自驾大环线，一次走遍全省经典、小众最美景观公路",
+      "processed_at": "2026-11-28T05:22:44+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1JV4y1y7vX": {
       "bvid": "BV1JV4y1y7vX",
       "url": "https://www.bilibili.com/video/BV1JV4y1y7vX",
@@ -3672,6 +4284,78 @@
           "completion_tokens": 2050,
           "total_tokens": 6552,
           "cost": 0.00162934
+        }
+      }
+    },
+    "BV1Jc411v7nQ": {
+      "bvid": "BV1Jc411v7nQ",
+      "url": "https://www.bilibili.com/video/BV1Jc411v7nQ",
+      "title": "一条环线即可走完福建，全省九市精华如何选择，看这一期视频",
+      "uploader": "自驾攻略",
+      "collection": "福建山海玩法自驾游攻略",
+      "duration_s": 189.706,
+      "subtitle_source": "ai-zh",
+      "segments": 86,
+      "ocr_frames": null,
+      "path": "自驾攻略/福建山海玩法自驾游攻略/一条环线即可走完福建，全省九市精华如何选择，看这一期视频",
+      "processed_at": "2026-11-28T05:15:09+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
+    "BV1Jt6HYvECc": {
+      "bvid": "BV1Jt6HYvECc",
+      "url": "https://www.bilibili.com/video/BV1Jt6HYvECc",
+      "title": "泰宁，被严重低估的小众旅行地，蕴藏着丰富神奇的丹霞地质文化",
+      "uploader": "自驾攻略",
+      "collection": "福建山海玩法自驾游攻略",
+      "duration_s": 329.49,
+      "subtitle_source": "ai-zh",
+      "segments": 161,
+      "ocr_frames": null,
+      "path": "自驾攻略/福建山海玩法自驾游攻略/泰宁，被严重低估的小众旅行地，蕴藏着丰富神奇的丹霞地质文化",
+      "processed_at": "2026-11-28T05:21:40+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
         }
       }
     },
@@ -3852,6 +4536,42 @@
           "completion_tokens": 729,
           "total_tokens": 5656,
           "cost": 0.00089599
+        }
+      }
+    },
+    "BV1KikcY4EVK": {
+      "bvid": "BV1KikcY4EVK",
+      "url": "https://www.bilibili.com/video/BV1KikcY4EVK",
+      "title": "福建南平，只知道武夷山国家公园1号风景道就白来了",
+      "uploader": "自驾攻略",
+      "collection": "福建山海玩法自驾游攻略",
+      "duration_s": 304.692,
+      "subtitle_source": "ai-zh",
+      "segments": 151,
+      "ocr_frames": null,
+      "path": "自驾攻略/福建山海玩法自驾游攻略/福建南平，只知道武夷山国家公园1号风景道就白来了",
+      "processed_at": "2026-11-28T05:20:36+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
         }
       }
     },
@@ -4107,6 +4827,42 @@
         }
       }
     },
+    "BV1LipgezEWj": {
+      "bvid": "BV1LipgezEWj",
+      "url": "https://www.bilibili.com/video/BV1LipgezEWj",
+      "title": "既有名山大川，又有蔚蓝大海，华东地区自驾游经典玩法",
+      "uploader": "自驾攻略",
+      "collection": "福建山海玩法自驾游攻略",
+      "duration_s": 242.183,
+      "subtitle_source": "ai-zh",
+      "segments": 124,
+      "ocr_frames": null,
+      "path": "自驾攻略/福建山海玩法自驾游攻略/既有名山大川，又有蔚蓝大海，华东地区自驾游经典玩法",
+      "processed_at": "2026-11-28T05:19:08+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1LyjB6yEid": {
       "bvid": "BV1LyjB6yEid",
       "url": "https://www.bilibili.com/video/BV1LyjB6yEid",
@@ -4248,6 +5004,78 @@
           "completion_tokens": 1241,
           "total_tokens": 5846,
           "cost": 0.00114454
+        }
+      }
+    },
+    "BV1MLkmY4ELn": {
+      "bvid": "BV1MLkmY4ELn",
+      "url": "https://www.bilibili.com/video/BV1MLkmY4ELn",
+      "title": "武夷山2天1晚自驾导航攻略，第一次来住宿、美食、景点如何选择",
+      "uploader": "自驾攻略",
+      "collection": "福建山海玩法自驾游攻略",
+      "duration_s": 364.506,
+      "subtitle_source": "ai-zh",
+      "segments": 173,
+      "ocr_frames": null,
+      "path": "自驾攻略/福建山海玩法自驾游攻略/武夷山2天1晚自驾导航攻略，第一次来住宿、美食、景点如何选择",
+      "processed_at": "2026-11-28T05:20:53+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
+    "BV1MS421P7g4": {
+      "bvid": "BV1MS421P7g4",
+      "url": "https://www.bilibili.com/video/BV1MS421P7g4",
+      "title": "要想去厦门旅游不留遗憾，这两件事一定要提前准备！",
+      "uploader": "自驾攻略",
+      "collection": "福建山海玩法自驾游攻略",
+      "duration_s": 228.809,
+      "subtitle_source": "ai-zh",
+      "segments": 110,
+      "ocr_frames": null,
+      "path": "自驾攻略/福建山海玩法自驾游攻略/要想去厦门旅游不留遗憾，这两件事一定要提前准备！",
+      "processed_at": "2026-11-28T05:16:33+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
         }
       }
     },
@@ -4575,6 +5403,42 @@
         }
       }
     },
+    "BV1NiUjBCEX4": {
+      "bvid": "BV1NiUjBCEX4",
+      "url": "https://www.bilibili.com/video/BV1NiUjBCEX4",
+      "title": "世界文化遗产福建土楼，永定区、南靖县两大核心区，第一次去怎么玩？",
+      "uploader": "自驾攻略",
+      "collection": "福建山海玩法自驾游攻略",
+      "duration_s": 389.212,
+      "subtitle_source": "ai-zh",
+      "segments": 179,
+      "ocr_frames": null,
+      "path": "自驾攻略/福建山海玩法自驾游攻略/世界文化遗产福建土楼，永定区、南靖县两大核心区，第一次去怎么玩？",
+      "processed_at": "2026-11-28T05:41:37+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1No4y1B7SU": {
       "bvid": "BV1No4y1B7SU",
       "url": "https://www.bilibili.com/video/BV1No4y1B7SU",
@@ -4788,6 +5652,42 @@
           "completion_tokens": 1643,
           "total_tokens": 6391,
           "cost": 0.00148215
+        }
+      }
+    },
+    "BV1PiSCBHEJ3": {
+      "bvid": "BV1PiSCBHEJ3",
+      "url": "https://www.bilibili.com/video/BV1PiSCBHEJ3",
+      "title": "现在淡季必去福建东山岛，众多电影取景地、远离工业污染的东山海鲜",
+      "uploader": "自驾攻略",
+      "collection": "福建山海玩法自驾游攻略",
+      "duration_s": 348.206,
+      "subtitle_source": "ai-zh",
+      "segments": 178,
+      "ocr_frames": null,
+      "path": "自驾攻略/福建山海玩法自驾游攻略/现在淡季必去福建东山岛，众多电影取景地、远离工业污染的东山海鲜",
+      "processed_at": "2026-11-28T05:42:37+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
         }
       }
     },
@@ -5043,6 +5943,42 @@
         }
       }
     },
+    "BV1Qr421W7XZ": {
+      "bvid": "BV1Qr421W7XZ",
+      "url": "https://www.bilibili.com/video/BV1Qr421W7XZ",
+      "title": "福建游神天花板，世子天团+错峰自驾山海景观",
+      "uploader": "自驾攻略",
+      "collection": "福建山海玩法自驾游攻略",
+      "duration_s": 353.499,
+      "subtitle_source": "ai-zh",
+      "segments": 164,
+      "ocr_frames": null,
+      "path": "自驾攻略/福建山海玩法自驾游攻略/福建游神天花板，世子天团+错峰自驾山海景观",
+      "processed_at": "2026-11-28T05:16:16+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1Qv421C7FD": {
       "bvid": "BV1Qv421C7FD",
       "url": "https://www.bilibili.com/video/BV1Qv421C7FD",
@@ -5184,6 +6120,42 @@
           "completion_tokens": 1574,
           "total_tokens": 6907,
           "cost": 0.0015267
+        }
+      }
+    },
+    "BV1RSFUzVEK7": {
+      "bvid": "BV1RSFUzVEK7",
+      "url": "https://www.bilibili.com/video/BV1RSFUzVEK7",
+      "title": "春节自驾看这篇！福建沿海民俗大赏，沉浸式玩转闽地地道新年",
+      "uploader": "自驾攻略",
+      "collection": "福建山海玩法自驾游攻略",
+      "duration_s": 385.938,
+      "subtitle_source": "ai-zh",
+      "segments": 191,
+      "ocr_frames": null,
+      "path": "自驾攻略/福建山海玩法自驾游攻略/春节自驾看这篇！福建沿海民俗大赏，沉浸式玩转闽地地道新年",
+      "processed_at": "2026-11-28T05:45:03+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
         }
       }
     },
@@ -5871,6 +6843,42 @@
         }
       }
     },
+    "BV1UF4m1A7wi": {
+      "bvid": "BV1UF4m1A7wi",
+      "url": "https://www.bilibili.com/video/BV1UF4m1A7wi",
+      "title": "福建湄洲岛自驾，错过这些攻略就只能踩坑了",
+      "uploader": "自驾攻略",
+      "collection": "福建山海玩法自驾游攻略",
+      "duration_s": 294.892,
+      "subtitle_source": "ai-zh",
+      "segments": 145,
+      "ocr_frames": null,
+      "path": "自驾攻略/福建山海玩法自驾游攻略/福建湄洲岛自驾，错过这些攻略就只能踩坑了",
+      "processed_at": "2026-11-28T05:17:57+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1UG4y137E4": {
       "bvid": "BV1UG4y137E4",
       "url": "https://www.bilibili.com/video/BV1UG4y137E4",
@@ -6264,6 +7272,42 @@
           "completion_tokens": 739,
           "total_tokens": 5565,
           "cost": 0.00087784
+        }
+      }
+    },
+    "BV1VhRKYEEVh": {
+      "bvid": "BV1VhRKYEEVh",
+      "url": "https://www.bilibili.com/video/BV1VhRKYEEVh",
+      "title": "福建宝藏渔村连江，复刻里约热内卢、好望角大片，自驾最佳玩法",
+      "uploader": "自驾攻略",
+      "collection": "福建山海玩法自驾游攻略",
+      "duration_s": 350.992,
+      "subtitle_source": "ai-zh",
+      "segments": 185,
+      "ocr_frames": null,
+      "path": "自驾攻略/福建山海玩法自驾游攻略/福建宝藏渔村连江，复刻里约热内卢、好望角大片，自驾最佳玩法",
+      "processed_at": "2026-11-28T05:23:34+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
         }
       }
     },
@@ -6663,6 +7707,42 @@
         }
       }
     },
+    "BV1Xm411B79p": {
+      "bvid": "BV1Xm411B79p",
+      "url": "https://www.bilibili.com/video/BV1Xm411B79p",
+      "title": "福建平潭岛超详细环岛路线，自驾一圈，感受东部海岛的极致体验",
+      "uploader": "自驾攻略",
+      "collection": "福建山海玩法自驾游攻略",
+      "duration_s": 329.026,
+      "subtitle_source": "ai-zh",
+      "segments": 162,
+      "ocr_frames": null,
+      "path": "自驾攻略/福建山海玩法自驾游攻略/福建平潭岛超详细环岛路线，自驾一圈，感受东部海岛的极致体验",
+      "processed_at": "2026-11-28T05:17:17+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1Y6421g7ff": {
       "bvid": "BV1Y6421g7ff",
       "url": "https://www.bilibili.com/video/BV1Y6421g7ff",
@@ -7020,6 +8100,42 @@
           "completion_tokens": 1518,
           "total_tokens": 5903,
           "cost": 0.00136335
+        }
+      }
+    },
+    "BV1ZiqUYAESm": {
+      "bvid": "BV1ZiqUYAESm",
+      "url": "https://www.bilibili.com/video/BV1ZiqUYAESm",
+      "title": "福建闽南小环线，春节年味最浓郁的7天自驾山海、人文、美食攻略",
+      "uploader": "自驾攻略",
+      "collection": "福建山海玩法自驾游攻略",
+      "duration_s": 258.298,
+      "subtitle_source": "ai-zh",
+      "segments": 136,
+      "ocr_frames": null,
+      "path": "自驾攻略/福建山海玩法自驾游攻略/福建闽南小环线，春节年味最浓郁的7天自驾山海、人文、美食攻略",
+      "processed_at": "2026-11-28T05:19:57+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
         }
       }
     },
@@ -7707,6 +8823,42 @@
         }
       }
     },
+    "BV1dk99YHEjy": {
+      "bvid": "BV1dk99YHEjy",
+      "url": "https://www.bilibili.com/video/BV1dk99YHEjy",
+      "title": "福建连江，你只知道里约热内卢？无人村以及蓝眼泪也同样惊艳！",
+      "uploader": "自驾攻略",
+      "collection": "福建山海玩法自驾游攻略",
+      "duration_s": 306.967,
+      "subtitle_source": "ai-zh",
+      "segments": 155,
+      "ocr_frames": null,
+      "path": "自驾攻略/福建山海玩法自驾游攻略/福建连江，你只知道里约热内卢？无人村以及蓝眼泪也同样惊艳！",
+      "processed_at": "2026-11-28T05:23:51+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1dod6YHE7d": {
       "bvid": "BV1dod6YHE7d",
       "url": "https://www.bilibili.com/video/BV1dod6YHE7d",
@@ -8064,6 +9216,42 @@
           "completion_tokens": 798,
           "total_tokens": 5840,
           "cost": 0.00102285
+        }
+      }
+    },
+    "BV1fM4m1Q72q": {
+      "bvid": "BV1fM4m1Q72q",
+      "url": "https://www.bilibili.com/video/BV1fM4m1Q72q",
+      "title": "东南沿海最闪亮的海岛，平潭岛蓝眼泪环岛自驾游攻略",
+      "uploader": "自驾攻略",
+      "collection": "福建山海玩法自驾游攻略",
+      "duration_s": 213.39,
+      "subtitle_source": "ai-zh",
+      "segments": 103,
+      "ocr_frames": null,
+      "path": "自驾攻略/福建山海玩法自驾游攻略/东南沿海最闪亮的海岛，平潭岛蓝眼泪环岛自驾游攻略",
+      "processed_at": "2026-11-28T05:16:57+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
         }
       }
     },
@@ -8427,6 +9615,42 @@
         }
       }
     },
+    "BV1hGcHeMEfz": {
+      "bvid": "BV1hGcHeMEfz",
+      "url": "https://www.bilibili.com/video/BV1hGcHeMEfz",
+      "title": "福建，全宇宙最魔幻的过年大省，自驾串联闽南年味最浓郁的路线",
+      "uploader": "自驾攻略",
+      "collection": "福建山海玩法自驾游攻略",
+      "duration_s": 406.859,
+      "subtitle_source": "ai-zh",
+      "segments": 205,
+      "ocr_frames": null,
+      "path": "自驾攻略/福建山海玩法自驾游攻略/福建，全宇宙最魔幻的过年大省，自驾串联闽南年味最浓郁的路线",
+      "processed_at": "2026-11-28T05:22:29+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1hH2AYEE88": {
       "bvid": "BV1hH2AYEE88",
       "url": "https://www.bilibili.com/video/BV1hH2AYEE88",
@@ -8532,6 +9756,42 @@
           "completion_tokens": 2336,
           "total_tokens": 8154,
           "cost": 0.0045486
+        }
+      }
+    },
+    "BV1hfCAYGEYr": {
+      "bvid": "BV1hfCAYGEYr",
+      "url": "https://www.bilibili.com/video/BV1hfCAYGEYr",
+      "title": "福建南平武夷山核心腹地桐木关，不能轻易进入该如何自驾",
+      "uploader": "自驾攻略",
+      "collection": "福建山海玩法自驾游攻略",
+      "duration_s": 352.617,
+      "subtitle_source": "ai-zh",
+      "segments": 181,
+      "ocr_frames": null,
+      "path": "自驾攻略/福建山海玩法自驾游攻略/福建南平武夷山核心腹地桐木关，不能轻易进入该如何自驾",
+      "processed_at": "2026-11-28T05:21:07+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
         }
       }
     },
@@ -8715,6 +9975,42 @@
         }
       }
     },
+    "BV1iZ4y1J7xS": {
+      "bvid": "BV1iZ4y1J7xS",
+      "url": "https://www.bilibili.com/video/BV1iZ4y1J7xS",
+      "title": "兼顾到气候、海景以及综合性价比，这个季节最推荐的自驾线路",
+      "uploader": "自驾攻略",
+      "collection": "福建山海玩法自驾游攻略",
+      "duration_s": 246.78,
+      "subtitle_source": "ai-zh",
+      "segments": 111,
+      "ocr_frames": null,
+      "path": "自驾攻略/福建山海玩法自驾游攻略/兼顾到气候、海景以及综合性价比，这个季节最推荐的自驾线路",
+      "processed_at": "2026-11-28T05:15:22+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1ic2hYiEEK": {
       "bvid": "BV1ic2hYiEEK",
       "url": "https://www.bilibili.com/video/BV1ic2hYiEEK",
@@ -8823,6 +10119,78 @@
         }
       }
     },
+    "BV1ir421F7nf": {
+      "bvid": "BV1ir421F7nf",
+      "url": "https://www.bilibili.com/video/BV1ir421F7nf",
+      "title": "武夷山免门票到年底，计划前往游玩，总该知道自驾线路应该怎么走",
+      "uploader": "自驾攻略",
+      "collection": "福建山海玩法自驾游攻略",
+      "duration_s": 334.134,
+      "subtitle_source": "ai-zh",
+      "segments": 164,
+      "ocr_frames": null,
+      "path": "自驾攻略/福建山海玩法自驾游攻略/武夷山免门票到年底，计划前往游玩，总该知道自驾线路应该怎么走",
+      "processed_at": "2026-11-28T05:18:26+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
+    "BV1iuygBAEqr": {
+      "bvid": "BV1iuygBAEqr",
+      "url": "https://www.bilibili.com/video/BV1iuygBAEqr",
+      "title": "东山岛，自驾福建第二大岛，比霞浦、平潭、湄洲岛更小众",
+      "uploader": "自驾攻略",
+      "collection": "福建山海玩法自驾游攻略",
+      "duration_s": 232.919,
+      "subtitle_source": "ai-zh",
+      "segments": 109,
+      "ocr_frames": null,
+      "path": "自驾攻略/福建山海玩法自驾游攻略/东山岛，自驾福建第二大岛，比霞浦、平潭、湄洲岛更小众",
+      "processed_at": "2026-11-28T05:25:40+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1iycHejEJ9": {
       "bvid": "BV1iycHejEJ9",
       "url": "https://www.bilibili.com/video/BV1iycHejEJ9",
@@ -8856,6 +10224,42 @@
           "completion_tokens": 1829,
           "total_tokens": 6575,
           "cost": 0.00153334
+        }
+      }
+    },
+    "BV1jBcJekEcg": {
+      "bvid": "BV1jBcJekEcg",
+      "url": "https://www.bilibili.com/video/BV1jBcJekEcg",
+      "title": "福建年味天花板，体验震撼的游神氛围，闽南自驾环线",
+      "uploader": "自驾攻略",
+      "collection": "福建山海玩法自驾游攻略",
+      "duration_s": 194.675,
+      "subtitle_source": "ai-zh",
+      "segments": 96,
+      "ocr_frames": null,
+      "path": "自驾攻略/福建山海玩法自驾游攻略/福建年味天花板，体验震撼的游神氛围，闽南自驾环线",
+      "processed_at": "2026-11-28T05:22:15+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
         }
       }
     },
@@ -8928,6 +10332,42 @@
           "completion_tokens": 2308,
           "total_tokens": 6757,
           "cost": 0.00176569
+        }
+      }
+    },
+    "BV1k47k6iEE1": {
+      "bvid": "BV1k47k6iEE1",
+      "url": "https://www.bilibili.com/video/BV1k47k6iEE1",
+      "title": "福建土楼怎么选？南靖还是永定？带家人自驾避坑指南",
+      "uploader": "自驾攻略",
+      "collection": "福建山海玩法自驾游攻略",
+      "duration_s": 269.142,
+      "subtitle_source": "ai-zh",
+      "segments": 133,
+      "ocr_frames": null,
+      "path": "自驾攻略/福建山海玩法自驾游攻略/福建土楼怎么选？南靖还是永定？带家人自驾避坑指南",
+      "processed_at": "2026-11-28T05:45:35+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
         }
       }
     },
@@ -9363,6 +10803,42 @@
         }
       }
     },
+    "BV1nC411p7Bo": {
+      "bvid": "BV1nC411p7Bo",
+      "url": "https://www.bilibili.com/video/BV1nC411p7Bo",
+      "title": "鼓浪屿环岛游玩攻略，如何错开人流，少走回头路",
+      "uploader": "自驾攻略",
+      "collection": "福建山海玩法自驾游攻略",
+      "duration_s": 219.892,
+      "subtitle_source": "ai-zh",
+      "segments": 117,
+      "ocr_frames": null,
+      "path": "自驾攻略/福建山海玩法自驾游攻略/鼓浪屿环岛游玩攻略，如何错开人流，少走回头路",
+      "processed_at": "2026-11-28T05:16:45+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1nC4y1P7tU": {
       "bvid": "BV1nC4y1P7tU",
       "url": "https://www.bilibili.com/video/BV1nC4y1P7tU",
@@ -9615,6 +11091,42 @@
         }
       }
     },
+    "BV1o1421C74o": {
+      "bvid": "BV1o1421C74o",
+      "url": "https://www.bilibili.com/video/BV1o1421C74o",
+      "title": "福建武夷山桐木村，核心保护区中的核心，自驾前往需要提前报备",
+      "uploader": "自驾攻略",
+      "collection": "福建山海玩法自驾游攻略",
+      "duration_s": 228.623,
+      "subtitle_source": "ai-zh",
+      "segments": 119,
+      "ocr_frames": null,
+      "path": "自驾攻略/福建山海玩法自驾游攻略/福建武夷山桐木村，核心保护区中的核心，自驾前往需要提前报备",
+      "processed_at": "2026-11-28T05:18:47+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1o8foBNEJi": {
       "bvid": "BV1o8foBNEJi",
       "url": "https://www.bilibili.com/video/BV1o8foBNEJi",
@@ -9828,6 +11340,42 @@
           "completion_tokens": 2272,
           "total_tokens": 6904,
           "cost": 0.00165525
+        }
+      }
+    },
+    "BV1oqU6BFEC2": {
+      "bvid": "BV1oqU6BFEC2",
+      "url": "https://www.bilibili.com/video/BV1oqU6BFEC2",
+      "title": "福建省福州市连江县黄岐半岛旅游攻略，一路从不同角度看山海景观",
+      "uploader": "自驾攻略",
+      "collection": "福建山海玩法自驾游攻略",
+      "duration_s": 400.915,
+      "subtitle_source": "ai-zh",
+      "segments": 180,
+      "ocr_frames": null,
+      "path": "自驾攻略/福建山海玩法自驾游攻略/福建省福州市连江县黄岐半岛旅游攻略，一路从不同角度看山海景观",
+      "processed_at": "2026-11-28T05:41:59+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
         }
       }
     },
@@ -10047,6 +11595,42 @@
         }
       }
     },
+    "BV1qJ4m1H7Y5": {
+      "bvid": "BV1qJ4m1H7Y5",
+      "url": "https://www.bilibili.com/video/BV1qJ4m1H7Y5",
+      "title": "《国家地理》“中国最美海岛”之一，妈祖信仰，湄洲岛自驾总览",
+      "uploader": "自驾攻略",
+      "collection": "福建山海玩法自驾游攻略",
+      "duration_s": 317.74,
+      "subtitle_source": "ai-zh",
+      "segments": 159,
+      "ocr_frames": null,
+      "path": "自驾攻略/福建山海玩法自驾游攻略/《国家地理》“中国最美海岛”之一，妈祖信仰，湄洲岛自驾总览",
+      "processed_at": "2026-11-28T05:17:43+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1qK421v7gT": {
       "bvid": "BV1qK421v7gT",
       "url": "https://www.bilibili.com/video/BV1qK421v7gT",
@@ -10119,6 +11703,42 @@
         }
       }
     },
+    "BV1qdzfB4Exr": {
+      "bvid": "BV1qdzfB4Exr",
+      "url": "https://www.bilibili.com/video/BV1qdzfB4Exr",
+      "title": "春节福建到底去哪看游神？自驾如何把福建年味串联起来？",
+      "uploader": "自驾攻略",
+      "collection": "福建山海玩法自驾游攻略",
+      "duration_s": 333.74,
+      "subtitle_source": "ai-zh",
+      "segments": 162,
+      "ocr_frames": null,
+      "path": "自驾攻略/福建山海玩法自驾游攻略/春节福建到底去哪看游神？自驾如何把福建年味串联起来？",
+      "processed_at": "2026-11-28T05:44:17+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1qn4y1X7uo": {
       "bvid": "BV1qn4y1X7uo",
       "url": "https://www.bilibili.com/video/BV1qn4y1X7uo",
@@ -10188,6 +11808,78 @@
           "completion_tokens": 2214,
           "total_tokens": 7763,
           "cost": 0.0043215
+        }
+      }
+    },
+    "BV1rE421u7Jq": {
+      "bvid": "BV1rE421u7Jq",
+      "url": "https://www.bilibili.com/video/BV1rE421u7Jq",
+      "title": "福建平潭岛超详细环岛路线，自驾核心环岛北段一定要注意",
+      "uploader": "自驾攻略",
+      "collection": "福建山海玩法自驾游攻略",
+      "duration_s": 337.896,
+      "subtitle_source": "ai-zh",
+      "segments": 171,
+      "ocr_frames": null,
+      "path": "自驾攻略/福建山海玩法自驾游攻略/福建平潭岛超详细环岛路线，自驾核心环岛北段一定要注意",
+      "processed_at": "2026-11-28T05:17:30+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
+    "BV1rJCqBjERZ": {
+      "bvid": "BV1rJCqBjERZ",
+      "url": "https://www.bilibili.com/video/BV1rJCqBjERZ",
+      "title": "很难找全的福建全境自驾，全网超详细的环线，景点、美食、住宿、避坑点等",
+      "uploader": "自驾攻略",
+      "collection": "福建山海玩法自驾游攻略",
+      "duration_s": 259.714,
+      "subtitle_source": "ai-zh",
+      "segments": 136,
+      "ocr_frames": null,
+      "path": "自驾攻略/福建山海玩法自驾游攻略/很难找全的福建全境自驾，全网超详细的环线，景点、美食、住宿、避坑点等",
+      "processed_at": "2026-11-28T05:25:18+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
         }
       }
     },
@@ -10368,6 +12060,42 @@
           "completion_tokens": 1539,
           "total_tokens": 5697,
           "cost": 0.0013359
+        }
+      }
+    },
+    "BV1sFwmeKEK2": {
+      "bvid": "BV1sFwmeKEK2",
+      "url": "https://www.bilibili.com/video/BV1sFwmeKEK2",
+      "title": "福建，全网都找不到的超详细保姆级自驾路书，美食、住宿、避坑等",
+      "uploader": "自驾攻略",
+      "collection": "福建山海玩法自驾游攻略",
+      "duration_s": 104.489,
+      "subtitle_source": "ai-zh",
+      "segments": 52,
+      "ocr_frames": null,
+      "path": "自驾攻略/福建山海玩法自驾游攻略/福建，全网都找不到的超详细保姆级自驾路书，美食、住宿、避坑等",
+      "processed_at": "2026-11-28T05:23:19+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
         }
       }
     },
@@ -10875,6 +12603,42 @@
         }
       }
     },
+    "BV1uD2xBME9s": {
+      "bvid": "BV1uD2xBME9s",
+      "url": "https://www.bilibili.com/video/BV1uD2xBME9s",
+      "title": "福建版的里约热内卢，就藏在连江的奇达村，登上山顶的一刻美翻了",
+      "uploader": "自驾攻略",
+      "collection": "福建山海玩法自驾游攻略",
+      "duration_s": 186.572,
+      "subtitle_source": "ai-zh",
+      "segments": 88,
+      "ocr_frames": null,
+      "path": "自驾攻略/福建山海玩法自驾游攻略/福建版的里约热内卢，就藏在连江的奇达村，登上山顶的一刻美翻了",
+      "processed_at": "2026-11-28T05:42:57+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1uD4y1q78Z": {
       "bvid": "BV1uD4y1q78Z",
       "url": "https://www.bilibili.com/video/BV1uD4y1q78Z",
@@ -11091,6 +12855,42 @@
         }
       }
     },
+    "BV1un6zYPEkp": {
+      "bvid": "BV1un6zYPEkp",
+      "url": "https://www.bilibili.com/video/BV1un6zYPEkp",
+      "title": "福建泰宁自驾，绝对小众，上清溪、大金湖体验中国最美丹霞",
+      "uploader": "自驾攻略",
+      "collection": "福建山海玩法自驾游攻略",
+      "duration_s": 259.18,
+      "subtitle_source": "ai-zh",
+      "segments": 129,
+      "ocr_frames": null,
+      "path": "自驾攻略/福建山海玩法自驾游攻略/福建泰宁自驾，绝对小众，上清溪、大金湖体验中国最美丹霞",
+      "processed_at": "2026-11-28T05:22:01+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1up1jBrEwy": {
       "bvid": "BV1up1jBrEwy",
       "url": "https://www.bilibili.com/video/BV1up1jBrEwy",
@@ -11124,6 +12924,42 @@
           "completion_tokens": 1953,
           "total_tokens": 7472,
           "cost": 0.00178875
+        }
+      }
+    },
+    "BV1v4zMB5EVQ": {
+      "bvid": "BV1v4zMB5EVQ",
+      "url": "https://www.bilibili.com/video/BV1v4zMB5EVQ",
+      "title": "春节旅行别只盯海南！这些山海暖地民俗超热闹",
+      "uploader": "自驾攻略",
+      "collection": "福建山海玩法自驾游攻略",
+      "duration_s": 173.313,
+      "subtitle_source": "ai-zh",
+      "segments": 83,
+      "ocr_frames": null,
+      "path": "自驾攻略/福建山海玩法自驾游攻略/春节旅行别只盯海南！这些山海暖地民俗超热闹",
+      "processed_at": "2026-11-28T05:43:42+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
         }
       }
     },
@@ -11379,6 +13215,42 @@
         }
       }
     },
+    "BV1wJ4m1b7d7": {
+      "bvid": "BV1wJ4m1b7d7",
+      "url": "https://www.bilibili.com/video/BV1wJ4m1b7d7",
+      "title": "一个环线，包含福建全境，十二条经典玩法推荐你这样玩",
+      "uploader": "自驾攻略",
+      "collection": "福建山海玩法自驾游攻略",
+      "duration_s": 443.407,
+      "subtitle_source": "ai-zh",
+      "segments": 218,
+      "ocr_frames": null,
+      "path": "自驾攻略/福建山海玩法自驾游攻略/一个环线，包含福建全境，十二条经典玩法推荐你这样玩",
+      "processed_at": "2026-11-28T05:15:44+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1wQ4y1373U": {
       "bvid": "BV1wQ4y1373U",
       "url": "https://www.bilibili.com/video/BV1wQ4y1373U",
@@ -11523,6 +13395,42 @@
         }
       }
     },
+    "BV1wccze6Edf": {
+      "bvid": "BV1wccze6Edf",
+      "url": "https://www.bilibili.com/video/BV1wccze6Edf",
+      "title": "福建，适合春节全家自驾出游，过年气氛第一名！",
+      "uploader": "自驾攻略",
+      "collection": "福建山海玩法自驾游攻略",
+      "duration_s": 221.332,
+      "subtitle_source": "ai-zh",
+      "segments": 111,
+      "ocr_frames": null,
+      "path": "自驾攻略/福建山海玩法自驾游攻略/福建，适合春节全家自驾出游，过年气氛第一名！",
+      "processed_at": "2026-11-28T05:23:00+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1wiQgBcEou": {
       "bvid": "BV1wiQgBcEou",
       "url": "https://www.bilibili.com/video/BV1wiQgBcEou",
@@ -11628,6 +13536,42 @@
           "completion_tokens": 2111,
           "total_tokens": 7214,
           "cost": 0.0018099
+        }
+      }
+    },
+    "BV1x4oMY2EPg": {
+      "bvid": "BV1x4oMY2EPg",
+      "url": "https://www.bilibili.com/video/BV1x4oMY2EPg",
+      "title": "独家避世自驾，福建闽西2日秘境，全程295公里，探秘多重景观",
+      "uploader": "自驾攻略",
+      "collection": "福建山海玩法自驾游攻略",
+      "duration_s": 357.261,
+      "subtitle_source": "ai-zh",
+      "segments": 183,
+      "ocr_frames": null,
+      "path": "自驾攻略/福建山海玩法自驾游攻略/独家避世自驾，福建闽西2日秘境，全程295公里，探秘多重景观",
+      "processed_at": "2026-11-28T05:24:19+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
         }
       }
     },
@@ -12207,6 +14151,42 @@
         }
       }
     },
+    "BV1zLX5YCE5i": {
+      "bvid": "BV1zLX5YCE5i",
+      "url": "https://www.bilibili.com/video/BV1zLX5YCE5i",
+      "title": "闽西解锁客家史诗档案，2天自驾未被定义的山野，体验发夹弯",
+      "uploader": "自驾攻略",
+      "collection": "福建山海玩法自驾游攻略",
+      "duration_s": 196.254,
+      "subtitle_source": "ai-zh",
+      "segments": 97,
+      "ocr_frames": null,
+      "path": "自驾攻略/福建山海玩法自驾游攻略/闽西解锁客家史诗档案，2天自驾未被定义的山野，体验发夹弯",
+      "processed_at": "2026-11-28T05:24:06+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1zN4y1W7xB": {
       "bvid": "BV1zN4y1W7xB",
       "url": "https://www.bilibili.com/video/BV1zN4y1W7xB",
@@ -12276,6 +14256,42 @@
           "completion_tokens": 2919,
           "total_tokens": 8442,
           "cost": 0.00233025
+        }
+      }
+    },
+    "BV1zgFCzvEFX": {
+      "bvid": "BV1zgFCzvEFX",
+      "url": "https://www.bilibili.com/video/BV1zgFCzvEFX",
+      "title": "春节自驾线路推荐，8天时间，福建的精彩丰富热闹，真没法比",
+      "uploader": "自驾攻略",
+      "collection": "福建山海玩法自驾游攻略",
+      "duration_s": 317.416,
+      "subtitle_source": "ai-zh",
+      "segments": 146,
+      "ocr_frames": null,
+      "path": "自驾攻略/福建山海玩法自驾游攻略/春节自驾线路推荐，8天时间，福建的精彩丰富热闹，真没法比",
+      "processed_at": "2026-11-28T05:44:31+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
         }
       }
     },
@@ -12697,6 +14713,72 @@
         "BV1zSHa6yEwE"
       ],
       "last_checked": "2026-11-16T16:42:56+00:00"
+    },
+    "自驾攻略/福建山海玩法自驾游攻略": {
+      "key": "自驾攻略/福建山海玩法自驾游攻略",
+      "uploader": "自驾攻略",
+      "collection": "福建山海玩法自驾游攻略",
+      "source_url": "https://space.bilibili.com/353700880/lists/2139020?type=season",
+      "video_count": 56,
+      "bvid_list": [
+        "BV1Jc411v7nQ",
+        "BV1iZ4y1J7xS",
+        "BV1wJ4m1b7d7",
+        "BV17T4y1b7Sf",
+        "BV1Qr421W7XZ",
+        "BV1MS421P7g4",
+        "BV1nC411p7Bo",
+        "BV1fM4m1Q72q",
+        "BV1Xm411B79p",
+        "BV1rE421u7Jq",
+        "BV1qJ4m1H7Y5",
+        "BV1UF4m1A7wi",
+        "BV1B1421R7X7",
+        "BV1ir421F7nf",
+        "BV1o1421C74o",
+        "BV1LipgezEWj",
+        "BV12xpteuErS",
+        "BV1Au6PYREew",
+        "BV1ZiqUYAESm",
+        "BV18CBNYYEFy",
+        "BV1KikcY4EVK",
+        "BV1MLkmY4ELn",
+        "BV1hfCAYGEYr",
+        "BV1EFCWYVEMx",
+        "BV1Jt6HYvECc",
+        "BV1un6zYPEkp",
+        "BV1jBcJekEcg",
+        "BV1hGcHeMEfz",
+        "BV1JQc8eCEtG",
+        "BV1wccze6Edf",
+        "BV1sFwmeKEK2",
+        "BV1VhRKYEEVh",
+        "BV1dk99YHEjy",
+        "BV1zLX5YCE5i",
+        "BV1x4oMY2EPg",
+        "BV11unizyEAc",
+        "BV15HCMBpEYQ",
+        "BV1rJCqBjERZ",
+        "BV1iuygBAEqr",
+        "BV11gynBGEsZ",
+        "BV1GcywBiEqs",
+        "BV1NiUjBCEX4",
+        "BV1oqU6BFEC2",
+        "BV1HQUaBmE59",
+        "BV1PiSCBHEJ3",
+        "BV1uD2xBME9s",
+        "BV1CokMBvEk5",
+        "BV15nzLBaERu",
+        "BV1v4zMB5EVQ",
+        "BV1HhzTBXEty",
+        "BV1qdzfB4Exr",
+        "BV1zgFCzvEFX",
+        "BV1EJFSzXE1Y",
+        "BV1RSFUzVEK7",
+        "BV14p5x6WEC9",
+        "BV1k47k6iEE1"
+      ],
+      "last_checked": "2026-11-28T05:45:35+00:00"
     }
   }
 }

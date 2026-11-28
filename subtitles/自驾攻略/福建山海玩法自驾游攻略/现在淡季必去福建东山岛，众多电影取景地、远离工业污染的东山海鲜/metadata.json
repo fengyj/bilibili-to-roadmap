@@ -1,0 +1,57 @@
+{
+  "bvid": "BV1PiSCBHEJ3",
+  "url": "https://www.bilibili.com/video/BV1PiSCBHEJ3",
+  "title": "现在淡季必去福建东山岛，众多电影取景地、远离工业污染的东山海鲜",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "福建山海玩法自驾游攻略",
+  "part": null,
+  "duration_s": 348.206,
+  "upload_date": "20251201",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-11-28T05:42:32+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 178,
+  "files": [
+    "metadata.json",
+    "snap/0001_000045.jpg",
+    "snap/0002_000055.jpg",
+    "snap/0003_000160.jpg",
+    "snap/0004_000185.jpg",
+    "snap/0005_000205.jpg",
+    "snap/0006_000280.jpg",
+    "snap/0007_000295.jpg",
+    "snap/0008_000310.jpg",
+    "snap/shots.jsonl",
+    "snap/shots.md",
+    "现在淡季必去福建东山岛，众多电影取景地、远离工业污染的东山海鲜.jsonl",
+    "现在淡季必去福建东山岛，众多电影取景地、远离工业污染的东山海鲜.srt"
+  ],
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  },
+  "shots": 8,
+  "shot_step_s": 5.0,
+  "shot_height": 1080
+}
