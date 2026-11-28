@@ -505,10 +505,19 @@ def main() -> int:
         log(f"    ✓ {len(txt)} 字 / {len(images)} 图 → {d}")
         time.sleep(args.sleep)
 
-    lines = ["# 开元心旅行 · 旅游文章索引", "",
-             f"共 {len(selected)} 篇；每篇目录含 `article.md` / `article.txt` / `metadata.json` / `image_urls.json`。", "",
+    write_index(root, uploader, selected)
+    log(f"索引 → {root/'_index.md'}")
+    return 0
+
+
+def write_index(root: Path, uploader: str, metas: list[dict]) -> Path:
+    """写 _index.md；只列已经在磁盘上有 metadata.json 的文章。"""
+    present = [m for m in metas
+               if (root / f"{m['id']}_{safe_name(m['title'])}" / "metadata.json").exists()]
+    lines = [f"# {uploader} · 旅游文章索引", "",
+             f"共 {len(present)} 篇；每篇目录含 `article.md` / `article.txt` / `metadata.json` / `image_urls.json`。", "",
              "| # | 日期 | 标题 | 字数 | 图 | 目录 |", "|---|---|---|---:|---:|---|"]
-    for i, meta in enumerate(selected, 1):
+    for i, meta in enumerate(present, 1):
         d = root / f"{meta['id']}_{safe_name(meta['title'])}"
         md_path = d / "metadata.json"
         wc = img = ""
@@ -522,8 +531,7 @@ def main() -> int:
         link = f"[{meta['title'].replace('|', chr(92) + '|')}]({d.name}/article.md)"
         lines.append(f"| {i} | {fmt_ts(meta.get('publish_time'))} | {link} | {wc} | {img} | `{d.name}` |")
     (root / "_index.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
-    log(f"索引 → {root/'_index.md'}")
-    return 0
+    return root / "_index.md"
 
 
 if __name__ == "__main__":
