@@ -461,6 +461,38 @@ def probe_video(url: str, args, log, thin_ok: bool = False) -> dict | None:
     return None
 
 
+def filter_by_age(jobs: list["Job"], args, log) -> list["Job"]:
+    """只保留最近 N 年发布的视频（0=不限）。合集条目不带日期，逐条补一次元数据。"""
+    years = float(getattr(args, "max_age_years", 0) or 0)
+    if not years or not jobs:
+        return jobs
+    keep: list[Job] = []
+    old = unknown = 0
+    for j in jobs:
+        if not j.upload_date:
+            meta = probe_video(j.url, args, log, thin_ok=True)
+            if meta:
+                j.upload_date = meta.get("upload_date") or j.upload_date
+            time.sleep(0.3)
+        d = None
+        if j.upload_date:
+            try:
+                d = datetime.strptime(str(j.upload_date), "%Y%m%d").date()
+            except ValueError:
+                d = None
+        if d is None:                     # 日期拿不到：宁可保留，避免误删
+            unknown += 1
+            keep.append(j)
+        elif (datetime.now(timezone.utc).date() - d).days > years * 365.25:
+            old += 1
+            log(f"  - 跳过（{j.upload_date}，超过 {years:g} 年）：{j.title[:40]}")
+        else:
+            keep.append(j)
+    log(f"时间过滤（近 {years:g} 年）：保留 {len(keep)} / 跳过 {old}"
+        + (f" / 日期未知保留 {unknown}" if unknown else ""))
+    return keep
+
+
 def resolve(url: str, args, log) -> list[Job]:
     d = probe(url, args, log)
     entries = d.get("entries")
@@ -1675,6 +1707,8 @@ def main() -> int:
     ap.add_argument("--cookies", default=str(Path.home() / ".cookies/bilibili.txt"))
     ap.add_argument("--height", type=int, default=480,
                     help="无烧录字幕时那份视频的高度（只服务截图检测；ASR 用音频轨）")
+    ap.add_argument("--max-age-years", type=float, default=3.0,
+                    help="只处理最近 N 年发布的视频（默认 3；0=不限；合集条目会逐条补发布日期）")
     ap.add_argument("--model", default="small")
     ap.add_argument("--engine", default="paraformer", choices=["paraformer", "whisper", "both"],
                     help="ASR 引擎：paraformer(FunASR,16x,支持热词) / whisper / both(双引擎留两版)")
@@ -1866,6 +1900,7 @@ def main() -> int:
     for u in args.urls:
         log(f"枚举：{u}")
         jobs += resolve(u, args, log)
+    jobs = filter_by_age(jobs, args, log)
     known = [j for j in jobs if index.has(j.bvid, out_root)]
     new = [j for j in jobs if not index.has(j.bvid, out_root)]
     log(f"共 {len(jobs)} 个视频：已处理 {len(known)} / 新增 {len(new)}"

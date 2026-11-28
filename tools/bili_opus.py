@@ -146,6 +146,7 @@ def list_articles_api(mid: int) -> list[dict]:
                 "summary": a.get("summary", ""),
                 "url": READ.format(id=a["id"]),
                 "publish_time": a.get("publish_time"),
+                "author": (a.get("author") or {}).get("name") or "",
                 "type": "article",
             })
         log(f"  专栏 pn={pn}: {len(arts)} 条（累计 {len(out)}）")
@@ -308,39 +309,80 @@ def opus_paragraphs_to_html(paragraphs: list[dict]) -> str:
     return "".join(out)
 
 
+def fetch_article_json(meta: dict, mid: int) -> dict:
+    """article/view JSON，带 -509/-352 限流重试；非 0 直接抛错，避免把风控当成空正文。"""
+    url = ARTICLE_VIEW.format(id=meta["id"])
+    ref = f"https://space.bilibili.com/{mid}/upload/opus"
+    for attempt in range(4):
+        d = json.loads(fetch(url, referer=ref))
+        code = d.get("code")
+        if code == 0:
+            return d
+        if code in (-509, -352, -412) and attempt < 3:
+            wait = 20 * (attempt + 1)
+            log(f"    ⚠ article/view code={code}，{wait}s 后重试（{attempt + 1}/4）")
+            time.sleep(wait)
+            continue
+        raise RuntimeError(f"article/view code={code} {d.get('message') or ''}".strip())
+    raise RuntimeError("article/view 重试耗尽")
+
+
+def fetch_article_page(meta: dict, mid: int) -> str:
+    """read/cv 页面里的 __INITIAL_STATE__.detail.modules[CONTENT] 兜底（API -509 时用）。"""
+    h = fetch(READ.format(id=meta["id"]),
+              referer=f"https://space.bilibili.com/{mid}/upload/opus")
+    m = re.search(r"window\.__INITIAL_STATE__\s*=\s*(\{.*?\});\s*\(function", h, re.S)
+    if not m:
+        return ""
+    try:
+        st = json.loads(m.group(1))
+    except Exception:  # noqa: BLE001
+        return ""
+    for mo in ((st.get("detail") or {}).get("modules") or []):
+        if mo.get("module_type") != "MODULE_TYPE_CONTENT":
+            continue
+        paras = ((mo.get("module_content") or {}).get("paragraphs") or [])
+        if paras:
+            return ('<div class="opus-module-content">' +
+                    opus_paragraphs_to_html(paras) + "</div>")
+    return ""
+
+
 def fetch_article_html(meta: dict, mid: int) -> str:
-    """优先 opus 页面；否则试 article/view JSON；最后退回 read/cv。"""
+    """优先 opus 页面；否则试 article/view JSON；API 限流时退到 read/cv 页面。"""
     if meta.get("opus_id"):
         return fetch(meta["url"], referer=f"https://space.bilibili.com/{mid}/upload/opus")
     try:
-        raw = fetch(ARTICLE_VIEW.format(id=meta["id"]),
-                    referer=f"https://space.bilibili.com/{mid}/upload/opus")
-        d = json.loads(raw)
-        if d.get("code") == 0:
-            data = d.get("data") or {}
-            opus = data.get("opus") or {}
-            paras = (opus.get("content") or {}).get("paragraphs") or []
-            if paras:
-                oid = opus.get("opus_id")
-                if oid:
-                    meta["opus_id"] = str(oid)
-                    meta["url"] = OPUS.format(id=oid)
-                return ('<div class="opus-module-content">' +
-                        opus_paragraphs_to_html(paras) + "</div>")
-            if data.get("content"):
-                text = str(data["content"])
-                body = "".join(f"<p>{html.escape(x)}</p>" for x in text.splitlines() if x.strip())
-                return '<div class="opus-module-content">' + body + "</div>"
+        d = fetch_article_json(meta, mid)
+        data = d.get("data") or {}
+        opus = data.get("opus") or {}
+        paras = (opus.get("content") or {}).get("paragraphs") or []
+        if paras:
+            oid = opus.get("opus_id")
+            if oid:
+                meta["opus_id"] = str(oid)
+                meta["url"] = OPUS.format(id=oid)
+            return ('<div class="opus-module-content">' +
+                    opus_paragraphs_to_html(paras) + "</div>")
+        if data.get("content"):
+            text = str(data["content"])
+            body = "".join(f"<p>{html.escape(x)}</p>" for x in text.splitlines() if x.strip())
+            return '<div class="opus-module-content">' + body + "</div>"
+        raise RuntimeError("article/view 返回空正文")
     except Exception as e:  # noqa: BLE001
-        log(f"    ⚠ article/view 失败：{type(e).__name__}: {e}")
-    return fetch(meta["url"], referer=f"https://space.bilibili.com/{mid}/upload/opus")
+        log(f"    ⚠ article/view 失败：{type(e).__name__}: {e}；改读 read 页")
+        page = fetch_article_page(meta, mid)
+        if page:
+            return page
+        raise
 
 
 def parse_article(raw: str, meta: dict) -> tuple[str, str, list[str], dict]:
     title_m = re.search(r'class="opus-module-title__text"[^>]*>(.*?)</span>', raw, re.S)
     title = html.unescape(re.sub(r"<[^>]+>", "", title_m.group(1))).strip() if title_m else meta.get("title", "")
     author_m = re.search(r'class="opus-module-author__name"[^>]*>(.*?)</div>', raw, re.S)
-    author = html.unescape(re.sub(r"<[^>]+>", "", author_m.group(1))).strip() if author_m else "开元心旅行"
+    author = (html.unescape(re.sub(r"<[^>]+>", "", author_m.group(1))).strip()
+              if author_m else (meta.get("author") or ""))
     pub_m = re.search(r'"pub_time":"([^"]+)"', raw)
     pub_time = pub_m.group(1) if pub_m else fmt_ts(meta.get("publish_time"))
     p = ContentParser()
@@ -351,6 +393,20 @@ def parse_article(raw: str, meta: dict) -> tuple[str, str, list[str], dict]:
     txt = re.sub(r"[#>*`]+", "", txt)
     txt = re.sub(r"\n{3,}", "\n\n", txt)
     return body, txt, p.images, {"title": title, "author": author, "pub_time": pub_time}
+
+
+MAX_AGE_YEARS = 3.0
+
+
+def within_years(ts, years: float) -> bool:
+    """发布时间是否在最近 years 年内（years=0 不限；时间缺失按保留处理）。"""
+    if not years or not ts:
+        return True
+    try:
+        t = datetime.fromtimestamp(int(ts), tz=timezone.utc)
+    except Exception:
+        return True
+    return (datetime.now(timezone.utc) - t).days <= years * 365.25
 
 
 def is_travel(meta: dict) -> bool:
@@ -365,18 +421,23 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--mid", type=int, default=570095551)
     ap.add_argument("--out", default="articles")
-    ap.add_argument("--sleep", type=float, default=5.0)
+    ap.add_argument("--sleep", type=float, default=15.0, help="每篇之间等待秒数（B 站 article/view 容易 -509，不要太小）")
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--all", action="store_true", help="不过滤旅游关键词")
     ap.add_argument("--catalog-only", action="store_true", help="只抓列表/catalog，不抓正文")
     ap.add_argument("--force", action="store_true", help="已存在的文章也重新抓取")
+    ap.add_argument("--max-age-years", type=float, default=MAX_AGE_YEARS,
+                    help="只导入最近 N 年发布的文章（默认 3；0=不限）")
+    ap.add_argument("--uploader", default="", help="输出目录名（默认用文章作者名）")
     args = ap.parse_args()
 
     log(f"列表 mid={args.mid}")
     # 专栏文章用 article list API 最完整（25 条）；opus 动态接口只覆盖最近一部分。
     arts = list_articles_api(args.mid)
     log(f"共 {len(arts)} 条")
-    selected = []
+    author = next((a.get("author") for a in arts if a.get("author")), "") or str(args.mid)
+    uploader = args.uploader or author
+    selected, too_old = [], 0
     for a in arts:
         meta = {
             "id": str(a.get("id") or a.get("opus_id")),
@@ -386,16 +447,24 @@ def main() -> int:
             "url": a.get("url") or READ.format(id=a.get("id")),
             "publish_time": a.get("pub_time") or a.get("publish_time"),
             "pub_ts": a.get("pub_ts"),
+            "author": a.get("author") or author,
             "type": a.get("type"),
         }
+        if not within_years(meta["publish_time"], args.max_age_years):
+            too_old += 1
+            continue
         if args.all or is_travel(meta):
             selected.append(meta)
+    if args.max_age_years:
+        log(f"时间过滤：近 {args.max_age_years:g} 年，跳过 {too_old} 篇")
     log(f"旅游相关 {len(selected)} 篇")
     if args.limit:
         selected = selected[:args.limit]
 
-    root = Path(args.out) / "开元心旅行"
+    root = Path(args.out) / safe_name(uploader)
     root.mkdir(parents=True, exist_ok=True)
+    log(f"UP：{uploader} → {root}")
+
     (root / "_catalog.json").write_text(json.dumps(selected, ensure_ascii=False, indent=2), encoding="utf-8")
     if args.catalog_only:
         log(f"catalog → {root/'_catalog.json'}")
@@ -411,6 +480,9 @@ def main() -> int:
             raw = fetch_article_html(meta, args.mid)
         except Exception as e:  # noqa: BLE001
             log(f"    ✗ {type(e).__name__}: {e}")
+            if "code=-509" in str(e):
+                log("  ⛔ 触发 509 限流：停止本次抓取，稍后加大 --sleep 再跑")
+                break
             continue
         body, txt, images, extra = parse_article(raw, meta)
         if len(txt) < 200:

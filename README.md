@@ -174,6 +174,7 @@ uv run python tools/bili_subs.py "<合集或视频链接>"
 --collection "合集名"    # 单视频链接时强制归入该合集目录（补跑用，不产生第二套结构）
 --force                 # 已处理也重做（默认跳过）
 --shots-only            # 只给已处理视频补截图，不重跑 ASR/烧录
+--max-age-years 3       # 只处理最近 N 年发布的视频（默认 3；0=不限）
 --stop-file PATH        # 优雅停止（默认 logs/STOP）：存在则处理完当前条后退出
 --sleep-min 10 --sleep-max 20   # 每条之间的随机间隔（防风控）
 ```
@@ -396,12 +397,16 @@ uv run python tools/ab_compare.py --a A.jsonl --b B.jsonl --ai-en subtitle.ai-en
 
 ## 专栏文章（B 站 opus）
 
-除了视频字幕，`tools/bili_opus.py` 会抓取开元心旅行的专栏/opus，筛选旅游线路/景点类文章，
+除了视频字幕，`tools/bili_opus.py` 会抓取指定 UP 的专栏/opus，筛选旅游线路/景点类文章，
 按“作者/文章”分目录保存：
 
 ```bash
-uv run python tools/bili_opus.py --out articles --sleep 10
+uv run python tools/bili_opus.py --mid 570095551 --out articles --sleep 10   # 开元心旅行
+uv run python tools/bili_opus.py --mid 353700880 --out articles --sleep 10   # 自驾攻略
 ```
+
+默认只导入最近 3 年发布的文章（`--max-age-years 3`，`0` 为不限）；输出目录默认取作者名，
+也可用 `--uploader` 指定。
 
 产物：
 
