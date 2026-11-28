@@ -1547,12 +1547,29 @@ def process(job: Job, out_root: Path, args, log, index: "Index | None" = None) -
             vdir = write_outputs(job, out_root, rows, meta, None, args, log)
             mf = vdir / "metadata.json"
             m2 = json.loads(mf.read_text(encoding="utf-8"))
+            if args.shots:
+                # 字幕轨分支以前直接返回，导致 ai-zh 视频一条截图都没有（且不记降级）
+                try:
+                    log(f"  截图：下 {args.height}p 做检测（成品帧走远端直链）…")
+                    shot_src = download_video(job, work, args.height, args, log, tag="shots")
+                    n_shots = run_shots(shot_src, work, vdir, job, args, log)
+                    m2["shots"] = n_shots
+                    m2["shot_step_s"] = args.shots_step
+                    m2["shot_height"] = args.shots_height
+                    if getattr(args, "_stats", None) is not None:
+                        args._stats["shots"] += int(n_shots or 0)
+                    if getattr(args, "vision", False) and n_shots:
+                        m2["vision"] = run_vision(vdir, args, log)
+                except Exception as exc:                   # noqa: BLE001
+                    degraded.append("shots-failed")
+                    log(f"  截图失败（不影响字幕）：{exc}")
+            m2["degraded"] = degraded
             m2["llm_usage"] = collect_llm_usage(vdir)
             m2["files"] = list_files(vdir)
             mf.write_text(json.dumps(m2, ensure_ascii=False, indent=2), encoding="utf-8")
             record_index(index, out_root, job, vdir, "ai-zh", len(rows), None)
             return {"status": "ok", "bvid": job.bvid, "source": "ai-zh", "segments": len(rows),
-                    "path": str(vdir), "degraded": []}
+                    "path": str(vdir), "degraded": degraded}
 
         # ⚠ 每条视频必须复位"当前热词"：auto_hotwords() 以前把结果写回 args.hotwords，
         # 而它的"是否已有热词"判断也读 args.hotwords —— 于是第一条生成完，后面每条都被判成
