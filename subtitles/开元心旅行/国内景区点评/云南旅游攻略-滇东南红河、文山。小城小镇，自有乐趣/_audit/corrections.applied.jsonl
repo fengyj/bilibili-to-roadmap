@@ -1,0 +1,2 @@
+{"op": "replace-row-span", "line": 3, "t": 30.71, "old": "物价清零", "new": "物价亲民", "level": "M", "valid": true, "evidence": "A｜语义不通（A，conf 0.90）", "applied_at": 3, "occurrences": 1}
+{"op": "replace-row-span", "line": 3, "t": 30.71, "old": "适合小猪", "new": "适合小住", "level": "M", "valid": true, "evidence": "A｜语义不通（A，conf 0.90）", "applied_at": 3, "occurrences": 1}

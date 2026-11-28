@@ -1,0 +1,54 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 23,
+   "t": 324.24,
+   "old": "事事",
+   "new": "试试",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@335s「想试试的就挑一个急需的吧」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 30,
+   "t": 400.74,
+   "old": "做",
+   "new": "坐",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@400s「发完装备我们坐溜索滑翔进洞」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 34,
+   "t": 462.18,
+   "old": "军规",
+   "new": "君归",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@475s「这晚我们住在荔波君归酒店」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 43,
+   "t": 589.38,
+   "old": "仕途",
+   "new": "师徒",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@597s「唐僧师徒蹦蹦哒哒过去的地方」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 45,
+   "t": 612.58,
+   "old": "机和",
+   "new": "集合",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@614s「还是住集合日那天的酒店」"
+  }
+ ]
+}

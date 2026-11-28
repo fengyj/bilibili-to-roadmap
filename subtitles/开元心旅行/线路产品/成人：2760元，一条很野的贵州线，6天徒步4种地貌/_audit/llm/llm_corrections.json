@@ -1,0 +1,508 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "青徒步",
+   "new": "轻徒步",
+   "level": "H",
+   "evidence": "00:00 标题与烧录字幕均为轻徒步",
+   "line": 1,
+   "t": 0.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "泸沽湖",
+   "new": "泸活湖",
+   "level": "L",
+   "evidence": "00:00 烧录字幕作泸活湖，疑为外拍栏目名，非泸沽湖",
+   "line": 1,
+   "t": 0.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "鲨鱼而归",
+   "new": "铩羽而归",
+   "level": "H",
+   "evidence": "00:15 成语铩羽而归",
+   "line": 2,
+   "t": 15.39,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "串位",
+   "new": "篡位",
+   "level": "H",
+   "evidence": "00:45 烧录字幕作篡位",
+   "line": 4,
+   "t": 45.57,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "内啡泰",
+   "new": "内啡肽",
+   "level": "H",
+   "evidence": "01:00 内啡肽",
+   "line": 5,
+   "t": 60.35,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "乔峰",
+   "new": "桥峰",
+   "level": "H",
+   "evidence": "01:15 产品名桥峰冰眼，桥指花江峡谷大桥",
+   "line": 6,
+   "t": 75.47,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "林峰步道",
+   "new": "凌峰步道",
+   "level": "H",
+   "evidence": "01:15 烧录字幕作凌峰步道",
+   "line": 6,
+   "t": 75.47,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "简阅",
+   "new": "检阅",
+   "level": "H",
+   "evidence": "01:15 烧录字幕作检阅",
+   "line": 6,
+   "t": 75.47,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "关岭滨就",
+   "new": "关岭冰臼",
+   "level": "H",
+   "evidence": "01:34 冰臼地貌，烧录字幕作关岭冰白",
+   "line": 7,
+   "t": 94.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "宜上",
+   "new": "宜尚",
+   "level": "H",
+   "evidence": "01:49 酒店名宜尚",
+   "line": 8,
+   "t": 109.85,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "携程三段",
+   "new": "携程三钻",
+   "level": "H",
+   "evidence": "01:49 酒店钻级",
+   "line": 8,
+   "t": 109.85,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "炖鱼",
+   "new": "豆米",
+   "level": "H",
+   "evidence": "02:03 烧录字幕作豆米火锅",
+   "line": 9,
+   "t": 123.63,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "马马岩瀑布",
+   "new": "马马岩瀑布",
+   "level": "L",
+   "evidence": "03:21 瀑布名存疑，待画面确认",
+   "line": 14,
+   "t": 201.86,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "本岸",
+   "new": "北岸",
+   "level": "M",
+   "evidence": "03:21 与南岸相对",
+   "line": 14,
+   "t": 201.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "新义",
+   "new": "兴义",
+   "level": "H",
+   "evidence": "03:37 地名兴义",
+   "line": 15,
+   "t": 217.49,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "泽西酒店",
+   "new": "泽曦酒店",
+   "level": "L",
+   "evidence": "03:37 酒店名存疑",
+   "line": 15,
+   "t": 217.49,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "动行椅",
+   "new": "动行李",
+   "level": "H",
+   "evidence": "03:37 连住两晚不用动行李",
+   "line": 15,
+   "t": 217.49,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "景郊车",
+   "new": "景交车",
+   "level": "H",
+   "evidence": "03:52 景区交通车",
+   "line": 16,
+   "t": 232.99,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "山幺",
+   "new": "山腰",
+   "level": "H",
+   "evidence": "03:52 山腰穿行",
+   "line": 16,
+   "t": 232.99,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "纳灰合会",
+   "new": "纳灰河汇",
+   "level": "M",
+   "evidence": "04:08 纳灰河汇入",
+   "line": 17,
+   "t": 248.97,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三级林风波道",
+   "new": "山脊凌峰步道",
+   "level": "M",
+   "evidence": "04:08 烧录字幕作山脊徒步，凌峰步道",
+   "line": 17,
+   "t": 248.97,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "产线",
+   "new": "踩线",
+   "level": "H",
+   "evidence": "04:25 踩线",
+   "line": 18,
+   "t": 265.18,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "千里江山图",
+   "new": "千里江山图",
+   "level": "L",
+   "evidence": "04:25 画名存疑",
+   "line": 18,
+   "t": 265.18,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "立气",
+   "new": "立体",
+   "level": "M",
+   "evidence": "04:39 排布更立体",
+   "line": 19,
+   "t": 279.92,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "动机",
+   "new": "洞尼",
+   "level": "M",
+   "evidence": "05:12 人名洞尼",
+   "line": 21,
+   "t": 312.92,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "观岭冰就",
+   "new": "关岭冰臼",
+   "level": "H",
+   "evidence": "05:26 关岭冰臼",
+   "line": 22,
+   "t": 326.88,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "冰就",
+   "new": "冰臼",
+   "level": "H",
+   "evidence": "05:26 冰臼",
+   "line": 22,
+   "t": 326.88,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "官里兵就",
+   "new": "关岭冰臼",
+   "level": "H",
+   "evidence": "06:07 关岭冰臼",
+   "line": 25,
+   "t": 367.36,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "风水期",
+   "new": "丰水期",
+   "level": "H",
+   "evidence": "06:07 丰水期",
+   "line": 25,
+   "t": 367.36,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "忽吁",
+   "new": "呼吁",
+   "level": "H",
+   "evidence": "06:45 呼吁",
+   "line": 28,
+   "t": 405.11,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "一问果然",
+   "new": "一问果然",
+   "level": "L",
+   "evidence": "07:15 疑为译文果然",
+   "line": 30,
+   "t": 435.27,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "宜上",
+   "new": "宜尚",
+   "level": "H",
+   "evidence": "07:45 酒店名宜尚",
+   "line": 32,
+   "t": 465.75,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "携程三转",
+   "new": "携程三钻",
+   "level": "H",
+   "evidence": "07:45 酒店钻级",
+   "line": 32,
+   "t": 465.75,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "黑神化",
+   "new": "黑神话",
+   "level": "H",
+   "evidence": "08:01 黑神话悟空",
+   "line": 33,
+   "t": 481.73,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "羊屎洞",
+   "new": "羊屎洞",
+   "level": "L",
+   "evidence": "08:29 洞名存疑",
+   "line": 35,
+   "t": 509.16,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "养狮洞",
+   "new": "羊屎洞",
+   "level": "M",
+   "evidence": "08:29 同洞异写",
+   "line": 35,
+   "t": 509.16,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "消洞",
+   "new": "硝洞",
+   "level": "H",
+   "evidence": "08:29 熬硝的洞",
+   "line": 35,
+   "t": 509.16,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "猴子碾洞",
+   "new": "猴子脸洞",
+   "level": "M",
+   "evidence": "08:43 大圣之眼猴脸",
+   "line": 36,
+   "t": 523.66,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "牛岛岩",
+   "new": "牛倒岩",
+   "level": "L",
+   "evidence": "08:43 洞名存疑",
+   "line": 36,
+   "t": 523.66,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "封水期",
+   "new": "丰水期",
+   "level": "H",
+   "evidence": "08:56 丰水期",
+   "line": 37,
+   "t": 536.48,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大山之眼",
+   "new": "大圣之眼",
+   "level": "H",
+   "evidence": "08:56 景点名大圣之眼",
+   "line": 37,
+   "t": 536.48,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "经小生活",
+   "new": "谨慎生活",
+   "level": "M",
+   "evidence": "09:12 疑为谨慎",
+   "line": 38,
+   "t": 552.22,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "费拉达",
+   "new": "飞拉达",
+   "level": "H",
+   "evidence": "09:26 铁道攀岩飞拉达",
+   "line": 39,
+   "t": 566.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "入餐",
+   "new": "路餐",
+   "level": "H",
+   "evidence": "09:41 路餐",
+   "line": 40,
+   "t": 581.47,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "青徒步",
+   "new": "轻徒步",
+   "level": "H",
+   "evidence": "10:12 轻徒步",
+   "line": 42,
+   "t": 612.93,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "现代道桥习观",
+   "new": "现代道桥奇观",
+   "level": "M",
+   "evidence": "10:12 奇观",
+   "line": 42,
+   "t": 612.93,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大圣典",
+   "new": "大圣之眼",
+   "level": "H",
+   "evidence": "10:28 景点名大圣之眼",
+   "line": 43,
+   "t": 628.4,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五碗新期",
+   "new": "五晚兴义",
+   "level": "M",
+   "evidence": "10:28 五晚兴义",
+   "line": 43,
+   "t": 628.4,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "两碗",
+   "new": "两晚",
+   "level": "H",
+   "evidence": "10:28 两晚",
+   "line": 43,
+   "t": 628.4,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三碗",
+   "new": "三晚",
+   "level": "H",
+   "evidence": "10:28 三晚",
+   "line": 43,
+   "t": 628.4,
+   "valid": true
+  }
+ ]
+}

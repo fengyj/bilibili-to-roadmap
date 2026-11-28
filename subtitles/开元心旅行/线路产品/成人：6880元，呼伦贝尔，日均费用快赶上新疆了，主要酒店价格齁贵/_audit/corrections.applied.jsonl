@@ -1,0 +1,2 @@
+{"op": "replace-row-span", "line": 1, "t": 0.09, "old": "他", "new": "它", "level": "H", "valid": true, "evidence": "hardsub@9s「国内其它地方都不能和呼伦贝尔媲美」", "applied_at": 1, "occurrences": 1}
+{"op": "replace-row-span", "line": 35, "t": 517.66, "old": "穆克", "new": "木刻", "level": "H", "valid": true, "evidence": "hardsub@523s「室韦住三钻木刻楞」", "applied_at": 35, "occurrences": 1}

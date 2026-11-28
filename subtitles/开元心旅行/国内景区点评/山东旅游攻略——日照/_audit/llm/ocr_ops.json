@@ -1,0 +1,14 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "和前",
+   "new": "合前",
+   "level": "H",
+   "line": 6,
+   "t": 81.74,
+   "evidence": "OCR@83.2s 画面写着「aoCnnupiaC | 三奖礼麻呦 | 合前平青市用 | 站单员会 | 疯国六」",
+   "valid": true
+  }
+ ]
+}

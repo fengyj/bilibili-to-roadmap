@@ -1,0 +1,34 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 14,
+   "t": 197.93,
+   "old": "时间",
+   "new": "始建",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@204s「它是明末一个黄姓状元始建的」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 19,
+   "t": 271.0,
+   "old": "同质",
+   "new": "统治",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@278s「小吃岭南统治化」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 31,
+   "t": 452.54,
+   "old": "原歌",
+   "new": "员哥",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@455s「但是里面的老讲解员哥很硬核」"
+  }
+ ]
+}

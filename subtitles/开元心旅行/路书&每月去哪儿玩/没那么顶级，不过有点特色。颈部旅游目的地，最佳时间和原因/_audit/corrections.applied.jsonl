@@ -1,0 +1,14 @@
+{"op": "replace-row-span", "line": 13, "t": 183.23, "old": "冷得", "new": "懒的", "level": "H", "valid": true, "evidence": "A｜hardsub@183s「么东西西伯利亚的那些不管是懒的还是傻的广可以接鸟屎喂海鸥」", "applied_at": 13, "occurrences": 1}
+{"op": "replace-row-span", "line": 21, "t": 310.52, "old": "跨过瀑布", "new": "跨国瀑布", "level": "H", "valid": true, "evidence": "C｜hardsub@310s「新生的猴崽崽开始出来蹦哒了崇左是全球白头叶猴最后的栖息地」", "applied_at": 21, "occurrences": 1}
+{"op": "replace-row-span", "line": 23, "t": 340.57, "old": "出海观经", "new": "出海观鲸", "level": "H", "valid": true, "evidence": "C｜hardsub@340s「11月下旬到次年的4月中句因为这个时间有大量的沙丁鱼这类」", "applied_at": 23, "occurrences": 1}
+{"op": "replace-row-span", "line": 24, "t": 355.51, "old": "接群性", "new": "集群性", "level": "H", "valid": true, "evidence": "A｜hardsub@355s「期这段时间都有那个西南浪这个时候去岛上整船都是晕船的声音」", "applied_at": 24, "occurrences": 1}
+{"op": "replace-row-span", "line": 34, "t": 508.95, "old": "谷刺", "new": "骨刺", "level": "H", "valid": true, "evidence": "C｜hardsub@508s「宝剑那样的骨刺雅女也跟气候有关空气湿润晴天少所以貌美肤白」", "applied_at": 34, "occurrences": 1}
+{"op": "replace-row-span", "line": 41, "t": 619.61, "old": "新余小驴", "new": "新驴小驴", "level": "H", "valid": true, "evidence": "A｜hardsub@619s「驴来说恩施最佳的时段因为它一年到头都是绿的是期冬天也不行」", "applied_at": 41, "occurrences": 1}
+{"op": "replace-row-span", "line": 52, "t": 792.29, "old": "景部", "new": "颈部", "level": "H", "valid": true, "evidence": "A｜hardsub@792s「喀什了新疆略喀什的维吾你人文气息特别的浓郁最佳时间有两个」；全片用法：颈部×2 / 景部×1", "applied_at": 52, "occurrences": 1}
+{"op": "replace-row-span", "line": 58, "t": 872.75, "old": "胡杨记", "new": "胡杨季", "level": "H", "valid": true, "evidence": "A｜hardsub@872s「塔里木河湿地胡杨景区和轮台一样是南疆两个最能打的胡杨景区」", "applied_at": 58, "occurrences": 1}
+{"op": "replace-row-span", "line": 60, "t": 902.7, "old": "不良林市", "new": "不良凝视", "level": "H", "valid": true, "evidence": "A｜hardsub@902s「老是盯着个啥看属于不良凝视你要着人家羊看夸人家羊长的好看」", "applied_at": 60, "occurrences": 1}
+{"op": "replace-row-span", "line": 61, "t": 918.42, "old": "入江的第一课", "new": "入疆的第一课", "level": "H", "valid": true, "evidence": "C｜hardsub@918s「孜尔石窟里面的壁画都是乌漆麻黑的讲解员讲的也是正经的言文」", "applied_at": 61, "occurrences": 1}
+{"op": "replace-row-span", "line": 62, "t": 933.24, "old": "连蒙带菜", "new": "连蒙带猜", "level": "H", "valid": true, "evidence": "A｜hardsub@933s「峡谷也在阿克苏它也叫温宿大峡谷这里我最感兴趣的就是大海道」", "applied_at": 62, "occurrences": 1}
+{"op": "replace-row-span", "line": 63, "t": 943.01, "old": "青海湖国梁", "new": "青海俄博梁", "level": "H", "valid": true, "evidence": "C｜hardsub@943s「弟一已经开发的部分比较荒野就得要四驱了最好有户外驾驶经验」", "applied_at": 63, "occurrences": 1}
+{"op": "replace-row-span", "line": 63, "t": 943.01, "old": "得要四去了", "new": "得要四驱了", "level": "H", "valid": true, "evidence": "A｜hardsub@943s「弟一已经开发的部分比较荒野就得要四驱了最好有户外驾驶经验」", "applied_at": 63, "occurrences": 1}
+{"op": "replace-row-span", "line": 59, "t": 887.86, "old": "胡杨记", "new": "胡杨季", "level": "H", "valid": true, "evidence": "同形扩散（胡杨记×2 → 胡杨季×3，源自行 58）", "applied_at": 59, "occurrences": 1}

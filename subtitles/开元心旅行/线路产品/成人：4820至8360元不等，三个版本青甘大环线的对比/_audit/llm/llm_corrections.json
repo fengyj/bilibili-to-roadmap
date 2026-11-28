@@ -1,0 +1,480 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "注释三段为主",
+   "new": "住宿三钻为主",
+   "level": "M",
+   "evidence": "00:00 上下文讲团型住宿标准，与价格并列",
+   "line": 1,
+   "t": 0.63,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "倒霉酒店",
+   "new": "倒推酒店",
+   "level": "L",
+   "evidence": "00:15 疑为涨价原因表述，拿不准",
+   "line": 2,
+   "t": 15.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四转",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "00:15 酒店钻级，全文多处同误",
+   "line": 2,
+   "t": 15.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四段",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "00:29 酒店钻级",
+   "line": 3,
+   "t": 29.81,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "八天板",
+   "new": "八天版",
+   "level": "H",
+   "evidence": "00:29 版本，上下文并列九天版",
+   "line": 3,
+   "t": 29.81,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "青干线",
+   "new": "青甘线",
+   "level": "H",
+   "evidence": "00:44 青甘环线简称",
+   "line": 4,
+   "t": 44.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "结合日",
+   "new": "集合日",
+   "level": "H",
+   "evidence": "01:00 第一天集合日",
+   "line": 5,
+   "t": 60.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "结合酒店",
+   "new": "集合酒店",
+   "level": "H",
+   "evidence": "01:00 集合酒店",
+   "line": 5,
+   "t": 60.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "伊彩轻航酒店",
+   "new": "宜采青航酒店",
+   "level": "H",
+   "evidence": "01:15 烧录字幕为准",
+   "line": 6,
+   "t": 75.24,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四段",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "01:15 酒店钻级",
+   "line": 6,
+   "t": 75.24,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "搜文票",
+   "new": "收门票",
+   "level": "H",
+   "evidence": "01:30 与免费那栋对比",
+   "line": 7,
+   "t": 90.8,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "经帆",
+   "new": "经幡",
+   "level": "H",
+   "evidence": "01:46 藏区经幡",
+   "line": 8,
+   "t": 106.44,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "马尼石",
+   "new": "玛尼石",
+   "level": "H",
+   "evidence": "01:46 标准写法玛尼石",
+   "line": 8,
+   "t": 106.44,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "二郎涧",
+   "new": "二郎剑",
+   "level": "H",
+   "evidence": "02:01 青海湖主景区二郎剑",
+   "line": 9,
+   "t": 121.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "国家电子屏",
+   "new": "国家地理评",
+   "level": "M",
+   "evidence": "02:01 疑为国家地理评选",
+   "line": 9,
+   "t": 121.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "青干线",
+   "new": "青甘线",
+   "level": "H",
+   "evidence": "02:16 青甘线",
+   "line": 10,
+   "t": 136.77,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "脆皮座",
+   "new": "脆皮弱鸡",
+   "level": "M",
+   "evidence": "02:51 烧录字幕为脆皮弱鸡们",
+   "line": 12,
+   "t": 171.06,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "金恒基酒店",
+   "new": "金恒基酒店",
+   "level": "L",
+   "evidence": "03:05 酒店名拿不准，暂不改",
+   "line": 13,
+   "t": 185.52,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "一湖在湖茶卡",
+   "new": "一湖再湖茶卡",
+   "level": "L",
+   "evidence": "03:22 语义不通，拿不准",
+   "line": 14,
+   "t": 202.97,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "电力位置",
+   "new": "地利位置",
+   "level": "M",
+   "evidence": "03:22 疑为地利位置",
+   "line": 14,
+   "t": 202.97,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "茶浩瀚",
+   "new": "察尔汗",
+   "level": "H",
+   "evidence": "03:37 察尔汗盐湖",
+   "line": 15,
+   "t": 217.87,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "青干线",
+   "new": "青甘线",
+   "level": "H",
+   "evidence": "03:37 青甘线",
+   "line": 15,
+   "t": 217.87,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "茶卡瀚湖",
+   "new": "察尔汗湖",
+   "level": "H",
+   "evidence": "03:53 察尔汗盐湖",
+   "line": 16,
+   "t": 233.24,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "茶茶翰银湖",
+   "new": "察尔汗盐湖",
+   "level": "H",
+   "evidence": "03:53 察尔汗盐湖",
+   "line": 16,
+   "t": 233.24,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "西城市段",
+   "new": "西城四钻",
+   "level": "M",
+   "evidence": "04:25 酒店钻级",
+   "line": 18,
+   "t": 265.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "同吉别利",
+   "new": "同级别",
+   "level": "M",
+   "evidence": "04:25 疑为同级别酒店",
+   "line": 18,
+   "t": 265.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "乌斯特水上雅丹",
+   "new": "乌素特水上雅丹",
+   "level": "H",
+   "evidence": "04:40 水上雅丹标准名乌素特",
+   "line": 19,
+   "t": 280.43,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "地贸",
+   "new": "地貌",
+   "level": "H",
+   "evidence": "04:56 雅丹地貌",
+   "line": 20,
+   "t": 296.31,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "独音地",
+   "new": "独一份",
+   "level": "L",
+   "evidence": "04:56 语义不通，拿不准",
+   "line": 20,
+   "t": 296.31,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "南南巴仙",
+   "new": "南八仙",
+   "level": "H",
+   "evidence": "05:22 南八仙雅丹",
+   "line": 22,
+   "t": 322.32,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四转",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "05:22 酒店钻级",
+   "line": 22,
+   "t": 322.32,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "东台吉埃尔尔",
+   "new": "东台吉乃尔湖",
+   "level": "H",
+   "evidence": "05:37 东台吉乃尔湖",
+   "line": 23,
+   "t": 337.38,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "青肝",
+   "new": "青甘",
+   "level": "H",
+   "evidence": "05:37 青甘线",
+   "line": 23,
+   "t": 337.38,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "查尔汉",
+   "new": "察尔汗",
+   "level": "H",
+   "evidence": "05:52 察尔汗盐湖",
+   "line": 24,
+   "t": 352.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "西城四转",
+   "new": "西城四钻",
+   "level": "M",
+   "evidence": "07:22 酒店钻级",
+   "line": 30,
+   "t": 442.91,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五a他一a",
+   "new": "五A它一A",
+   "level": "M",
+   "evidence": "07:37 景区等级表述",
+   "line": 31,
+   "t": 457.9,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "四个库",
+   "new": "四个窟",
+   "level": "H",
+   "evidence": "07:52 莫高窟窟数",
+   "line": 32,
+   "t": 472.52,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "细度",
+   "new": "希望",
+   "level": "L",
+   "evidence": "07:52 疑为希望不大，拿不准",
+   "line": 32,
+   "t": 472.52,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "朱二山",
+   "new": "卓尔山",
+   "level": "H",
+   "evidence": "09:21 祁连卓尔山",
+   "line": 38,
+   "t": 561.08,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "突丹霞",
+   "new": "土丹霞",
+   "level": "L",
+   "evidence": "09:21 疑为土丹霞，拿不准",
+   "line": 38,
+   "t": 561.08,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大文化博物馆",
+   "new": "藏文化博物院",
+   "level": "H",
+   "evidence": "09:57 前文藏文化博物院",
+   "line": 40,
+   "t": 597.16,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "嘎日拉寺",
+   "new": "尕日拉寺",
+   "level": "H",
+   "evidence": "10:11 青海湖尕日拉寺",
+   "line": 41,
+   "t": 611.34,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "嘎子拉",
+   "new": "尕日拉",
+   "level": "H",
+   "evidence": "10:11 尕日拉寺",
+   "line": 41,
+   "t": 611.34,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "黑炉山",
+   "new": "黑独山",
+   "level": "M",
+   "evidence": "10:39 冷湖网红黑独山",
+   "line": 43,
+   "t": 639.82,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四转",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "10:55 酒店钻级",
+   "line": 44,
+   "t": 655.12,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "茶盐虹湖",
+   "new": "察尔汗湖",
+   "level": "M",
+   "evidence": "10:55 察尔汗盐湖",
+   "line": 44,
+   "t": 655.12,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "娃的费用",
+   "new": "娃的费用",
+   "level": "L",
+   "evidence": "11:09 儿童费用，拿不准",
+   "line": 45,
+   "t": 669.28,
+   "valid": false,
+   "reject_reason": "空或未变"
+  }
+ ]
+}

@@ -1,0 +1,114 @@
+{
+ "issues": [
+  {
+   "line": 1,
+   "span": "两个个城市",
+   "guess": "两个城市",
+   "kind": "D",
+   "why": "重复吐字",
+   "conf": 0.95
+  },
+  {
+   "line": 3,
+   "span": "物价清零",
+   "guess": "物价亲民",
+   "kind": "A",
+   "why": "物价不能用清零形容",
+   "conf": 0.9
+  },
+  {
+   "line": 3,
+   "span": "适合小猪",
+   "guess": "适合小住",
+   "kind": "A",
+   "why": "小猪应为小住",
+   "conf": 0.9
+  },
+  {
+   "line": 3,
+   "span": "名字天林寺就忘不了",
+   "guess": "名字听了就忘不了",
+   "kind": "A",
+   "why": "语句不通，疑为语音识别错误",
+   "conf": 0.75
+  },
+  {
+   "line": 3,
+   "span": "开元新开新园",
+   "guess": "开远新平",
+   "kind": "D",
+   "why": "重复吐字且地名疑误",
+   "conf": 0.7
+  },
+  {
+   "line": 4,
+   "span": "打之前应报",
+   "guess": "打之前应报备",
+   "kind": "D",
+   "why": "半句被腰斩",
+   "conf": 0.7
+  },
+  {
+   "line": 4,
+   "span": "最落的",
+   "guess": "最落寞",
+   "kind": "D",
+   "why": "半句被腰斩",
+   "conf": 0.65
+  },
+  {
+   "line": 6,
+   "span": "伤感美疗伤",
+   "guess": "伤感美",
+   "kind": "D",
+   "why": "串行多出疗伤",
+   "conf": 0.6
+  },
+  {
+   "line": 10,
+   "span": "锦标声",
+   "guess": "景交车",
+   "kind": "A",
+   "why": "疑为语音识别错误，语句不通",
+   "conf": 0.6
+  },
+  {
+   "line": 11,
+   "span": "只要140块",
+   "guess": "只要40块",
+   "kind": "B",
+   "why": "七十岁以上反而比108贵，前后矛盾",
+   "conf": 0.85
+  },
+  {
+   "line": 2,
+   "span": "造连腾冲",
+   "guess": "早先腾冲",
+   "kind": "D",
+   "why": "串行/吐字错误，语义不通",
+   "conf": 0.8
+  }
+ ],
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 3,
+   "t": 30.71,
+   "old": "物价清零",
+   "new": "物价亲民",
+   "level": "M",
+   "valid": true,
+   "evidence": "A｜语义不通（A，conf 0.90）"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 3,
+   "t": 30.71,
+   "old": "适合小猪",
+   "new": "适合小住",
+   "level": "M",
+   "valid": true,
+   "evidence": "A｜语义不通（A，conf 0.90）"
+  }
+ ]
+}

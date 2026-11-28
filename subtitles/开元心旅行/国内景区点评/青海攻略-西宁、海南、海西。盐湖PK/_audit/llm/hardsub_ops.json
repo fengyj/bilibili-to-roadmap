@@ -1,0 +1,44 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 7,
+   "t": 93.79,
+   "old": "意识",
+   "new": "一世",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@95s「世班禅和另外一个一世都是他的学生」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 19,
+   "t": 258.01,
+   "old": "的",
+   "new": "得",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@264s「被吹得想吐」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 29,
+   "t": 384.84,
+   "old": "在",
+   "new": "再",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@397s「小小湖一湖再湖啊」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 51,
+   "t": 704.15,
+   "old": "文字",
+   "new": "蚊子",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@715s「而且也是蚊子贼多」"
+  }
+ ]
+}

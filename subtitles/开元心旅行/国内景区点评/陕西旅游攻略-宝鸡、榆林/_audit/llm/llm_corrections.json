@@ -1,0 +1,327 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "小渊源",
+   "new": "小渊源",
+   "level": "L",
+   "evidence": "00:00 烧录字幕作'小湘源'，疑为'小渊源'，但字幕已写'渊源'，不改",
+   "line": 1,
+   "t": 0.07,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "人晚跑",
+   "new": "能把人玩跑",
+   "level": "H",
+   "evidence": "00:14 英文'can drive folks away'，烧录字幕'能把人玩跑'，ASR误听",
+   "line": 2,
+   "t": 14.53,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "3771点二米",
+   "new": "3771.2米",
+   "level": "H",
+   "evidence": "00:45 数字写法，拔仙台海拔3771.2米",
+   "line": 4,
+   "t": 45.64,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "西北龙林科技大",
+   "new": "西北农林科技大",
+   "level": "H",
+   "evidence": "01:01 西北农林科技大学，烧录字幕亦作'西北农林科技大'",
+   "line": 5,
+   "t": 61.38,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "3511",
+   "new": "3511",
+   "level": "L",
+   "evidence": "01:15 烧录字幕作'351'，疑为3511米，但不确定",
+   "line": 6,
+   "t": 75.74,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "法门寺兵马俑",
+   "new": "东线是兵马俑",
+   "level": "H",
+   "evidence": "01:30 上下文东线西线并列，此处漏'东线是'，属漏字",
+   "line": 7,
+   "t": 90.43,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "莫高窟",
+   "new": "莫高窟",
+   "level": "L",
+   "evidence": "01:46 烧录字幕作'莫高藏经洞'，疑为莫高窟，但字幕已写莫高窟，不改",
+   "line": 8,
+   "t": 106.27,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "枪点",
+   "new": "坑点",
+   "level": "H",
+   "evidence": "02:01 坑团下货的坑点，同音误写",
+   "line": 9,
+   "t": 121.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "中华石鼓园",
+   "new": "中华石鼓园",
+   "level": "L",
+   "evidence": "02:17 烧录字幕作'中华石数西'，疑为中华石鼓园，字幕已对",
+   "line": 10,
+   "t": 137.73,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "480000多件",
+   "new": "48万多件",
+   "level": "H",
+   "evidence": "02:32 烧录字幕'48万多件'，数字写法",
+   "line": 11,
+   "t": 152.89,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "三下",
+   "new": "山下",
+   "level": "M",
+   "evidence": "03:02 陈仓老街就在山下，同音误写",
+   "line": 13,
+   "t": 182.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "飞机体验",
+   "new": "非遗体验",
+   "level": "H",
+   "evidence": "03:17 凤翔泥塑木版画属非遗，同音误写",
+   "line": 14,
+   "t": 197.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "蒸蒸气",
+   "new": "争着气",
+   "level": "L",
+   "evidence": "03:22 语义不通，疑为'争着气'，拿不准",
+   "line": 15,
+   "t": 202.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "傲销",
+   "new": "营销",
+   "level": "M",
+   "evidence": "03:52 各种投机倒把的营销，同音误写",
+   "line": 17,
+   "t": 232.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "差距化",
+   "new": "差异化",
+   "level": "H",
+   "evidence": "04:10 差异化不大，同音误写",
+   "line": 18,
+   "t": 250.59,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "道洞",
+   "new": "盗洞",
+   "level": "H",
+   "evidence": "04:57 盗洞打得准，同音误写",
+   "line": 21,
+   "t": 297.45,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "端楼",
+   "new": "端楼",
+   "level": "L",
+   "evidence": "04:57 疑为墓室结构名，拿不准",
+   "line": 21,
+   "t": 297.45,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "九九星",
+   "new": "九成宫",
+   "level": "M",
+   "evidence": "05:27 上下文九成宫，疑为'九成宫'复制的",
+   "line": 23,
+   "t": 327.32,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "上咸鱼的",
+   "new": "上咸鱼的",
+   "level": "L",
+   "evidence": "05:27 语义不通，疑为'上咸阳的'，拿不准",
+   "line": 23,
+   "t": 327.32,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "三鹰在吕布",
+   "new": "三英战吕布",
+   "level": "H",
+   "evidence": "05:43 三英战吕布演出，同音误写",
+   "line": 24,
+   "t": 343.3,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "吕布在旁奔",
+   "new": "吕布在旁奔",
+   "level": "L",
+   "evidence": "05:43 疑为演出名，拿不准",
+   "line": 24,
+   "t": 343.3,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "清风峡",
+   "new": "青峰峡",
+   "level": "H",
+   "evidence": "05:59 标准写法青峰峡",
+   "line": 25,
+   "t": 359.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "暴躁祖宗塘",
+   "new": "左宗棠",
+   "level": "H",
+   "evidence": "06:58 左宗棠的字，ASR误听",
+   "line": 29,
+   "t": 418.75,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "黄河东渡景区",
+   "new": "黄河东渡景区",
+   "level": "L",
+   "evidence": "07:36 疑为'黄河东渡'，1948年东渡黄河，拿不准",
+   "line": 32,
+   "t": 456.79,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "红姐涝",
+   "new": "红碱淖",
+   "level": "H",
+   "evidence": "08:58 标准写法红碱淖",
+   "line": 37,
+   "t": 538.47,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "实小很不大眼眼到",
+   "new": "实际很小",
+   "level": "M",
+   "evidence": "08:58 语义断裂，疑为'实际很小'，ASR误听",
+   "line": 37,
+   "t": 538.47,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "黄土高高",
+   "new": "黄土高坡",
+   "level": "M",
+   "evidence": "09:13 陕北黄土高坡，多字",
+   "line": 38,
+   "t": 553.71,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "波浪鼓",
+   "new": "波浪谷",
+   "level": "H",
+   "evidence": "09:43 标准写法波浪谷",
+   "line": 40,
+   "t": 583.15,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "赫然勃勃",
+   "new": "赫连勃勃",
+   "level": "H",
+   "evidence": "09:57 统万城为赫连勃勃所建，同音误写",
+   "line": 41,
+   "t": 597.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "写创业史",
+   "new": "写创业史",
+   "level": "L",
+   "evidence": "10:30 柳青著《创业史》，字幕已对",
+   "line": 43,
+   "t": 630.7,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "收购为二郎山",
+   "new": "神木二郎山",
+   "level": "M",
+   "evidence": "10:48 语义断裂，疑为'神木的二郎山'，ASR误听",
+   "line": 44,
+   "t": 648.29,
+   "valid": true
+  }
+ ]
+}

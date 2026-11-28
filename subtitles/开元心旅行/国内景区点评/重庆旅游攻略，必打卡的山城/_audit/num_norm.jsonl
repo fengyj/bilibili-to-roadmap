@@ -1,0 +1,4 @@
+{"rule": "approx_duo", "from": "一百五十多", "to": "150多"}
+{"rule": "big", "from": "两千", "to": "2000"}
+{"rule": "approx_duo", "from": "一千两百多", "to": "1200多"}
+{"rule": "big", "from": "一万一千", "to": "11000"}

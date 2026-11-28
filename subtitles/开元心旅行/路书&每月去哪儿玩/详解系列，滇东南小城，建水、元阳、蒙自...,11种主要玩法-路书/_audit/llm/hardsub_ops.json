@@ -1,0 +1,24 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 9,
+   "t": 114.58,
+   "old": "他",
+   "new": "它",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@123s「我们社畜它们社禽」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 45,
+   "t": 686.11,
+   "old": "的",
+   "new": "得",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@696s「眼晴忙得要死」"
+  }
+ ]
+}

@@ -1,0 +1,380 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "烧人精品团",
+   "new": "小团精品团",
+   "level": "L",
+   "evidence": "00:00 疑为“小团精品团”，与后文“团精品团”呼应",
+   "line": 1,
+   "t": 0.13,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "县程四",
+   "new": "携程四",
+   "level": "H",
+   "evidence": "00:14 烧录字幕作“携程4钻4.6分”",
+   "line": 2,
+   "t": 14.35,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "团精品团",
+   "new": "精品团",
+   "level": "L",
+   "evidence": "00:14 疑多字",
+   "line": 2,
+   "t": 14.35,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "工作率",
+   "new": "空座率",
+   "level": "H",
+   "evidence": "00:29 烧录字幕作“空座率”",
+   "line": 3,
+   "t": 29.39,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "结合酒店",
+   "new": "集合酒店",
+   "level": "H",
+   "evidence": "00:43 烧录字幕作“集合酒店”",
+   "line": 4,
+   "t": 43.42,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "携程四转酒店",
+   "new": "携程四钻酒店",
+   "level": "M",
+   "evidence": "00:43 钻误作转",
+   "line": 4,
+   "t": 43.42,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "马第尔",
+   "new": "马迭尔",
+   "level": "H",
+   "evidence": "00:59 中央大街马迭尔冰棍",
+   "line": 5,
+   "t": 59.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "去说",
+   "new": "去嗦",
+   "level": "M",
+   "evidence": "00:59 烧录字幕作“去嗦”",
+   "line": 5,
+   "t": 59.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "去避暑",
+   "new": "去必嗦",
+   "level": "L",
+   "evidence": "00:59 疑为“必嗦”，与烧录字幕“必嗦”对应",
+   "line": 5,
+   "t": 59.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四段酒店",
+   "new": "四钻酒店",
+   "level": "H",
+   "evidence": "00:59 钻误作段",
+   "line": 5,
+   "t": 59.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "雪仗",
+   "new": "雪杖",
+   "level": "H",
+   "evidence": "01:31 滑雪杖",
+   "line": 7,
+   "t": 91.84,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "雪芙",
+   "new": "雪服",
+   "level": "H",
+   "evidence": "01:31 雪场租雪服",
+   "line": 7,
+   "t": 91.84,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五转的",
+   "new": "五钻的",
+   "level": "H",
+   "evidence": "02:06 钻误作转",
+   "line": 9,
+   "t": 126.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "冰雪民宿乐园",
+   "new": "冰雪民俗乐园",
+   "level": "H",
+   "evidence": "02:56 烧录字幕作“民俗乐园”",
+   "line": 12,
+   "t": 176.75,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "老东北卫",
+   "new": "老东北味",
+   "level": "H",
+   "evidence": "03:11 烧录字幕作“老东北味”",
+   "line": 13,
+   "t": 191.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "厄温克",
+   "new": "鄂温克",
+   "level": "H",
+   "evidence": "03:11 鄂温克驯鹿部落",
+   "line": 13,
+   "t": 191.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "雪爬栗",
+   "new": "雪爬犁",
+   "level": "H",
+   "evidence": "03:11 爬犁误作爬栗",
+   "line": 13,
+   "t": 191.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "马拉爬栗",
+   "new": "马拉爬犁",
+   "level": "H",
+   "evidence": "03:28 爬犁误作爬栗",
+   "line": 14,
+   "t": 208.04,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "马拉爬犁",
+   "new": "马拉爬犁",
+   "level": "H",
+   "evidence": "03:58 原文正确，仅确认",
+   "line": 16,
+   "t": 238.82,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "降雪封面",
+   "new": "降雪封面",
+   "level": "L",
+   "evidence": "04:27 疑为“降雪丰沛”之类，语义不通",
+   "line": 18,
+   "t": 267.59,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "血质",
+   "new": "雪质",
+   "level": "H",
+   "evidence": "04:27 雪质得天独厚",
+   "line": 18,
+   "t": 267.59,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "鳕鱼阳光",
+   "new": "雪与阳光",
+   "level": "H",
+   "evidence": "04:44 雪与阳光的组合",
+   "line": 19,
+   "t": 284.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "鳕鱼灯光",
+   "new": "雪与灯光",
+   "level": "H",
+   "evidence": "04:44 雪与灯光的组合",
+   "line": 19,
+   "t": 284.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "生意",
+   "new": "生一炉火",
+   "level": "L",
+   "evidence": "04:59 疑漏字，语义断裂",
+   "line": 20,
+   "t": 299.47,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "备仔晚餐",
+   "new": "备在晚餐",
+   "level": "L",
+   "evidence": "05:15 疑为“备在晚餐”",
+   "line": 21,
+   "t": 315.38,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "必拿卡",
+   "new": "必打卡",
+   "level": "H",
+   "evidence": "05:30 打卡误作拿卡",
+   "line": 22,
+   "t": 330.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "年票",
+   "new": "联票",
+   "level": "M",
+   "evidence": "05:30 梦幻家园与二人转演出联票",
+   "line": 22,
+   "t": 330.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "雪龙号",
+   "new": "雪龙号",
+   "level": "L",
+   "evidence": "06:00 履带式观光车名称存疑",
+   "line": 24,
+   "t": 360.52,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "临海雪云",
+   "new": "林海雪原",
+   "level": "H",
+   "evidence": "06:15 林海雪原",
+   "line": 25,
+   "t": 375.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大头顶子",
+   "new": "大秃顶子",
+   "level": "H",
+   "evidence": "06:15 山名大秃顶子",
+   "line": 25,
+   "t": 375.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "地狱局限",
+   "new": "地域局限",
+   "level": "M",
+   "evidence": "06:31 疑为“地域局限”",
+   "line": 26,
+   "t": 391.68,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大头顶子",
+   "new": "大秃顶子",
+   "level": "H",
+   "evidence": "06:31 山名大秃顶子",
+   "line": 26,
+   "t": 391.68,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "餐票",
+   "new": "餐标",
+   "level": "M",
+   "evidence": "07:20 餐标八十元",
+   "line": 29,
+   "t": 440.18,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四段的万达",
+   "new": "四钻的万达",
+   "level": "H",
+   "evidence": "07:36 钻误作段",
+   "line": 30,
+   "t": 456.04,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五段的森林客栈",
+   "new": "五钻的森林温泉酒店",
+   "level": "M",
+   "evidence": "07:36 钻误作段，且酒店名前后不一致",
+   "line": 30,
+   "t": 456.04,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "血糖项目",
+   "new": "雪上项目",
+   "level": "H",
+   "evidence": "07:36 雪上项目",
+   "line": 30,
+   "t": 456.04,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "房云",
+   "new": "房源",
+   "level": "H",
+   "evidence": "07:50 房源紧张",
+   "line": 31,
+   "t": 470.8,
+   "valid": true
+  }
+ ]
+}

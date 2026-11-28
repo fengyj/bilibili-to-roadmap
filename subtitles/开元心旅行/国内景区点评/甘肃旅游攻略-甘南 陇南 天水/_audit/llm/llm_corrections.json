@@ -1,0 +1,112 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "感到桑科草原",
+   "new": "赶到桑科草原",
+   "level": "H",
+   "evidence": "01:04 前文为赶路，赶到桑科草原",
+   "line": 7,
+   "t": 64.97,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "达宗湖",
+   "new": "达尔宗湖",
+   "level": "M",
+   "evidence": "01:46 甘南夏河县高山湖泊名，疑漏字",
+   "line": 10,
+   "t": 106.48,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "波莽湿地",
+   "new": "郭莽湿地",
+   "level": "H",
+   "evidence": "02:55 郎木寺路上必经湿地，标准名为郭莽湿地",
+   "line": 14,
+   "t": 175.57,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "纳摩大峡谷",
+   "new": "纳摩大峡谷",
+   "level": "L",
+   "evidence": "03:51 音译名，暂保留",
+   "line": 18,
+   "t": 231.38,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "赛赤寺",
+   "new": "赛赤寺",
+   "level": "L",
+   "evidence": "04:05 郎木寺甘肃侧寺院名，写法待核",
+   "line": 19,
+   "t": 245.59,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "年保玉则",
+   "new": "年保玉则",
+   "level": "L",
+   "evidence": "04:57 青海果洛雪山名，字幕作年保玉则",
+   "line": 23,
+   "t": 297.72,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "梅花鹿苑国家兴",
+   "new": "梅花鹿苑",
+   "level": "M",
+   "evidence": "06:36 后接“国家兴”疑为“国家XX”误听，专名部分保留",
+   "line": 30,
+   "t": 396.6,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "米拉日巴佛阁",
+   "new": "米拉日巴佛阁",
+   "level": "L",
+   "evidence": "07:23 合作市佛阁名，写法待核",
+   "line": 33,
+   "t": 443.17,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "米拉斯口纪念碑",
+   "new": "腊子口纪念碑",
+   "level": "H",
+   "evidence": "07:41 甘南到陇南必经红色景点为腊子口",
+   "line": 34,
+   "t": 461.02,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "官鹅沟",
+   "new": "官鹅沟",
+   "level": "L",
+   "evidence": "07:41 陇南宕昌景区名，字幕作官鹅沟",
+   "line": 34,
+   "t": 461.02,
+   "valid": false,
+   "reject_reason": "空或未变"
+  }
+ ]
+}

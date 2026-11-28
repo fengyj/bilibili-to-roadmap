@@ -1,0 +1,24 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 37,
+   "t": 557.2,
+   "old": "作",
+   "new": "做",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@565s「被当地称做神湖」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 39,
+   "t": 591.02,
+   "old": "得",
+   "new": "的",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@601s「就是把鸡肉弄的稀碎」"
+  }
+ ]
+}

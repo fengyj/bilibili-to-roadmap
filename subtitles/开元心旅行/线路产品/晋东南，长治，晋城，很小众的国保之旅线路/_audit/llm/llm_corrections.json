@@ -1,0 +1,606 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "采线",
+   "new": "踩线",
+   "level": "H",
+   "evidence": "00:00 旅游行业术语，实地考察线路",
+   "line": 1,
+   "t": 0.64,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "文宝园",
+   "new": "文保员",
+   "level": "H",
+   "evidence": "00:14 上下文多次出现，指文物保护员",
+   "line": 2,
+   "t": 14.96,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "应线",
+   "new": "应县",
+   "level": "H",
+   "evidence": "00:28 应县木塔",
+   "line": 3,
+   "t": 28.38,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "浮光寺",
+   "new": "佛光寺",
+   "level": "H",
+   "evidence": "00:28 山西名寺佛光寺",
+   "line": 3,
+   "t": 28.38,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "双苏",
+   "new": "双姝",
+   "level": "H",
+   "evidence": "00:44 南北双姝，指永乐宫与敦煌",
+   "line": 4,
+   "t": 44.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "彩树",
+   "new": "彩塑",
+   "level": "H",
+   "evidence": "00:49 晋东南亮点是彩塑",
+   "line": 5,
+   "t": 49.49,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "松树菩萨",
+   "new": "宋塑菩萨",
+   "level": "H",
+   "evidence": "00:49 法兴寺宋塑菩萨",
+   "line": 5,
+   "t": 49.49,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "重庆市",
+   "new": "崇庆寺",
+   "level": "H",
+   "evidence": "00:49 上下文为崇庆寺宋塑罗汉",
+   "line": 5,
+   "t": 49.49,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "松树罗汉",
+   "new": "宋塑罗汉",
+   "level": "H",
+   "evidence": "00:49 崇庆寺宋塑罗汉",
+   "line": 5,
+   "t": 49.49,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "审美情绪",
+   "new": "审美情趣",
+   "level": "H",
+   "evidence": "00:49 情趣更通",
+   "line": 5,
+   "t": 49.49,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "景典",
+   "new": "景点",
+   "level": "H",
+   "evidence": "01:04 景点点评",
+   "line": 6,
+   "t": 64.39,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "左张河谷",
+   "new": "浊漳河谷",
+   "level": "H",
+   "evidence": "01:18 长治浊漳河谷古建线",
+   "line": 7,
+   "t": 78.85,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "天坛庵",
+   "new": "天台庵",
+   "level": "H",
+   "evidence": "01:34 平顺天台庵",
+   "line": 8,
+   "t": 94.07,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "云起寺",
+   "new": "原起寺",
+   "level": "H",
+   "evidence": "01:34 潞城原起寺",
+   "line": 8,
+   "t": 94.07,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "普陀寺",
+   "new": "佛头寺",
+   "level": "H",
+   "evidence": "01:34 浊漳河谷国保佛头寺",
+   "line": 8,
+   "t": 94.07,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "崇化寺",
+   "new": "淳化寺",
+   "level": "H",
+   "evidence": "01:34 浊漳河谷国保淳化寺",
+   "line": 8,
+   "t": 94.07,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "云起寺",
+   "new": "原起寺",
+   "level": "H",
+   "evidence": "01:49 原起寺",
+   "line": 9,
+   "t": 109.91,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "文宝园",
+   "new": "文保员",
+   "level": "H",
+   "evidence": "01:49 文物保护员",
+   "line": 9,
+   "t": 109.91,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "村骨会",
+   "new": "村委会",
+   "level": "H",
+   "evidence": "01:49 村委会广场",
+   "line": 9,
+   "t": 109.91,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三眼小庙",
+   "new": "山野小庙",
+   "level": "H",
+   "evidence": "02:03 上下文山野小庙",
+   "line": 10,
+   "t": 123.89,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "梁祝",
+   "new": "梁柱",
+   "level": "H",
+   "evidence": "02:03 梁柱到斗拱",
+   "line": 10,
+   "t": 123.89,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "德拱",
+   "new": "斗拱",
+   "level": "H",
+   "evidence": "02:03 斗拱",
+   "line": 10,
+   "t": 123.89,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "国宝单位",
+   "new": "国保单位",
+   "level": "H",
+   "evidence": "02:03 全国重点文物保护单位简称",
+   "line": 10,
+   "t": 123.89,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "幕古建筑",
+   "new": "木构建筑",
+   "level": "H",
+   "evidence": "02:18 唐代木构建筑",
+   "line": 11,
+   "t": 138.68,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "奇迹",
+   "new": "题记",
+   "level": "H",
+   "evidence": "02:18 发现题记确定年代",
+   "line": 11,
+   "t": 138.68,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "唐风十重",
+   "new": "唐风十足",
+   "level": "H",
+   "evidence": "02:34 唐风十足",
+   "line": 12,
+   "t": 154.34,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "文宝云",
+   "new": "文保员",
+   "level": "H",
+   "evidence": "02:34 文物保护员",
+   "line": 12,
+   "t": 154.34,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "文宝源",
+   "new": "文保员",
+   "level": "H",
+   "evidence": "02:50 文物保护员",
+   "line": 13,
+   "t": 170.41,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "文宝元",
+   "new": "文保员",
+   "level": "H",
+   "evidence": "02:50 文物保护员",
+   "line": 13,
+   "t": 170.41,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "幕古建筑",
+   "new": "木构建筑",
+   "level": "H",
+   "evidence": "03:04 木构建筑",
+   "line": 14,
+   "t": 184.71,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "营造法师",
+   "new": "营造法式",
+   "level": "H",
+   "evidence": "03:04 《营造法式》",
+   "line": 14,
+   "t": 184.71,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "公正的",
+   "new": "真正的",
+   "level": "M",
+   "evidence": "03:38 真正的一次看六朝",
+   "line": 16,
+   "t": 218.91,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "北京i区",
+   "new": "北京郊区",
+   "level": "H",
+   "evidence": "03:55 北京郊区的朋友",
+   "line": 17,
+   "t": 235.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "建筑",
+   "new": "建议",
+   "level": "M",
+   "evidence": "03:55 给一个特种兵的建议",
+   "line": 17,
+   "t": 235.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "文宝古建",
+   "new": "文保古建",
+   "level": "M",
+   "evidence": "04:09 文保古建",
+   "line": 18,
+   "t": 249.93,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "街行军",
+   "new": "急行军",
+   "level": "H",
+   "evidence": "04:09 急行军特种兵",
+   "line": 18,
+   "t": 249.93,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "彩树",
+   "new": "彩塑",
+   "level": "H",
+   "evidence": "04:42 明代彩塑",
+   "line": 20,
+   "t": 282.32,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "悬术",
+   "new": "悬塑",
+   "level": "H",
+   "evidence": "04:57 观音堂悬塑",
+   "line": 21,
+   "t": 297.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "玄塑",
+   "new": "悬塑",
+   "level": "H",
+   "evidence": "04:57 悬塑",
+   "line": 21,
+   "t": 297.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "舍尼塔",
+   "new": "舍利塔",
+   "level": "H",
+   "evidence": "05:17 法兴寺唐代舍利塔",
+   "line": 22,
+   "t": 317.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "斯塔菲塔",
+   "new": "舍利塔",
+   "level": "M",
+   "evidence": "05:17 疑为舍利塔",
+   "line": 22,
+   "t": 317.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四殿飞殿",
+   "new": "四面飞檐",
+   "level": "M",
+   "evidence": "05:17 回字形四面飞檐",
+   "line": 22,
+   "t": 317.55,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "宋树",
+   "new": "宋塑",
+   "level": "H",
+   "evidence": "05:33 宋塑十二菩萨",
+   "line": 23,
+   "t": 333.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "宋树菩萨",
+   "new": "宋塑菩萨",
+   "level": "H",
+   "evidence": "05:33 宋塑菩萨之冠",
+   "line": 23,
+   "t": 333.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "观联",
+   "new": "关联",
+   "level": "H",
+   "evidence": "05:47 与黑神话关联",
+   "line": 24,
+   "t": 347.45,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "宋树罗汉",
+   "new": "宋塑罗汉",
+   "level": "H",
+   "evidence": "06:02 崇庆寺宋塑罗汉",
+   "line": 25,
+   "t": 362.08,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "湖生泛巷",
+   "new": "湖湘梵相",
+   "level": "M",
+   "evidence": "06:02 疑指罗汉造像风格",
+   "line": 25,
+   "t": 362.08,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "彩书",
+   "new": "彩塑",
+   "level": "H",
+   "evidence": "06:02 彩塑主题",
+   "line": 25,
+   "t": 362.08,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三西",
+   "new": "山西",
+   "level": "H",
+   "evidence": "06:02 山西同行",
+   "line": 25,
+   "t": 362.08,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "守司人",
+   "new": "守寺人",
+   "level": "H",
+   "evidence": "06:32 守护寺院的人",
+   "line": 27,
+   "t": 392.52,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "斯斯文闻",
+   "new": "斯斯文文",
+   "level": "H",
+   "evidence": "06:32 斯斯文文",
+   "line": 27,
+   "t": 392.52,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "扭曲",
+   "new": "初期",
+   "level": "M",
+   "evidence": "07:07 初期排的全是古建",
+   "line": 30,
+   "t": 427.68,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "高霞平湖",
+   "new": "高峡平湖",
+   "level": "H",
+   "evidence": "07:07 高峡平湖",
+   "line": 30,
+   "t": 427.68,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "宣传语",
+   "new": "宣传语",
+   "level": "L",
+   "evidence": "07:24 存疑",
+   "line": 31,
+   "t": 444.1,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "地头九寨沟",
+   "new": "低头九寨沟",
+   "level": "H",
+   "evidence": "07:24 抬头张家界低头九寨沟",
+   "line": 31,
+   "t": 444.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "移购",
+   "new": "遗构",
+   "level": "H",
+   "evidence": "07:36 北宋遗构",
+   "line": 32,
+   "t": 456.83,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "观帝庙",
+   "new": "关帝庙",
+   "level": "H",
+   "evidence": "08:04 关帝庙",
+   "line": 34,
+   "t": 484.23,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "观帝庙",
+   "new": "关帝庙",
+   "level": "H",
+   "evidence": "08:19 关帝庙",
+   "line": 35,
+   "t": 499.17,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "广权",
+   "new": "古建",
+   "level": "M",
+   "evidence": "08:34 国保古建规划",
+   "line": 36,
+   "t": 514.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "烧人",
+   "new": "小众",
+   "level": "L",
+   "evidence": "08:34 疑为小众精品团",
+   "line": 36,
+   "t": 514.86,
+   "valid": true
+  }
+ ]
+}

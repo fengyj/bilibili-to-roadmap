@@ -1,0 +1,17 @@
+{"rule": "hundred", "from": "一百二十", "to": "120"}
+{"rule": "hundred", "from": "一百二十", "to": "120"}
+{"rule": "big", "from": "七十万", "to": "700000"}
+{"rule": "big", "from": "三千", "to": "3000"}
+{"rule": "big", "from": "四千九", "to": "4900"}
+{"rule": "year", "from": "二零一九年", "to": "2019年"}
+{"rule": "md", "from": "七月二十号", "to": "7月20号"}
+{"rule": "big", "from": "三千九百八", "to": "3980"}
+{"rule": "year", "from": "二零二零年", "to": "2020年"}
+{"rule": "big", "from": "三千两百", "to": "3200"}
+{"rule": "big", "from": "三千三百", "to": "3300"}
+{"rule": "big", "from": "三千四百", "to": "3400"}
+{"rule": "hundred", "from": "一百", "to": "100"}
+{"rule": "big", "from": "两千四", "to": "2400"}
+{"rule": "big", "from": "三千三", "to": "3300"}
+{"rule": "big", "from": "三千", "to": "3000"}
+{"rule": "hundred", "from": "九百八", "to": "908"}

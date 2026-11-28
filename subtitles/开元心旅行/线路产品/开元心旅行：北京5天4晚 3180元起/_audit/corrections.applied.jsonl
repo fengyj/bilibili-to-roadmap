@@ -1,0 +1,2 @@
+{"op": "replace-row-span", "line": 15, "t": 200.25, "old": "得", "new": "的", "level": "H", "valid": true, "evidence": "hardsub@202s「但还是要起的很早一」", "applied_at": 15, "occurrences": 1}
+{"op": "replace-row-span", "line": 25, "t": 352.14, "old": "的", "new": "得", "level": "H", "valid": true, "evidence": "hardsub@361s「因为起得比较早」", "applied_at": 25, "occurrences": 8}

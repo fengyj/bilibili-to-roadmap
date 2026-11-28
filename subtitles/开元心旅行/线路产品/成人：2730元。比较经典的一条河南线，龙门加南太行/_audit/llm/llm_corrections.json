@@ -1,0 +1,551 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "苏侧崖",
+   "new": "书册崖",
+   "level": "H",
+   "evidence": "01:01 嵩山少室山著名景点，英文/烧录字幕均指向书册崖",
+   "line": 5,
+   "t": 61.41,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "过亮村",
+   "new": "郭亮村",
+   "level": "H",
+   "evidence": "01:01 南太行万仙山著名村落",
+   "line": 5,
+   "t": 61.41,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "咸程三段",
+   "new": "携程三钻",
+   "level": "H",
+   "evidence": "01:16 酒店等级，携程三钻",
+   "line": 6,
+   "t": 76.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "百魏皇室",
+   "new": "北魏皇室",
+   "level": "H",
+   "evidence": "01:16 巩义石窟为北魏开凿",
+   "line": 6,
+   "t": 76.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "帝刻拟佛图",
+   "new": "帝后礼佛图",
+   "level": "H",
+   "evidence": "01:31 巩义石窟寺著名浮雕",
+   "line": 7,
+   "t": 91.59,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "拟佛图",
+   "new": "礼佛图",
+   "level": "H",
+   "evidence": "01:31 龙门宾阳洞礼佛图",
+   "line": 7,
+   "t": 91.59,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "吉里咕噜博物馆",
+   "new": "纳尔逊-阿特金斯艺术博物馆",
+   "level": "L",
+   "evidence": "01:45 堪萨斯城博物馆，字幕为音译乱码，仅标疑",
+   "line": 8,
+   "t": 105.09,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "特枯",
+   "new": "特窟",
+   "level": "H",
+   "evidence": "02:14 龙门石窟特窟",
+   "line": 10,
+   "t": 134.66,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "西进的墓",
+   "new": "西晋的墓",
+   "level": "H",
+   "evidence": "02:52 下文讲下方上圆声学结构，为西晋墓",
+   "line": 13,
+   "t": 172.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "北魏地陵区",
+   "new": "北魏帝陵区",
+   "level": "H",
+   "evidence": "03:06 古墓博物馆分区",
+   "line": 14,
+   "t": 186.48,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "脑放",
+   "new": "安放",
+   "level": "M",
+   "evidence": "03:06 安放二十五座搬迁墓",
+   "line": 14,
+   "t": 186.48,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "武士勇",
+   "new": "武士俑",
+   "level": "H",
+   "evidence": "03:21 陪葬陶俑",
+   "line": 15,
+   "t": 201.7,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "景陵式原址",
+   "new": "景陵是原址",
+   "level": "M",
+   "evidence": "03:21 景陵为原址非搬迁",
+   "line": 15,
+   "t": 201.7,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "要岛不倒",
+   "new": "要倒不倒",
+   "level": "M",
+   "evidence": "03:36 惨淡经营，摇摇欲坠之意",
+   "line": 16,
+   "t": 216.52,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "名字密切好",
+   "new": "名字没起好",
+   "level": "M",
+   "evidence": "03:51 改名后更差，指名字没起好",
+   "line": 17,
+   "t": 231.08,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "断断要去看",
+   "new": "但但",
+   "level": "L",
+   "evidence": "04:05 语义断裂，疑为但要看",
+   "line": 18,
+   "t": 245.8,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "麦积山市看遗塑",
+   "new": "麦积山是看泥塑",
+   "level": "H",
+   "evidence": "04:05 四大石窟对比，麦积山泥塑",
+   "line": 18,
+   "t": 245.8,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "卢省",
+   "new": "卢舍那",
+   "level": "H",
+   "evidence": "04:22 龙门石窟代言人卢舍那大佛",
+   "line": 19,
+   "t": 262.64,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "云缸",
+   "new": "云冈",
+   "level": "H",
+   "evidence": "04:22 云冈石窟",
+   "line": 19,
+   "t": 262.64,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小巢",
+   "new": "小龛",
+   "level": "H",
+   "evidence": "04:22 石窟小龛",
+   "line": 19,
+   "t": 262.64,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "万福朝东",
+   "new": "万佛朝宗",
+   "level": "H",
+   "evidence": "04:45 万佛洞佛像密布",
+   "line": 21,
+   "t": 285.81,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "扭腰松化",
+   "new": "扭腰送胯",
+   "level": "L",
+   "evidence": "04:45 最美观音姿态描述",
+   "line": 21,
+   "t": 285.81,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "剪刀手大福宝宝",
+   "new": "剪刀手大佛宝宝",
+   "level": "M",
+   "evidence": "04:45 指龙门佛像",
+   "line": 21,
+   "t": 285.81,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "冰阳山洞",
+   "new": "宾阳三洞",
+   "level": "H",
+   "evidence": "05:05 龙门石窟宾阳三洞",
+   "line": 22,
+   "t": 305.69,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "白家黑板",
+   "new": "白加黑",
+   "level": "M",
+   "evidence": "05:05 白天加黑夜游览",
+   "line": 22,
+   "t": 305.69,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "佛瞰",
+   "new": "佛龛",
+   "level": "H",
+   "evidence": "05:21 龙门石窟佛龛亮灯",
+   "line": 23,
+   "t": 321.23,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "万堪石壁",
+   "new": "万龛石壁",
+   "level": "H",
+   "evidence": "05:21 官方宣传语",
+   "line": 23,
+   "t": 321.23,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "阎往",
+   "new": "往",
+   "level": "L",
+   "evidence": "05:36 语义断裂，疑为衍字",
+   "line": 24,
+   "t": 336.59,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "历城瑞轩",
+   "new": "丽呈瑞轩",
+   "level": "M",
+   "evidence": "05:51 酒店品牌丽呈",
+   "line": 25,
+   "t": 351.21,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "第一名差",
+   "new": "第一名刹",
+   "level": "H",
+   "evidence": "05:51 少林寺为天下第一名刹",
+   "line": 25,
+   "t": 351.21,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "师兄带油",
+   "new": "师兄带游",
+   "level": "M",
+   "evidence": "06:06 师兄带团讲解",
+   "line": 26,
+   "t": 366.35,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大和杀东窗",
+   "new": "大和尚东窗事发",
+   "level": "L",
+   "evidence": "06:06 语义断裂，疑为东窗事发",
+   "line": 26,
+   "t": 366.35,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "应勒法师",
+   "new": "印乐法师",
+   "level": "H",
+   "evidence": "06:06 白马寺方丈印乐法师",
+   "line": 26,
+   "t": 366.35,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "主庭",
+   "new": "祖庭",
+   "level": "H",
+   "evidence": "06:20 中国佛教祖庭",
+   "line": 27,
+   "t": 380.71,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "元寂",
+   "new": "圆寂",
+   "level": "H",
+   "evidence": "06:40 高僧圆寂",
+   "line": 29,
+   "t": 400.94,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "泰史",
+   "new": "太室",
+   "level": "H",
+   "evidence": "06:56 嵩山分少室和太室",
+   "line": 30,
+   "t": 416.48,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "七十奥峰",
+   "new": "七十二峰",
+   "level": "H",
+   "evidence": "06:56 嵩山七十二峰",
+   "line": 30,
+   "t": 416.48,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "老山北岳衡山",
+   "new": "老三北岳恒山",
+   "level": "M",
+   "evidence": "07:11 五岳排序，北岳恒山",
+   "line": 31,
+   "t": 431.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "太古远古古三代",
+   "new": "太古、远古、古生代",
+   "level": "L",
+   "evidence": "07:25 地质年代表述混乱",
+   "line": 32,
+   "t": 445.87,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "少始山",
+   "new": "少室山",
+   "level": "H",
+   "evidence": "07:44 三皇寨为少室山精华",
+   "line": 33,
+   "t": 464.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "苏菜崖",
+   "new": "书册崖",
+   "level": "H",
+   "evidence": "07:44 少室山书册崖",
+   "line": 33,
+   "t": 464.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "苏侧崖",
+   "new": "书册崖",
+   "level": "H",
+   "evidence": "07:58 同上",
+   "line": 34,
+   "t": 478.77,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "邵石山",
+   "new": "少室山",
+   "level": "H",
+   "evidence": "08:13 同上",
+   "line": 35,
+   "t": 493.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "海南往返",
+   "new": "索道往返",
+   "level": "L",
+   "evidence": "08:13 疑为索道往返",
+   "line": 35,
+   "t": 493.65,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "华龙基都峰尚",
+   "new": "华隆基都峰尚",
+   "level": "L",
+   "evidence": "08:13 辉县酒店名，拿不准",
+   "line": 35,
+   "t": 493.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "挂公公路",
+   "new": "挂壁公路",
+   "level": "H",
+   "evidence": "08:29 郭亮挂壁公路",
+   "line": 36,
+   "t": 509.53,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "声明信",
+   "new": "申明信",
+   "level": "H",
+   "evidence": "08:43 郭亮村老支书申明信",
+   "line": 37,
+   "t": 523.3,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "去山山山",
+   "new": "去万仙山",
+   "level": "L",
+   "evidence": "09:29 语义断裂，疑为万仙山",
+   "line": 40,
+   "t": 569.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "万山山山",
+   "new": "万仙山",
+   "level": "L",
+   "evidence": "09:29 同上",
+   "line": 40,
+   "t": 569.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "南南行",
+   "new": "南太行",
+   "level": "H",
+   "evidence": "09:29 万仙山为南太行象征",
+   "line": 40,
+   "t": 569.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "南屏",
+   "new": "南坪",
+   "level": "H",
+   "evidence": "09:44 万仙山南坪景区",
+   "line": 41,
+   "t": 584.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "过量",
+   "new": "郭亮",
+   "level": "H",
+   "evidence": "09:44 郭亮村",
+   "line": 41,
+   "t": 584.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "锅量",
+   "new": "郭亮",
+   "level": "H",
+   "evidence": "10:00 郭亮中餐",
+   "line": 42,
+   "t": 600.23,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "看是三转",
+   "new": "携程三钻",
+   "level": "M",
+   "evidence": "10:00 酒店等级",
+   "line": 42,
+   "t": 600.23,
+   "valid": true
+  }
+ ]
+}

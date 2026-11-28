@@ -1,0 +1,368 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "风团",
+   "new": "封团",
+   "level": "H",
+   "evidence": "00:00 烧录字幕为'最多12名成人封团'",
+   "line": 1,
+   "t": 0.07,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "界档",
+   "new": "接壤",
+   "level": "H",
+   "evidence": "00:13 烧录字幕为'和越南接壤的一个边境小城'",
+   "line": 2,
+   "t": 13.99,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "德天化国瀑布",
+   "new": "德天跨国瀑布",
+   "level": "H",
+   "evidence": "01:00 标准写法德天跨国瀑布",
+   "line": 5,
+   "t": 60.89,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "湘菜被我录的",
+   "new": "香菜逼我录的",
+   "level": "H",
+   "evidence": "01:00 烧录字幕为'这期是香菜逼我录的'",
+   "line": 5,
+   "t": 60.89,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "欢鹏酒店",
+   "new": "欢朋酒店",
+   "level": "H",
+   "evidence": "01:15 希尔顿欢朋酒店",
+   "line": 6,
+   "t": 75.31,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "同吉滨酒店",
+   "new": "同级别酒店",
+   "level": "H",
+   "evidence": "01:15 烧录字幕为'可能会调到同级别酒店'",
+   "line": 6,
+   "t": 75.31,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "东大渔湾",
+   "new": "那屿湾",
+   "level": "H",
+   "evidence": "01:30 烧录字幕为'崇左大新县的那屿湾'",
+   "line": 7,
+   "t": 90.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "喀斯的山水",
+   "new": "喀斯特山水",
+   "level": "H",
+   "evidence": "01:45 喀斯特地貌",
+   "line": 8,
+   "t": 105.35,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "天然去雕式",
+   "new": "天然去雕饰",
+   "level": "H",
+   "evidence": "01:45 成语天然去雕饰",
+   "line": 8,
+   "t": 105.35,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小众利境",
+   "new": "小众秘境",
+   "level": "H",
+   "evidence": "02:00 烧录字幕为'小众秘境'",
+   "line": 9,
+   "t": 120.63,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "摆设",
+   "new": "百色",
+   "level": "H",
+   "evidence": "02:00 靖西属百色",
+   "line": 9,
+   "t": 120.63,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "看候时间",
+   "new": "看猴时间",
+   "level": "H",
+   "evidence": "02:16 上下文看白头叶猴",
+   "line": 10,
+   "t": 136.9,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "跨过瀑布",
+   "new": "跨国瀑布",
+   "level": "H",
+   "evidence": "02:16 德天跨国瀑布",
+   "line": 10,
+   "t": 136.9,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "梭罗",
+   "new": "桫椤",
+   "level": "H",
+   "evidence": "03:19 侏罗纪时代植物桫椤",
+   "line": 14,
+   "t": 199.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "金丝鲤",
+   "new": "金丝李",
+   "level": "M",
+   "evidence": "03:34 珍稀植物金丝李",
+   "line": 15,
+   "t": 214.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "新疆县",
+   "new": "靖西县",
+   "level": "M",
+   "evidence": "04:03 上下文在崇左百色一带，疑为靖西",
+   "line": 17,
+   "t": 243.74,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "母塘",
+   "new": "木塘",
+   "level": "L",
+   "evidence": "04:26 疑为地名木塘，拿不准",
+   "line": 19,
+   "t": 266.06,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "拨间",
+   "new": "播间",
+   "level": "H",
+   "evidence": "04:26 直播间的播间",
+   "line": 19,
+   "t": 266.06,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大IP德天跨国瀑布",
+   "new": "大IP德天跨国瀑布",
+   "level": "L",
+   "evidence": "04:54 IP疑为口误，但非专名不强改",
+   "line": 21,
+   "t": 294.99,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "伊巴苏",
+   "new": "伊瓜苏",
+   "level": "H",
+   "evidence": "05:10 伊瓜苏瀑布",
+   "line": 22,
+   "t": 310.81,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "德天瀑行",
+   "new": "德天瀑布",
+   "level": "H",
+   "evidence": "05:29 德天瀑布",
+   "line": 24,
+   "t": 329.39,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "德天化国瀑布",
+   "new": "德天跨国瀑布",
+   "level": "H",
+   "evidence": "06:00 德天跨国瀑布",
+   "line": 26,
+   "t": 360.42,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "做竹筏",
+   "new": "坐竹筏",
+   "level": "H",
+   "evidence": "06:00 坐竹筏",
+   "line": 26,
+   "t": 360.42,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "断两角",
+   "new": "断两角",
+   "level": "L",
+   "evidence": "06:16 语义不通，疑为听错，拿不准",
+   "line": 27,
+   "t": 376.7,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "崇左岩住酒店",
+   "new": "崇左入住酒店",
+   "level": "M",
+   "evidence": "06:32 疑为'到崇左入住酒店'",
+   "line": 28,
+   "t": 392.7,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "天龙湾漫月西辰四转",
+   "new": "天龙湾曼悦西辰四星",
+   "level": "L",
+   "evidence": "06:32 酒店名拿不准，四转疑为四星",
+   "line": 28,
+   "t": 392.7,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "硬山岩画",
+   "new": "阴山岩画",
+   "level": "H",
+   "evidence": "07:01 内蒙阴山岩画",
+   "line": 30,
+   "t": 421.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "赤体矿粉",
+   "new": "赤铁矿粉",
+   "level": "H",
+   "evidence": "07:16 赤铁矿粉作画",
+   "line": 31,
+   "t": 436.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "落叶人",
+   "new": "骆越人",
+   "level": "H",
+   "evidence": "07:24 花山岩画为骆越人所绘",
+   "line": 32,
+   "t": 444.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "鲜明",
+   "new": "先民",
+   "level": "H",
+   "evidence": "07:24 先民画的岩画",
+   "line": 32,
+   "t": 444.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "墨西干市",
+   "new": "莫西干式",
+   "level": "H",
+   "evidence": "07:55 莫西干发型",
+   "line": 34,
+   "t": 475.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "不霍霍",
+   "new": "不霍霍",
+   "level": "L",
+   "evidence": "08:12 疑为'不祸祸'，拿不准",
+   "line": 35,
+   "t": 492.99,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "差距化",
+   "new": "差异化",
+   "level": "H",
+   "evidence": "08:28 差异化",
+   "line": 36,
+   "t": 508.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "看盐画",
+   "new": "看岩画",
+   "level": "H",
+   "evidence": "08:48 花山岩画",
+   "line": 38,
+   "t": 528.29,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "自转酒店",
+   "new": "四钻酒店",
+   "level": "M",
+   "evidence": "08:48 疑为四钻酒店",
+   "line": 38,
+   "t": 528.29,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "中餐市六十元",
+   "new": "中餐是六十元",
+   "level": "H",
+   "evidence": "08:48 餐标六十元",
+   "line": 38,
+   "t": 528.29,
+   "valid": true
+  }
+ ]
+}

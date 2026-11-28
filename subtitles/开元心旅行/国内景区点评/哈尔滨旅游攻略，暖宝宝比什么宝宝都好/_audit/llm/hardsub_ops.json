@@ -1,0 +1,24 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 16,
+   "t": 214.29,
+   "old": "他",
+   "new": "它",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@221s「其它季节去可以去感受一下」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 23,
+   "t": 296.11,
+   "old": "信号",
+   "new": "新濠",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@296s「此较好的滑雪场是新濠阳光和新体委」"
+  }
+ ]
+}

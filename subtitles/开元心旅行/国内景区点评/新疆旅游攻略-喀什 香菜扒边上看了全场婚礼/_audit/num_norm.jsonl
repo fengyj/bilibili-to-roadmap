@@ -1,0 +1,7 @@
+{"rule": "pct", "from": "百分之九十", "to": "90%"}
+{"rule": "big", "from": "两千", "to": "2000"}
+{"rule": "big", "from": "四千", "to": "4000"}
+{"rule": "approx_duo", "from": "六百多", "to": "600多"}
+{"rule": "big", "from": "四千六百八十八", "to": "4688"}
+{"rule": "hundred", "from": "一百", "to": "100"}
+{"rule": "hundred", "from": "一百", "to": "100"}

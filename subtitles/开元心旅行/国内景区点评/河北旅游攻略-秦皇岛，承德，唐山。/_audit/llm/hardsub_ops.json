@@ -1,0 +1,24 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 25,
+   "t": 354.73,
+   "old": "得",
+   "new": "的",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@359s「估计把康熙爷听到要气的爬出来」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 35,
+   "t": 501.57,
+   "old": "的",
+   "new": "地",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@511s「人为地把片荒漠变成了绿海」"
+  }
+ ]
+}

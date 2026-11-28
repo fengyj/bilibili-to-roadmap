@@ -1,0 +1,463 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "溧粟族",
+   "new": "傈僳族",
+   "level": "H",
+   "evidence": "00:00 怒江州主体民族标准写法",
+   "line": 1,
+   "t": 0.46,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "独荡",
+   "new": "独档",
+   "level": "M",
+   "evidence": "00:00 烧录字幕为独一档",
+   "line": 1,
+   "t": 0.46,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大岭",
+   "new": "大理",
+   "level": "H",
+   "evidence": "00:00 与丽江并列的云南地名",
+   "line": 1,
+   "t": 0.46,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "帝江",
+   "new": "丽江",
+   "level": "H",
+   "evidence": "00:00 与大理并列的云南地名",
+   "line": 1,
+   "t": 0.46,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "丹子",
+   "new": "德钦",
+   "level": "M",
+   "evidence": "00:29 后文德钦香格里拉返回丽江，起点应为德钦",
+   "line": 3,
+   "t": 29.16,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "清香格里拉",
+   "new": "香格里拉",
+   "level": "H",
+   "evidence": "00:43 地名标准写法",
+   "line": 4,
+   "t": 43.39,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "新菜",
+   "new": "行程",
+   "level": "M",
+   "evidence": "00:43 上下文指七天六晚的线路",
+   "line": 4,
+   "t": 43.39,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "青柑",
+   "new": "青甘",
+   "level": "H",
+   "evidence": "00:58 川西新疆东北青甘并列",
+   "line": 5,
+   "t": 58.31,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "建国步行酒店",
+   "new": "建国璞隐酒店",
+   "level": "H",
+   "evidence": "01:27 烧录字幕为建国璞隐酒店",
+   "line": 7,
+   "t": 87.39,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "携程四转",
+   "new": "携程四钻",
+   "level": "H",
+   "evidence": "01:27 酒店钻级标准写法",
+   "line": 7,
+   "t": 87.39,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "登梗澡堂",
+   "new": "登埂澡塘",
+   "level": "H",
+   "evidence": "01:42 烧录字幕为登埂澡塘",
+   "line": 8,
+   "t": 102.87,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "隶叔族",
+   "new": "傈僳族",
+   "level": "H",
+   "evidence": "01:57 怒江民族标准写法",
+   "line": 9,
+   "t": 117.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "飞成知子罗",
+   "new": "废城知子罗",
+   "level": "H",
+   "evidence": "02:12 烧录字幕为废城知子罗",
+   "line": 10,
+   "t": 132.2,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "周府",
+   "new": "州府",
+   "level": "H",
+   "evidence": "02:12 怒江州府所在地",
+   "line": 10,
+   "t": 132.2,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "下车200米",
+   "new": "下撤200米",
+   "level": "H",
+   "evidence": "02:30 烧录字幕为下撤200米",
+   "line": 11,
+   "t": 150.96,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "七奔",
+   "new": "期奔",
+   "level": "H",
+   "evidence": "02:44 傈僳族乐器期奔",
+   "line": 12,
+   "t": 164.94,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "云境原胜民宿",
+   "new": "云境原舍民宿",
+   "level": "M",
+   "evidence": "03:00 民宿名疑为原舍",
+   "line": 13,
+   "t": 180.16,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "携程三段",
+   "new": "携程三钻",
+   "level": "H",
+   "evidence": "03:00 酒店钻级标准写法",
+   "line": 13,
+   "t": 180.16,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "黄冠山",
+   "new": "皇冠山",
+   "level": "H",
+   "evidence": "03:14 后文均作皇冠山",
+   "line": 14,
+   "t": 194.2,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "呼吸道",
+   "new": "呼吸道",
+   "level": "L",
+   "evidence": "03:43 疑为呼吸到，但不确定",
+   "line": 16,
+   "t": 223.9,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "用中山",
+   "new": "用中餐",
+   "level": "M",
+   "evidence": "03:59 上下文为县城用餐",
+   "line": 17,
+   "t": 239.78,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "当地拐弯",
+   "new": "当地拐弯",
+   "level": "L",
+   "evidence": "04:29 疑为当地司机，拿不准",
+   "line": 19,
+   "t": 269.38,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "眩晕大斧",
+   "new": "眩晕大斧",
+   "level": "L",
+   "evidence": "04:49 疑为眩晕大幅，拿不准",
+   "line": 20,
+   "t": 289.42,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "天静星辰",
+   "new": "天境星辰",
+   "level": "M",
+   "evidence": "05:22 酒店名疑为天境星辰",
+   "line": 22,
+   "t": 322.66,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四转",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "05:22 酒店钻级标准写法",
+   "line": 22,
+   "t": 322.66,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "催吐",
+   "new": "催吐",
+   "level": "L",
+   "evidence": "06:11 疑为催促，拿不准",
+   "line": 26,
+   "t": 371.3,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "伊拉米拉云居酒店",
+   "new": "伊拉米拉云居酒店",
+   "level": "L",
+   "evidence": "07:47 酒店名拿不准",
+   "line": 33,
+   "t": 467.77,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "携程四转",
+   "new": "携程四钻",
+   "level": "H",
+   "evidence": "07:47 酒店钻级标准写法",
+   "line": 33,
+   "t": 467.77,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "共荡成山观景台",
+   "new": "贡当神山观景台",
+   "level": "M",
+   "evidence": "08:02 丙中洛贡当神山观景台",
+   "line": 34,
+   "t": 482.17,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "丙都弄镇",
+   "new": "丙中洛镇",
+   "level": "H",
+   "evidence": "08:15 前文均为丙中洛",
+   "line": 35,
+   "t": 495.83,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "嘎瓦格普雪山",
+   "new": "卡瓦格博雪山",
+   "level": "H",
+   "evidence": "08:15 梅里雪山主峰标准写法",
+   "line": 35,
+   "t": 495.83,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "迪巴路村",
+   "new": "迪巴路村",
+   "level": "L",
+   "evidence": "08:32 村名拿不准",
+   "line": 36,
+   "t": 512.66,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "阿鲁拉卡",
+   "new": "阿鲁拉卡",
+   "level": "L",
+   "evidence": "08:32 牧场名拿不准",
+   "line": 36,
+   "t": 512.66,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "高级贡山",
+   "new": "高黎贡山",
+   "level": "H",
+   "evidence": "09:02 碧罗雪山与高黎贡山并列",
+   "line": 38,
+   "t": 542.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "崖口西牛古树",
+   "new": "垭口",
+   "level": "M",
+   "evidence": "09:02 徒步途经垭口",
+   "line": 38,
+   "t": 542.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "出偏",
+   "new": "出片",
+   "level": "H",
+   "evidence": "09:17 拍照出片",
+   "line": 39,
+   "t": 557.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "给八路村",
+   "new": "迪巴路村",
+   "level": "M",
+   "evidence": "09:17 前文迪巴路村",
+   "line": 39,
+   "t": 557.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "形成三段",
+   "new": "携程三钻",
+   "level": "M",
+   "evidence": "09:46 酒店钻级",
+   "line": 41,
+   "t": 586.24,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "费莱寺",
+   "new": "飞来寺",
+   "level": "H",
+   "evidence": "10:01 标准写法飞来寺",
+   "line": 42,
+   "t": 601.88,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "古台峡",
+   "new": "虎跳峡",
+   "level": "H",
+   "evidence": "11:00 后文虎跳峡",
+   "line": 46,
+   "t": 660.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "湍结",
+   "new": "湍急",
+   "level": "H",
+   "evidence": "11:28 水流湍急",
+   "line": 48,
+   "t": 688.18,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "德亭花园酒店",
+   "new": "德庭花园酒店",
+   "level": "M",
+   "evidence": "11:28 酒店名疑为德庭",
+   "line": 48,
+   "t": 688.18,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三转",
+   "new": "三钻",
+   "level": "H",
+   "evidence": "11:43 酒店钻级标准写法",
+   "line": 49,
+   "t": 703.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四转",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "11:43 酒店钻级标准写法",
+   "line": 49,
+   "t": 703.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "阿邓徒步",
+   "new": "阿鲁拉卡徒步",
+   "level": "M",
+   "evidence": "11:43 前文阿鲁拉卡徒步",
+   "line": 49,
+   "t": 703.28,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  }
+ ]
+}

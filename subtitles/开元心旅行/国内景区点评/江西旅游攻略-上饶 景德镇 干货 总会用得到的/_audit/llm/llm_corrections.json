@@ -1,0 +1,336 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "泥坑",
+   "new": "李坑",
+   "level": "H",
+   "evidence": "00:46 上下文讲婺源李坑，烧录字幕作李坑",
+   "line": 5,
+   "t": 46.5,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "抹坑",
+   "new": "某坑",
+   "level": "H",
+   "evidence": "00:46 当地村子叫某坑，非专名",
+   "line": 5,
+   "t": 46.5,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "里坑",
+   "new": "理坑",
+   "level": "H",
+   "evidence": "01:09 婺源两个同音李坑/理坑，标准写法理坑",
+   "line": 6,
+   "t": 69.95,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "泥坑",
+   "new": "李坑",
+   "level": "H",
+   "evidence": "01:09 同段讲木子李的李坑",
+   "line": 6,
+   "t": 69.95,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "道立的里",
+   "new": "道理的李",
+   "level": "M",
+   "evidence": "01:09 指木子李与道理的李两个同音村名",
+   "line": 6,
+   "t": 69.95,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "泥坑",
+   "new": "理坑",
+   "level": "H",
+   "evidence": "01:28 此段讲理坑村",
+   "line": 7,
+   "t": 88.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "码头墙",
+   "new": "马头墙",
+   "level": "H",
+   "evidence": "01:55 徽派建筑马头墙，烧录字幕作马头墙",
+   "line": 10,
+   "t": 115.73,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小企",
+   "new": "晓起",
+   "level": "H",
+   "evidence": "03:09 婺源晓起村，上晓起下晓起",
+   "line": 16,
+   "t": 189.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小起",
+   "new": "晓起",
+   "level": "H",
+   "evidence": "03:09 同上，晓起",
+   "line": 16,
+   "t": 189.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小起",
+   "new": "晓起",
+   "level": "H",
+   "evidence": "03:24 同上，晓起",
+   "line": 17,
+   "t": 204.84,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "金起",
+   "new": "晓起",
+   "level": "H",
+   "evidence": "03:36 上下文讲晓起过度商业化",
+   "line": 18,
+   "t": 216.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小企",
+   "new": "晓起",
+   "level": "H",
+   "evidence": "03:36 晓起黄菊菊花茶",
+   "line": 18,
+   "t": 216.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小起黄菊",
+   "new": "晓起黄菊",
+   "level": "H",
+   "evidence": "03:36 晓起皇菊为当地名产",
+   "line": 18,
+   "t": 216.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "上小起",
+   "new": "上晓起",
+   "level": "H",
+   "evidence": "03:36 上晓起中华茶文化第一村",
+   "line": 18,
+   "t": 216.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小企",
+   "new": "晓起",
+   "level": "H",
+   "evidence": "04:11 思溪延村与晓起并列",
+   "line": 20,
+   "t": 251.31,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "黄岭",
+   "new": "篁岭",
+   "level": "H",
+   "evidence": "05:10 婺源篁岭晒秋",
+   "line": 23,
+   "t": 310.7,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "但岭",
+   "new": "篁岭",
+   "level": "H",
+   "evidence": "05:28 篁岭晒秋照片",
+   "line": 24,
+   "t": 328.4,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "黄岭",
+   "new": "篁岭",
+   "level": "H",
+   "evidence": "05:28 篁岭晒秋",
+   "line": 24,
+   "t": 328.4,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "赛丘",
+   "new": "晒秋",
+   "level": "H",
+   "evidence": "05:47 篁岭晒秋习俗",
+   "line": 25,
+   "t": 347.52,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "赛丘",
+   "new": "晒秋",
+   "level": "H",
+   "evidence": "05:56 同上，晒秋",
+   "line": 26,
+   "t": 356.2,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "赛丘",
+   "new": "晒秋",
+   "level": "H",
+   "evidence": "06:07 同上，晒秋",
+   "line": 27,
+   "t": 367.8,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "西园",
+   "new": "熹园",
+   "level": "H",
+   "evidence": "06:07 婺源熹园，与朱熹有关",
+   "line": 27,
+   "t": 367.8,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "文东山",
+   "new": "文公山",
+   "level": "H",
+   "evidence": "06:07 前文作文公山，朱熹祖坟",
+   "line": 27,
+   "t": 367.8,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "祖节",
+   "new": "祖籍",
+   "level": "M",
+   "evidence": "06:07 朱熹祖籍在婺源",
+   "line": 27,
+   "t": 367.8,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五龙园",
+   "new": "五龙源",
+   "level": "H",
+   "evidence": "06:31 婺源五龙源漂流",
+   "line": 28,
+   "t": 391.82,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "葛仙山",
+   "new": "葛仙山",
+   "level": "L",
+   "evidence": "07:12 与后文葛仙村/葛仙山表述需核对",
+   "line": 30,
+   "t": 432.43,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "鸳鸯美年",
+   "new": "鸳鸯每年",
+   "level": "M",
+   "evidence": "07:57 鸳鸯每年过冬，非专名",
+   "line": 33,
+   "t": 477.87,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "玉林瀑布",
+   "new": "玉帘瀑布",
+   "level": "M",
+   "evidence": "08:20 上饶玉帘瀑布景区",
+   "line": 34,
+   "t": 500.83,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "铜博山",
+   "new": "铜钹山",
+   "level": "H",
+   "evidence": "08:30 上饶铜钹山景区",
+   "line": 35,
+   "t": 510.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "森灵山",
+   "new": "森林公园",
+   "level": "L",
+   "evidence": "08:30 疑为铜钹山森林公园，拿不准",
+   "line": 35,
+   "t": 510.03,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "察具",
+   "new": "茶具",
+   "level": "M",
+   "evidence": "10:00 主攻茶具，陶瓷相关",
+   "line": 41,
+   "t": 600.96,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "高陵瑶里",
+   "new": "高岭瑶里",
+   "level": "H",
+   "evidence": "10:19 景德镇高岭瑶里风景区",
+   "line": 43,
+   "t": 619.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "黄窑",
+   "new": "皇窑",
+   "level": "H",
+   "evidence": "10:41 景德镇皇窑景区",
+   "line": 45,
+   "t": 641.77,
+   "valid": true
+  }
+ ]
+}

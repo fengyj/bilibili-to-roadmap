@@ -1,0 +1,441 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "五个贤隙的",
+   "new": "五个咸系列的",
+   "level": "M",
+   "evidence": "00:00 烧录字幕为'5个闲系列'，结合后文'咸系列是我们一个高端产品'，应为'咸系列'品牌名",
+   "line": 1,
+   "t": 0.44,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "风团",
+   "new": "封团",
+   "level": "H",
+   "evidence": "00:00 烧录字幕为'封团'，满12名成人封团",
+   "line": 1,
+   "t": 0.44,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "东北县",
+   "new": "东北线",
+   "level": "H",
+   "evidence": "00:58 上下文指东北线路，烧录字幕为'东北线'",
+   "line": 5,
+   "t": 58.83,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四转",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "01:13 酒店钻级，携程四钻",
+   "line": 6,
+   "t": 73.45,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "奇观机",
+   "new": "奇观之一",
+   "level": "M",
+   "evidence": "01:13 烧录字幕为'自然奇观之一'，'机'为'之一'误识",
+   "line": 6,
+   "t": 73.45,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "雾淞",
+   "new": "雾凇",
+   "level": "H",
+   "evidence": "01:28 标准写法为雾凇，全文多处误作淞",
+   "line": 7,
+   "t": 88.67,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "行成",
+   "new": "形成",
+   "level": "H",
+   "evidence": "01:28 雾凇形成，同音误写",
+   "line": 7,
+   "t": 88.67,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "雾松",
+   "new": "雾凇",
+   "level": "H",
+   "evidence": "01:57 标准写法雾凇",
+   "line": 9,
+   "t": 117.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "云居",
+   "new": "云居",
+   "level": "L",
+   "evidence": "03:36 酒店名存疑，疑为'云居'或'云居'，需画面确认",
+   "line": 17,
+   "t": 216.0,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "四转",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "03:36 酒店钻级",
+   "line": 17,
+   "t": 216.0,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "订的池",
+   "new": "订得迟",
+   "level": "M",
+   "evidence": "03:36 上下文指旺季订得迟，同音误写",
+   "line": 17,
+   "t": 216.0,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "同级杯酒店",
+   "new": "同级备酒店",
+   "level": "M",
+   "evidence": "03:36 备选酒店，同音误写",
+   "line": 17,
+   "t": 216.0,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "不动河",
+   "new": "不冻河",
+   "level": "H",
+   "evidence": "04:06 河水不结冰，应为不冻河",
+   "line": 19,
+   "t": 246.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大泉河",
+   "new": "大泉河",
+   "level": "L",
+   "evidence": "04:49 漂流名存疑，疑为'大泉河'或'大泉河'，需画面确认",
+   "line": 22,
+   "t": 289.5,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "水色",
+   "new": "水色",
+   "level": "L",
+   "evidence": "04:49 漂流名存疑，需画面确认",
+   "line": 22,
+   "t": 289.5,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "吊战",
+   "new": "重头戏",
+   "level": "L",
+   "evidence": "05:03 语义疑为'重头戏'，但非专名，标L",
+   "line": 23,
+   "t": 303.46,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "聚龙温泉群",
+   "new": "聚龙温泉群",
+   "level": "L",
+   "evidence": "05:17 长白山温泉群名存疑，标准或为'聚龙泉'，需画面确认",
+   "line": 24,
+   "t": 317.2,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "巨龙火山石林",
+   "new": "锦江火山石林",
+   "level": "M",
+   "evidence": "05:44 长白山有锦江大峡谷/锦江火山石林，'巨龙'为近音误写",
+   "line": 26,
+   "t": 344.52,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "徒布宿溪",
+   "new": "徒步溯溪",
+   "level": "M",
+   "evidence": "05:44 徒步溯溪，同音误写",
+   "line": 26,
+   "t": 344.52,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "导餐车",
+   "new": "倒站车",
+   "level": "H",
+   "evidence": "05:44 长白山景区倒站车，同音误写",
+   "line": 26,
+   "t": 344.52,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "东化",
+   "new": "敦化",
+   "level": "H",
+   "evidence": "05:58 吉林敦化市，同音误写",
+   "line": 27,
+   "t": 358.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四段酒店",
+   "new": "四钻酒店",
+   "level": "H",
+   "evidence": "05:58 酒店钻级",
+   "line": 27,
+   "t": 358.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三段的全季",
+   "new": "三钻的全季",
+   "level": "H",
+   "evidence": "05:58 酒店钻级",
+   "line": 27,
+   "t": 358.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "降雪封面",
+   "new": "降雪封面",
+   "level": "L",
+   "evidence": "06:26 疑为'降雪封面'或'降雪锋面'，需确认",
+   "line": 29,
+   "t": 386.65,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "樱花秀",
+   "new": "烟花秀",
+   "level": "H",
+   "evidence": "07:31 雪乡夜景为烟花秀，同音误写",
+   "line": 34,
+   "t": 451.34,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "雪地土爹",
+   "new": "雪地迪厅",
+   "level": "M",
+   "evidence": "07:31 雪乡雪地迪厅，近音误写",
+   "line": 34,
+   "t": 451.34,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "大树顶子山",
+   "new": "大秃顶子山",
+   "level": "H",
+   "evidence": "07:47 黑龙江大秃顶子山，同音误写",
+   "line": 35,
+   "t": 467.58,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "梅景雪山",
+   "new": "梅里雪山",
+   "level": "H",
+   "evidence": "07:47 云南梅里雪山，同音误写",
+   "line": 35,
+   "t": 467.58,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "干饭盆",
+   "new": "干饭盆",
+   "level": "L",
+   "evidence": "07:47 地名存疑，需画面确认",
+   "line": 35,
+   "t": 467.58,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "海鸭子",
+   "new": "海鸭子",
+   "level": "L",
+   "evidence": "07:47 地名存疑，需画面确认",
+   "line": 35,
+   "t": 467.58,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "子屎石岛",
+   "new": "子屎石岛",
+   "level": "L",
+   "evidence": "07:47 地名存疑，需画面确认",
+   "line": 35,
+   "t": 467.58,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "锅盔盔",
+   "new": "锅盔盔",
+   "level": "L",
+   "evidence": "07:47 亚布力雪道名存疑，需画面确认",
+   "line": 35,
+   "t": 467.58,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "雅雪公路",
+   "new": "亚雪公路",
+   "level": "H",
+   "evidence": "08:02 亚布力至雪乡公路，同音误写",
+   "line": 36,
+   "t": 482.64,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "临海雪原",
+   "new": "林海雪原",
+   "level": "H",
+   "evidence": "08:16 林海雪原，同音误写",
+   "line": 37,
+   "t": 496.77,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "做这个也很难检验",
+   "new": "坐这个也很难矜持",
+   "level": "L",
+   "evidence": "08:16 语义疑为'坐这个也很难矜持'，需确认",
+   "line": 37,
+   "t": 496.77,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "派香菜上也",
+   "new": "派香菜上也",
+   "level": "L",
+   "evidence": "08:45 疑为'派香菜上去'或人名，需确认",
+   "line": 39,
+   "t": 525.45,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "河西之尚酒店",
+   "new": "和颐至尚酒店",
+   "level": "M",
+   "evidence": "09:29 哈尔滨和颐至尚酒店，近音误写",
+   "line": 42,
+   "t": 569.2,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "嘻哈雪",
+   "new": "嘻哈雪",
+   "level": "L",
+   "evidence": "09:36 产品名存疑，需画面确认",
+   "line": 43,
+   "t": 576.2,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "虎峰林景区",
+   "new": "虎峰岭景区",
+   "level": "H",
+   "evidence": "10:04 黑龙江虎峰岭景区，同音误写",
+   "line": 45,
+   "t": 604.71,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "万达处",
+   "new": "万达度假区",
+   "level": "M",
+   "evidence": "11:02 万达度假区，漏字",
+   "line": 49,
+   "t": 662.58,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "皇冠假日酒店",
+   "new": "皇冠假日酒店",
+   "level": "L",
+   "evidence": "11:21 酒店名存疑，需画面确认",
+   "line": 50,
+   "t": 681.28,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "五站酒店",
+   "new": "五钻酒店",
+   "level": "H",
+   "evidence": "11:36 酒店钻级，同音误写",
+   "line": 51,
+   "t": 696.3,
+   "valid": true
+  }
+ ]
+}

@@ -1,0 +1,401 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "静泊湖",
+   "new": "镜泊湖",
+   "level": "H",
+   "evidence": "00:00 上下文及烧录字幕均为镜泊湖",
+   "line": 1,
+   "t": 0.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五海景区",
+   "new": "5A景区",
+   "level": "H",
+   "evidence": "00:00 烧录字幕为5A景区",
+   "line": 1,
+   "t": 0.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "烟塞湖",
+   "new": "堰塞湖",
+   "level": "H",
+   "evidence": "00:14 镜泊湖为高山堰塞湖",
+   "line": 2,
+   "t": 14.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "跳水楼瀑布",
+   "new": "吊水楼瀑布",
+   "level": "H",
+   "evidence": "00:14 烧录字幕为吊水楼瀑布",
+   "line": 2,
+   "t": 14.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "金蘑湖",
+   "new": "镜泊湖",
+   "level": "H",
+   "evidence": "00:46 上下文指镜泊湖",
+   "line": 4,
+   "t": 46.4,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "洱海",
+   "new": "渤海",
+   "level": "H",
+   "evidence": "01:24 烧录字幕为渤海国",
+   "line": 7,
+   "t": 84.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "环保单位",
+   "new": "文保单位",
+   "level": "H",
+   "evidence": "01:24 烧录字幕为文保单位",
+   "line": 7,
+   "t": 84.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "平吊",
+   "new": "凭吊",
+   "level": "H",
+   "evidence": "01:40 烧录字幕为凭吊怀古",
+   "line": 8,
+   "t": 100.0,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "金泊湖",
+   "new": "镜泊湖",
+   "level": "H",
+   "evidence": "01:40 上下文指镜泊湖",
+   "line": 8,
+   "t": 100.0,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "封面",
+   "new": "峰面",
+   "level": "M",
+   "evidence": "01:57 烧录字幕为降雪峰面",
+   "line": 9,
+   "t": 117.24,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "和睦",
+   "new": "禾木",
+   "level": "H",
+   "evidence": "02:28 新疆禾木村",
+   "line": 11,
+   "t": 148.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "藏规",
+   "new": "常规",
+   "level": "H",
+   "evidence": "02:43 烧录字幕为常规玩法",
+   "line": 12,
+   "t": 163.82,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大树顶子",
+   "new": "大秃顶子",
+   "level": "H",
+   "evidence": "03:02 哈尔滨大秃顶子山",
+   "line": 13,
+   "t": 182.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "二浪河",
+   "new": "二浪河",
+   "level": "H",
+   "evidence": "03:43 标准写法为二浪河",
+   "line": 16,
+   "t": 223.06,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "奥浪河",
+   "new": "二浪河",
+   "level": "H",
+   "evidence": "03:59 上下文指二浪河",
+   "line": 17,
+   "t": 239.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "才河九寨",
+   "new": "柴河九寨",
+   "level": "H",
+   "evidence": "04:24 烧录字幕为柴河九寨",
+   "line": 19,
+   "t": 264.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "宁海雪原",
+   "new": "林海雪原",
+   "level": "H",
+   "evidence": "04:24 小说《林海雪原》",
+   "line": 19,
+   "t": 264.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "东陵要塞",
+   "new": "东宁要塞",
+   "level": "H",
+   "evidence": "04:43 东宁要塞遗址",
+   "line": 21,
+   "t": 283.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "罪镇",
+   "new": "罪证",
+   "level": "H",
+   "evidence": "04:43 侵华罪证",
+   "line": 21,
+   "t": 283.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "十千万",
+   "new": "十几万",
+   "level": "M",
+   "evidence": "04:59 疑为十几万劳工",
+   "line": 22,
+   "t": 299.92,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "乌克论",
+   "new": "俄式建筑",
+   "level": "M",
+   "evidence": "05:16 上下文指俄式建筑",
+   "line": 24,
+   "t": 316.25,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "机车部",
+   "new": "机车库",
+   "level": "H",
+   "evidence": "05:32 横道河子机车库",
+   "line": 25,
+   "t": 332.31,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "东北虎陵园",
+   "new": "东北虎林园",
+   "level": "H",
+   "evidence": "05:47 横道河子东北虎林园",
+   "line": 26,
+   "t": 347.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "黑熊熊乐园",
+   "new": "黑宝熊乐园",
+   "level": "H",
+   "evidence": "06:09 烧录字幕为黑宝熊乐园",
+   "line": 27,
+   "t": 369.07,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "离血乡",
+   "new": "离雪乡",
+   "level": "H",
+   "evidence": "06:09 上下文指雪乡",
+   "line": 27,
+   "t": 369.07,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "威虎山、影视城",
+   "new": "威虎山影视城",
+   "level": "H",
+   "evidence": "06:30 专名威虎山影视城",
+   "line": 28,
+   "t": 390.5,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "女综合体",
+   "new": "旅游综合体",
+   "level": "M",
+   "evidence": "06:30 疑为旅游综合体",
+   "line": 28,
+   "t": 390.5,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "绥风河",
+   "new": "绥芬河",
+   "level": "H",
+   "evidence": "06:50 绥芬河国门",
+   "line": 29,
+   "t": 410.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五爱",
+   "new": "5A",
+   "level": "H",
+   "evidence": "07:06 虎头景区为5A",
+   "line": 30,
+   "t": 426.38,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "鬼头",
+   "new": "鬼头",
+   "level": "H",
+   "evidence": "07:21 标准写法为鬼头",
+   "line": 31,
+   "t": 441.05,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "战员",
+   "new": "战园",
+   "level": "M",
+   "evidence": "07:39 二战终结地纪念园",
+   "line": 32,
+   "t": 459.09,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "最后一期纪念馆",
+   "new": "最后一役纪念馆",
+   "level": "H",
+   "evidence": "07:54 高邮最后一役纪念馆",
+   "line": 33,
+   "t": 474.89,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "新凯湖",
+   "new": "兴凯湖",
+   "level": "H",
+   "evidence": "08:13 中俄界湖兴凯湖",
+   "line": 34,
+   "t": 493.29,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "新开牛",
+   "new": "新开流",
+   "level": "H",
+   "evidence": "08:30 兴凯湖新开流景区",
+   "line": 35,
+   "t": 510.07,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "麒麟山",
+   "new": "麒麟山",
+   "level": "H",
+   "evidence": "08:45 标准写法为麒麟山",
+   "line": 36,
+   "t": 525.38,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "乌苏里沿江公园",
+   "new": "乌苏里江沿江公园",
+   "level": "H",
+   "evidence": "09:16 乌苏里江沿江公园",
+   "line": 38,
+   "t": 556.76,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "菏泽",
+   "new": "赫哲",
+   "level": "H",
+   "evidence": "09:46 赫哲族",
+   "line": 40,
+   "t": 586.95,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "巴岔赫泽",
+   "new": "八岔赫哲",
+   "level": "H",
+   "evidence": "09:46 八岔赫哲族乡",
+   "line": 40,
+   "t": 586.95,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "鱼皮化",
+   "new": "鱼皮画",
+   "level": "H",
+   "evidence": "10:02 鱼皮画",
+   "line": 41,
+   "t": 602.15,
+   "valid": true
+  }
+ ]
+}

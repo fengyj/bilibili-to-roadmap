@@ -1,0 +1,5 @@
+{"rule": "approx2", "from": "两三", "to": "2-3"}
+{"rule": "year2", "from": "八五年", "to": "85年"}
+{"rule": "approx_duo", "from": "两万多", "to": "20000多"}
+{"rule": "big", "from": "三千", "to": "3000"}
+{"rule": "big", "from": "四万", "to": "40000"}

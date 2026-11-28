@@ -1,0 +1,13 @@
+{"op": "replace", "old": "大头罩", "new": "大头照", "level": "H", "evidence": "00:28 烧录字幕为大头照", "line": 3, "t": 28.31, "valid": true, "applied_at": 3, "occurrences": 1}
+{"op": "replace", "old": "售厅", "new": "售票厅", "level": "H", "evidence": "00:41 烧录字幕为售票厅", "line": 4, "t": 41.64, "valid": true, "applied_at": 4, "occurrences": 1}
+{"op": "replace", "old": "浏览车", "new": "摆渡车", "level": "M", "evidence": "01:28 烧录字幕为浏览车小火车畜力车，疑为观光车", "line": 7, "t": 88.17, "valid": true, "applied_at": 7, "occurrences": 1}
+{"op": "replace", "old": "花草", "new": "滑草", "level": "H", "evidence": "03:11 上下文为滑草玻璃桥", "line": 14, "t": 191.88, "valid": true, "applied_at": 14, "occurrences": 1, "swept_extra": 1}
+{"op": "replace", "old": "华沙", "new": "滑沙", "level": "H", "evidence": "03:28 滑沙时沙粒发声", "line": 15, "t": 208.21, "valid": true, "applied_at": 15, "occurrences": 1}
+{"op": "replace", "old": "小沙湾", "new": "响沙湾", "level": "H", "evidence": "04:28 上下文为响沙湾特产", "line": 19, "t": 268.88, "valid": true, "applied_at": 19, "occurrences": 1}
+{"op": "replace", "old": "陈林", "new": "成陵", "level": "H", "evidence": "04:43 成吉思汗陵简称", "line": 20, "t": 283.24, "valid": true, "applied_at": 20, "occurrences": 1}
+{"op": "replace", "old": "陈琳", "new": "成陵", "level": "H", "evidence": "04:57 成吉思汗陵简称", "line": 21, "t": 297.56, "valid": true, "applied_at": 21, "occurrences": 1, "swept_extra": 1}
+{"op": "replace", "old": "库布齐", "new": "库布其", "level": "H", "evidence": "06:44 标准写法为库布其", "line": 28, "t": 404.45, "valid": true, "applied_at": 28, "occurrences": 1}
+{"op": "replace", "old": "一条年线", "new": "一条线", "level": "H", "evidence": "06:44 漏字", "line": 28, "t": 404.45, "valid": true, "applied_at": 28, "occurrences": 1}
+{"op": "replace", "old": "库布齐", "new": "库布其", "level": "H", "evidence": "07:15 标准写法为库布其", "line": 30, "t": 435.49, "valid": true, "applied_at": 30, "occurrences": 1}
+{"op": "replace", "old": "骆驼老的", "new": "骆驼", "level": "M", "evidence": "07:30 多字", "line": 31, "t": 450.74, "valid": true, "applied_at": 31, "occurrences": 1}
+{"op": "replace", "old": "大昭", "new": "大召", "level": "H", "evidence": "09:42 标准写法为大召寺", "line": 40, "t": 582.12, "valid": true, "applied_at": 40, "occurrences": 1}

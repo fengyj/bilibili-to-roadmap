@@ -1,0 +1,34 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 4,
+   "t": 58.45,
+   "old": "他",
+   "new": "她",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@66s「观音像她一般是坐北朝南」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 24,
+   "t": 374.16,
+   "old": "成",
+   "new": "城",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@382s「邯郸建城3100多年」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 38,
+   "t": 602.1,
+   "old": "的",
+   "new": "得",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@602s「这玩意儿也不知道是怎么考证得出来的」"
+  }
+ ]
+}

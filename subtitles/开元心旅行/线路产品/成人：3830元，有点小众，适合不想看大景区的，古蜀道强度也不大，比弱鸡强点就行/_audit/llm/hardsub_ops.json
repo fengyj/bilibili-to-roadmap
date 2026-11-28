@@ -1,0 +1,14 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 7,
+   "t": 86.05,
+   "old": "种弃",
+   "new": "重器",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@98s「看那个猫中重器花花的一」"
+  }
+ ]
+}

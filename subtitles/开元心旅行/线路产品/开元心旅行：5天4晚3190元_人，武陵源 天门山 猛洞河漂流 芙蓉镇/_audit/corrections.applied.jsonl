@@ -1,0 +1,4 @@
+{"op": "replace-row-span", "line": 2, "t": 5.51, "old": "他", "new": "它", "level": "H", "valid": true, "evidence": "hardsub@12s「以前它是韩国入境的三大目的地之一」", "applied_at": 2, "occurrences": 1}
+{"op": "replace-row-span", "line": 26, "t": 376.82, "old": "形成", "new": "行程", "level": "H", "valid": true, "evidence": "hardsub@392s「而调整行程的先后顺序」", "applied_at": 26, "occurrences": 1}
+{"op": "replace-row-span", "line": 29, "t": 428.2, "old": "待定", "new": "代订", "level": "H", "valid": true, "evidence": "hardsub@429s「我们也可以代订一晚张家界的酒店」", "applied_at": 29, "occurrences": 1}
+{"op": "replace-row-span", "line": 31, "t": 464.5, "old": "蒙东", "new": "猛洞", "level": "H", "valid": true, "evidence": "hardsub@472s「宝峰湖芙蓉镇猛洞河漂流还有宝峰湖」", "applied_at": 31, "occurrences": 1}

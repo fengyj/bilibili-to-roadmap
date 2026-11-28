@@ -1,0 +1,34 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 17,
+   "t": 213.44,
+   "old": "他",
+   "new": "它",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@221s「其它地方呢就属于安多藏区」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 34,
+   "t": 475.34,
+   "old": "澄清",
+   "new": "成亲",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@480s「只有黄教是不能成亲的」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 35,
+   "t": 482.31,
+   "old": "再坐",
+   "new": "在座",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@484s「还要在座两个多小时车到兰州入住」"
+  }
+ ]
+}

@@ -1,0 +1,396 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "夯节",
+   "new": "节日",
+   "level": "M",
+   "evidence": "00:00 上下文为少数民族节日，夯节不通",
+   "line": 1,
+   "t": 0.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "城阳八寨",
+   "new": "程阳八寨",
+   "level": "H",
+   "evidence": "00:00 标准写法程阳八寨",
+   "line": 1,
+   "t": 0.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "肇兴东寨",
+   "new": "肇兴侗寨",
+   "level": "H",
+   "evidence": "00:00 标准写法肇兴侗寨",
+   "line": 1,
+   "t": 0.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "风团",
+   "new": "封团",
+   "level": "H",
+   "evidence": "00:15 满12名成人封团",
+   "line": 2,
+   "t": 15.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "样美",
+   "new": "央美",
+   "level": "H",
+   "evidence": "00:29 后文央美小硕士",
+   "line": 3,
+   "t": 29.89,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "嘴技",
+   "new": "嘴替",
+   "level": "H",
+   "evidence": "00:58 后文嘴替",
+   "line": 5,
+   "t": 58.5,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "城阳八寨",
+   "new": "程阳八寨",
+   "level": "H",
+   "evidence": "01:13 标准写法程阳八寨",
+   "line": 6,
+   "t": 73.38,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "肇兴钝寨",
+   "new": "肇兴侗寨",
+   "level": "H",
+   "evidence": "01:29 标准写法肇兴侗寨",
+   "line": 7,
+   "t": 89.47,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "狂舞国徽",
+   "new": "狂抹锅灰",
+   "level": "H",
+   "evidence": "01:29 谷雨节互抹锅灰",
+   "line": 7,
+   "t": 89.47,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "浐沙苗寨",
+   "new": "岜沙苗寨",
+   "level": "H",
+   "evidence": "01:29 标准写法岜沙苗寨",
+   "line": 7,
+   "t": 89.47,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "持香",
+   "new": "持枪",
+   "level": "H",
+   "evidence": "01:29 岜沙合法持枪部落",
+   "line": 7,
+   "t": 89.47,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "结合日",
+   "new": "集合日",
+   "level": "H",
+   "evidence": "01:44 第一天集合日",
+   "line": 8,
+   "t": 104.63,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小气孔",
+   "new": "小七孔",
+   "level": "H",
+   "evidence": "01:58 标准写法小七孔",
+   "line": 9,
+   "t": 118.47,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "汇庭",
+   "new": "惠庭",
+   "level": "H",
+   "evidence": "01:58 希尔顿惠庭酒店",
+   "line": 9,
+   "t": 118.47,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "贝朗节",
+   "new": "贝朗迪",
+   "level": "H",
+   "evidence": "02:30 酒店名贝朗迪",
+   "line": 11,
+   "t": 150.23,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "城阳八寨",
+   "new": "程阳八寨",
+   "level": "H",
+   "evidence": "02:44 标准写法程阳八寨",
+   "line": 12,
+   "t": 164.87,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "上市节",
+   "new": "上巳节",
+   "level": "H",
+   "evidence": "03:01 三月三约等于上巳节",
+   "line": 13,
+   "t": 181.23,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "龙集梯田",
+   "new": "龙脊梯田",
+   "level": "H",
+   "evidence": "03:35 桂林龙脊梯田",
+   "line": 16,
+   "t": 215.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "陈阳八寨",
+   "new": "程阳八寨",
+   "level": "H",
+   "evidence": "03:35 标准写法程阳八寨",
+   "line": 16,
+   "t": 215.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "洞寨",
+   "new": "侗寨",
+   "level": "H",
+   "evidence": "03:35 肇兴侗寨",
+   "line": 16,
+   "t": 215.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "谷雨洁",
+   "new": "谷雨节",
+   "level": "H",
+   "evidence": "04:05 谷雨节",
+   "line": 18,
+   "t": 245.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "城阳八寨",
+   "new": "程阳八寨",
+   "level": "H",
+   "evidence": "04:37 标准写法程阳八寨",
+   "line": 20,
+   "t": 277.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "六沟区采县",
+   "new": "六盘水",
+   "level": "L",
+   "evidence": "05:13 疑为地名，拿不准",
+   "line": 22,
+   "t": 313.11,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "西城四转",
+   "new": "携程四钻",
+   "level": "H",
+   "evidence": "05:58 携程四钻酒店",
+   "line": 26,
+   "t": 358.08,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "肇兴东寨",
+   "new": "肇兴侗寨",
+   "level": "H",
+   "evidence": "06:13 标准写法肇兴侗寨",
+   "line": 27,
+   "t": 373.36,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "古语爵",
+   "new": "谷雨节",
+   "level": "H",
+   "evidence": "07:20 谷雨节",
+   "line": 32,
+   "t": 440.4,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "蓝电泥",
+   "new": "蓝靛泥",
+   "level": "M",
+   "evidence": "07:20 蓝靛泥彩粉",
+   "line": 32,
+   "t": 440.4,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "赵兴东在",
+   "new": "肇兴侗寨",
+   "level": "H",
+   "evidence": "08:18 肇兴侗寨",
+   "line": 36,
+   "t": 498.99,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "公益局",
+   "new": "谷雨节",
+   "level": "H",
+   "evidence": "08:18 谷雨节",
+   "line": 36,
+   "t": 498.99,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "卧鱼山峰度假民宿",
+   "new": "卧龙山居",
+   "level": "L",
+   "evidence": "09:00 民宿名拿不准",
+   "line": 39,
+   "t": 540.31,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "四圈",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "09:00 携程四钻",
+   "line": 39,
+   "t": 540.31,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "警郊车",
+   "new": "景交车",
+   "level": "H",
+   "evidence": "09:15 景区交通车",
+   "line": 40,
+   "t": 555.89,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "边杀苗寨",
+   "new": "岜沙苗寨",
+   "level": "H",
+   "evidence": "09:29 标准写法岜沙苗寨",
+   "line": 41,
+   "t": 569.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "镖杀",
+   "new": "岜沙",
+   "level": "H",
+   "evidence": "09:44 岜沙苗寨",
+   "line": 42,
+   "t": 584.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "镖杀",
+   "new": "岜沙",
+   "level": "H",
+   "evidence": "10:00 岜沙苗寨",
+   "line": 43,
+   "t": 600.04,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "镖杀",
+   "new": "岜沙",
+   "level": "H",
+   "evidence": "10:16 岜沙苗寨",
+   "line": 44,
+   "t": 616.0,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "非礼",
+   "new": "非遗",
+   "level": "H",
+   "evidence": "10:16 非物质文化遗产",
+   "line": 44,
+   "t": 616.0,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四转",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "10:46 携程四钻",
+   "line": 46,
+   "t": 646.8,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四圈",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "10:46 携程四钻",
+   "line": 46,
+   "t": 646.8,
+   "valid": true
+  }
+ ]
+}

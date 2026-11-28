@@ -1,0 +1,54 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 12,
+   "t": 158.5,
+   "old": "的",
+   "new": "得",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@163s「闲得慌的可以去晒晒太阳」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 12,
+   "t": 158.5,
+   "old": "采鲜",
+   "new": "踩线",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@167s「8月下句开始又要进入踩线季了」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 13,
+   "t": 172.25,
+   "old": "他",
+   "new": "她",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@186s「阿禾公路开了要让她去」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 17,
+   "t": 222.46,
+   "old": "在",
+   "new": "再",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@231s「感觉有再长大的空间」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 39,
+   "t": 514.52,
+   "old": "他",
+   "new": "它",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@523s「非说它不可」"
+  }
+ ]
+}

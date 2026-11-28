@@ -1,0 +1,92 @@
+[
+ {
+  "line": 9,
+  "cue": "摆在一起看。就是这样一个怪形状",
+  "expect": "地图",
+  "note": "四条沟分布形状",
+  "t": 65.86,
+  "cue_full": "分别是日则沟、则查洼沟、树正沟和扎如沟摆在一起看。就是这样一个怪形状，由于扎如沟常规走不到如。",
+  "url": "https://www.bilibili.com/video/BV1nMJ96KEjY?t=65"
+ },
+ {
+  "line": 26,
+  "cue": "把三十三个二级景点拆成了三个梯队",
+  "expect": "表格",
+  "note": "景点梯队划分",
+  "t": 189.08,
+  "cue_full": "定性和好看程度，把三十三个二级景点拆成了三个梯队，第一梯队是必看第二梯队，选择性的看，也就是。",
+  "url": "https://www.bilibili.com/video/BV1nMJ96KEjY?t=189"
+ },
+ {
+  "line": 86,
+  "cue": "把它分成桥，左和桥右来看",
+  "expect": "地图",
+  "note": "五花海环湖栈道分区",
+  "t": 605.71,
+  "cue_full": "五花海环湖栈道一共有一点七公里，把它分成桥，左和桥右来看桥，左有十一个观景台不同的观景台看。",
+  "url": "https://www.bilibili.com/video/BV1nMJ96KEjY?t=605"
+ },
+ {
+  "line": 108,
+  "cue": "我们标出来的这几个观景台",
+  "expect": "地图",
+  "note": "五花海观景台标注",
+  "t": 741.03,
+  "cue_full": "去我们标出来的这几个观景台去溜达，溜达大概需要半个小时左右。",
+  "url": "https://www.bilibili.com/video/BV1nMJ96KEjY?t=741"
+ },
+ {
+  "line": 144,
+  "cue": "我们在九寨沟一共踩点到了四个高处的观景台",
+  "expect": "地图",
+  "note": "高处观景台位置",
+  "t": 1021.53,
+  "cue_full": "海是这两个景点最出片的位置，我们在九寨沟一共踩点到了四个高处的观景台。目前只有两个可以登。",
+  "url": "https://www.bilibili.com/video/BV1nMJ96KEjY?t=1021"
+ },
+ {
+  "line": 150,
+  "cue": "我们把右沟总结一下",
+  "expect": "表格",
+  "note": "右沟梯队总结",
+  "t": 1081.05,
+  "cue_full": "我们把右沟总结一下，第一梯队有三个一个五花海，该海情绪最稳定，更是秋景彩林的c位。另外两个是。",
+  "url": "https://www.bilibili.com/video/BV1nMJ96KEjY?t=1081"
+ },
+ {
+  "line": 192,
+  "cue": "左沟游览方案的变化非常小",
+  "expect": "路线图",
+  "note": "左沟乘车动线",
+  "t": 1372.19,
+  "cue_full": "左沟游览方案的变化非常小，因为景区车乘车的动线约束，它只在长海设了一个下车点，在五彩池设了。",
+  "url": "https://www.bilibili.com/video/BV1nMJ96KEjY?t=1372"
+ },
+ {
+  "line": 231,
+  "cue": "在树正沟的游览线上，有连成一片的内部栈道",
+  "expect": "路线图",
+  "note": "树正沟徒步路线",
+  "t": 1695.92,
+  "cue_full": "在树正沟的游览线上，有连成一片的内部栈道，从诺日朗瀑布一直能走到火花海，一共有七公里。对比下。",
+  "url": "https://www.bilibili.com/video/BV1nMJ96KEjY?t=1695"
+ },
+ {
+  "line": 321,
+  "cue": "看一下这张图",
+  "expect": "地图",
+  "note": "景区外四个停车场分布",
+  "t": 2374.96,
+  "cue_full": "下这张图分别是国大停车场、明华停车场、蓝天停车场和月亮湾停车场。需要注意的是。",
+  "url": "https://www.bilibili.com/video/BV1nMJ96KEjY?t=2374"
+ },
+ {
+  "line": 326,
+  "cue": "我们看一下这张图",
+  "expect": "地图",
+  "note": "住宿集中区域分布",
+  "t": 2408.1,
+  "cue_full": "了平时的三四倍，住宿集中的区域，分布式一段一段的。我们看一下这张图，这里的边边街彭丰村和九寨。",
+  "url": "https://www.bilibili.com/video/BV1nMJ96KEjY?t=2408"
+ }
+]

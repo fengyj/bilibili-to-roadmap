@@ -1,0 +1,118 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "拉什伦布寺",
+   "new": "扎什伦布寺",
+   "level": "H",
+   "evidence": "00:01 西藏日喀则著名寺庙标准写法",
+   "line": 1,
+   "t": 1.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "佛洞塔",
+   "new": "佛洞塔",
+   "level": "L",
+   "evidence": "00:17 野三坡景点名，写法存疑",
+   "line": 2,
+   "t": 17.65,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "刘伶，醉",
+   "new": "刘伶醉",
+   "level": "H",
+   "evidence": "01:19 酒名刘伶醉，字幕断句误加逗号",
+   "line": 6,
+   "t": 79.64,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "白洋淀祭祀坑了",
+   "new": "白洋淀",
+   "level": "L",
+   "evidence": "02:17 疑为白洋淀记事/祭文之类，语义不通",
+   "line": 9,
+   "t": 137.98,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "龙虾老板",
+   "new": "农家老板",
+   "level": "H",
+   "evidence": "02:52 上下文指农家乐老板开船",
+   "line": 11,
+   "t": 172.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "冉庄地道战",
+   "new": "冉庄地道战",
+   "level": "L",
+   "evidence": "03:01 冉庄地道战遗址，写法待核",
+   "line": 12,
+   "t": 181.96,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "云花溪谷冷，东景区",
+   "new": "云花溪谷",
+   "level": "L",
+   "evidence": "04:33 疑为云花溪谷景区，冷东为误识",
+   "line": 17,
+   "t": 273.4,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "藏北草原",
+   "new": "张北草原",
+   "level": "H",
+   "evidence": "08:42 上下文为张北中都草原，非西藏藏北",
+   "line": 34,
+   "t": 522.82,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "有弹道",
+   "new": "有栈道",
+   "level": "H",
+   "evidence": "10:05 景区语境应为栈道",
+   "line": 41,
+   "t": 605.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "泰晤",
+   "new": "太舞",
+   "level": "H",
+   "evidence": "11:15 崇礼太舞四季小镇",
+   "line": 47,
+   "t": 675.92,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "逐鹿大战",
+   "new": "涿鹿大战",
+   "level": "H",
+   "evidence": "12:00 黄帝战蚩尤于涿鹿",
+   "line": 50,
+   "t": 720.28,
+   "valid": true
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "们外派小队",
+   "new": "们外拍小队",
+   "level": "H",
+   "evidence": "第三票：烧录「们外拍小队」全片 3 次 / ASR「们外派小队」1 次",
+   "line": 163,
+   "t": 1148.45,
+   "valid": true
+  }
+ ],
+ "pairs": 8,
+ "asr_confirmed": 0
+}

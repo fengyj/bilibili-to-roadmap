@@ -1,0 +1,14 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 9,
+   "t": 132.97,
+   "old": "它",
+   "new": "他",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@137s「夏天他的最高温度也就是20者机度」"
+  }
+ ]
+}

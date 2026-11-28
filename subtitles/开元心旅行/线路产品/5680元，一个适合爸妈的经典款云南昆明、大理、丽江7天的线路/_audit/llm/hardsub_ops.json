@@ -1,0 +1,24 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 9,
+   "t": 119.18,
+   "old": "他",
+   "new": "它",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@126s「主要是它是最早一批对外开放的景区楼」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 23,
+   "t": 332.53,
+   "old": "洼洼",
+   "new": "哇哇",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@345s「还会和大家一起去看蓝哇哇的蓝月谷」"
+  }
+ ]
+}

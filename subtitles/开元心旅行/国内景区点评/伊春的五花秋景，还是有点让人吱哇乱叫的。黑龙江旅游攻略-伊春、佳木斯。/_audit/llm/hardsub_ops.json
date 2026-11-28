@@ -1,0 +1,34 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 12,
+   "t": 164.47,
+   "old": "导师",
+   "new": "倒是",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@176s「景区倒是很大」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 23,
+   "t": 331.56,
+   "old": "路西",
+   "new": "鹿溪",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@332s「把它和鹿溪牧场一起介绍了吧」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 26,
+   "t": 365.59,
+   "old": "路是",
+   "new": "鹿屎",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@366s「金山鹿苑的鹿屎比较多」"
+  }
+ ]
+}

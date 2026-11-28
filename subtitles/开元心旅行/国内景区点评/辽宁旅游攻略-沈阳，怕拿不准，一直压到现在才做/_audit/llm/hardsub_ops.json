@@ -1,0 +1,14 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 45,
+   "t": 641.97,
+   "old": "得",
+   "new": "的",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@643s「听完以后人会不自觉的很感动」"
+  }
+ ]
+}

@@ -1,0 +1,144 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "四段",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "00:27 与后文五钻并列，指酒店星级",
+   "line": 3,
+   "t": 27.16,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五段",
+   "new": "五钻",
+   "level": "H",
+   "evidence": "00:27 同上，酒店星级",
+   "line": 3,
+   "t": 27.16,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四段",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "00:44 酒店星级",
+   "line": 4,
+   "t": 44.95,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五段",
+   "new": "五钻",
+   "level": "H",
+   "evidence": "00:44 酒店星级",
+   "line": 4,
+   "t": 44.95,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四段",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "01:02 酒店星级",
+   "line": 5,
+   "t": 62.92,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五段",
+   "new": "五钻",
+   "level": "H",
+   "evidence": "01:02 酒店星级",
+   "line": 5,
+   "t": 62.92,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "导站车",
+   "new": "倒站车",
+   "level": "H",
+   "evidence": "01:46 烧录字幕作倒站车，长白山景区换乘车",
+   "line": 8,
+   "t": 106.24,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "金林",
+   "new": "吉林",
+   "level": "H",
+   "evidence": "02:15 吉林旅游四要素",
+   "line": 10,
+   "t": 135.78,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "奥洛白镇",
+   "new": "二道白河",
+   "level": "M",
+   "evidence": "02:34 长白山北坡住宿地二道白河镇",
+   "line": 11,
+   "t": 154.23,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "太拿山温泉",
+   "new": "汉拿山温泉",
+   "level": "H",
+   "evidence": "03:08 后文第18行作汉拿山温泉",
+   "line": 14,
+   "t": 188.17,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "乐音古城",
+   "new": "讷殷古城",
+   "level": "M",
+   "evidence": "05:50 长白山讷殷古城，女真讷殷部",
+   "line": 27,
+   "t": 350.39,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "真女真",
+   "new": "女真",
+   "level": "M",
+   "evidence": "05:50 女真部，多一真字",
+   "line": 27,
+   "t": 350.39,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "适居地",
+   "new": "世居地",
+   "level": "M",
+   "evidence": "05:50 女真世居地",
+   "line": 27,
+   "t": 350.39,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "乌松",
+   "new": "雾凇",
+   "level": "H",
+   "evidence": "07:08 同句前文作雾松/雾凇",
+   "line": 31,
+   "t": 428.89,
+   "valid": true
+  }
+ ]
+}

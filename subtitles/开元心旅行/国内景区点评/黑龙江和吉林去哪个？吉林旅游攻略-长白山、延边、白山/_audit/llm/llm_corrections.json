@@ -1,0 +1,230 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "胖宝贝",
+   "new": "胖宝贝",
+   "level": "L",
+   "evidence": "01:37 疑为对朝鲜领导人的戏称，非专名错误，保留",
+   "line": 7,
+   "t": 97.75,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "西景区",
+   "new": "西景区",
+   "level": "H",
+   "evidence": "01:52 长白山西坡又称西景区，写法正确",
+   "line": 8,
+   "t": 112.47,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "修正药业",
+   "new": "修正药业",
+   "level": "H",
+   "evidence": "05:17 烧录字幕为'修正药业'，字幕'修正'正确",
+   "line": 21,
+   "t": 317.91,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "讷殷古城",
+   "new": "讷殷古城",
+   "level": "H",
+   "evidence": "05:17 烧录字幕一致，写法正确",
+   "line": 21,
+   "t": 317.91,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "松江河国家森林公园",
+   "new": "松江河国家森林公园",
+   "level": "H",
+   "evidence": "05:37 烧录字幕一致",
+   "line": 22,
+   "t": 337.94,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "魔界漂流",
+   "new": "魔界漂流",
+   "level": "H",
+   "evidence": "06:17 标准名魔界，写法正确",
+   "line": 24,
+   "t": 377.87,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "天池水",
+   "new": "天池水第一漂",
+   "level": "M",
+   "evidence": "06:34 景点名疑为'天池水第一漂'，字幕断句为'天池水，第一漂'",
+   "line": 25,
+   "t": 394.36,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大石台河",
+   "new": "大戏台河",
+   "level": "H",
+   "evidence": "07:08 烧录字幕为'大戏台河'，同音写错",
+   "line": 28,
+   "t": 428.2,
+   "valid": false,
+   "reject_reason": "old 不在字幕里"
+  },
+  {
+   "op": "replace",
+   "old": "浮石林",
+   "new": "浮石林",
+   "level": "H",
+   "evidence": "07:32 景区名，写法正确",
+   "line": 29,
+   "t": 452.38,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "红石峰",
+   "new": "红石峰",
+   "level": "H",
+   "evidence": "08:07 景区名，写法正确",
+   "line": 31,
+   "t": 487.02,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "大关东文化园",
+   "new": "大关东文化园",
+   "level": "H",
+   "evidence": "08:23 烧录字幕一致",
+   "line": 32,
+   "t": 503.28,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "虎林园",
+   "new": "虎林园",
+   "level": "H",
+   "evidence": "09:20 烧录字幕一致",
+   "line": 35,
+   "t": 560.13,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "老里克湖",
+   "new": "老里克湖",
+   "level": "H",
+   "evidence": "09:37 标准名，写法正确",
+   "line": 36,
+   "t": 577.66,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "雪岭",
+   "new": "雪岭",
+   "level": "H",
+   "evidence": "10:10 标准名，写法正确",
+   "line": 38,
+   "t": 610.52,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "房川",
+   "new": "防川",
+   "level": "H",
+   "evidence": "10:32 标准名为防川，同音写错",
+   "line": 39,
+   "t": 632.02,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "珲春",
+   "new": "珲春",
+   "level": "H",
+   "evidence": "10:50 标准名，写法正确",
+   "line": 40,
+   "t": 650.44,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "六鼎山",
+   "new": "六鼎山",
+   "level": "H",
+   "evidence": "11:44 标准名，写法正确",
+   "line": 43,
+   "t": 704.17,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "东化",
+   "new": "敦化",
+   "level": "H",
+   "evidence": "11:44 敦化市，同音写错",
+   "line": 43,
+   "t": 704.17,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "青组瓷",
+   "new": "青花瓷",
+   "level": "M",
+   "evidence": "11:44 疑为青花瓷，同音近音写错",
+   "line": 43,
+   "t": 704.17,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "寒葱岭",
+   "new": "寒葱岭",
+   "level": "H",
+   "evidence": "12:03 地名，写法正确",
+   "line": 44,
+   "t": 723.98,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "抗凝",
+   "new": "抗联",
+   "level": "H",
+   "evidence": "12:03 抗联红色文化，同音写错",
+   "line": 44,
+   "t": 723.98,
+   "valid": true
+  }
+ ]
+}

@@ -1,0 +1,580 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "双人团满烧民成人风团结合日期",
+   "new": "双人团",
+   "level": "L",
+   "evidence": "00:14 疑似ASR串词，仅保留可确定部分",
+   "line": 2,
+   "t": 14.4,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "河南县",
+   "new": "河南线",
+   "level": "H",
+   "evidence": "00:28 上下文指原有河南线路",
+   "line": 3,
+   "t": 28.78,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "和盛夷市",
+   "new": "和盛怡思得",
+   "level": "H",
+   "evidence": "00:43 烧录字幕为合盛怡思得酒店",
+   "line": 4,
+   "t": 43.64,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "携程四转",
+   "new": "携程四钻",
+   "level": "H",
+   "evidence": "00:57 酒店星级表述应为四钻",
+   "line": 5,
+   "t": 57.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "贾湖古笛",
+   "new": "贾湖骨笛",
+   "level": "H",
+   "evidence": "01:12 标准文物名",
+   "line": 6,
+   "t": 72.52,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "富豪孝尊",
+   "new": "妇好鸮尊",
+   "level": "H",
+   "evidence": "01:12 殷墟妇好墓文物",
+   "line": 6,
+   "t": 72.52,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "英区富豪墓",
+   "new": "殷墟妇好墓",
+   "level": "H",
+   "evidence": "01:12 烧录字幕为殷墟妇好墓",
+   "line": 6,
+   "t": 72.52,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "汝窑天然釉鹅颈瓶",
+   "new": "汝窑天蓝釉鹅颈瓶",
+   "level": "H",
+   "evidence": "01:27 烧录字幕为天蓝釉",
+   "line": 7,
+   "t": 87.92,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "武则天精简",
+   "new": "武则天金简",
+   "level": "H",
+   "evidence": "01:27 标准文物名",
+   "line": 7,
+   "t": 87.92,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "贝茨",
+   "new": "背词",
+   "level": "H",
+   "evidence": "01:43 上下文指讲解员背稿",
+   "line": 8,
+   "t": 103.38,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "电子讲解系",
+   "new": "电子讲解器",
+   "level": "H",
+   "evidence": "01:43 上下文指讲解设备",
+   "line": 8,
+   "t": 103.38,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "国务院结束",
+   "new": "博物院结束",
+   "level": "M",
+   "evidence": "02:12 上下文指河南博物院参观结束",
+   "line": 10,
+   "t": 132.4,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "张自端",
+   "new": "张择端",
+   "level": "H",
+   "evidence": "02:28 清明上河图作者",
+   "line": 11,
+   "t": 148.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "形成",
+   "new": "行程",
+   "level": "H",
+   "evidence": "02:28 上下文指旅游行程",
+   "line": 11,
+   "t": 148.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "恰巧",
+   "new": "枪挑",
+   "level": "H",
+   "evidence": "02:28 岳飞枪挑小梁王",
+   "line": 11,
+   "t": 148.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "眼城大捷",
+   "new": "郾城大捷",
+   "level": "H",
+   "evidence": "02:41 岳飞郾城大捷",
+   "line": 12,
+   "t": 161.78,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "宋代词",
+   "new": "宋代史",
+   "level": "H",
+   "evidence": "02:41 烧录字幕为宋代史",
+   "line": 12,
+   "t": 161.78,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "清源",
+   "new": "清园",
+   "level": "H",
+   "evidence": "03:09 清明上河园简称清园",
+   "line": 14,
+   "t": 189.34,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "清源",
+   "new": "清园",
+   "level": "H",
+   "evidence": "03:23 清明上河园简称清园",
+   "line": 15,
+   "t": 203.4,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "瓦斯格兰",
+   "new": "瓦肆勾栏",
+   "level": "M",
+   "evidence": "03:23 北宋市井场所",
+   "line": 15,
+   "t": 203.4,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "叠城自选假日酒店",
+   "new": "蝶城智选假日酒店",
+   "level": "M",
+   "evidence": "03:50 开封智选假日酒店",
+   "line": 17,
+   "t": 230.94,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "忘记",
+   "new": "旺季",
+   "level": "H",
+   "evidence": "03:50 上下文指暑假旺季",
+   "line": 17,
+   "t": 230.94,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "同级杯酒店",
+   "new": "同级备选酒店",
+   "level": "M",
+   "evidence": "04:06 上下文指同级备选",
+   "line": 18,
+   "t": 246.85,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "没有俊明",
+   "new": "没有名额",
+   "level": "M",
+   "evidence": "04:52 上下文指约不到师兄",
+   "line": 22,
+   "t": 292.88,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "师书上",
+   "new": "师叔上",
+   "level": "M",
+   "evidence": "04:52 上下文指师叔带游",
+   "line": 22,
+   "t": 292.88,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四大宗",
+   "new": "四大石窟",
+   "level": "M",
+   "evidence": "05:07 上下文并列四大石窟",
+   "line": 23,
+   "t": 307.08,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "毒蛇大大佛",
+   "new": "卢舍那大佛",
+   "level": "H",
+   "evidence": "05:23 龙门石窟以武则天为原型的大佛",
+   "line": 24,
+   "t": 323.46,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大福宝宝",
+   "new": "大佛宝宝",
+   "level": "H",
+   "evidence": "05:23 上下文指佛像",
+   "line": 24,
+   "t": 323.46,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "文焰",
+   "new": "V字",
+   "level": "L",
+   "evidence": "05:37 疑指剪刀手造型",
+   "line": 25,
+   "t": 337.64,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "素色的质检大美",
+   "new": "素色的质朴大美",
+   "level": "L",
+   "evidence": "05:37 语义疑为质朴",
+   "line": 25,
+   "t": 337.64,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "目龙龙石石窟",
+   "new": "龙门石窟",
+   "level": "H",
+   "evidence": "05:37 上下文指龙门石窟",
+   "line": 25,
+   "t": 337.64,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "庄严树穆",
+   "new": "庄严肃穆",
+   "level": "H",
+   "evidence": "05:52 固定搭配",
+   "line": 26,
+   "t": 352.52,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "满满墓大美",
+   "new": "满目大美",
+   "level": "L",
+   "evidence": "05:52 语义疑为满目",
+   "line": 26,
+   "t": 352.52,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "站河河岸岸",
+   "new": "站在河岸",
+   "level": "L",
+   "evidence": "05:52 语义疑为站在河岸",
+   "line": 26,
+   "t": 352.52,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "五落地城酒店",
+   "new": "五洲国际酒店",
+   "level": "L",
+   "evidence": "06:09 洛阳酒店名不确定",
+   "line": 27,
+   "t": 369.26,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "测速的点",
+   "new": "凑数的点",
+   "level": "M",
+   "evidence": "06:12 上下文指凑数景点",
+   "line": 28,
+   "t": 372.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "里里挑将军",
+   "new": "瘸子里挑将军",
+   "level": "M",
+   "evidence": "06:12 俗语",
+   "line": 28,
+   "t": 372.79,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "白马寺寺佛",
+   "new": "白马寺",
+   "level": "M",
+   "evidence": "06:12 疑似多字",
+   "line": 28,
+   "t": 372.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "主庭",
+   "new": "祖庭",
+   "level": "H",
+   "evidence": "06:26 白马寺为中国佛教祖庭",
+   "line": 29,
+   "t": 386.39,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "国宝单位",
+   "new": "国保单位",
+   "level": "H",
+   "evidence": "06:26 全国重点文物保护单位简称",
+   "line": 29,
+   "t": 386.39,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "唯绕",
+   "new": "唯一",
+   "level": "M",
+   "evidence": "06:39 上下文指唯一保留",
+   "line": 30,
+   "t": 399.91,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "蜀汉印象酒店",
+   "new": "蜀汉印象酒店",
+   "level": "L",
+   "evidence": "07:08 酒店名待核",
+   "line": 32,
+   "t": 428.37,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "第山园",
+   "new": "骊山园",
+   "level": "H",
+   "evidence": "07:45 秦始皇陵骊山园",
+   "line": 34,
+   "t": 465.24,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "铜车马",
+   "new": "铜车马",
+   "level": "L",
+   "evidence": "07:45 待核",
+   "line": 34,
+   "t": 465.24,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "城车码",
+   "new": "铜车马",
+   "level": "H",
+   "evidence": "08:01 上下文指青铜之冠铜车马",
+   "line": 35,
+   "t": 481.7,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "百溪俑坑",
+   "new": "百戏俑坑",
+   "level": "H",
+   "evidence": "08:01 秦始皇陵百戏俑坑",
+   "line": 35,
+   "t": 481.7,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "文玩俑坑",
+   "new": "文官俑坑",
+   "level": "H",
+   "evidence": "08:01 秦始皇陵文官俑坑",
+   "line": 35,
+   "t": 481.7,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "十二到到十米米",
+   "new": "十二到十四米",
+   "level": "M",
+   "evidence": "08:15 城墙宽度数据",
+   "line": 36,
+   "t": 495.88,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "寒光门",
+   "new": "含光门",
+   "level": "H",
+   "evidence": "08:30 西安城墙含光门",
+   "line": 37,
+   "t": 510.43,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "常规手法",
+   "new": "常规走法",
+   "level": "M",
+   "evidence": "08:30 上下文指常规路线",
+   "line": 37,
+   "t": 510.43,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "尽失而信",
+   "new": "尽心而已",
+   "level": "L",
+   "evidence": "09:01 语义疑为尽心",
+   "line": 39,
+   "t": 541.53,
+   "valid": false,
+   "reject_reason": "old 不在字幕里"
+  },
+  {
+   "op": "replace",
+   "old": "西安大兴智选假日酒店",
+   "new": "西安大兴智选假日酒店",
+   "level": "L",
+   "evidence": "09:01 酒店名待核",
+   "line": 39,
+   "t": 541.53,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "厚动性",
+   "new": "互动性",
+   "level": "H",
+   "evidence": "09:34 上下文指博物馆互动性",
+   "line": 41,
+   "t": 574.38,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大唐灯具城",
+   "new": "大唐不夜城",
+   "level": "H",
+   "evidence": "10:05 官方名称大唐不夜城",
+   "line": 43,
+   "t": 605.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "南昌大雁塔",
+   "new": "大雁塔",
+   "level": "M",
+   "evidence": "10:05 疑似多字",
+   "line": 43,
+   "t": 605.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四转",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "10:19 酒店星级表述",
+   "line": 44,
+   "t": 619.47,
+   "valid": true
+  }
+ ]
+}

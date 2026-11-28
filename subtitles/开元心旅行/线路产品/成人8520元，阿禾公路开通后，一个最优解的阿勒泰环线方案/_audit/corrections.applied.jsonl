@@ -1,0 +1,4 @@
+{"op": "replace-row-span", "line": 6, "t": 70.25, "old": "的", "new": "地", "level": "H", "valid": true, "evidence": "hardsub@78s「简单地说一下这个产品的特点吧」", "applied_at": 6, "occurrences": 4}
+{"op": "replace-row-span", "line": 13, "t": 166.69, "old": "的", "new": "得", "level": "H", "valid": true, "evidence": "hardsub@170s「没想到客人捡得特别上瘾」", "applied_at": 13, "occurrences": 2}
+{"op": "replace-row-span", "line": 33, "t": 440.0, "old": "寄术", "new": "计数", "level": "H", "valid": true, "evidence": "hardsub@449s「私底下暂时还没有找到计数工」", "applied_at": 33, "occurrences": 1}
+{"op": "replace-row-span", "line": 40, "t": 533.54, "old": "警", "new": "景", "level": "H", "valid": true, "evidence": "hardsub@534s「司机会坐景交到终点等大家」", "applied_at": 40, "occurrences": 1}

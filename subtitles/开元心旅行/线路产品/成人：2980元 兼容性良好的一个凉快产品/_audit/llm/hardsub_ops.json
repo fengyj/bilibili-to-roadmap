@@ -1,0 +1,14 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 18,
+   "t": 262.36,
+   "old": "他",
+   "new": "她",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@274s「教所以听她们的吧就加进来了」"
+  }
+ ]
+}

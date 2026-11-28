@@ -1,0 +1,385 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "香里里拉",
+   "new": "香格里拉",
+   "level": "H",
+   "evidence": "00:00 标准地名",
+   "line": 1,
+   "t": 0.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "满名名城风团",
+   "new": "满12名成人封团",
+   "level": "H",
+   "evidence": "00:00 烧录字幕为满12名成人封团",
+   "line": 1,
+   "t": 0.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "一大乡",
+   "new": "丽大香",
+   "level": "H",
+   "evidence": "00:14 烧录字幕为丽大香",
+   "line": 2,
+   "t": 14.47,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "简君子",
+   "new": "捡菌子",
+   "level": "H",
+   "evidence": "00:28 上下文采菌子",
+   "line": 3,
+   "t": 28.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "西城四",
+   "new": "行程四",
+   "level": "M",
+   "evidence": "00:44 烧录字幕行程四转的沙溪",
+   "line": 4,
+   "t": 44.5,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "白竹",
+   "new": "白族",
+   "level": "H",
+   "evidence": "00:44 白族建筑",
+   "line": 4,
+   "t": 44.5,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "方面",
+   "new": "发面",
+   "level": "H",
+   "evidence": "01:00 发面饼",
+   "line": 5,
+   "t": 60.2,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "一测",
+   "new": "一侧",
+   "level": "H",
+   "evidence": "01:30 一侧是民居",
+   "line": 7,
+   "t": 90.91,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "白竹",
+   "new": "白族",
+   "level": "H",
+   "evidence": "01:30 白族民居",
+   "line": 7,
+   "t": 90.91,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三个人子",
+   "new": "三个轮子",
+   "level": "H",
+   "evidence": "01:46 三轮车",
+   "line": 8,
+   "t": 106.75,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "湛理三塔院",
+   "new": "大理三塔苑",
+   "level": "H",
+   "evidence": "02:20 酒店名",
+   "line": 10,
+   "t": 140.47,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "南美",
+   "new": "蓝莓",
+   "level": "H",
+   "evidence": "02:57 水果价格",
+   "line": 12,
+   "t": 177.32,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "喜筑",
+   "new": "喜洲",
+   "level": "H",
+   "evidence": "03:47 喜洲古镇",
+   "line": 16,
+   "t": 227.56,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "山西",
+   "new": "沙溪",
+   "level": "H",
+   "evidence": "03:47 上下文沙溪",
+   "line": 16,
+   "t": 227.56,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "先锋市",
+   "new": "先锋书店",
+   "level": "H",
+   "evidence": "04:02 先锋书店",
+   "line": 17,
+   "t": 242.97,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "基金平",
+   "new": "基金会",
+   "level": "H",
+   "evidence": "04:02 世界纪念性建筑基金会",
+   "line": 17,
+   "t": 242.97,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "b三",
+   "new": "碧山",
+   "level": "M",
+   "evidence": "04:17 安徽碧山书局",
+   "line": 18,
+   "t": 257.93,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "平南",
+   "new": "屏南",
+   "level": "M",
+   "evidence": "04:17 福建屏南先锋书店",
+   "line": 18,
+   "t": 257.93,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "颂址",
+   "new": "选址",
+   "level": "M",
+   "evidence": "04:17 书店选址",
+   "line": 18,
+   "t": 257.93,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "考研",
+   "new": "烤烟",
+   "level": "M",
+   "evidence": "04:35 农村烤烟房",
+   "line": 19,
+   "t": 275.17,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "马四爷",
+   "new": "马四爷",
+   "level": "L",
+   "evidence": "04:35 人名待核",
+   "line": 19,
+   "t": 275.17,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "四人街",
+   "new": "寺登街",
+   "level": "H",
+   "evidence": "05:19 沙溪寺登街",
+   "line": 22,
+   "t": 319.45,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "郁金桥",
+   "new": "玉津桥",
+   "level": "H",
+   "evidence": "05:19 沙溪玉津桥",
+   "line": 22,
+   "t": 319.45,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "兰陵阁",
+   "new": "兰林阁",
+   "level": "M",
+   "evidence": "05:40 沙溪兰林阁酒店",
+   "line": 23,
+   "t": 340.68,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "君子",
+   "new": "菌子",
+   "level": "H",
+   "evidence": "06:09 采菌子",
+   "line": 25,
+   "t": 369.7,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "包剪",
+   "new": "包捡",
+   "level": "M",
+   "evidence": "06:25 捡菌子",
+   "line": 26,
+   "t": 385.37,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "军人",
+   "new": "菌农",
+   "level": "M",
+   "evidence": "06:25 菌农讲解",
+   "line": 26,
+   "t": 385.37,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "糖板斑",
+   "new": "躺板板",
+   "level": "H",
+   "evidence": "06:39 网络梗躺板板",
+   "line": 27,
+   "t": 399.71,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "白曲",
+   "new": "白剧",
+   "level": "L",
+   "evidence": "06:55 白族曲艺待核",
+   "line": 28,
+   "t": 415.85,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "剪君子",
+   "new": "捡菌子",
+   "level": "H",
+   "evidence": "07:25 采菌子",
+   "line": 30,
+   "t": 445.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "日蕴",
+   "new": "日韵",
+   "level": "L",
+   "evidence": "07:41 香格里拉的韵味",
+   "line": 31,
+   "t": 461.72,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "宜城酒店",
+   "new": "怡程酒店",
+   "level": "M",
+   "evidence": "07:55 携程四钻酒店名",
+   "line": 32,
+   "t": 475.74,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "杀虫剂",
+   "new": "氧气罐",
+   "level": "M",
+   "evidence": "08:11 上下文氧气罐",
+   "line": 33,
+   "t": 491.96,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "希尔顿会亭",
+   "new": "希尔顿惠庭",
+   "level": "H",
+   "evidence": "09:02 希尔顿惠庭酒店",
+   "line": 36,
+   "t": 542.39,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "冰山公园",
+   "new": "冰川公园",
+   "level": "H",
+   "evidence": "09:17 玉龙雪山冰川公园",
+   "line": 37,
+   "t": 557.95,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "云山平",
+   "new": "云杉坪",
+   "level": "H",
+   "evidence": "09:48 云杉坪",
+   "line": 39,
+   "t": 588.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "风团",
+   "new": "封团",
+   "level": "H",
+   "evidence": "10:04 满12名成人封团",
+   "line": 40,
+   "t": 604.48,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四转",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "10:04 携程四钻",
+   "line": 40,
+   "t": 604.48,
+   "valid": true
+  }
+ ]
+}

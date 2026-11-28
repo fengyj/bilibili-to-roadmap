@@ -1,0 +1,544 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "维子岛",
+   "new": "涠洲岛",
+   "level": "H",
+   "evidence": "00:00 上下文为北海最大IP，标准写法涠洲岛",
+   "line": 1,
+   "t": 0.17,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "最彪的岛",
+   "new": "最彪的岛",
+   "level": "L",
+   "evidence": "00:00 烧录字幕作'最彪'，疑为'最大'或方言，存疑不改",
+   "line": 1,
+   "t": 0.17,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "维州岛",
+   "new": "涠洲岛",
+   "level": "H",
+   "evidence": "00:47 同段指涠洲岛",
+   "line": 4,
+   "t": 47.43,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "圣唐",
+   "new": "圣堂",
+   "level": "H",
+   "evidence": "00:53 烧录字幕作'圣堂'，涠洲岛天主教堂",
+   "line": 5,
+   "t": 53.09,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "辛巴族",
+   "new": "信妈祖",
+   "level": "H",
+   "evidence": "00:53 沿海居民信妈祖，与后文信天主对照",
+   "line": 5,
+   "t": 53.09,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "姓天主",
+   "new": "信天主",
+   "level": "H",
+   "evidence": "00:53 信天主，与信妈祖并列",
+   "line": 5,
+   "t": 53.09,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "国宝单位",
+   "new": "国保单位",
+   "level": "H",
+   "evidence": "00:53 烧录字幕作'国保单位'，即全国重点文物保护单位",
+   "line": 5,
+   "t": 53.09,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "地矮门房",
+   "new": "低矮民房",
+   "level": "H",
+   "evidence": "01:06 烧录字幕作'低矮民房'",
+   "line": 6,
+   "t": 66.89,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "唯南湾鳄鱼山",
+   "new": "南湾鳄鱼山",
+   "level": "M",
+   "evidence": "01:06 '唯'为衍字，景点名南湾鳄鱼山",
+   "line": 6,
+   "t": 66.89,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "潍洲岛",
+   "new": "涠洲岛",
+   "level": "H",
+   "evidence": "01:28 同段指涠洲岛",
+   "line": 7,
+   "t": 88.48,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "做景郊",
+   "new": "坐景交",
+   "level": "H",
+   "evidence": "01:28 烧录字幕作'坐景交'，即景区交通车",
+   "line": 7,
+   "t": 88.48,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "差距化",
+   "new": "差异化",
+   "level": "H",
+   "evidence": "01:28 烧录字幕作'差异化'",
+   "line": 7,
+   "t": 88.48,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "海事坑",
+   "new": "海蚀坑",
+   "level": "H",
+   "evidence": "01:45 烧录字幕作'海蚀坑'，火山海蚀地貌",
+   "line": 8,
+   "t": 105.92,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "肠道少见",
+   "new": "长到少见",
+   "level": "M",
+   "evidence": "02:02 指沙滩特别长，'肠道'为同音误写",
+   "line": 9,
+   "t": 122.36,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "骑楼市",
+   "new": "骑楼式",
+   "level": "H",
+   "evidence": "02:38 烧录字幕作'骑楼式'建筑",
+   "line": 11,
+   "t": 158.16,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "鳄鱼上没有鳄鱼",
+   "new": "鳄鱼山上没有鳄鱼",
+   "level": "M",
+   "evidence": "02:54 漏'山'字，指鳄鱼山",
+   "line": 12,
+   "t": 174.96,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "丹家",
+   "new": "疍家",
+   "level": "H",
+   "evidence": "03:23 烧录字幕作'疍家'，疍家民俗村",
+   "line": 14,
+   "t": 203.12,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "赶海员",
+   "new": "赶海园",
+   "level": "H",
+   "evidence": "03:36 景区名，赶海园",
+   "line": 15,
+   "t": 216.88,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "勉显",
+   "new": "勉强",
+   "level": "H",
+   "evidence": "03:36 同音误写，勉强算",
+   "line": 15,
+   "t": 216.88,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "汉族文化园",
+   "new": "汉文化园",
+   "level": "M",
+   "evidence": "03:48 合浦汉文化园，'族'为衍字",
+   "line": 16,
+   "t": 228.02,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "这曲国景",
+   "new": "这取景",
+   "level": "M",
+   "evidence": "04:07 央视水浒传在此取景",
+   "line": 17,
+   "t": 247.16,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "看一年能去半天",
+   "new": "看一圈能去半天",
+   "level": "L",
+   "evidence": "04:07 语义不通，疑为'看一圈'，存疑",
+   "line": 17,
+   "t": 247.16,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "海丝首港",
+   "new": "海丝首港",
+   "level": "L",
+   "evidence": "04:23 烧录字幕同，疑为'海丝首港'简称，存疑不改",
+   "line": 18,
+   "t": 263.84,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "手感古堡",
+   "new": "首港古堡",
+   "level": "M",
+   "evidence": "04:32 海丝首港景区内古堡，'手感'为同音误写",
+   "line": 19,
+   "t": 272.22,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "蹦野堤",
+   "new": "蹦野迪",
+   "level": "H",
+   "evidence": "04:32 万人蹦野迪，网络用语",
+   "line": 19,
+   "t": 272.22,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "文剧项目",
+   "new": "文旅项目",
+   "level": "H",
+   "evidence": "04:49 文旅项目，同音误写",
+   "line": 20,
+   "t": 289.96,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "果断上马",
+   "new": "果断上马",
+   "level": "L",
+   "evidence": "04:49 疑为'跟风上马'，存疑不改",
+   "line": 20,
+   "t": 289.96,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "抄个主就过来",
+   "new": "抄个主意就过来",
+   "level": "L",
+   "evidence": "05:05 语义断裂，疑漏字，存疑",
+   "line": 21,
+   "t": 305.81,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "海狮首港",
+   "new": "海丝首港",
+   "level": "H",
+   "evidence": "05:16 同段景点名，海丝首港",
+   "line": 22,
+   "t": 316.68,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "精下来",
+   "new": "接下来",
+   "level": "H",
+   "evidence": "05:16 同音误写，接下来介绍玉林",
+   "line": 22,
+   "t": 316.68,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "云天旅游文化城",
+   "new": "云天文化城",
+   "level": "H",
+   "evidence": "05:16 玉林云天文化城，'旅游'为衍字",
+   "line": 22,
+   "t": 316.68,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "意见的",
+   "new": "亿建的",
+   "level": "L",
+   "evidence": "05:37 疑为'三十几个亿建的'，存疑",
+   "line": 23,
+   "t": 337.88,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "依山鏖建",
+   "new": "依山而建",
+   "level": "M",
+   "evidence": "05:52 依山而建，'鏖'为同音误写",
+   "line": 24,
+   "t": 352.57,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "荣州古城",
+   "new": "容州古城",
+   "level": "H",
+   "evidence": "06:08 容县古称容州，标准写法容州古城",
+   "line": 25,
+   "t": 368.39,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "一窥",
+   "new": "一看",
+   "level": "L",
+   "evidence": "06:23 疑为'一看'，存疑",
+   "line": 26,
+   "t": 383.23,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "南方黑芝麻湖",
+   "new": "南方黑芝麻糊",
+   "level": "H",
+   "evidence": "06:38 品牌名南方黑芝麻糊",
+   "line": 27,
+   "t": 398.08,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "一个羞愧的存在",
+   "new": "一个羞耻的存在",
+   "level": "L",
+   "evidence": "06:38 语义存疑，疑为'羞耻'，存疑",
+   "line": 27,
+   "t": 398.08,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "做人看鲸鱼",
+   "new": "坐船看鲸鱼",
+   "level": "M",
+   "evidence": "06:45 涠洲岛坐船看鲸鱼，'做人'为同音误写",
+   "line": 28,
+   "t": 405.9,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "长大里呢",
+   "new": "长大了呢",
+   "level": "H",
+   "evidence": "07:01 同音误写",
+   "line": 29,
+   "t": 421.66,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "青州的铜牌",
+   "new": "钦州的铜牌",
+   "level": "H",
+   "evidence": "07:18 钦州，同音误写",
+   "line": 31,
+   "t": 438.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "不括民宿",
+   "new": "包括民宿",
+   "level": "H",
+   "evidence": "07:18 包括民宿，同音误写",
+   "line": 31,
+   "t": 438.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "摆设",
+   "new": "北海",
+   "level": "M",
+   "evidence": "07:18 上下文为北海，同音误写",
+   "line": 31,
+   "t": 438.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "玩玩加减",
+   "new": "玩玩加点",
+   "level": "M",
+   "evidence": "07:34 自费加点，'减'为误写",
+   "line": 32,
+   "t": 454.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "新场",
+   "new": "新招",
+   "level": "L",
+   "evidence": "07:46 疑为'新招'，存疑",
+   "line": 33,
+   "t": 466.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "景东店",
+   "new": "景中店",
+   "level": "H",
+   "evidence": "07:46 景区中购物店，景中店",
+   "line": 33,
+   "t": 466.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "雪箱",
+   "new": "雪乡",
+   "level": "H",
+   "evidence": "07:46 压缩雪乡时间，同音误写",
+   "line": 33,
+   "t": 466.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "空蒙改骗",
+   "new": "坑蒙拐骗",
+   "level": "H",
+   "evidence": "07:46 成语坑蒙拐骗",
+   "line": 33,
+   "t": 466.26,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "宿溪徒步",
+   "new": "溯溪徒步",
+   "level": "H",
+   "evidence": "08:01 户外术语溯溪",
+   "line": 35,
+   "t": 481.12,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大鲁谷村",
+   "new": "大芦村",
+   "level": "H",
+   "evidence": "08:18 灵山县大芦村，标准写法",
+   "line": 36,
+   "t": 498.24,
+   "valid": false,
+   "reject_reason": "old 不在字幕里"
+  },
+  {
+   "op": "replace",
+   "old": "大陆村",
+   "new": "大芦村",
+   "level": "H",
+   "evidence": "08:18 同段指大芦村",
+   "line": 36,
+   "t": 498.24,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "广西银联第一村",
+   "new": "广西楹联第一村",
+   "level": "H",
+   "evidence": "08:18 大芦村为楹联第一村，'银联'为同音误写",
+   "line": 36,
+   "t": 498.24,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "几百幅",
+   "new": "几百年",
+   "level": "M",
+   "evidence": "08:18 疑为'几百年'，存疑",
+   "line": 36,
+   "t": 498.24,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "银联是一个",
+   "new": "楹联是一个",
+   "level": "H",
+   "evidence": "08:18 同段楹联古村落",
+   "line": 36,
+   "t": 498.24,
+   "valid": true
+  }
+ ]
+}

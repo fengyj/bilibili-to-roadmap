@@ -1,0 +1,13 @@
+{"rule": "md", "from": "十二月四号", "to": "12月4号"}
+{"rule": "big", "from": "五十万", "to": "500000"}
+{"rule": "approx_duo", "from": "两万多", "to": "20000多"}
+{"rule": "time", "from": "一点", "to": "1点"}
+{"rule": "big", "from": "两千五", "to": "2500"}
+{"rule": "big", "from": "四千", "to": "4000"}
+{"rule": "year", "from": "二零二二年", "to": "2022年"}
+{"rule": "pct", "from": "百分之四", "to": "4%"}
+{"rule": "big", "from": "一百万", "to": "1000000"}
+{"rule": "big", "from": "四万", "to": "40000"}
+{"rule": "hundred", "from": "一百六一", "to": "101"}
+{"rule": "hundred", "from": "一百六", "to": "106"}
+{"rule": "time", "from": "一点", "to": "1点"}

@@ -1,0 +1,581 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "闪力博",
+   "new": "陕历博",
+   "level": "H",
+   "evidence": "00:23 上下文指陕西历史博物馆，烧录字幕作陕历博",
+   "line": 3,
+   "t": 23.25,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "闪力博",
+   "new": "陕历博",
+   "level": "H",
+   "evidence": "00:37 同上",
+   "line": 4,
+   "t": 37.21,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四段酒店",
+   "new": "四钻酒店",
+   "level": "H",
+   "evidence": "00:52 后文多次出现四钻酒店",
+   "line": 5,
+   "t": 52.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "贴掉",
+   "new": "踢掉",
+   "level": "M",
+   "evidence": "00:52 烧录字幕作踢掉，指酒店毁约",
+   "line": 5,
+   "t": 52.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "历城东谷",
+   "new": "丽呈束谷",
+   "level": "M",
+   "evidence": "01:22 烧录字幕作丽呈束谷酒店",
+   "line": 7,
+   "t": 82.29,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "标烟",
+   "new": "标间",
+   "level": "H",
+   "evidence": "01:22 大床多标间少",
+   "line": 7,
+   "t": 82.29,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "陕立波波",
+   "new": "陕历博",
+   "level": "H",
+   "evidence": "01:36 指陕西历史博物馆，多字",
+   "line": 8,
+   "t": 96.43,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "首作",
+   "new": "手作",
+   "level": "H",
+   "evidence": "01:55 兵马俑手作",
+   "line": 9,
+   "t": 115.42,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "飞遗",
+   "new": "非遗",
+   "level": "H",
+   "evidence": "01:55 非遗大师",
+   "line": 9,
+   "t": 115.42,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "昭陵六郡",
+   "new": "昭陵六骏",
+   "level": "H",
+   "evidence": "03:23 昭陵六骏石刻",
+   "line": 16,
+   "t": 203.63,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "导监司",
+   "new": "导兼司",
+   "level": "M",
+   "evidence": "03:39 导游兼司机",
+   "line": 17,
+   "t": 219.07,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "溜放盐",
+   "new": "少放盐",
+   "level": "M",
+   "evidence": "03:39 做菜少放盐",
+   "line": 17,
+   "t": 219.07,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "保游兼司机",
+   "new": "导游兼司机",
+   "level": "M",
+   "evidence": "04:15 与前文导兼司对应",
+   "line": 20,
+   "t": 255.66,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "师傅站团",
+   "new": "是否占床",
+   "level": "L",
+   "evidence": "04:15 儿童按身高和是否占床区分",
+   "line": 20,
+   "t": 255.66,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "测速",
+   "new": "凑数",
+   "level": "M",
+   "evidence": "05:06 后文凑数的景点",
+   "line": 24,
+   "t": 306.4,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "测速",
+   "new": "凑数",
+   "level": "M",
+   "evidence": "05:21 同上",
+   "line": 25,
+   "t": 321.29,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "带替上岗",
+   "new": "代替上岗",
+   "level": "M",
+   "evidence": "05:33 清扫员代替上岗",
+   "line": 26,
+   "t": 333.44,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "形裁案例",
+   "new": "形成案例",
+   "level": "L",
+   "evidence": "05:49 语义疑为形成案例",
+   "line": 27,
+   "t": 349.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "观心课堂",
+   "new": "观星课堂",
+   "level": "H",
+   "evidence": "06:29 天文老师带观星",
+   "line": 31,
+   "t": 389.73,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "正美保西湖影城",
+   "new": "镇北堡西部影城",
+   "level": "M",
+   "evidence": "06:48 宁夏景点镇北堡西部影城",
+   "line": 32,
+   "t": 408.5,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "贺兰山岩化",
+   "new": "贺兰山岩画",
+   "level": "H",
+   "evidence": "06:48 贺兰山岩画",
+   "line": 32,
+   "t": 408.5,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "下滩村",
+   "new": "沙坡头",
+   "level": "L",
+   "evidence": "06:48 疑为沙坡头相关村名",
+   "line": 32,
+   "t": 408.5,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四转酒店",
+   "new": "四钻酒店",
+   "level": "H",
+   "evidence": "06:48 钻级酒店",
+   "line": 32,
+   "t": 408.5,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "烧明成人风团",
+   "new": "二十人成人封团",
+   "level": "L",
+   "evidence": "06:48 疑为二十人封团",
+   "line": 32,
+   "t": 408.5,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "过榜湿地",
+   "new": "郭莽湿地",
+   "level": "M",
+   "evidence": "07:37 甘南郭莽湿地",
+   "line": 35,
+   "t": 457.41,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "格尔济寺",
+   "new": "格尔底寺",
+   "level": "M",
+   "evidence": "07:37 郎木寺格尔底寺",
+   "line": 35,
+   "t": 457.41,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "若干花湖",
+   "new": "若尔盖花湖",
+   "level": "H",
+   "evidence": "07:37 若尔盖花湖",
+   "line": 35,
+   "t": 457.41,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "扎旮",
+   "new": "扎尕那",
+   "level": "H",
+   "evidence": "07:37 甘南扎尕那",
+   "line": 35,
+   "t": 457.41,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "推角的米拉",
+   "new": "推角的米拉",
+   "level": "L",
+   "evidence": "07:37 疑为米拉日巴佛阁",
+   "line": 35,
+   "t": 457.41,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "热巴弗格",
+   "new": "日巴佛阁",
+   "level": "M",
+   "evidence": "07:55 米拉日巴佛阁",
+   "line": 36,
+   "t": 475.0,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四转",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "07:55 钻级酒店",
+   "line": 36,
+   "t": 475.0,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "迦浪河",
+   "new": "加浪河",
+   "level": "L",
+   "evidence": "07:58 疑为海南加浪河",
+   "line": 37,
+   "t": 478.94,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "江板",
+   "new": "桨板",
+   "level": "H",
+   "evidence": "07:58 桨板体验",
+   "line": 37,
+   "t": 478.94,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "黄河湾",
+   "new": "后海湾",
+   "level": "M",
+   "evidence": "07:58 海南后海湾冲浪",
+   "line": 37,
+   "t": 478.94,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "丹家鱼排",
+   "new": "疍家鱼排",
+   "level": "H",
+   "evidence": "08:21 疍家鱼排",
+   "line": 38,
+   "t": 501.58,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "雅诺达",
+   "new": "呀诺达",
+   "level": "H",
+   "evidence": "08:21 海南呀诺达",
+   "line": 38,
+   "t": 501.58,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "青子",
+   "new": "亲子",
+   "level": "H",
+   "evidence": "08:37 五岁以上亲子",
+   "line": 39,
+   "t": 517.06,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大彩蛋",
+   "new": "大柴旦",
+   "level": "H",
+   "evidence": "08:55 青海大柴旦",
+   "line": 41,
+   "t": 535.0,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "水塘雅丹",
+   "new": "水上雅丹",
+   "level": "H",
+   "evidence": "08:55 水上雅丹",
+   "line": 41,
+   "t": 535.0,
+   "valid": false,
+   "reject_reason": "old 不在字幕里"
+  },
+  {
+   "op": "replace",
+   "old": "细材洁料",
+   "new": "西台吉乃尔",
+   "level": "L",
+   "evidence": "08:55 疑为西台吉乃尔湖",
+   "line": 41,
+   "t": 535.0,
+   "valid": false,
+   "reject_reason": "old 不在字幕里"
+  },
+  {
+   "op": "replace",
+   "old": "鸣沙滩",
+   "new": "鸣沙山",
+   "level": "H",
+   "evidence": "08:55 鸣沙山月牙泉",
+   "line": 41,
+   "t": 535.0,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "珠尔山",
+   "new": "卓尔山",
+   "level": "H",
+   "evidence": "08:55 祁连卓尔山",
+   "line": 41,
+   "t": 535.0,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大漠风雨调的首座",
+   "new": "大漠风情园的首座",
+   "level": "L",
+   "evidence": "08:55 疑为景点名",
+   "line": 41,
+   "t": 535.0,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "阿克赛",
+   "new": "阿克塞",
+   "level": "H",
+   "evidence": "08:55 阿克塞石油小镇",
+   "line": 41,
+   "t": 535.0,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "新价比",
+   "new": "性价比",
+   "level": "H",
+   "evidence": "09:11 性价比",
+   "line": 42,
+   "t": 551.7,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "青干县",
+   "new": "青甘线",
+   "level": "H",
+   "evidence": "09:11 青甘大环线",
+   "line": 42,
+   "t": 551.7,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "六娃",
+   "new": "遛娃",
+   "level": "H",
+   "evidence": "09:27 遛娃必打卡",
+   "line": 43,
+   "t": 567.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "波兰",
+   "new": "乌兰布统",
+   "level": "L",
+   "evidence": "09:27 疑为草原名",
+   "line": 43,
+   "t": 567.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五转",
+   "new": "五钻",
+   "level": "H",
+   "evidence": "09:56 钻级酒店",
+   "line": 46,
+   "t": 596.15,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四转",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "09:56 钻级酒店",
+   "line": 46,
+   "t": 596.15,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三转",
+   "new": "三钻",
+   "level": "H",
+   "evidence": "09:56 钻级酒店",
+   "line": 46,
+   "t": 596.15,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "碧罗塔",
+   "new": "碧螺塔",
+   "level": "H",
+   "evidence": "09:56 秦皇岛碧螺塔海上公园",
+   "line": 46,
+   "t": 596.15,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "烧人精品团",
+   "new": "散人精品团",
+   "level": "L",
+   "evidence": "10:12 疑为散拼精品团",
+   "line": 47,
+   "t": 612.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四赚",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "10:12 钻级酒店",
+   "line": 47,
+   "t": 612.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "森公园",
+   "new": "森林公园",
+   "level": "H",
+   "evidence": "10:28 张家界森林公园",
+   "line": 48,
+   "t": 628.25,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "蒙东河漂流",
+   "new": "猛洞河漂流",
+   "level": "H",
+   "evidence": "10:28 湘西猛洞河漂流",
+   "line": 48,
+   "t": 628.25,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "喊的",
+   "new": "含的",
+   "level": "H",
+   "evidence": "10:28 小交通都含",
+   "line": 48,
+   "t": 628.25,
+   "valid": true
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 19,
+   "t": 241.7,
+   "old": "无端",
+   "new": "武断",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@241s「所以武断点说」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 27,
+   "t": 340.24,
+   "old": "形成",
+   "new": "行程",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@340s「有的行程上也叫土司城」"
+  }
+ ]
+}

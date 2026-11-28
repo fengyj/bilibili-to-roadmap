@@ -1,0 +1,14 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 35,
+   "t": 505.72,
+   "old": "他",
+   "new": "它",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@512s「其它三天的中餐都是50元的简餐」"
+  }
+ ]
+}

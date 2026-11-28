@@ -1,0 +1,24 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 3,
+   "t": 35.78,
+   "old": "的",
+   "new": "地",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@46s「明白地表达出来是两个概念」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 38,
+   "t": 561.7,
+   "old": "的",
+   "new": "得",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@575s「莫篝火晚会然后第四天全天得玩沙漠」"
+  }
+ ]
+}

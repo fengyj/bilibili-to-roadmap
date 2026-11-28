@@ -1,0 +1,74 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 3,
+   "t": 28.67,
+   "old": "树榆",
+   "new": "叔虞",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@35s「纪念晋国开国诸侯唐叔虞的祠堂」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 6,
+   "t": 77.66,
+   "old": "羔阳",
+   "new": "高洋",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@80s「曾经是北齐那个王八蛋家族高洋的爹」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 11,
+   "t": 149.8,
+   "old": "他",
+   "new": "它",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@150s「其它的没价值一般」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 39,
+   "t": 551.15,
+   "old": "郊",
+   "new": "交",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@564s「卦山在交城」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 42,
+   "t": 594.76,
+   "old": "做",
+   "new": "作",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@596s「有特别多的名人作的和酒有关的字画」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 42,
+   "t": 594.76,
+   "old": "作",
+   "new": "做",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@606s「但是做为景区不至于4A」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 43,
+   "t": 608.54,
+   "old": "化相",
+   "new": "画像",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@610s「最后一个是汉画像石博物馆」"
+  }
+ ]
+}

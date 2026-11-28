@@ -1,0 +1,24 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 29,
+   "t": 403.56,
+   "old": "他",
+   "new": "她",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@404s「让她带队去吧餐」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 52,
+   "t": 738.95,
+   "old": "他",
+   "new": "它",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@740s「但是它的花期很短」"
+  }
+ ]
+}

@@ -1,0 +1,310 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "景郊",
+   "new": "景交",
+   "level": "H",
+   "evidence": "00:28 上下文指景区内部交通",
+   "line": 3,
+   "t": 28.43,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "紧郊票",
+   "new": "景交票",
+   "level": "H",
+   "evidence": "00:28 与景交对应",
+   "line": 3,
+   "t": 28.43,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "无从上天",
+   "new": "直冲上天",
+   "level": "M",
+   "evidence": "00:44 百龙天梯语境",
+   "line": 4,
+   "t": 44.77,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "QI地期",
+   "new": "前几期",
+   "level": "M",
+   "evidence": "01:13 上下文指往期视频",
+   "line": 6,
+   "t": 73.95,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "湘君",
+   "new": "湘军",
+   "level": "H",
+   "evidence": "01:47 后文接左宗棠，指湘军",
+   "line": 8,
+   "t": 107.84,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "湘江夜画",
+   "new": "湘江夜话",
+   "level": "H",
+   "evidence": "01:47 林则徐与左宗棠典故",
+   "line": 8,
+   "t": 107.84,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "长沙会站",
+   "new": "长沙会战",
+   "level": "H",
+   "evidence": "02:05 历史事件",
+   "line": 9,
+   "t": 125.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "早买早伸直",
+   "new": "早买早升值",
+   "level": "H",
+   "evidence": "02:22 朱砂营销话术",
+   "line": 10,
+   "t": 142.32,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "营霄",
+   "new": "营销",
+   "level": "H",
+   "evidence": "02:53 天门山营销",
+   "line": 12,
+   "t": 173.23,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "宝凤湖",
+   "new": "宝峰湖",
+   "level": "H",
+   "evidence": "04:23 标准景区名",
+   "line": 18,
+   "t": 263.89,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "北龙天梯",
+   "new": "百龙天梯",
+   "level": "H",
+   "evidence": "04:23 标准景点名",
+   "line": 18,
+   "t": 263.89,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "国家电级",
+   "new": "国家5A级",
+   "level": "M",
+   "evidence": "04:38 景区评级",
+   "line": 19,
+   "t": 278.53,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "暗店",
+   "new": "暗店",
+   "level": "L",
+   "evidence": "05:17 疑为暗店/擦边店，存疑",
+   "line": 22,
+   "t": 317.29,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "景中殿",
+   "new": "景中店",
+   "level": "H",
+   "evidence": "05:17 景区内购物店",
+   "line": 22,
+   "t": 317.29,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "购物知识",
+   "new": "购物之实",
+   "level": "M",
+   "evidence": "05:17 以景区之名行购物之实",
+   "line": 22,
+   "t": 317.29,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "土家风情员",
+   "new": "土家风情园",
+   "level": "H",
+   "evidence": "06:18 景点名",
+   "line": 26,
+   "t": 378.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "万福温泉",
+   "new": "万福温泉",
+   "level": "L",
+   "evidence": "07:00 与后文万福温泉一致，存疑",
+   "line": 30,
+   "t": 420.01,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "西部老街",
+   "new": "溪布老街",
+   "level": "H",
+   "evidence": "08:13 张家界著名街区",
+   "line": 35,
+   "t": 493.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "歌湖晚会",
+   "new": "歌舞晚会",
+   "level": "H",
+   "evidence": "08:13 酒吧民宿配套演出",
+   "line": 35,
+   "t": 493.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "张家界地缝",
+   "new": "张家界地缝",
+   "level": "L",
+   "evidence": "08:27 疑为朝阳地缝，存疑",
+   "line": 36,
+   "t": 507.99,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "盐城后",
+   "new": "沿城后",
+   "level": "L",
+   "evidence": "08:43 疑为沿城后，存疑",
+   "line": 37,
+   "t": 523.37,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "茅檐河漂流",
+   "new": "茅岩河漂流",
+   "level": "H",
+   "evidence": "09:22 标准景点名",
+   "line": 41,
+   "t": 562.73,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "军事画院",
+   "new": "军声画院",
+   "level": "H",
+   "evidence": "09:52 标准景点名",
+   "line": 43,
+   "t": 592.87,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "李君生",
+   "new": "李军声",
+   "level": "H",
+   "evidence": "09:52 砂石画创始人",
+   "line": 43,
+   "t": 592.87,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "七十二七楼",
+   "new": "七十二奇楼",
+   "level": "H",
+   "evidence": "10:18 标准景点名",
+   "line": 45,
+   "t": 618.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五陵三",
+   "new": "五雷山",
+   "level": "H",
+   "evidence": "10:32 张家界道教名山",
+   "line": 46,
+   "t": 632.43,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大拥古城",
+   "new": "大庸古城",
+   "level": "H",
+   "evidence": "10:47 标准景点名",
+   "line": 47,
+   "t": 647.69,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "红岩岭",
+   "new": "红岩岭",
+   "level": "L",
+   "evidence": "11:29 疑为红岩岭，存疑",
+   "line": 50,
+   "t": 689.82,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "高空华索",
+   "new": "高空滑索",
+   "level": "H",
+   "evidence": "11:29 户外项目",
+   "line": 50,
+   "t": 689.82,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "点击",
+   "new": "景点",
+   "level": "H",
+   "evidence": "11:29 户外景点",
+   "line": 50,
+   "t": 689.82,
+   "valid": true
+  }
+ ]
+}

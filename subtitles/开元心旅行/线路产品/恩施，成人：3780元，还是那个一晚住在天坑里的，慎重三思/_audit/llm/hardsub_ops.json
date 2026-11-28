@@ -1,0 +1,44 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 1,
+   "t": 0.25,
+   "old": "得",
+   "new": "的",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@9s「效果也不一定出的来」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 20,
+   "t": 254.97,
+   "old": "在",
+   "new": "再",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@266s「不够摔的再自己买」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 25,
+   "t": 327.05,
+   "old": "悬陆",
+   "new": "玄鹿",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@336s「徒步鹿院坪的玄鹿地缝」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 27,
+   "t": 362.38,
+   "old": "坐",
+   "new": "做",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@374s「上去我们是做电梯的」"
+  }
+ ]
+}

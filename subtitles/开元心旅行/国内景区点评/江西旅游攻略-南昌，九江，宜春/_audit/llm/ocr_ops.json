@@ -1,0 +1,14 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "浊江溶洞",
+   "new": "酌江溶洞",
+   "level": "H",
+   "line": 31,
+   "t": 415.8,
+   "evidence": "OCR@417.3s 画面写着「酌江溶洞」",
+   "valid": true
+  }
+ ]
+}

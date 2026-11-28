@@ -1,0 +1,134 @@
+{
+ "issues": [
+  {
+   "line": 3,
+   "span": "一一",
+   "guess": "一种",
+   "kind": "D",
+   "why": "重复吐字，应为「一种」",
+   "conf": 0.9
+  },
+  {
+   "line": 3,
+   "span": "是是不天天水",
+   "guess": "是不带天水",
+   "kind": "D",
+   "why": "串行重复，应为「是不带天水」",
+   "conf": 0.85
+  },
+  {
+   "line": 5,
+   "span": "古a硬核",
+   "guess": "很硬核",
+   "kind": "D",
+   "why": "夹杂乱码字符，语义不通",
+   "conf": 0.8
+  },
+  {
+   "line": 9,
+   "span": "行成",
+   "guess": "行程",
+   "kind": "C",
+   "why": "「行成」应为「行程」",
+   "conf": 0.9
+  },
+  {
+   "line": 11,
+   "span": "高大无",
+   "guess": "高大威猛",
+   "kind": "D",
+   "why": "半句被腰斩，语义不完整",
+   "conf": 0.7
+  },
+  {
+   "line": 12,
+   "span": "安州藏区",
+   "guess": "安多藏区",
+   "kind": "C",
+   "why": "前文均作「安多藏区」",
+   "conf": 0.9
+  },
+  {
+   "line": 13,
+   "span": "有四有古城",
+   "guess": "有寺有古城",
+   "kind": "A",
+   "why": "「四」应为「寺」，指寺庙",
+   "conf": 0.85
+  },
+  {
+   "line": 15,
+   "span": "这景年",
+   "guess": "这几年",
+   "kind": "D",
+   "why": "吐字错误，应为「这几年」",
+   "conf": 0.8
+  },
+  {
+   "line": 16,
+   "span": "两个市",
+   "guess": "两个寺",
+   "kind": "A",
+   "why": "指镇上的两座寺庙，应为「寺」",
+   "conf": 0.9
+  },
+  {
+   "line": 17,
+   "span": "提拔",
+   "guess": "打理",
+   "kind": "A",
+   "why": "高僧定期打理头发，非「提拔」",
+   "conf": 0.6
+  },
+  {
+   "line": 9,
+   "span": "行成雷同",
+   "guess": "行程雷同",
+   "kind": "A",
+   "why": "「行成」应为「行程」",
+   "conf": 0.85
+  }
+ ],
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 9,
+   "t": 99.95,
+   "old": "行成",
+   "new": "行程",
+   "level": "H",
+   "valid": true,
+   "evidence": "C｜hardsub@99s「来以后所以我总是强调好的行程雷同的地方不要过多下一个景点」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 12,
+   "t": 138.91,
+   "old": "安州藏区",
+   "new": "安多藏区",
+   "level": "H",
+   "valid": true,
+   "evidence": "C｜hardsub@138s「佛教的寺庙其实感觉还是很好奇的所以这个景点虽然算不上硬核」；全片用法：安多藏区×2 / 安州藏区×1"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 16,
+   "t": 203.18,
+   "old": "两个市",
+   "new": "两个寺",
+   "level": "H",
+   "valid": true,
+   "evidence": "A｜hardsub@203s「个寺实际上是浑然一体的既然一分为二了也就开了两个门在收费」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 9,
+   "t": 99.95,
+   "old": "行成雷同",
+   "new": "行程雷同",
+   "level": "H",
+   "valid": true,
+   "evidence": "A｜hardsub@99s「来以后所以我总是强调好的行程雷同的地方不要过多下一个景点」"
+  }
+ ]
+}

@@ -1,0 +1,341 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "澄江花石地",
+   "new": "澄江化石地",
+   "level": "H",
+   "evidence": "00:00 烧录字幕与常识均为澄江化石地",
+   "line": 1,
+   "t": 0.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "罗屏",
+   "new": "罗平",
+   "level": "H",
+   "evidence": "00:14 上下文油菜花/金鸡峰丛即罗平",
+   "line": 2,
+   "t": 14.53,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "喀斯的蜂虫",
+   "new": "喀斯特峰丛",
+   "level": "H",
+   "evidence": "00:14 喀斯特峰丛为罗平地貌",
+   "line": 2,
+   "t": 14.53,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "金鸡峰虫",
+   "new": "金鸡峰丛",
+   "level": "H",
+   "evidence": "00:14 标准景点名金鸡峰丛",
+   "line": 2,
+   "t": 14.53,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "万象城风度酒店",
+   "new": "万象城枫渡酒店",
+   "level": "H",
+   "evidence": "01:13 烧录字幕作枫渡酒店",
+   "line": 6,
+   "t": 73.89,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "城乡化世纪自然博物馆",
+   "new": "澄江化石地自然博物馆",
+   "level": "H",
+   "evidence": "01:13 烧录字幕与上下文均为澄江化石地自然博物馆",
+   "line": 6,
+   "t": 73.89,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "侯星光",
+   "new": "侯先光",
+   "level": "H",
+   "evidence": "01:28 烧录字幕作侯先光",
+   "line": 7,
+   "t": 88.69,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "茂天山",
+   "new": "帽天山",
+   "level": "H",
+   "evidence": "01:28 烧录字幕作帽天山",
+   "line": 7,
+   "t": 88.69,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "城乡化湿地",
+   "new": "澄江化石地",
+   "level": "H",
+   "evidence": "01:58 承接上文澄江化石地博物馆",
+   "line": 9,
+   "t": 118.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "湘会桥",
+   "new": "乡会桥",
+   "level": "H",
+   "evidence": "02:44 建水乡会桥车站",
+   "line": 12,
+   "t": 164.88,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "法师车站",
+   "new": "法式车站",
+   "level": "H",
+   "evidence": "03:01 1936年建的法式车站",
+   "line": 13,
+   "t": 181.0,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "福源大酒店",
+   "new": "福源大酒店",
+   "level": "L",
+   "evidence": "03:15 酒店名拿不准，暂存疑",
+   "line": 14,
+   "t": 195.38,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "六大街",
+   "new": "临安路",
+   "level": "L",
+   "evidence": "03:46 建水古城主街疑为临安路，拿不准",
+   "line": 16,
+   "t": 226.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "岳阳梯田",
+   "new": "元阳梯田",
+   "level": "H",
+   "evidence": "05:26 上下文均为元阳梯田",
+   "line": 23,
+   "t": 326.06,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "涉级",
+   "new": "世界",
+   "level": "M",
+   "evidence": "06:03 疑为世界遗产五个重点村寨",
+   "line": 26,
+   "t": 363.16,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "蘑菇屋",
+   "new": "蘑菇房",
+   "level": "H",
+   "evidence": "06:03 哈尼族蘑菇房",
+   "line": 26,
+   "t": 363.16,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "红河旱地梯田",
+   "new": "红河哈尼梯田",
+   "level": "H",
+   "evidence": "06:18 世界遗产名为红河哈尼梯田",
+   "line": 27,
+   "t": 378.72,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "巴达",
+   "new": "坝达",
+   "level": "H",
+   "evidence": "06:36 元阳梯田观景台坝达",
+   "line": 28,
+   "t": 396.12,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "巴达日落",
+   "new": "坝达日落",
+   "level": "H",
+   "evidence": "06:59 同上",
+   "line": 30,
+   "t": 419.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "元阳云上梯田酒店",
+   "new": "元阳云上梯田酒店",
+   "level": "L",
+   "evidence": "07:22 酒店名拿不准，暂存疑",
+   "line": 32,
+   "t": 442.19,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "多西树",
+   "new": "多依树",
+   "level": "H",
+   "evidence": "07:38 多依树看日出",
+   "line": 33,
+   "t": 458.59,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "多伊树",
+   "new": "多依树",
+   "level": "H",
+   "evidence": "07:38 多依树日出",
+   "line": 33,
+   "t": 458.59,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "坝载",
+   "new": "坝达",
+   "level": "H",
+   "evidence": "08:09 坝达元阳梯田",
+   "line": 35,
+   "t": 489.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "哈达普",
+   "new": "哈尼小镇",
+   "level": "L",
+   "evidence": "08:09 观景台名拿不准，疑为哈尼小镇/阿者科附近",
+   "line": 35,
+   "t": 489.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "伊树",
+   "new": "多依树",
+   "level": "H",
+   "evidence": "08:24 多依树观景台",
+   "line": 36,
+   "t": 504.69,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "哈达普",
+   "new": "哈尼小镇",
+   "level": "L",
+   "evidence": "08:24 同上拿不准",
+   "line": 36,
+   "t": 504.69,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "哈，纳浦",
+   "new": "哈尼小镇",
+   "level": "L",
+   "evidence": "08:40 观景台名拿不准",
+   "line": 37,
+   "t": 520.99,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "金棘峰虫",
+   "new": "金鸡峰丛",
+   "level": "H",
+   "evidence": "09:10 金鸡峰丛",
+   "line": 39,
+   "t": 550.93,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "罗平云之梦",
+   "new": "罗平云之梦",
+   "level": "L",
+   "evidence": "09:27 酒店名拿不准，暂存疑",
+   "line": 40,
+   "t": 567.09,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "国家电警",
+   "new": "国家地理",
+   "level": "M",
+   "evidence": "09:43 疑为国家地理评为最美瀑布",
+   "line": 41,
+   "t": 583.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "罗丝田",
+   "new": "螺丝田",
+   "level": "H",
+   "evidence": "10:13 罗平螺丝田",
+   "line": 43,
+   "t": 613.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "鲜绣花交易市场",
+   "new": "鲜花交易市场",
+   "level": "H",
+   "evidence": "10:46 斗南花市为鲜花交易市场",
+   "line": 45,
+   "t": 646.87,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "斗南花市",
+   "new": "斗南花市",
+   "level": "L",
+   "evidence": "10:46 花市名拿不准，暂存疑",
+   "line": 45,
+   "t": 646.87,
+   "valid": false,
+   "reject_reason": "空或未变"
+  }
+ ]
+}

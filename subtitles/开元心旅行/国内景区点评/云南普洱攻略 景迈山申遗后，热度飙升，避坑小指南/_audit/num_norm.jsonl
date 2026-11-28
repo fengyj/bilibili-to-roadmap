@@ -1,0 +1,6 @@
+{"rule": "big", "from": "五万", "to": "50000"}
+{"rule": "md", "from": "九月十七号", "to": "9月17号"}
+{"rule": "year", "from": "二零一八年", "to": "2018年"}
+{"rule": "hundred", "from": "一百四十六", "to": "146"}
+{"rule": "approx_duo", "from": "一百来", "to": "100来"}
+{"rule": "hundred", "from": "两三百", "to": "300"}

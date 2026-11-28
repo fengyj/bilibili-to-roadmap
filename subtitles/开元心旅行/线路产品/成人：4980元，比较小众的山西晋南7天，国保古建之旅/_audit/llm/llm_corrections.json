@@ -1,0 +1,939 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "大运文化",
+   "new": "大院文化",
+   "level": "H",
+   "evidence": "00:15 上下文讲晋中加入大院文化，且烧录字幕为“大院文化”",
+   "line": 2,
+   "t": 15.25,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三团",
+   "new": "散团",
+   "level": "H",
+   "evidence": "00:44 上下文为太原集合运城散团，烧录字幕亦为“散团”",
+   "line": 4,
+   "t": 44.95,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "买烧明城人风团",
+   "new": "满12名成人封团",
+   "level": "M",
+   "evidence": "00:44 结合后文“满十二名成人风团的精品团”，疑为“满12名成人封团”",
+   "line": 4,
+   "t": 44.95,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "朋式",
+   "new": "方式",
+   "level": "H",
+   "evidence": "00:59 报名的方式，同音误写",
+   "line": 5,
+   "t": 59.39,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "清贤街",
+   "new": "亲贤街",
+   "level": "H",
+   "evidence": "01:13 太原酒店地址，烧录字幕为“亲贤街”",
+   "line": 6,
+   "t": 73.44,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四转",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "01:13 携程四钻酒店，同音误写",
+   "line": 6,
+   "t": 73.44,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "一城仰寺",
+   "new": "一城两寺",
+   "level": "H",
+   "evidence": "01:29 平遥世界文化遗产界定为一城两寺，烧录字幕为“一城两寺”",
+   "line": 7,
+   "t": 89.12,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "以建筑盛",
+   "new": "以建筑胜",
+   "level": "H",
+   "evidence": "01:29 以建筑胜，同音误写",
+   "line": 7,
+   "t": 89.12,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "万福店",
+   "new": "万佛殿",
+   "level": "H",
+   "evidence": "01:45 镇国寺万佛殿，烧录字幕为“万佛殿”",
+   "line": 8,
+   "t": 105.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "万福殿",
+   "new": "万佛殿",
+   "level": "H",
+   "evidence": "02:01 同上，镇国寺万佛殿",
+   "line": 9,
+   "t": 121.5,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "娘家",
+   "new": "梁架",
+   "level": "H",
+   "evidence": "02:01 梁架都是原装的，烧录字幕为“梁架”",
+   "line": 9,
+   "t": 121.5,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "保存资金",
+   "new": "保存至今",
+   "level": "H",
+   "evidence": "02:01 全国唯一保存至今的五代彩塑，烧录字幕为“保存至今”",
+   "line": 9,
+   "t": 121.5,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "一层两室",
+   "new": "一城两寺",
+   "level": "H",
+   "evidence": "02:01 一城两寺中的第二寺双林寺，烧录字幕为“一城两寺”",
+   "line": 9,
+   "t": 121.5,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "第二式",
+   "new": "第二寺",
+   "level": "H",
+   "evidence": "02:01 一城两寺中的第二寺双林寺",
+   "line": 9,
+   "t": 121.5,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "双零四",
+   "new": "双林寺",
+   "level": "H",
+   "evidence": "02:01 双林寺，同音误写",
+   "line": 9,
+   "t": 121.5,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "千伏电",
+   "new": "千佛殿",
+   "level": "H",
+   "evidence": "02:01 双林寺千佛殿，烧录字幕为“千佛殿”",
+   "line": 9,
+   "t": 121.5,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "廉家",
+   "new": "邻家",
+   "level": "H",
+   "evidence": "02:20 很邻家很不官方，烧录字幕为“邻家”",
+   "line": 10,
+   "t": 140.83,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "很多官方",
+   "new": "很不官方",
+   "level": "H",
+   "evidence": "02:20 烧录字幕为“很不官方”，与“很邻家”并列",
+   "line": 10,
+   "t": 140.83,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "韦托",
+   "new": "韦驮",
+   "level": "H",
+   "evidence": "02:20 双林寺韦驮像，专名",
+   "line": 10,
+   "t": 140.83,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "山西市",
+   "new": "山西是",
+   "level": "H",
+   "evidence": "02:38 山西是少数几条依赖导游讲解的线路，同音误写",
+   "line": 11,
+   "t": 158.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "山西县",
+   "new": "山西线",
+   "level": "H",
+   "evidence": "02:38 我们山西线合作的导游，同音误写",
+   "line": 11,
+   "t": 158.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "玄幻山西",
+   "new": "环线山西",
+   "level": "M",
+   "evidence": "02:53 疑为“环线山西”或“还看山西”，上下文为线路介绍",
+   "line": 12,
+   "t": 173.53,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "一城两市",
+   "new": "一城两寺",
+   "level": "H",
+   "evidence": "02:53 一城两寺中的一城平遥古城，烧录字幕为“一城两寺”",
+   "line": 12,
+   "t": 173.53,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "日升仓",
+   "new": "日升昌",
+   "level": "H",
+   "evidence": "03:10 平遥第一家票号日升昌，专名",
+   "line": 13,
+   "t": 190.97,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "火神庙",
+   "new": "火神庙",
+   "level": "L",
+   "evidence": "03:36 平遥有火神庙，但结合“古建博物馆”疑为其他庙，暂标L",
+   "line": 15,
+   "t": 216.8,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "古沟建",
+   "new": "古建",
+   "level": "H",
+   "evidence": "03:36 古建博物馆，多字误写",
+   "line": 15,
+   "t": 216.8,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "又见文华酒店",
+   "new": "又见文华酒店",
+   "level": "L",
+   "evidence": "03:50 平遥有又见文华酒店，但字幕写法待核",
+   "line": 16,
+   "t": 230.62,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "被再排到五a",
+   "new": "被评上5A",
+   "level": "M",
+   "evidence": "04:06 乔家大院被评上5A，同音误写",
+   "line": 17,
+   "t": 246.94,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "十90000平方米",
+   "new": "72万平方米",
+   "level": "M",
+   "evidence": "04:06 紫禁城面积约72万平方米，数字疑听错",
+   "line": 17,
+   "t": 246.94,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "吊带",
+   "new": "调点",
+   "level": "M",
+   "evidence": "04:21 这天安排的调点是，疑为“调点”",
+   "line": 18,
+   "t": 261.29,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "牛过言",
+   "new": "留过言",
+   "level": "H",
+   "evidence": "04:21 有朋友留过言，同音误写",
+   "line": 18,
+   "t": 261.29,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "悬术",
+   "new": "悬塑",
+   "level": "H",
+   "evidence": "04:38 小西天悬塑，专名",
+   "line": 19,
+   "t": 278.09,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "木谷尼治悬术",
+   "new": "木骨泥质悬塑",
+   "level": "M",
+   "evidence": "04:38 悬塑工艺为木骨泥质，疑听错",
+   "line": 19,
+   "t": 278.09,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "悬术绝唱",
+   "new": "悬塑绝唱",
+   "level": "H",
+   "evidence": "04:38 小西天号称悬塑绝唱",
+   "line": 19,
+   "t": 278.09,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "幽幽静山山里",
+   "new": "幽幽静静山里",
+   "level": "M",
+   "evidence": "04:53 多字/听错，疑为“幽幽静静山里”",
+   "line": 20,
+   "t": 293.57,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "玄术",
+   "new": "悬塑",
+   "level": "H",
+   "evidence": "04:53 悬塑，同音误写",
+   "line": 20,
+   "t": 293.57,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "新疆",
+   "new": "晋南",
+   "level": "M",
+   "evidence": "04:53 上下文为晋南美景，疑听错",
+   "line": 20,
+   "t": 293.57,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "万达裕华酒店",
+   "new": "万达悦华酒店",
+   "level": "M",
+   "evidence": "05:09 临汾有万达悦华酒店，同音误写",
+   "line": 21,
+   "t": 309.69,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "入驻",
+   "new": "入住",
+   "level": "H",
+   "evidence": "05:09 入住酒店，同音误写",
+   "line": 21,
+   "t": 309.69,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "前程似转",
+   "new": "携程四钻",
+   "level": "H",
+   "evidence": "05:09 携程四钻，同音误写",
+   "line": 21,
+   "t": 309.69,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "体一句",
+   "new": "提一句",
+   "level": "H",
+   "evidence": "05:25 提一句，同音误写",
+   "line": 22,
+   "t": 325.43,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五爱景区",
+   "new": "5A景区",
+   "level": "H",
+   "evidence": "05:25 5A景区，同音误写",
+   "line": 22,
+   "t": 325.43,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "中山以后",
+   "new": "中午以后",
+   "level": "H",
+   "evidence": "05:58 中午以后，同音误写",
+   "line": 24,
+   "t": 358.02,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "冰冻群",
+   "new": "冰洞群",
+   "level": "H",
+   "evidence": "06:13 云丘山冰洞群，专名",
+   "line": 25,
+   "t": 373.74,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "山溪",
+   "new": "山西",
+   "level": "H",
+   "evidence": "06:13 山西山水自然风光，同音误写",
+   "line": 25,
+   "t": 373.74,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "第四季冰川期",
+   "new": "第四纪冰川期",
+   "level": "H",
+   "evidence": "06:29 第四纪冰川期，术语",
+   "line": 26,
+   "t": 389.88,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "前发现了十四个",
+   "new": "发现了十四个",
+   "level": "M",
+   "evidence": "06:29 多字，疑为“发现了十四个”",
+   "line": 26,
+   "t": 389.88,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "第四篇",
+   "new": "第四天",
+   "level": "H",
+   "evidence": "06:46 第四天介绍完了，同音误写",
+   "line": 27,
+   "t": 406.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "洛夫特酒店",
+   "new": "洛夫特酒店",
+   "level": "L",
+   "evidence": "06:46 云丘山有洛夫特酒店，但字幕写法待核",
+   "line": 27,
+   "t": 406.86,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "携程五传",
+   "new": "携程五钻",
+   "level": "M",
+   "evidence": "06:46 携程五钻，同音误写",
+   "line": 27,
+   "t": 406.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五篆",
+   "new": "五钻",
+   "level": "H",
+   "evidence": "06:46 五钻也是除了贵没缺点，同音误写",
+   "line": 27,
+   "t": 406.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "贵民缺点",
+   "new": "贵没缺点",
+   "level": "H",
+   "evidence": "06:46 除了贵没缺点，同音误写",
+   "line": 27,
+   "t": 406.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "建国博物馆",
+   "new": "晋国博物馆",
+   "level": "H",
+   "evidence": "07:02 依托天马遗址的晋国博物馆，专名",
+   "line": 28,
+   "t": 422.07,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "百年百大",
+   "new": "百年百大",
+   "level": "L",
+   "evidence": "07:02 天马遗址为百年百大考古发现，写法待核",
+   "line": 28,
+   "t": 422.07,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "钓代",
+   "new": "调点",
+   "level": "M",
+   "evidence": "07:18 午餐以后我们去调点后土祠，疑为“调点”",
+   "line": 29,
+   "t": 438.11,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "皇天厚土",
+   "new": "皇天后土",
+   "level": "H",
+   "evidence": "07:18 皇天后土，成语",
+   "line": 29,
+   "t": 438.11,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "厚土祭祀",
+   "new": "后土祭祀",
+   "level": "H",
+   "evidence": "07:18 后土祭祀后土娘娘，专名",
+   "line": 29,
+   "t": 438.11,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "秋风祠",
+   "new": "秋风辞",
+   "level": "H",
+   "evidence": "07:37 汉武帝秋风辞，专名",
+   "line": 30,
+   "t": 457.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "仪式独立感",
+   "new": "遗世独立感",
+   "level": "H",
+   "evidence": "07:37 遗世独立感，成语",
+   "line": 30,
+   "t": 457.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "炎皇风光",
+   "new": "田园风光",
+   "level": "M",
+   "evidence": "07:37 疑为“田园风光”，上下文为田野",
+   "line": 30,
+   "t": 457.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "山溪",
+   "new": "山西",
+   "level": "H",
+   "evidence": "07:37 对山西有不一样的感触，同音误写",
+   "line": 30,
+   "t": 457.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "美朝雅韵酒店",
+   "new": "美豪雅致酒店",
+   "level": "M",
+   "evidence": "07:52 运城有美豪雅致酒店，同音误写",
+   "line": 31,
+   "t": 472.41,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "新城寺转",
+   "new": "携程四钻",
+   "level": "H",
+   "evidence": "07:52 携程四钻，同音误写",
+   "line": 31,
+   "t": 472.41,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "黑州关帝庙",
+   "new": "解州关帝庙",
+   "level": "H",
+   "evidence": "07:52 解州关帝庙，专名",
+   "line": 31,
+   "t": 472.41,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "黑州",
+   "new": "解州",
+   "level": "H",
+   "evidence": "07:52 解州是关公故乡，专名",
+   "line": 31,
+   "t": 472.41,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "七点30000平方米",
+   "new": "7.3万平方米",
+   "level": "M",
+   "evidence": "08:08 解州关帝庙面积约7.3万平方米，数字疑听错",
+   "line": 32,
+   "t": 488.59,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "金华",
+   "new": "精华",
+   "level": "H",
+   "evidence": "08:08 精华的那一块，同音误写",
+   "line": 32,
+   "t": 488.59,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "埃及景区",
+   "new": "5A景区",
+   "level": "M",
+   "evidence": "08:08 疑为“5A景区”，同音误写",
+   "line": 32,
+   "t": 488.59,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "园内道观",
+   "new": "元代道观",
+   "level": "M",
+   "evidence": "08:23 永乐宫为元代道观，疑听错",
+   "line": 33,
+   "t": 503.69,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "崇阳殿",
+   "new": "重阳殿",
+   "level": "H",
+   "evidence": "08:33 永乐宫重阳殿，专名",
+   "line": 34,
+   "t": 513.23,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "营造法事",
+   "new": "营造法式",
+   "level": "H",
+   "evidence": "08:33 宋代《营造法式》，专名",
+   "line": 34,
+   "t": 513.23,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "主建",
+   "new": "主殿",
+   "level": "H",
+   "evidence": "08:33 主殿三清殿，同音误写",
+   "line": 34,
+   "t": 513.23,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "超原图",
+   "new": "朝元图",
+   "level": "H",
+   "evidence": "08:48 永乐宫壁画《朝元图》，专名",
+   "line": 35,
+   "t": 528.69,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "南北双输",
+   "new": "南北双姝",
+   "level": "H",
+   "evidence": "08:48 与敦煌并称南北双姝，专名",
+   "line": 35,
+   "t": 528.69,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "拉锯法",
+   "new": "拉锯法",
+   "level": "L",
+   "evidence": "09:03 壁画搬迁切割法，写法待核",
+   "line": 36,
+   "t": 543.85,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "广仁王庙",
+   "new": "广仁王庙",
+   "level": "L",
+   "evidence": "09:20 标准名称为广仁王庙，但字幕多处写广陵王庙，待核",
+   "line": 38,
+   "t": 560.56,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "木布建筑",
+   "new": "木构建筑",
+   "level": "H",
+   "evidence": "09:20 唐代木构建筑，同音误写",
+   "line": 38,
+   "t": 560.56,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "1点堂",
+   "new": "这一点上",
+   "level": "M",
+   "evidence": "09:20 不过在这一点上都是极其珍贵的，疑听错",
+   "line": 38,
+   "t": 560.56,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "必达卡地",
+   "new": "必打卡地",
+   "level": "H",
+   "evidence": "09:39 必打卡地，多字误写",
+   "line": 39,
+   "t": 579.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "美涛雅居酒店",
+   "new": "美豪雅致酒店",
+   "level": "M",
+   "evidence": "09:39 同前，运城美豪雅致酒店",
+   "line": 39,
+   "t": 579.86,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "不走回合路",
+   "new": "不走回头路",
+   "level": "H",
+   "evidence": "09:39 不走回头路，同音误写",
+   "line": 39,
+   "t": 579.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五转",
+   "new": "五钻",
+   "level": "H",
+   "evidence": "09:39 云丘山那晚是五钻，同音误写",
+   "line": 39,
+   "t": 579.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四转",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "09:39 其他是四钻，同音误写",
+   "line": 39,
+   "t": 579.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "晚餐之旅",
+   "new": "晚餐自理",
+   "level": "H",
+   "evidence": "09:53 晚餐自理，同音误写",
+   "line": 40,
+   "t": 593.64,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "瓦当踏印",
+   "new": "瓦当拓印",
+   "level": "H",
+   "evidence": "09:53 瓦当拓印体验，同音误写",
+   "line": 40,
+   "t": 593.64,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "悬殊",
+   "new": "悬塑",
+   "level": "H",
+   "evidence": "09:53 看悬塑的小西天，同音误写",
+   "line": 40,
+   "t": 593.64,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "虎口",
+   "new": "壶口",
+   "level": "H",
+   "evidence": "09:53 壶口瀑布，同音误写",
+   "line": 40,
+   "t": 593.64,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "静国博物馆",
+   "new": "晋国博物馆",
+   "level": "H",
+   "evidence": "10:11 晋国博物馆，同音误写",
+   "line": 41,
+   "t": 611.06,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "观帝庙",
+   "new": "关帝庙",
+   "level": "H",
+   "evidence": "10:11 最大的关帝庙，同音误写",
+   "line": 41,
+   "t": 611.06,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "南北双数",
+   "new": "南北双姝",
+   "level": "H",
+   "evidence": "10:11 壁画南北双姝，同音误写",
+   "line": 41,
+   "t": 611.06,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "广陵王庙",
+   "new": "广仁王庙",
+   "level": "H",
+   "evidence": "10:11 唯一唐代木构道教建筑广仁王庙，专名",
+   "line": 41,
+   "t": 611.06,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "结合日期",
+   "new": "集合日期",
+   "level": "H",
+   "evidence": "10:27 集合日期是6月1号，同音误写",
+   "line": 42,
+   "t": 627.38,
+   "valid": true
+  }
+ ]
+}

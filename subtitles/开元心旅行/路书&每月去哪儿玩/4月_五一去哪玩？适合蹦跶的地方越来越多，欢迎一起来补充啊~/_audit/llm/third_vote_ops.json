@@ -1,0 +1,16 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "进入风水期",
+   "new": "进入丰水期",
+   "level": "H",
+   "evidence": "第三票：烧录「进入丰水期」全片 2 次 / ASR「进入风水期」1 次",
+   "line": 32,
+   "t": 496.33,
+   "valid": true
+  }
+ ],
+ "pairs": 24,
+ "asr_confirmed": 0
+}

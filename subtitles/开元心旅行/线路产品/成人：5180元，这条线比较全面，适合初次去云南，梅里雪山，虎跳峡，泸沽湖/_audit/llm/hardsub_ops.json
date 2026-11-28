@@ -1,0 +1,44 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 4,
+   "t": 48.04,
+   "old": "拍拍",
+   "new": "排排",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@57s「梅里雪山全部排排站」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 9,
+   "t": 120.76,
+   "old": "清清",
+   "new": "轻轻",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@136s「坐着猪槽船随着湖水轻轻的晃荡門」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 25,
+   "t": 373.75,
+   "old": "的",
+   "new": "地",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@384s「黑暗中大家都在静静地等候」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 26,
+   "t": 389.79,
+   "old": "向",
+   "new": "像",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@392s「然后金光像流动的熔金」"
+  }
+ ]
+}

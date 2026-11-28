@@ -1,0 +1,544 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "伊尼",
+   "new": "伊犁",
+   "level": "H",
+   "evidence": "00:00 上下文为呼伦贝尔和伊犁，烧录字幕亦作伊犁",
+   "line": 1,
+   "t": 0.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "突进六娃",
+   "new": "",
+   "level": "L",
+   "evidence": "00:00 疑为ASR误识别，无法确定原词",
+   "line": 1,
+   "t": 0.13,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "四、整天形成",
+   "new": "四整天行程",
+   "level": "H",
+   "evidence": "00:14 烧录字幕作4整天行程",
+   "line": 2,
+   "t": 14.95,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "枫林蜂丛",
+   "new": "峰林峰丛",
+   "level": "H",
+   "evidence": "00:30 喀斯特峰林峰丛地貌",
+   "line": 3,
+   "t": 30.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "风铃",
+   "new": "峰林",
+   "level": "H",
+   "evidence": "00:30 上下文为峰林与漓江",
+   "line": 3,
+   "t": 30.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "烧人精品团",
+   "new": "12人精品团",
+   "level": "H",
+   "evidence": "00:47 烧录字幕作12人精品团",
+   "line": 4,
+   "t": 47.12,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "风团",
+   "new": "成团",
+   "level": "H",
+   "evidence": "00:47 满十二名成人成团",
+   "line": 4,
+   "t": 47.12,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三湖酒店",
+   "new": "杉湖酒店",
+   "level": "H",
+   "evidence": "01:15 烧录字幕作桂林杉湖酒店",
+   "line": 6,
+   "t": 75.39,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四转",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "01:15 携程四钻酒店",
+   "line": 6,
+   "t": 75.39,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "泥江",
+   "new": "漓江",
+   "level": "H",
+   "evidence": "01:28 漓江百里画廊",
+   "line": 7,
+   "t": 88.49,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "百泥画廊",
+   "new": "百里画廊",
+   "level": "M",
+   "evidence": "01:28 漓江百里画廊",
+   "line": 7,
+   "t": 88.49,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "金华段",
+   "new": "精华段",
+   "level": "H",
+   "evidence": "01:50 漓江精华段",
+   "line": 9,
+   "t": 110.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "杨朔",
+   "new": "阳朔",
+   "level": "H",
+   "evidence": "01:50 地名阳朔",
+   "line": 9,
+   "t": 110.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小泥江",
+   "new": "小漓江",
+   "level": "H",
+   "evidence": "01:50 漓江",
+   "line": 9,
+   "t": 110.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "木盘山码头",
+   "new": "磨盘山码头",
+   "level": "H",
+   "evidence": "02:07 磨盘山码头",
+   "line": 10,
+   "t": 127.18,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "珠江码头",
+   "new": "竹江码头",
+   "level": "H",
+   "evidence": "02:07 竹江码头",
+   "line": 10,
+   "t": 127.18,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "有有的和店的",
+   "new": "有油的和电的",
+   "level": "H",
+   "evidence": "02:36 烧录字幕作有油的和电的两种",
+   "line": 12,
+   "t": 156.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "炉底岩",
+   "new": "芦笛岩",
+   "level": "H",
+   "evidence": "02:51 芦笛岩",
+   "line": 13,
+   "t": 171.4,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "灌岩",
+   "new": "冠岩",
+   "level": "H",
+   "evidence": "02:51 冠岩",
+   "line": 13,
+   "t": 171.4,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "利期",
+   "new": "",
+   "level": "L",
+   "evidence": "02:51 疑为点评/历期，无法确定",
+   "line": 13,
+   "t": 171.4,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "钟芦笛岩",
+   "new": "中芦笛岩",
+   "level": "H",
+   "evidence": "03:06 三个中芦笛岩开发最早",
+   "line": 14,
+   "t": 186.11,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三个钟银子岩",
+   "new": "三个中银子岩",
+   "level": "H",
+   "evidence": "03:06 三个中银子岩",
+   "line": 14,
+   "t": 186.11,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "同溶洞",
+   "new": "溶洞",
+   "level": "L",
+   "evidence": "03:38 疑多字，恩施溶洞",
+   "line": 16,
+   "t": 218.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "美豪酒店",
+   "new": "美豪酒店",
+   "level": "L",
+   "evidence": "03:38 酒店名待核",
+   "line": 16,
+   "t": 218.61,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "似转",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "03:51 携程四钻",
+   "line": 17,
+   "t": 231.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "玉济河漂店",
+   "new": "遇龙河漂流",
+   "level": "L",
+   "evidence": "03:51 疑为遇龙河附近酒店，无法确定",
+   "line": 17,
+   "t": 231.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "玉龙河",
+   "new": "遇龙河",
+   "level": "H",
+   "evidence": "04:06 遇龙河漂流",
+   "line": 18,
+   "t": 246.21,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "山水贾桂林",
+   "new": "山水甲桂林",
+   "level": "H",
+   "evidence": "04:06 阳朔山水甲桂林",
+   "line": 18,
+   "t": 246.21,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五脏转场",
+   "new": "五脏翻腾",
+   "level": "L",
+   "evidence": "04:21 疑为五脏翻腾",
+   "line": 19,
+   "t": 261.58,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "筏枝",
+   "new": "筏子",
+   "level": "M",
+   "evidence": "04:21 坐在筏子上",
+   "line": 19,
+   "t": 261.58,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "金银桥",
+   "new": "金龙桥",
+   "level": "M",
+   "evidence": "04:51 遇龙河漂流段名，疑为金龙桥",
+   "line": 21,
+   "t": 291.91,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "旧线段",
+   "new": "旧县段",
+   "level": "H",
+   "evidence": "04:51 遇龙河旧县段",
+   "line": 21,
+   "t": 291.91,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "骑马综合段",
+   "new": "",
+   "level": "L",
+   "evidence": "04:51 疑为某漂流段名，无法确定",
+   "line": 21,
+   "t": 291.91,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "双人阀",
+   "new": "双人筏",
+   "level": "H",
+   "evidence": "04:51 竹筏",
+   "line": 21,
+   "t": 291.91,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四人筏八人阀",
+   "new": "四人筏八人筏",
+   "level": "H",
+   "evidence": "04:51 竹筏",
+   "line": 21,
+   "t": 291.91,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "粘成",
+   "new": "连成",
+   "level": "M",
+   "evidence": "05:17 几级瀑布连成",
+   "line": 23,
+   "t": 317.36,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三湖大酒店",
+   "new": "杉湖大酒店",
+   "level": "H",
+   "evidence": "06:02 杉湖酒店",
+   "line": 26,
+   "t": 362.56,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "龙脊梯田拼农集",
+   "new": "龙脊梯田",
+   "level": "L",
+   "evidence": "06:02 疑多字，无法确定",
+   "line": 26,
+   "t": 362.56,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "15800多块",
+   "new": "",
+   "level": "L",
+   "evidence": "06:02 疑为梯田块数，待核",
+   "line": 26,
+   "t": 362.56,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "看山季",
+   "new": "看三季",
+   "level": "H",
+   "evidence": "06:17 梯田主要看三季",
+   "line": 27,
+   "t": 377.16,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "净遍梯田",
+   "new": "镜面梯田",
+   "level": "M",
+   "evidence": "06:17 灌水后镜面梯田",
+   "line": 27,
+   "t": 377.16,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "农井",
+   "new": "龙脊",
+   "level": "H",
+   "evidence": "06:32 龙脊里面有好几个寨子",
+   "line": 28,
+   "t": 392.44,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "云上山宿",
+   "new": "",
+   "level": "L",
+   "evidence": "06:47 民宿名待核",
+   "line": 29,
+   "t": 407.7,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "三段的民宿",
+   "new": "三钻的民宿",
+   "level": "H",
+   "evidence": "06:47 三钻民宿",
+   "line": 29,
+   "t": 407.7,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "逢期田必抓鱼",
+   "new": "逢梯田必抓鱼",
+   "level": "M",
+   "evidence": "07:16 梯田",
+   "line": 31,
+   "t": 436.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "名为加工费",
+   "new": "",
+   "level": "L",
+   "evidence": "07:30 疑为某加工费，无法确定",
+   "line": 32,
+   "t": 450.91,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "龙集",
+   "new": "龙脊",
+   "level": "H",
+   "evidence": "07:46 龙脊梯田",
+   "line": 33,
+   "t": 466.09,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "龙集",
+   "new": "龙脊",
+   "level": "H",
+   "evidence": "08:46 龙脊梯田",
+   "line": 37,
+   "t": 526.34,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "龙集",
+   "new": "龙脊",
+   "level": "H",
+   "evidence": "09:01 龙脊梯田",
+   "line": 38,
+   "t": 541.63,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四段的酒店",
+   "new": "四钻的酒店",
+   "level": "H",
+   "evidence": "09:01 四钻酒店",
+   "line": 38,
+   "t": 541.63,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "好牌照",
+   "new": "好拍照",
+   "level": "H",
+   "evidence": "09:15 溶洞里拍照",
+   "line": 39,
+   "t": 555.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "2868天的团",
+   "new": "2868，六天的团",
+   "level": "L",
+   "evidence": "09:15 价格与天数粘连，待核",
+   "line": 39,
+   "t": 555.51,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "3800",
+   "new": "3880",
+   "level": "M",
+   "evidence": "09:15 标题与开头均为3880",
+   "line": 39,
+   "t": 555.51,
+   "valid": true
+  }
+ ]
+}

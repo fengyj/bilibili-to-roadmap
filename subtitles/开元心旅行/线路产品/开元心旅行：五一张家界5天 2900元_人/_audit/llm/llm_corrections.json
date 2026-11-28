@@ -1,0 +1,205 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "风团",
+   "new": "封团",
+   "level": "H",
+   "evidence": "00:15 烧录字幕为12人封团",
+   "line": 2,
+   "t": 15.0,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "少明成人",
+   "new": "12名成人",
+   "level": "H",
+   "evidence": "00:15 烧录字幕为12名成人封团",
+   "line": 2,
+   "t": 15.0,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "疯团",
+   "new": "封团",
+   "level": "H",
+   "evidence": "00:15 同音误写，上下文为封团",
+   "line": 2,
+   "t": 15.0,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "云上景豪",
+   "new": "云尚景豪",
+   "level": "H",
+   "evidence": "00:52 烧录字幕酒店名为云尚景豪",
+   "line": 4,
+   "t": 52.48,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四转",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "00:52 同音误写，指四钻酒店",
+   "line": 4,
+   "t": 52.48,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "七十二七楼",
+   "new": "七十二奇楼",
+   "level": "H",
+   "evidence": "01:12 张家界网红地标七十二奇楼",
+   "line": 5,
+   "t": 72.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五零三征管",
+   "new": "武陵源珍馆",
+   "level": "M",
+   "evidence": "01:12 疑为武陵源珍馆综合体，近音误写",
+   "line": 5,
+   "t": 72.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "斜套",
+   "new": "鞋套",
+   "level": "H",
+   "evidence": "01:38 玻璃栈道鞋套，同音误写",
+   "line": 7,
+   "t": 98.64,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "紫木岗",
+   "new": "梓木岗",
+   "level": "H",
+   "evidence": "02:43 烧录字幕为梓木岗门票站",
+   "line": 12,
+   "t": 163.67,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "奥级",
+   "new": "二级",
+   "level": "H",
+   "evidence": "02:43 烧录字幕为二级景区",
+   "line": 12,
+   "t": 163.67,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "金边溪",
+   "new": "金鞭溪",
+   "level": "H",
+   "evidence": "02:59 标准景点名金鞭溪",
+   "line": 13,
+   "t": 179.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "袁家寨",
+   "new": "袁家界",
+   "level": "H",
+   "evidence": "02:59 标准景点名袁家界",
+   "line": 13,
+   "t": 179.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "神地画廊",
+   "new": "十里画廊",
+   "level": "H",
+   "evidence": "03:19 标准景点名十里画廊",
+   "line": 14,
+   "t": 199.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "空中天园",
+   "new": "空中田园",
+   "level": "H",
+   "evidence": "03:55 烧录字幕为空中田园",
+   "line": 16,
+   "t": 235.87,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "魅力香溪",
+   "new": "魅力湘西",
+   "level": "H",
+   "evidence": "04:20 演出名魅力湘西",
+   "line": 18,
+   "t": 260.87,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "魅力湘溪",
+   "new": "魅力湘西",
+   "level": "H",
+   "evidence": "04:32 演出名魅力湘西",
+   "line": 19,
+   "t": 272.95,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "超威",
+   "new": "超V",
+   "level": "M",
+   "evidence": "04:32 指超级VIP座，疑为超V误写",
+   "line": 19,
+   "t": 272.95,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "庄主会馆",
+   "new": "庄主会馆",
+   "level": "L",
+   "evidence": "04:38 酒店名拿不准，暂标疑",
+   "line": 20,
+   "t": 278.92,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "五大金华",
+   "new": "五大精华",
+   "level": "H",
+   "evidence": "05:08 同音误写，指精华景区",
+   "line": 22,
+   "t": 308.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "双明成人",
+   "new": "12名成人",
+   "level": "H",
+   "evidence": "05:31 烧录字幕为12名成人封团",
+   "line": 24,
+   "t": 331.15,
+   "valid": true
+  }
+ ]
+}

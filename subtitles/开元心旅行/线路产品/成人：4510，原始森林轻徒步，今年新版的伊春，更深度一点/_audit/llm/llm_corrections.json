@@ -1,0 +1,904 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "满少二名成人风团",
+   "new": "满两名成人封团",
+   "level": "H",
+   "evidence": "00:00 烧录字幕为满2名成人封团",
+   "line": 1,
+   "t": 0.05,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "发生日期",
+   "new": "发团日期",
+   "level": "H",
+   "evidence": "00:00 烧录字幕为发团日期",
+   "line": 1,
+   "t": 0.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "九九月十九号",
+   "new": "9月19号",
+   "level": "H",
+   "evidence": "00:00 重复字，烧录字幕为9月19号",
+   "line": 1,
+   "t": 0.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "国庆庆的二号",
+   "new": "国庆的2号",
+   "level": "H",
+   "evidence": "00:00 重复字，烧录字幕为国庆的2号",
+   "line": 1,
+   "t": 0.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "七个个团",
+   "new": "七个团",
+   "level": "H",
+   "evidence": "00:00 重复字",
+   "line": 1,
+   "t": 0.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "平平",
+   "new": "平时",
+   "level": "H",
+   "evidence": "00:00 烧录字幕为平时",
+   "line": 1,
+   "t": 0.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "是是千一一一",
+   "new": "是4110",
+   "level": "H",
+   "evidence": "00:00 标题与英文均为4510/4110，此处为价格",
+   "line": 1,
+   "t": 0.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "屏幕一春",
+   "new": "屏幕上",
+   "level": "H",
+   "evidence": "00:15 烧录字幕为价格打在屏幕上",
+   "line": 2,
+   "t": 15.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "以期发不了",
+   "new": "每期发不了",
+   "level": "H",
+   "evidence": "00:15 烧录字幕为每期发不了",
+   "line": 2,
+   "t": 15.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "在国内是徒步的",
+   "new": "在国内是头部的",
+   "level": "H",
+   "evidence": "00:15 烧录字幕为在国内是头部的",
+   "line": 2,
+   "t": 15.03,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "小兴甘岭",
+   "new": "小兴安岭",
+   "level": "H",
+   "evidence": "00:30 标准写法小兴安岭",
+   "line": 3,
+   "t": 30.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "赏丘",
+   "new": "赏秋",
+   "level": "H",
+   "evidence": "00:30 上下文赏秋",
+   "line": 3,
+   "t": 30.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "结散",
+   "new": "集散",
+   "level": "H",
+   "evidence": "01:15 烧录字幕为集散",
+   "line": 6,
+   "t": 75.39,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "立白酒店体育公园店",
+   "new": "丽柏酒店体育公园店",
+   "level": "M",
+   "evidence": "01:15 烧录字幕为群力丽柏体育公园店",
+   "line": 6,
+   "t": 75.39,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "携程四转",
+   "new": "携程四钻",
+   "level": "H",
+   "evidence": "01:15 酒店钻级",
+   "line": 6,
+   "t": 75.39,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "东北虎陵园",
+   "new": "东北虎林园",
+   "level": "H",
+   "evidence": "01:15 标准写法虎林园",
+   "line": 6,
+   "t": 75.39,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "恒大航天馆",
+   "new": "哈工大航天馆",
+   "level": "H",
+   "evidence": "01:29 烧录字幕为哈工大航天馆",
+   "line": 7,
+   "t": 89.96,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "做惊险车",
+   "new": "坐惊险车",
+   "level": "H",
+   "evidence": "01:43 烧录字幕为坐惊险车",
+   "line": 8,
+   "t": 103.42,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "精犬车",
+   "new": "惊险车",
+   "level": "H",
+   "evidence": "01:43 同音写错",
+   "line": 8,
+   "t": 103.42,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "胸不甘情",
+   "new": "心不甘情",
+   "level": "H",
+   "evidence": "01:58 成语心不甘情不愿",
+   "line": 9,
+   "t": 118.5,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "一格店",
+   "new": "一格电",
+   "level": "H",
+   "evidence": "02:13 烧录字幕为一格电",
+   "line": 10,
+   "t": 133.5,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "低经力",
+   "new": "低精力",
+   "level": "H",
+   "evidence": "02:13 烧录字幕为低精力",
+   "line": 10,
+   "t": 133.5,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "采一春秋季",
+   "new": "踩伊春秋季",
+   "level": "H",
+   "evidence": "02:13 踩线",
+   "line": 10,
+   "t": 133.5,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "采信报告",
+   "new": "踩线报告",
+   "level": "H",
+   "evidence": "02:13 烧录字幕为踩线报告",
+   "line": 10,
+   "t": 133.5,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "采信报告",
+   "new": "踩线报告",
+   "level": "H",
+   "evidence": "02:30 同上",
+   "line": 11,
+   "t": 150.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "轻功的相框",
+   "new": "轻工的相框",
+   "level": "M",
+   "evidence": "03:01 手工制作相框",
+   "line": 13,
+   "t": 181.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "百陈香",
+   "new": "北沉香",
+   "level": "H",
+   "evidence": "03:15 下文北沉香",
+   "line": 14,
+   "t": 195.92,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "内桑",
+   "new": "内伤",
+   "level": "H",
+   "evidence": "03:15 下文内伤",
+   "line": 14,
+   "t": 195.92,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "北城乡",
+   "new": "北沉香",
+   "level": "H",
+   "evidence": "03:15 同音写错",
+   "line": 14,
+   "t": 195.92,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "携城四转",
+   "new": "携程四钻",
+   "level": "H",
+   "evidence": "03:37 酒店钻级",
+   "line": 15,
+   "t": 217.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "越南山度假酒店",
+   "new": "悦南山度假酒店",
+   "level": "M",
+   "evidence": "03:37 酒店名，疑为悦南山",
+   "line": 15,
+   "t": 217.26,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "路，西牧场",
+   "new": "鹿畜牧场",
+   "level": "M",
+   "evidence": "03:37 下文陆畜牧场/鹿畜牧场",
+   "line": 15,
+   "t": 217.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "卫路鲁路",
+   "new": "喂鹿的路",
+   "level": "L",
+   "evidence": "03:37 语义不通，疑为喂鹿",
+   "line": 15,
+   "t": 217.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "金山鹿苑",
+   "new": "金山鹿苑",
+   "level": "H",
+   "evidence": "03:59 标准写法",
+   "line": 16,
+   "t": 239.36,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "服务家",
+   "new": "服务家",
+   "level": "L",
+   "evidence": "04:13 语义断裂",
+   "line": 17,
+   "t": 253.37,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "陆畜牧场",
+   "new": "鹿畜牧场",
+   "level": "M",
+   "evidence": "04:27 上下文喂鹿",
+   "line": 18,
+   "t": 267.68,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "怪鹿",
+   "new": "乖鹿",
+   "level": "M",
+   "evidence": "04:27 散养可近距离接触",
+   "line": 18,
+   "t": 267.68,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "剪丘",
+   "new": "捡秋",
+   "level": "H",
+   "evidence": "04:40 下文捡秋",
+   "line": 19,
+   "t": 280.78,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "新干的动植物",
+   "new": "新奇的动植物",
+   "level": "M",
+   "evidence": "04:56 科普动植物",
+   "line": 20,
+   "t": 296.36,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "北沙僧猴腿绝五家森",
+   "new": "北沙参、猴腿蕨、五味子",
+   "level": "L",
+   "evidence": "04:56 植物名连串听错",
+   "line": 20,
+   "t": 296.36,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "脚扎子",
+   "new": "脚扎子",
+   "level": "H",
+   "evidence": "05:09 爬树工具",
+   "line": 21,
+   "t": 309.98,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "采桑人",
+   "new": "采松人",
+   "level": "M",
+   "evidence": "05:09 采松塔",
+   "line": 21,
+   "t": 309.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "护林岩",
+   "new": "护林员",
+   "level": "H",
+   "evidence": "05:27 下文护林员",
+   "line": 22,
+   "t": 327.36,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "摘月的",
+   "new": "专业的",
+   "level": "M",
+   "evidence": "05:27 语义",
+   "line": 22,
+   "t": 327.36,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "一个店硬沟通",
+   "new": "一个劲硬沟通",
+   "level": "M",
+   "evidence": "05:41 语义",
+   "line": 23,
+   "t": 341.74,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "塔杯偷完了",
+   "new": "塔被偷完了",
+   "level": "H",
+   "evidence": "05:56 语义",
+   "line": 24,
+   "t": 356.85,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "自己种意",
+   "new": "自己中意",
+   "level": "H",
+   "evidence": "05:56 同音",
+   "line": 24,
+   "t": 356.85,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "玉树一些",
+   "new": "玉树一些",
+   "level": "L",
+   "evidence": "05:56 语义不通",
+   "line": 24,
+   "t": 356.85,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "伊村",
+   "new": "伊春",
+   "level": "H",
+   "evidence": "05:56 标准写法伊春",
+   "line": 24,
+   "t": 356.85,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "初三",
+   "new": "返程",
+   "level": "L",
+   "evidence": "06:12 语义不通",
+   "line": 25,
+   "t": 372.85,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "前天做的",
+   "new": "前天做的",
+   "level": "L",
+   "evidence": "06:12 疑为前几天",
+   "line": 25,
+   "t": 372.85,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "能，做五十个",
+   "new": "能做五十个",
+   "level": "H",
+   "evidence": "06:43 断句",
+   "line": 27,
+   "t": 403.24,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "公司那个窑",
+   "new": "公司那个窑",
+   "level": "L",
+   "evidence": "06:57 语义",
+   "line": 28,
+   "t": 417.0,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "剪刀的松塔",
+   "new": "捡到的松塔",
+   "level": "M",
+   "evidence": "07:08 上下文捡松塔",
+   "line": 29,
+   "t": 428.82,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "汤旺河武林森林公园",
+   "new": "汤旺河林海奇石森林公园",
+   "level": "H",
+   "evidence": "07:22 标准写法",
+   "line": 30,
+   "t": 442.7,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "花梨鼠",
+   "new": "花栗鼠",
+   "level": "H",
+   "evidence": "07:22 下文花栗鼠",
+   "line": 30,
+   "t": 442.7,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "枫林自在向里",
+   "new": "枫林自在乡里",
+   "level": "M",
+   "evidence": "07:22 民宿名",
+   "line": 30,
+   "t": 442.7,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "形成三圈",
+   "new": "行程三圈",
+   "level": "L",
+   "evidence": "07:22 语义",
+   "line": 30,
+   "t": 442.7,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "测速点",
+   "new": "测速点",
+   "level": "L",
+   "evidence": "07:44 疑为顺路点",
+   "line": 31,
+   "t": 464.14,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "新青湿地",
+   "new": "新青湿地",
+   "level": "H",
+   "evidence": "07:44 标准写法新青",
+   "line": 31,
+   "t": 464.14,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "林海七石",
+   "new": "林海奇石",
+   "level": "H",
+   "evidence": "07:59 标准写法",
+   "line": 32,
+   "t": 479.7,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五爱景区",
+   "new": "5A景区",
+   "level": "H",
+   "evidence": "07:59 5A",
+   "line": 32,
+   "t": 479.7,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "宁渡一村",
+   "new": "林都伊春",
+   "level": "L",
+   "evidence": "07:59 语义不通",
+   "line": 32,
+   "t": 479.7,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "养吧长廊",
+   "new": "氧吧长廊",
+   "level": "H",
+   "evidence": "08:14 下文氧吧",
+   "line": 33,
+   "t": 494.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "汤望河",
+   "new": "汤旺河",
+   "level": "H",
+   "evidence": "08:28 标准写法",
+   "line": 34,
+   "t": 508.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "养吧",
+   "new": "氧吧",
+   "level": "H",
+   "evidence": "08:28 氧吧长廊",
+   "line": 34,
+   "t": 508.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "国家电影会",
+   "new": "国家地理会",
+   "level": "M",
+   "evidence": "08:43 语义",
+   "line": 35,
+   "t": 523.82,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "九星山真月宾馆",
+   "new": "九峰山真月宾馆",
+   "level": "M",
+   "evidence": "08:43 标准写法九峰山",
+   "line": 35,
+   "t": 523.82,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "定的池",
+   "new": "定的迟",
+   "level": "M",
+   "evidence": "08:59 语义",
+   "line": 36,
+   "t": 539.16,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "同级杯酒店",
+   "new": "同级备酒店",
+   "level": "M",
+   "evidence": "08:59 备选酒店",
+   "line": 36,
+   "t": 539.16,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "武营国家森林公园",
+   "new": "五营国家森林公园",
+   "level": "H",
+   "evidence": "08:59 标准写法五营",
+   "line": 36,
+   "t": 539.16,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "五陵",
+   "new": "五营",
+   "level": "H",
+   "evidence": "08:59 标准写法五营",
+   "line": 36,
+   "t": 539.16,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "薄河区",
+   "new": "薄荷",
+   "level": "M",
+   "evidence": "09:14 UP主薄荷",
+   "line": 37,
+   "t": 554.08,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "锦郊车",
+   "new": "景交车",
+   "level": "H",
+   "evidence": "09:14 景区交通车",
+   "line": 37,
+   "t": 554.08,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "黑沙子岭站",
+   "new": "黑瞎子岭站",
+   "level": "M",
+   "evidence": "09:29 地名",
+   "line": 38,
+   "t": 569.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "绍奇号",
+   "new": "少奇号",
+   "level": "M",
+   "evidence": "09:29 五营小火车少奇号",
+   "line": 38,
+   "t": 569.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "全天立白体育公园店",
+   "new": "群力丽柏体育公园店",
+   "level": "M",
+   "evidence": "09:29 同第一天",
+   "line": 38,
+   "t": 569.14,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "五碗",
+   "new": "五晚",
+   "level": "H",
+   "evidence": "09:44 酒店晚数",
+   "line": 39,
+   "t": 584.35,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三圈的民宿",
+   "new": "三钻的民宿",
+   "level": "M",
+   "evidence": "09:44 钻级",
+   "line": 39,
+   "t": 584.35,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四碗是四转",
+   "new": "四晚是四钻",
+   "level": "M",
+   "evidence": "09:44 钻级",
+   "line": 39,
+   "t": 584.35,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "图，布加剪秋",
+   "new": "徒步加捡秋",
+   "level": "H",
+   "evidence": "09:59 上下文",
+   "line": 40,
+   "t": 599.07,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "汤旺河林肯",
+   "new": "汤旺河林海",
+   "level": "M",
+   "evidence": "09:59 语义",
+   "line": 40,
+   "t": 599.07,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "路西牧场",
+   "new": "鹿畜牧场",
+   "level": "M",
+   "evidence": "10:15 上下文",
+   "line": 41,
+   "t": 615.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "新型湿地",
+   "new": "新青湿地",
+   "level": "H",
+   "evidence": "10:29 标准写法新青",
+   "line": 42,
+   "t": 629.99,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "丰岩山寨",
+   "new": "峰岩山寨",
+   "level": "M",
+   "evidence": "10:29 地名",
+   "line": 42,
+   "t": 629.99,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "300000",
+   "new": "300",
+   "level": "L",
+   "evidence": "11:19 价格疑为300",
+   "line": 45,
+   "t": 679.55,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "测一下",
+   "new": "戳一下",
+   "level": "M",
+   "evidence": "11:19 语义",
+   "line": 45,
+   "t": 679.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "赏球",
+   "new": "赏秋",
+   "level": "H",
+   "evidence": "11:19 上下文赏秋",
+   "line": 45,
+   "t": 679.55,
+   "valid": true
+  }
+ ]
+}

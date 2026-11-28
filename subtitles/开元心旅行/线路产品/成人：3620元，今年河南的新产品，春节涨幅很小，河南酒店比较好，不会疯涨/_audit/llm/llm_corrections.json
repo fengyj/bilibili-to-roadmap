@@ -1,0 +1,579 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "满烧民成人",
+   "new": "满2名成人",
+   "level": "H",
+   "evidence": "00:17 烧录字幕为满2名成人，ASR把2名听成烧民",
+   "line": 2,
+   "t": 17.63,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "石窟照像主题",
+   "new": "石窟造像主题",
+   "level": "H",
+   "evidence": "00:47 造像为石窟术语，照像为同音误写",
+   "line": 4,
+   "t": 47.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "帝后拟佛图",
+   "new": "帝后礼佛图",
+   "level": "H",
+   "evidence": "01:03 烧录字幕及常识均为帝后礼佛图",
+   "line": 5,
+   "t": 63.11,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "喜欢的饭",
+   "new": "喜欢的范",
+   "level": "M",
+   "evidence": "01:03 范指风格，饭为同音误写",
+   "line": 5,
+   "t": 63.11,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "文郑州的话",
+   "new": "文绉绉的话",
+   "level": "M",
+   "evidence": "01:32 上下文为文绉绉，郑州为同音误听",
+   "line": 7,
+   "t": 92.47,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "郑州上团",
+   "new": "郑州散团",
+   "level": "H",
+   "evidence": "01:48 烧录字幕为第六天在郑州散团",
+   "line": 8,
+   "t": 108.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "携程四段",
+   "new": "携程四钻",
+   "level": "H",
+   "evidence": "01:48 酒店星级术语为四钻",
+   "line": 8,
+   "t": 108.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "经美程度",
+   "new": "精美程度",
+   "level": "H",
+   "evidence": "02:13 精美程度为固定搭配",
+   "line": 9,
+   "t": 133.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "最后几幅图",
+   "new": "帝后礼佛图",
+   "level": "M",
+   "evidence": "02:29 上下文指帝后礼佛图，ASR误听",
+   "line": 10,
+   "t": 149.02,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "基里咕噜博物馆",
+   "new": "堪萨斯城纳尔逊阿特金斯艺术博物馆",
+   "level": "L",
+   "evidence": "02:44 烧录字幕为堪萨斯城纳尔逊阿特金斯艺术博物馆，此处ASR严重误听",
+   "line": 11,
+   "t": 164.68,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "最后，李幅图",
+   "new": "帝后礼佛图",
+   "level": "M",
+   "evidence": "02:44 上下文主体为帝后礼佛图",
+   "line": 11,
+   "t": 164.68,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "有为。最后提衣服的",
+   "new": "有为帝后提衣服的",
+   "level": "M",
+   "evidence": "02:44 烧录字幕为有为帝后提衣服的",
+   "line": 11,
+   "t": 164.68,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "特哭",
+   "new": "特窟",
+   "level": "H",
+   "evidence": "03:20 石窟术语特窟，哭为同音误写",
+   "line": 13,
+   "t": 200.74,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "金讲的老师",
+   "new": "精讲的老师",
+   "level": "M",
+   "evidence": "03:37 精讲为讲解术语",
+   "line": 14,
+   "t": 217.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "徽心二帝",
+   "new": "徽钦二帝",
+   "level": "H",
+   "evidence": "03:37 宋徽宗宋钦宗合称徽钦二帝",
+   "line": 14,
+   "t": 217.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "赵弘英",
+   "new": "赵弘殷",
+   "level": "H",
+   "evidence": "03:52 赵匡胤之父为赵弘殷",
+   "line": 15,
+   "t": 232.78,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "精兵",
+   "new": "金兵",
+   "level": "H",
+   "evidence": "04:08 上下文为金兵盗掘宋陵",
+   "line": 16,
+   "t": 248.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "宋林",
+   "new": "宋陵",
+   "level": "H",
+   "evidence": "04:08 北宋皇陵简称宋陵",
+   "line": 16,
+   "t": 248.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "永西陵",
+   "new": "永熙陵",
+   "level": "H",
+   "evidence": "04:08 烧录字幕为宋陵永熙陵",
+   "line": 16,
+   "t": 248.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "石像村",
+   "new": "石像生",
+   "level": "H",
+   "evidence": "04:24 陵墓石刻术语为石像生",
+   "line": 17,
+   "t": 264.57,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "高铁铜框",
+   "new": "高铁同框",
+   "level": "M",
+   "evidence": "04:24 拍照与高铁同框，铜为同音误写",
+   "line": 17,
+   "t": 264.57,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "七地八陵",
+   "new": "七帝八陵",
+   "level": "H",
+   "evidence": "04:24 固定说法七帝八陵",
+   "line": 17,
+   "t": 264.57,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "麦积山大通",
+   "new": "麦积山",
+   "level": "M",
+   "evidence": "04:55 大通疑为衍字误听，四大石窟为麦积山",
+   "line": 19,
+   "t": 295.49,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "浮造像技术",
+   "new": "佛造像技术",
+   "level": "H",
+   "evidence": "04:55 石窟术语为佛造像",
+   "line": 19,
+   "t": 295.49,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "如舍那大佛",
+   "new": "卢舍那大佛",
+   "level": "H",
+   "evidence": "05:09 龙门石窟卢舍那大佛",
+   "line": 20,
+   "t": 309.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "雕和树不一样",
+   "new": "雕和塑不一样",
+   "level": "M",
+   "evidence": "05:24 上下文雕与塑对比，树为同音误写",
+   "line": 21,
+   "t": 324.25,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "法术是做加法",
+   "new": "塑法是做加法",
+   "level": "M",
+   "evidence": "05:24 上下文为塑法做加法",
+   "line": 21,
+   "t": 324.25,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "专著也很打动人",
+   "new": "专注也很打动人",
+   "level": "M",
+   "evidence": "05:24 上下文指工匠专注",
+   "line": 21,
+   "t": 324.25,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "西魏文具酒店",
+   "new": "西维文具酒店",
+   "level": "L",
+   "evidence": "05:40 疑为酒店名同音误写，拿不准",
+   "line": 22,
+   "t": 340.35,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "仙腾四传",
+   "new": "携程四钻",
+   "level": "M",
+   "evidence": "05:40 酒店星级术语为携程四钻",
+   "line": 22,
+   "t": 340.35,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "全瀑峡",
+   "new": "泉瀑峡",
+   "level": "H",
+   "evidence": "05:54 云台山景点为泉瀑峡",
+   "line": 23,
+   "t": 354.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "丹峡地貌",
+   "new": "丹霞地貌",
+   "level": "H",
+   "evidence": "05:54 地质术语为丹霞地貌",
+   "line": 23,
+   "t": 354.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "全瀑峡",
+   "new": "泉瀑峡",
+   "level": "H",
+   "evidence": "06:10 云台山景点为泉瀑峡",
+   "line": 24,
+   "t": 370.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "单节落差",
+   "new": "单级落差",
+   "level": "H",
+   "evidence": "06:10 瀑布术语为单级落差",
+   "line": 24,
+   "t": 370.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "比较出篇",
+   "new": "比较出片",
+   "level": "H",
+   "evidence": "06:31 网络用语出片，篇为同音误写",
+   "line": 26,
+   "t": 391.48,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "云台天街",
+   "new": "云台天阶",
+   "level": "M",
+   "evidence": "06:31 酒店名疑为云台天阶",
+   "line": 26,
+   "t": 391.48,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "形成字段",
+   "new": "行程进度",
+   "level": "L",
+   "evidence": "06:31 语义不通，疑为行程进度，拿不准",
+   "line": 26,
+   "t": 391.48,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "忘记",
+   "new": "旺季",
+   "level": "H",
+   "evidence": "06:31 上下文寒假春节旺季",
+   "line": 26,
+   "t": 391.48,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "同级杯酒店",
+   "new": "同级备酒店",
+   "level": "M",
+   "evidence": "06:31 备选酒店，杯为同音误写",
+   "line": 26,
+   "t": 391.48,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "首批国宝单位",
+   "new": "首批国保单位",
+   "level": "H",
+   "evidence": "06:45 全国重点文物保护单位简称国保",
+   "line": 27,
+   "t": 405.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "亡灵遗址区",
+   "new": "王陵遗址区",
+   "level": "H",
+   "evidence": "07:36 殷墟王陵遗址区",
+   "line": 30,
+   "t": 456.8,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "年票",
+   "new": "联票",
+   "level": "M",
+   "evidence": "07:36 上下文指两区联票",
+   "line": 30,
+   "t": 456.8,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "富豪墓",
+   "new": "妇好墓",
+   "level": "H",
+   "evidence": "07:36 殷墟妇好墓",
+   "line": 30,
+   "t": 456.8,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "鹤姆屋顶",
+   "new": "后母戊鼎",
+   "level": "H",
+   "evidence": "07:54 国博后母戊鼎出土于殷墟",
+   "line": 31,
+   "t": 474.09,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "重建天日",
+   "new": "重见天日",
+   "level": "H",
+   "evidence": "08:07 成语为重见天日",
+   "line": 32,
+   "t": 487.97,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "李记",
+   "new": "李济",
+   "level": "H",
+   "evidence": "08:22 中国考古学之父李济",
+   "line": 33,
+   "t": 502.18,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "董卓斌",
+   "new": "董作宾",
+   "level": "H",
+   "evidence": "08:22 甲骨学之父董作宾",
+   "line": 33,
+   "t": 502.18,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "李记董卓斌",
+   "new": "李济董作宾",
+   "level": "H",
+   "evidence": "08:36 同上，李济与董作宾",
+   "line": 34,
+   "t": 516.94,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "富好木",
+   "new": "妇好墓",
+   "level": "H",
+   "evidence": "08:43 殷墟妇好墓",
+   "line": 35,
+   "t": 523.32,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "YH幺二七坑",
+   "new": "YH127坑",
+   "level": "H",
+   "evidence": "08:43 甲骨文著名发掘坑YH127",
+   "line": 35,
+   "t": 523.32,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "携城四转",
+   "new": "携程四钻",
+   "level": "H",
+   "evidence": "09:13 酒店星级术语为携程四钻",
+   "line": 37,
+   "t": 553.7,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "藏州端",
+   "new": "张择端",
+   "level": "H",
+   "evidence": "09:29 清明上河图作者张择端",
+   "line": 38,
+   "t": 569.0,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "枪桥",
+   "new": "枪挑",
+   "level": "L",
+   "evidence": "09:42 疑为演出名枪挑小梁王，拿不准",
+   "line": 39,
+   "t": 582.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小鸟王",
+   "new": "小梁王",
+   "level": "M",
+   "evidence": "09:42 演出岳飞枪挑小梁王",
+   "line": 39,
+   "t": 582.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "送服",
+   "new": "宋服",
+   "level": "H",
+   "evidence": "09:42 工作人员穿宋服",
+   "line": 39,
+   "t": 582.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "先程四转",
+   "new": "携程四钻",
+   "level": "H",
+   "evidence": "10:14 酒店星级术语为携程四钻",
+   "line": 41,
+   "t": 614.5,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四转条件",
+   "new": "四钻条件",
+   "level": "H",
+   "evidence": "10:29 酒店星级术语为四钻",
+   "line": 42,
+   "t": 629.31,
+   "valid": true
+  }
+ ]
+}

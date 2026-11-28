@@ -1,0 +1,109 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "常德，近",
+   "new": "常德进",
+   "level": "H",
+   "evidence": "01:13 与后文荆州进/铜仁进并列，应为进",
+   "line": 6,
+   "t": 73.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "荆州，近",
+   "new": "荆州进",
+   "level": "H",
+   "evidence": "01:13 同上，五种走法之一",
+   "line": 6,
+   "t": 73.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "合生宝",
+   "new": "合生宝",
+   "level": "L",
+   "evidence": "02:54 疑为公众号名，无法确定",
+   "line": 13,
+   "t": 174.16,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "氧气音评",
+   "new": "氧气音评",
+   "level": "L",
+   "evidence": "03:11 疑为音频节目名，拿不准",
+   "line": 14,
+   "t": 191.3,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "地下龙宫",
+   "new": "地下龙宫",
+   "level": "L",
+   "evidence": "06:24 烧录字幕作地下龙吕，疑为地下龙宫，但不确定",
+   "line": 33,
+   "t": 384.91,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "风流游客",
+   "new": "分流游客",
+   "level": "M",
+   "evidence": "07:37 水上交通用于分流游客，风流不通",
+   "line": 38,
+   "t": 457.44,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "给定河漂流",
+   "new": "给定河漂流",
+   "level": "L",
+   "evidence": "09:03 疑为对比同类漂流，具体名不确定",
+   "line": 45,
+   "t": 543.41,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "人形参观",
+   "new": "人行参观",
+   "level": "M",
+   "evidence": "09:24 步道应为人行",
+   "line": 46,
+   "t": 564.8,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "趁陶渊明",
+   "new": "蹭陶渊明",
+   "level": "M",
+   "evidence": "09:54 借陶渊明桃花源记之名，蹭更通",
+   "line": 48,
+   "t": 594.7,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "花开芙蓉",
+   "new": "花开芙蓉",
+   "level": "L",
+   "evidence": "10:35 演出名，无法核实",
+   "line": 51,
+   "t": 635.36,
+   "valid": false,
+   "reject_reason": "空或未变"
+  }
+ ]
+}

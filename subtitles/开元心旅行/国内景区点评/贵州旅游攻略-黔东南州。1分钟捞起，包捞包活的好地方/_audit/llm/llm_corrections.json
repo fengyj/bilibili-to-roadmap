@@ -1,0 +1,229 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "镇远古城",
+   "new": "镇远古城",
+   "level": "H",
+   "evidence": "00:13 烧录字幕为镇远百城，但标准写法为镇远古城，字幕原声正确",
+   "line": 2,
+   "t": 13.93,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "德行",
+   "new": "德行",
+   "level": "L",
+   "evidence": "00:28 疑为'得行'或口语，非专名不改",
+   "line": 3,
+   "t": 28.89,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "吕龙门",
+   "new": "吕祖庙",
+   "level": "L",
+   "evidence": "00:59 三教合一古建群中疑为吕祖庙/吕洞宾相关，拿不准",
+   "line": 5,
+   "t": 59.03,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "洋河景区",
+   "new": "舞阳河景区",
+   "level": "H",
+   "evidence": "00:59 上下文舞阳河，同音误写",
+   "line": 5,
+   "t": 59.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "绍兴东寨",
+   "new": "肇兴侗寨",
+   "level": "H",
+   "evidence": "01:32 上下文肇兴侗寨，同音误写",
+   "line": 8,
+   "t": 92.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "堂安",
+   "new": "堂安",
+   "level": "H",
+   "evidence": "02:17 标准写法堂安侗寨，字幕正确",
+   "line": 11,
+   "t": 137.58,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "堂兴古道",
+   "new": "堂兴古道",
+   "level": "M",
+   "evidence": "02:59 烧录字幕为堂兴古道，标准写法一致",
+   "line": 14,
+   "t": 179.07,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "大唐心古道",
+   "new": "堂兴古道",
+   "level": "H",
+   "evidence": "02:59 同音误写，上下文堂兴古道",
+   "line": 14,
+   "t": 179.07,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "高过河",
+   "new": "高过河",
+   "level": "H",
+   "evidence": "03:21 标准写法高过河，字幕正确",
+   "line": 16,
+   "t": 201.91,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "野洞河",
+   "new": "野洞河",
+   "level": "H",
+   "evidence": "03:21 标准写法野洞河，字幕正确",
+   "line": 16,
+   "t": 201.91,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "黄石寨",
+   "new": "黄石寨",
+   "level": "H",
+   "evidence": "04:42 张家界黄石寨，字幕正确",
+   "line": 22,
+   "t": 282.35,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "黄岗侗寨",
+   "new": "黄岗侗寨",
+   "level": "H",
+   "evidence": "05:01 标准写法黄岗侗寨，字幕正确",
+   "line": 24,
+   "t": 301.43,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "长春时期",
+   "new": "长征时期",
+   "level": "H",
+   "evidence": "06:07 黎平会议是长征时期，同音误写",
+   "line": 29,
+   "t": 367.58,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "隆里古城",
+   "new": "隆里古城",
+   "level": "H",
+   "evidence": "06:21 标准写法隆里古城，字幕正确",
+   "line": 30,
+   "t": 381.8,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "龙泉山",
+   "new": "龙泉山",
+   "level": "H",
+   "evidence": "07:37 标准写法龙泉山，字幕正确",
+   "line": 35,
+   "t": 457.51,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "旧州古城",
+   "new": "旧州古城",
+   "level": "H",
+   "evidence": "07:52 标准写法旧州古城，字幕正确",
+   "line": 36,
+   "t": 472.63,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "郎德苗寨",
+   "new": "郎德上寨",
+   "level": "H",
+   "evidence": "08:24 标准写法郎德上寨，字幕郎德苗寨近音",
+   "line": 38,
+   "t": 504.7,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "朗德",
+   "new": "郎德",
+   "level": "H",
+   "evidence": "08:40 标准写法郎德，同音误写",
+   "line": 39,
+   "t": 520.3,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "灵山自然保护区",
+   "new": "雷公山自然保护区",
+   "level": "H",
+   "evidence": "09:26 上下文黔东南，雷公山自然保护区，同音误写",
+   "line": 42,
+   "t": 566.16,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "大利侗寨",
+   "new": "大利侗寨",
+   "level": "H",
+   "evidence": "09:40 标准写法大利侗寨，字幕正确",
+   "line": 43,
+   "t": 580.64,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "三门塘",
+   "new": "三门塘",
+   "level": "H",
+   "evidence": "10:04 标准写法三门塘，字幕正确",
+   "line": 45,
+   "t": 604.71,
+   "valid": false,
+   "reject_reason": "空或未变"
+  }
+ ]
+}

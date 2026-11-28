@@ -1,0 +1,168 @@
+{
+ "issues": [
+  {
+   "line": 3,
+   "span": "没接情",
+   "guess": "没接上茬",
+   "kind": "A",
+   "why": "「没接情」不成词，应为「没接上茬」或「没接上话」",
+   "conf": 0.75
+  },
+  {
+   "line": 4,
+   "span": "叠信州",
+   "guess": "迪庆州",
+   "kind": "C",
+   "why": "香格里拉属迪庆州，「叠信」为「迪庆」误写",
+   "conf": 0.95
+  },
+  {
+   "line": 4,
+   "span": "叠信的秋景",
+   "guess": "迪庆的秋景",
+   "kind": "C",
+   "why": "同上，「叠信」应作「迪庆」",
+   "conf": 0.95
+  },
+  {
+   "line": 4,
+   "span": "全在迪信",
+   "guess": "全在迪庆",
+   "kind": "C",
+   "why": "「迪信」应作「迪庆」",
+   "conf": 0.95
+  },
+  {
+   "line": 5,
+   "span": "关心也很好",
+   "guess": "观星也很好",
+   "kind": "A",
+   "why": "上下文讲看日照金山、星座，应为「观星」",
+   "conf": 0.9
+  },
+  {
+   "line": 5,
+   "span": "提前学一些关心知识",
+   "guess": "观星知识",
+   "kind": "A",
+   "why": "应为「观星知识」",
+   "conf": 0.9
+  },
+  {
+   "line": 5,
+   "span": "晚上纸心别一开星座一讲",
+   "guess": "晚上指星",
+   "kind": "A",
+   "why": "「纸心」应为「指星」，指星笔讲星座",
+   "conf": 0.8
+  },
+  {
+   "line": 10,
+   "span": "来一段青徒步",
+   "guess": "轻徒步",
+   "kind": "A",
+   "why": "「青徒步」应为「轻徒步」",
+   "conf": 0.85
+  },
+  {
+   "line": 11,
+   "span": "到处机架狗",
+   "guess": "鸡鸭狗",
+   "kind": "A",
+   "why": "「机架狗」不成词，应为「鸡鸭狗」",
+   "conf": 0.8
+  },
+  {
+   "line": 11,
+   "span": "水泥玻泥房",
+   "guess": "水泥玻璃房",
+   "kind": "A",
+   "why": "「玻泥」应为「玻璃」",
+   "conf": 0.85
+  },
+  {
+   "line": 3,
+   "span": "叠信州",
+   "guess": "迪庆州",
+   "kind": "C",
+   "why": "香格里拉属云南迪庆州，非叠信州",
+   "conf": 0.98
+  },
+  {
+   "line": 4,
+   "span": "叠信",
+   "guess": "迪庆",
+   "kind": "C",
+   "why": "同上，地名写错",
+   "conf": 0.98
+  },
+  {
+   "line": 4,
+   "span": "迪信",
+   "guess": "迪庆",
+   "kind": "C",
+   "why": "迪庆误写为迪信",
+   "conf": 0.98
+  },
+  {
+   "line": 5,
+   "span": "迪信",
+   "guess": "迪庆",
+   "kind": "C",
+   "why": "迪庆误写为迪信",
+   "conf": 0.98
+  }
+ ],
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 4,
+   "t": 43.48,
+   "old": "全在迪信",
+   "new": "全在迪庆",
+   "level": "H",
+   "valid": true,
+   "evidence": "C｜hardsub@43s「往后的秋冬季国庆后到十月底看日照金山月照银山的概率会变大」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 5,
+   "t": 58.77,
+   "old": "关心也很好",
+   "new": "观星也很好",
+   "level": "H",
+   "valid": true,
+   "evidence": "A｜hardsub@58s「无底湖阿布吉措等等国庆后到月底在10月中旬前后都是强秋景」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 11,
+   "t": 156.55,
+   "old": "水泥玻泥房",
+   "new": "水泥玻璃房",
+   "level": "H",
+   "valid": true,
+   "evidence": "A｜hardsub@156s「冲吧中国这类地方越来越少了我总是开头写的时候掌握不好节奏」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 4,
+   "t": 43.48,
+   "old": "迪信",
+   "new": "迪庆",
+   "level": "H",
+   "valid": true,
+   "evidence": "C｜hardsub@43s「往后的秋冬季国庆后到十月底看日照金山月照银山的概率会变大」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 5,
+   "t": 58.77,
+   "old": "迪信",
+   "new": "迪庆",
+   "level": "H",
+   "valid": true,
+   "evidence": "C｜hardsub@58s「无底湖阿布吉措等等国庆后到月底在10月中旬前后都是强秋景」"
+  }
+ ]
+}

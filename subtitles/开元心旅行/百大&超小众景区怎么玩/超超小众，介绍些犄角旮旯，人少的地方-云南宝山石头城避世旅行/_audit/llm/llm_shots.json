@@ -1,0 +1,29 @@
+[
+ {
+  "line": 82,
+  "cue": "接下来我们看怎么玩的好，主要是住和吃",
+  "expect": "其他",
+  "note": "住吃攻略段落",
+  "t": 517.33,
+  "cue_full": "玩什么？接下来我们看怎么玩的好，主要是住和吃",
+  "url": "https://www.bilibili.com/video/BV1dCojBjEGE?t=517"
+ },
+ {
+  "line": 40,
+  "cue": "徒步线路主要是两条",
+  "expect": "路线图",
+  "note": "南北两条徒步线",
+  "t": 216.72,
+  "cue_full": "徒步线路主要是两条向北的十二公里太子关线和向南的十公里沿河古道线。",
+  "url": "https://www.bilibili.com/video/BV1dCojBjEGE?t=216"
+ },
+ {
+  "line": 80,
+  "cue": "一艘船荷载二十人，包船的价格不是固定的，大约500元",
+  "expect": "价格表",
+  "note": "包船价格",
+  "t": 501.15,
+  "cue_full": "览一圈。一艘船荷载二十人，包船的价格不是固定的，大约500元多拼一下就值往太子关方向来回游",
+  "url": "https://www.bilibili.com/video/BV1dCojBjEGE?t=501"
+ }
+]

@@ -1,0 +1,44 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 6,
+   "t": 80.7,
+   "old": "住建",
+   "new": "铸剑",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@88s「据传是春秋时铸剑之父欧冶子在这里铸剑」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 21,
+   "t": 293.59,
+   "old": "玄关",
+   "new": "悬棺",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@305s「主要的特点是有悬棺还挺多的」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 22,
+   "t": 313.46,
+   "old": "的",
+   "new": "得",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@314s「和上一个景区靠得很近」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 24,
+   "t": 333.36,
+   "old": "它",
+   "new": "他",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@343s「但是他这个路程还是蛮长的」"
+  }
+ ]
+}

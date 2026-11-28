@@ -1,0 +1,14 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "天机山",
+   "new": "天脊山",
+   "level": "H",
+   "line": 8,
+   "t": 100.01,
+   "evidence": "OCR@101.5s 画面写着「天脊山」",
+   "valid": true
+  }
+ ]
+}

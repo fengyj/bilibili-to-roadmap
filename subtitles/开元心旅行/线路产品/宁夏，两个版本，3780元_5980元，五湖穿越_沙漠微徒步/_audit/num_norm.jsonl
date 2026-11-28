@@ -1,0 +1,12 @@
+{"rule": "hundred", "from": "三百", "to": "300"}
+{"rule": "big", "from": "三千七百八", "to": "3780"}
+{"rule": "big", "from": "五千九百八", "to": "5980"}
+{"rule": "year2", "from": "九三年", "to": "93年"}
+{"rule": "big", "from": "一万", "to": "10000"}
+{"rule": "hundred", "from": "四百二十二", "to": "422"}
+{"rule": "hundred", "from": "三百二十五", "to": "325"}
+{"rule": "hundred", "from": "一百四一", "to": "101"}
+{"rule": "approx_duo", "from": "一千多", "to": "1000多"}
+{"rule": "hundred", "from": "一百零八", "to": "108"}
+{"rule": "big", "from": "三千七百八六", "to": "3768"}
+{"rule": "big", "from": "五千九百八", "to": "5980"}

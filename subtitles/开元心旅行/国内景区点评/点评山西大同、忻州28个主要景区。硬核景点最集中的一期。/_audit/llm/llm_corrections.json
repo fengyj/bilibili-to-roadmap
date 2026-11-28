@@ -1,0 +1,355 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "迁在泰国",
+   "new": "欠的泰国",
+   "level": "H",
+   "evidence": "00:00 烧录字幕作“欠的泰国和回本”，指补录欠的泰国内容",
+   "line": 1,
+   "t": 0.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "心史",
+   "new": "心事",
+   "level": "H",
+   "evidence": "00:00 烧录字幕作“了了一桩心事”",
+   "line": 1,
+   "t": 0.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "云港石石窟",
+   "new": "云冈石窟",
+   "level": "H",
+   "evidence": "00:13 标准写法云冈石窟，此处重复字",
+   "line": 2,
+   "t": 13.91,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "硬河李二口",
+   "new": "硬核李二口",
+   "level": "H",
+   "evidence": "00:27 烧录字幕作“康置疑的硬核”，指硬核景点",
+   "line": 3,
+   "t": 27.89,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "设施成就",
+   "new": "设施陈旧",
+   "level": "H",
+   "evidence": "01:14 烧录字幕作“设施陈旧营销拉夸”",
+   "line": 6,
+   "t": 74.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "墙角的木桩",
+   "new": "墙里的木桩",
+   "level": "H",
+   "evidence": "01:14 烧录字幕作“打进墙里的木桩”",
+   "line": 6,
+   "t": 74.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "要去塑去",
+   "new": "要去速去",
+   "level": "H",
+   "evidence": "01:45 烧录字幕作“要去速去”",
+   "line": 8,
+   "t": 105.08,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "硬核永安寺",
+   "new": "浑源永安寺",
+   "level": "M",
+   "evidence": "01:45 上下文讲浑源县城永安寺，疑为“浑源永安寺”",
+   "line": 8,
+   "t": 105.08,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "画了，882个",
+   "new": "画了882个",
+   "level": "H",
+   "evidence": "02:00 标点误插，不影响专名",
+   "line": 9,
+   "t": 120.56,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "后来画成了景区",
+   "new": "后来划成了景区",
+   "level": "H",
+   "evidence": "02:15 烧录字幕作“后来划成了景区”",
+   "line": 10,
+   "t": 135.98,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "平型关、大集景区",
+   "new": "平型关大捷景区",
+   "level": "H",
+   "evidence": "02:29 标准写法平型关大捷景区",
+   "line": 11,
+   "t": 149.86,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "耿彦波市长",
+   "new": "耿彦波市长",
+   "level": "L",
+   "evidence": "02:45 人名写法存疑，暂不硬改",
+   "line": 12,
+   "t": 165.62,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "列了一个警示碑",
+   "new": "立了一个警示碑",
+   "level": "H",
+   "evidence": "03:38 烧录字幕作“列了一个警示碑”，应为立",
+   "line": 16,
+   "t": 218.92,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "还不错的天花板",
+   "new": "还不错的天花板",
+   "level": "L",
+   "evidence": "04:09 语义存疑，疑为“还不错，天花板”",
+   "line": 18,
+   "t": 249.79,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "这个挺直了",
+   "new": "这个挺值得",
+   "level": "M",
+   "evidence": "05:01 上下文讲大同博物馆值得一看",
+   "line": 22,
+   "t": 301.56,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "接下来是新州",
+   "new": "接下来是忻州",
+   "level": "H",
+   "evidence": "05:01 标准写法忻州",
+   "line": 22,
+   "t": 301.56,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "醉林苏香寺",
+   "new": "最灵验的殊像寺",
+   "level": "M",
+   "evidence": "05:36 上下文讲五爷庙/殊像寺，疑为“最灵验的殊像寺”",
+   "line": 24,
+   "t": 336.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "硬和台",
+   "new": "台怀镇",
+   "level": "M",
+   "evidence": "05:36 上下文讲台怀镇区域，疑为“台怀”",
+   "line": 24,
+   "t": 336.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "唐玄宗857年",
+   "new": "唐大中十一年",
+   "level": "L",
+   "evidence": "05:52 佛光寺重建年代存疑，857年非唐玄宗",
+   "line": 25,
+   "t": 352.23,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "朝圣心会会",
+   "new": "朝圣心会",
+   "level": "M",
+   "evidence": "06:07 重复字，疑为“朝圣心会”",
+   "line": 26,
+   "t": 367.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "抢养尊菩萨碑",
+   "new": "抢走尊菩萨碑",
+   "level": "L",
+   "evidence": "06:40 语义断裂，疑为“抢走”",
+   "line": 28,
+   "t": 400.04,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "这一姚寨的",
+   "new": "这一而再的",
+   "level": "M",
+   "evidence": "06:57 上下文讲连续被盗，疑为“一而再”",
+   "line": 29,
+   "t": 417.12,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "深度行成",
+   "new": "深度行程",
+   "level": "H",
+   "evidence": "06:57 上下文讲行程设计",
+   "line": 29,
+   "t": 417.12,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "继部阎抚院",
+   "new": "一部阎府院",
+   "level": "M",
+   "evidence": "07:13 上下文讲“一部阎府院半部民国史”",
+   "line": 30,
+   "t": 433.02,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "官宅代",
+   "new": "官宅代表",
+   "level": "H",
+   "evidence": "07:13 漏字，应为代表",
+   "line": 30,
+   "t": 433.02,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "县景区很大",
+   "new": "景区很大",
+   "level": "M",
+   "evidence": "07:57 多字“县”，疑为衍字",
+   "line": 33,
+   "t": 477.38,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "造型混乱",
+   "new": "管理混乱",
+   "level": "M",
+   "evidence": "07:57 上下文讲管理不好，疑为“管理混乱”",
+   "line": 33,
+   "t": 477.38,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "五爱雁门关",
+   "new": "代县雁门关",
+   "level": "M",
+   "evidence": "08:14 上下文讲代县，疑为“代县雁门关”",
+   "line": 34,
+   "t": 494.07,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "半步。华夏市",
+   "new": "半部华夏史",
+   "level": "H",
+   "evidence": "08:29 烧录字幕作“一部雁门关半步华夏”，应为半部华夏史",
+   "line": 35,
+   "t": 509.39,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "九成新的五爱景区",
+   "new": "九成新的代县景区",
+   "level": "M",
+   "evidence": "08:44 上下文讲代县，疑为“代县景区”",
+   "line": 36,
+   "t": 524.25,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "元代的藏塔",
+   "new": "元代的藏式塔",
+   "level": "M",
+   "evidence": "09:17 阿育王塔为藏式塔造型",
+   "line": 39,
+   "t": 557.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "公主寺大队",
+   "new": "公主寺大",
+   "level": "L",
+   "evidence": "09:46 语义断裂，疑为“公主寺”后接其他",
+   "line": 41,
+   "t": 586.38,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "去之前要好言好语的",
+   "new": "去之前要好言好语",
+   "level": "L",
+   "evidence": "09:46 语义存疑，疑为“提前打招呼”",
+   "line": 41,
+   "t": 586.38,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "约好公主寺",
+   "new": "公主寺",
+   "level": "L",
+   "evidence": "10:01 多字“约好”，疑为衍字",
+   "line": 42,
+   "t": 601.9,
+   "valid": true
+  }
+ ]
+}

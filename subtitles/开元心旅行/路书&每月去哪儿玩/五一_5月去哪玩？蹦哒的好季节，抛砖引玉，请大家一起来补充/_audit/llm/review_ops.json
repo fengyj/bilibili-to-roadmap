@@ -1,0 +1,108 @@
+{
+ "issues": [
+  {
+   "line": 1,
+   "span": "还缺",
+   "guess": "还差",
+   "kind": "A",
+   "why": "「还缺」搭配不当，应为「还差」",
+   "conf": 0.9
+  },
+  {
+   "line": 3,
+   "span": "在集合",
+   "guess": "再结合",
+   "kind": "A",
+   "why": "「在集合」应为「再结合」",
+   "conf": 0.85
+  },
+  {
+   "line": 4,
+   "span": "成重",
+   "guess": "成虫",
+   "kind": "A",
+   "why": "萤火虫成虫，非「成重」",
+   "conf": 0.9
+  },
+  {
+   "line": 5,
+   "span": "四一",
+   "guess": "四月一",
+   "kind": "A",
+   "why": "「四一就开放」应为「四月一」",
+   "conf": 0.8
+  },
+  {
+   "line": 7,
+   "span": "挺错",
+   "guess": "挺不错",
+   "kind": "A",
+   "why": "「挺错」语义相反，应为「挺不错」",
+   "conf": 0.9
+  },
+  {
+   "line": 9,
+   "span": "只限价格",
+   "guess": "只差价格",
+   "kind": "A",
+   "why": "「只限价格」应为「只差价格」",
+   "conf": 0.85
+  },
+  {
+   "line": 12,
+   "span": "慕尼黑",
+   "guess": "摸你黑",
+   "kind": "C",
+   "why": "佤族节日是「摸你黑」，非德国城市慕尼黑",
+   "conf": 0.95
+  },
+  {
+   "line": 13,
+   "span": "一个个束束节日",
+   "guess": "一个节日",
+   "kind": "D",
+   "why": "「束束」为重复吐字",
+   "conf": 0.85
+  },
+  {
+   "line": 13,
+   "span": "广场场准准大量的的部落",
+   "guess": "广场准备大量的部落",
+   "kind": "D",
+   "why": "「场准」「的的」重复吐字",
+   "conf": 0.85
+  }
+ ],
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 1,
+   "t": 0.05,
+   "old": "还缺",
+   "new": "还差",
+   "level": "M",
+   "valid": true,
+   "evidence": "A｜语义不通（A，conf 0.90）"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 4,
+   "t": 45.48,
+   "old": "成重",
+   "new": "成虫",
+   "level": "H",
+   "valid": true,
+   "evidence": "A｜hardsub@45s「之前虽然也有唐但是没有这么壮观意香格里拉推荐哈巴雪山徒步」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 12,
+   "t": 160.1,
+   "old": "慕尼黑",
+   "new": "摸你黑",
+   "level": "H",
+   "valid": true,
+   "evidence": "C｜hardsub@160s「族的节目傣族是泼水佤族是抹锅底灰加那种牛血和泥土混在一起」；全片用法：摸你黑×2 / 慕尼黑×1"
+  }
+ ]
+}

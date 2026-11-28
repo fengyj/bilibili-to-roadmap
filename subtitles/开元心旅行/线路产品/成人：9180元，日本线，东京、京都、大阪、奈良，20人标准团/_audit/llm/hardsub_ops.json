@@ -1,0 +1,44 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 13,
+   "t": 182.53,
+   "old": "墨迹",
+   "new": "磨叽",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@188s「再磨叽再磨叽就顶你」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 31,
+   "t": 456.21,
+   "old": "中间是",
+   "new": "仲见世",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@466s「它里面的仲见世通商店街」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 36,
+   "t": 532.04,
+   "old": "的",
+   "new": "得",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@534s「晓得回来就行」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 39,
+   "t": 567.48,
+   "old": "他",
+   "new": "它",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@569s「其它餐都是自理」"
+  }
+ ]
+}

@@ -1,0 +1,791 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "梯率",
+   "new": "梯队",
+   "level": "H",
+   "evidence": "00:14 烧录字幕作梯队，遛娃梯队为常用说法",
+   "line": 2,
+   "t": 14.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "天花板门",
+   "new": "天花板们",
+   "level": "H",
+   "evidence": "00:14 烧录字幕作天花板们",
+   "line": 2,
+   "t": 14.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "普拉措",
+   "new": "普达措",
+   "level": "H",
+   "evidence": "00:37 香格里拉普达措国家公园",
+   "line": 4,
+   "t": 37.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "捡君子",
+   "new": "捡菌子",
+   "level": "H",
+   "evidence": "00:53 烧录字幕作捡菌子，上下文为野生菌",
+   "line": 5,
+   "t": 53.59,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小气孔",
+   "new": "小七孔",
+   "level": "H",
+   "evidence": "02:13 贵州荔波小七孔",
+   "line": 11,
+   "t": 133.64,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "挡岭",
+   "new": "党岭",
+   "level": "H",
+   "evidence": "02:30 前文作党岭，四川丹巴党岭",
+   "line": 12,
+   "t": 150.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "新鱼",
+   "new": "新驴",
+   "level": "H",
+   "evidence": "02:46 户外语境指新驴友",
+   "line": 13,
+   "t": 166.2,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "桃女",
+   "new": "逃驴",
+   "level": "H",
+   "evidence": "02:46 后文作逃离率，指驴友中途退出",
+   "line": 13,
+   "t": 166.2,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "去斑位",
+   "new": "去班味",
+   "level": "H",
+   "evidence": "02:46 烧录字幕作去班味",
+   "line": 13,
+   "t": 166.2,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "第四季冰川",
+   "new": "第四纪冰川",
+   "level": "H",
+   "evidence": "03:02 烧录字幕作第四纪冰川遗址",
+   "line": 14,
+   "t": 182.36,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "峨眉塘",
+   "new": "俄么塘",
+   "level": "H",
+   "evidence": "03:16 红原俄么塘花海",
+   "line": 15,
+   "t": 196.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "若盖草原",
+   "new": "若尔盖草原",
+   "level": "H",
+   "evidence": "03:32 川西若尔盖草原",
+   "line": 16,
+   "t": 212.38,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "坦克的九曲",
+   "new": "唐克的九曲",
+   "level": "H",
+   "evidence": "03:32 若尔盖唐克镇九曲黄河第一湾",
+   "line": 16,
+   "t": 212.38,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "坦克克",
+   "new": "唐克",
+   "level": "H",
+   "evidence": "03:32 同上，唐克",
+   "line": 16,
+   "t": 212.38,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "哑丁",
+   "new": "亚丁",
+   "level": "H",
+   "evidence": "04:04 稻城亚丁",
+   "line": 18,
+   "t": 244.89,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "逃鱼率",
+   "new": "逃驴率",
+   "level": "H",
+   "evidence": "04:04 驴友中途退出比例",
+   "line": 18,
+   "t": 244.89,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "亡命之徒",
+   "new": "玩命之徒",
+   "level": "M",
+   "evidence": "04:27 户外圈对高强度线路玩家的俗称，疑为玩命",
+   "line": 20,
+   "t": 267.43,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "隔离南县",
+   "new": "贡嘎南县",
+   "level": "M",
+   "evidence": "04:42 上下文为贡嘎山区徒步线路",
+   "line": 21,
+   "t": 282.71,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "草见花开",
+   "new": "草甸花开",
+   "level": "M",
+   "evidence": "04:42 前文多作草甸",
+   "line": 21,
+   "t": 282.71,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "当里面",
+   "new": "党岭",
+   "level": "M",
+   "evidence": "05:00 疑为党岭，与前文党岭徒步对比难度",
+   "line": 22,
+   "t": 300.43,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "西藏沟肠",
+   "new": "西藏贡嘎",
+   "level": "M",
+   "evidence": "05:08 上下文为贡嘎山区线路",
+   "line": 23,
+   "t": 308.67,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大奥峰",
+   "new": "大峰",
+   "level": "M",
+   "evidence": "05:08 四姑娘山大峰，疑多字",
+   "line": 23,
+   "t": 308.67,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "贡嘎钻山",
+   "new": "贡嘎转山",
+   "level": "H",
+   "evidence": "05:08 转山为藏区徒步术语",
+   "line": 23,
+   "t": 308.67,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大钻山",
+   "new": "大转山",
+   "level": "H",
+   "evidence": "05:24 同上，转山",
+   "line": 24,
+   "t": 324.23,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "嘴印",
+   "new": "嘴硬",
+   "level": "H",
+   "evidence": "05:24 前文作嘴硬",
+   "line": 24,
+   "t": 324.23,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "八字印",
+   "new": "八字硬",
+   "level": "H",
+   "evidence": "05:24 与嘴硬对应",
+   "line": 24,
+   "t": 324.23,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "土江",
+   "new": "漓江",
+   "level": "H",
+   "evidence": "05:50 桂林漓江",
+   "line": 26,
+   "t": 350.21,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "龙集梯田",
+   "new": "龙脊梯田",
+   "level": "H",
+   "evidence": "05:50 桂林龙脊梯田",
+   "line": 26,
+   "t": 350.21,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "农集",
+   "new": "龙脊",
+   "level": "H",
+   "evidence": "05:50 同上",
+   "line": 26,
+   "t": 350.21,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "九龙龙湖",
+   "new": "九龙五虎",
+   "level": "M",
+   "evidence": "06:06 龙脊梯田观景台名，疑为九龙五虎",
+   "line": 27,
+   "t": 366.73,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "收秧节",
+   "new": "梳秧节",
+   "level": "M",
+   "evidence": "06:06 龙脊梯田六月梳秧节",
+   "line": 27,
+   "t": 366.73,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "王炸印尼",
+   "new": "王炸伊犁",
+   "level": "H",
+   "evidence": "06:21 新疆伊犁草原",
+   "line": 28,
+   "t": 381.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "喀拉郡",
+   "new": "喀拉峻",
+   "level": "H",
+   "evidence": "06:21 伊犁喀拉峻草原",
+   "line": 28,
+   "t": 381.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "库什台",
+   "new": "琼库什台",
+   "level": "H",
+   "evidence": "06:36 伊犁琼库什台",
+   "line": 29,
+   "t": 396.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "库尔德林",
+   "new": "库尔德宁",
+   "level": "H",
+   "evidence": "06:36 伊犁库尔德宁",
+   "line": 29,
+   "t": 396.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "托勒",
+   "new": "托勒海特",
+   "level": "M",
+   "evidence": "07:16 阿勒泰草原名，疑漏字",
+   "line": 32,
+   "t": 436.5,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "杰克普林",
+   "new": "吉克普林",
+   "level": "H",
+   "evidence": "07:16 阿勒泰吉克普林",
+   "line": 32,
+   "t": 436.5,
+   "valid": false,
+   "reject_reason": "old 不在字幕里"
+  },
+  {
+   "op": "replace",
+   "old": "巴音库伦",
+   "new": "巴音布鲁克",
+   "level": "M",
+   "evidence": "07:31 上下文为巴音布鲁克草原",
+   "line": 33,
+   "t": 451.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "独破",
+   "new": "独库",
+   "level": "H",
+   "evidence": "07:31 独库公路",
+   "line": 33,
+   "t": 451.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "玉民县",
+   "new": "裕民县",
+   "level": "H",
+   "evidence": "07:46 新疆裕民县",
+   "line": 34,
+   "t": 466.56,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "玉民",
+   "new": "裕民",
+   "level": "H",
+   "evidence": "08:01 同上",
+   "line": 35,
+   "t": 481.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "克克西里",
+   "new": "可可西里",
+   "level": "H",
+   "evidence": "08:21 青海可可西里",
+   "line": 37,
+   "t": 501.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "青干大环线",
+   "new": "青甘大环线",
+   "level": "H",
+   "evidence": "08:21 青海甘肃大环线",
+   "line": 37,
+   "t": 501.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "幺五幺",
+   "new": "151",
+   "level": "M",
+   "evidence": "08:36 151景区代号",
+   "line": 38,
+   "t": 516.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "天宫一号",
+   "new": "天空一号",
+   "level": "H",
+   "evidence": "09:07 茶卡盐湖天空一号景区",
+   "line": 40,
+   "t": 547.08,
+   "valid": false,
+   "reject_reason": "old 不在字幕里"
+  },
+  {
+   "op": "replace",
+   "old": "青干大环线",
+   "new": "青甘大环线",
+   "level": "H",
+   "evidence": "09:22 同上",
+   "line": 41,
+   "t": 562.32,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大彩蛋",
+   "new": "大柴旦",
+   "level": "H",
+   "evidence": "09:39 青海大柴旦",
+   "line": 42,
+   "t": 579.53,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "茶卡瀚银壶",
+   "new": "茶卡盐湖",
+   "level": "M",
+   "evidence": "09:39 疑为茶卡盐湖，后文瀚银壶疑为察尔汗盐湖",
+   "line": 42,
+   "t": 579.53,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "好汉",
+   "new": "察尔汗",
+   "level": "M",
+   "evidence": "09:39 中国最大盐湖察尔汗盐湖",
+   "line": 42,
+   "t": 579.53,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "银壶",
+   "new": "盐湖",
+   "level": "H",
+   "evidence": "09:39 上下文为盐湖",
+   "line": 42,
+   "t": 579.53,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "东台金料",
+   "new": "东台吉乃尔",
+   "level": "H",
+   "evidence": "09:39 东台吉乃尔湖",
+   "line": 42,
+   "t": 579.53,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "西台金料",
+   "new": "西台吉乃尔",
+   "level": "H",
+   "evidence": "09:39 西台吉乃尔湖",
+   "line": 42,
+   "t": 579.53,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "银壶",
+   "new": "盐湖",
+   "level": "H",
+   "evidence": "09:54 同上",
+   "line": 43,
+   "t": 594.25,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "乌苏特",
+   "new": "乌素特",
+   "level": "H",
+   "evidence": "10:32 乌素特水上雅丹",
+   "line": 47,
+   "t": 632.89,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "塔尔斯",
+   "new": "塔尔寺",
+   "level": "H",
+   "evidence": "10:48 青海塔尔寺",
+   "line": 48,
+   "t": 648.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "中哈巴大师",
+   "new": "宗喀巴大师",
+   "level": "H",
+   "evidence": "10:48 格鲁派创始人宗喀巴",
+   "line": 48,
+   "t": 648.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "过保单位",
+   "new": "国保单位",
+   "level": "H",
+   "evidence": "10:48 全国重点文物保护单位",
+   "line": 48,
+   "t": 648.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "青冈大环线",
+   "new": "青甘大环线",
+   "level": "H",
+   "evidence": "11:19 同上",
+   "line": 50,
+   "t": 679.22,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "拉布伦斯",
+   "new": "拉卜楞寺",
+   "level": "H",
+   "evidence": "11:35 甘南拉卜楞寺",
+   "line": 51,
+   "t": 695.2,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "扎嘎纳",
+   "new": "扎尕那",
+   "level": "H",
+   "evidence": "11:35 甘南扎尕那",
+   "line": 51,
+   "t": 695.2,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "洛克支路",
+   "new": "洛克之路",
+   "level": "H",
+   "evidence": "11:35 甘南洛克之路",
+   "line": 51,
+   "t": 695.2,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "泰塞",
+   "new": "太晒",
+   "level": "M",
+   "evidence": "11:50 疑为太晒",
+   "line": 52,
+   "t": 710.71,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "明月景区",
+   "new": "鸣沙山景区",
+   "level": "M",
+   "evidence": "12:07 上下文为鸣沙山月牙泉",
+   "line": 53,
+   "t": 727.91,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "冰沟",
+   "new": "冰沟丹霞",
+   "level": "M",
+   "evidence": "12:57 张掖冰沟丹霞",
+   "line": 56,
+   "t": 777.42,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "三丹骏马场",
+   "new": "山丹军马场",
+   "level": "H",
+   "evidence": "13:15 张掖山丹军马场",
+   "line": 57,
+   "t": 795.37,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "仗掖",
+   "new": "张掖",
+   "level": "H",
+   "evidence": "13:15 甘肃张掖",
+   "line": 57,
+   "t": 795.37,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三丹",
+   "new": "山丹",
+   "level": "H",
+   "evidence": "13:22 山丹军马场",
+   "line": 58,
+   "t": 802.69,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "冰沟河",
+   "new": "冰沟河",
+   "level": "L",
+   "evidence": "13:22 武威冰沟河景区，存疑",
+   "line": 58,
+   "t": 802.69,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "利文城",
+   "new": "利文",
+   "level": "L",
+   "evidence": "13:53 疑为天山影响，拿不准",
+   "line": 60,
+   "t": 833.12,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "沙发落基草原",
+   "new": "辉腾锡勒草原",
+   "level": "M",
+   "evidence": "14:08 呼和浩特附近草原，疑为辉腾锡勒",
+   "line": 61,
+   "t": 848.4,
+   "valid": false,
+   "reject_reason": "old 不在字幕里"
+  },
+  {
+   "op": "replace",
+   "old": "而古纳河",
+   "new": "额尔古纳河",
+   "level": "H",
+   "evidence": "14:52 中俄界河额尔古纳河",
+   "line": 64,
+   "t": 892.15,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "茂道岗",
+   "new": "莫尔道嘎",
+   "level": "H",
+   "evidence": "14:52 大兴安岭莫尔道嘎",
+   "line": 64,
+   "t": 892.15,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "乌兰布同",
+   "new": "乌兰布统",
+   "level": "H",
+   "evidence": "16:24 赤峰乌兰布统草原",
+   "line": 70,
+   "t": 984.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "贡嘎尔草原",
+   "new": "贡格尔草原",
+   "level": "H",
+   "evidence": "16:24 赤峰贡格尔草原",
+   "line": 70,
+   "t": 984.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "热阿县",
+   "new": "热阿线",
+   "level": "H",
+   "evidence": "16:24 赤峰热阿线",
+   "line": 70,
+   "t": 984.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大闸县",
+   "new": "达达线",
+   "level": "H",
+   "evidence": "16:24 赤峰达达线",
+   "line": 70,
+   "t": 984.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "格尔波旗",
+   "new": "噶尔波齐",
+   "level": "M",
+   "evidence": "16:39 阿里冈仁波齐，疑为冈仁波齐",
+   "line": 71,
+   "t": 999.45,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "玉路神山",
+   "new": "一路神山",
+   "level": "M",
+   "evidence": "16:39 疑为一路神山圣湖",
+   "line": 71,
+   "t": 999.45,
+   "valid": true
+  }
+ ]
+}

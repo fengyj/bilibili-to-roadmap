@@ -1,0 +1,225 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "外形",
+   "new": "Y形",
+   "level": "H",
+   "evidence": "00:44 烧录字幕为y型，指九寨沟三条主沟构成的Y字形",
+   "line": 5,
+   "t": 44.8,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "哇里哇啦",
+   "new": "哇里哇啦",
+   "level": "L",
+   "evidence": "00:52 疑为藏语寨名音译，无法确定",
+   "line": 6,
+   "t": 52.08,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "环湖赛道",
+   "new": "环湖栈道",
+   "level": "H",
+   "evidence": "01:34 烧录字幕为栈道，景区步道",
+   "line": 12,
+   "t": 94.69,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "蝴蝶在位",
+   "new": "蝴蝶观景台",
+   "level": "M",
+   "evidence": "01:42 上下文讲观景台，疑为蝴蝶观景台",
+   "line": 13,
+   "t": 102.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "箭竹海草海",
+   "new": "箭竹海、草海",
+   "level": "H",
+   "evidence": "02:25 烧录字幕为箭竹海草海和天鹅海，指箭竹海、草海、天鹅海三处",
+   "line": 19,
+   "t": 145.3,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "涂",
+   "new": "徒",
+   "level": "H",
+   "evidence": "02:32 徒步，烧录字幕为徒",
+   "line": 20,
+   "t": 152.6,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "尻鱼",
+   "new": "裸鲤",
+   "level": "M",
+   "evidence": "02:54 熊猫海有裸鲤，疑听错",
+   "line": 23,
+   "t": 174.16,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "远山近数",
+   "new": "远山近树",
+   "level": "H",
+   "evidence": "03:19 烧录字幕为远山近树",
+   "line": 26,
+   "t": 199.43,
+   "valid": false,
+   "reject_reason": "old 不在字幕里"
+  },
+  {
+   "op": "replace",
+   "old": "主歌",
+   "new": "主沟",
+   "level": "M",
+   "evidence": "03:35 上下文讲沟，疑为主沟",
+   "line": 28,
+   "t": 215.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "独臂老人",
+   "new": "独臂老人柏",
+   "level": "M",
+   "evidence": "03:49 长海景点为独臂老人柏，漏字",
+   "line": 30,
+   "t": 229.71,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "紫三铜框",
+   "new": "紫三铜框",
+   "level": "L",
+   "evidence": "05:04 疑为描述山景水景的术语，无法确定",
+   "line": 39,
+   "t": 304.49,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "双龙海瀑布",
+   "new": "双龙海瀑布",
+   "level": "L",
+   "evidence": "05:19 疑为双龙海瀑布，拿不准",
+   "line": 41,
+   "t": 319.71,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "快辆",
+   "new": "快车",
+   "level": "M",
+   "evidence": "06:03 疑为快车，指区间车",
+   "line": 46,
+   "t": 363.93,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "警叫",
+   "new": "景交",
+   "level": "H",
+   "evidence": "06:03 景交车，烧录字幕为景交",
+   "line": 46,
+   "t": 363.93,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "稍于劣势",
+   "new": "稍显劣势",
+   "level": "M",
+   "evidence": "06:18 疑为稍显劣势",
+   "line": 48,
+   "t": 378.73,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "不确定得快",
+   "new": "不确定，得等",
+   "level": "M",
+   "evidence": "06:25 疑为不确定得等，语义断裂",
+   "line": 49,
+   "t": 385.37,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "三诺日朗",
+   "new": "三、诺日朗",
+   "level": "M",
+   "evidence": "06:39 序号三，诺日朗中心",
+   "line": 51,
+   "t": 399.71,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "警交",
+   "new": "景交",
+   "level": "H",
+   "evidence": "07:04 景交车",
+   "line": 55,
+   "t": 424.49,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "国大和月",
+   "new": "国大和月",
+   "level": "L",
+   "evidence": "07:19 疑为停车场名，拿不准",
+   "line": 57,
+   "t": 439.77,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "同丰村",
+   "new": "同丰村",
+   "level": "L",
+   "evidence": "07:34 疑为漳扎镇村名，拿不准",
+   "line": 59,
+   "t": 454.21,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "一看一个歹",
+   "new": "一看一个不吱声",
+   "level": "L",
+   "evidence": "07:49 口语，疑为不吱声，拿不准",
+   "line": 61,
+   "t": 469.08,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  }
+ ]
+}

@@ -1,0 +1,422 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "景麦山",
+   "new": "景迈山",
+   "level": "H",
+   "evidence": "00:28 上下文与烧录字幕均为景迈山",
+   "line": 3,
+   "t": 28.93,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "礼崩约会",
+   "new": "礼崩乐坏",
+   "level": "H",
+   "evidence": "00:28 烧录字幕为礼崩乐坏",
+   "line": 3,
+   "t": 28.93,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "基督山",
+   "new": "基诺山",
+   "level": "H",
+   "evidence": "01:31 西双版纳基诺山徒步",
+   "line": 7,
+   "t": 91.2,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "张那桶村",
+   "new": "扎那桶村",
+   "level": "H",
+   "evidence": "02:03 烧录字幕为扎那桶村",
+   "line": 9,
+   "t": 123.74,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "滇动南",
+   "new": "滇东南",
+   "level": "H",
+   "evidence": "02:52 上下文为滇东南",
+   "line": 12,
+   "t": 172.49,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "荆棘蜂丛",
+   "new": "鸡枞峰丛",
+   "level": "M",
+   "evidence": "03:07 罗平喀斯特峰丛，疑为鸡枞峰丛",
+   "line": 13,
+   "t": 187.13,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "岳阳哈林梯田",
+   "new": "元阳哈尼梯田",
+   "level": "H",
+   "evidence": "03:47 云南元阳哈尼梯田",
+   "line": 16,
+   "t": 227.93,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "原阳梯田",
+   "new": "元阳梯田",
+   "level": "H",
+   "evidence": "04:21 同上",
+   "line": 18,
+   "t": 261.12,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大成丽江",
+   "new": "大理丽江",
+   "level": "H",
+   "evidence": "04:36 上下文为大理丽江",
+   "line": 19,
+   "t": 276.92,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "九黄山",
+   "new": "九皇山",
+   "level": "M",
+   "evidence": "05:51 江油九皇山",
+   "line": 24,
+   "t": 351.88,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "新菊花",
+   "new": "辛夷花",
+   "level": "H",
+   "evidence": "05:51 江油辛夷花",
+   "line": 24,
+   "t": 351.88,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "古杏榆树",
+   "new": "古辛夷树",
+   "level": "H",
+   "evidence": "06:11 上下文为辛夷花树",
+   "line": 25,
+   "t": 371.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三星对",
+   "new": "三星堆",
+   "level": "H",
+   "evidence": "06:19 三星堆",
+   "line": 26,
+   "t": 379.02,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "甲居上",
+   "new": "甲居藏寨",
+   "level": "M",
+   "evidence": "06:35 丹巴甲居藏寨",
+   "line": 27,
+   "t": 395.28,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "雪米节",
+   "new": "选美节",
+   "level": "M",
+   "evidence": "06:50 丹巴选美节",
+   "line": 28,
+   "t": 410.66,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "雪泥种植区",
+   "new": "雪梨种植区",
+   "level": "M",
+   "evidence": "07:08 金川雪梨",
+   "line": 29,
+   "t": 428.9,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "世外泥园",
+   "new": "世外梨园",
+   "level": "M",
+   "evidence": "07:32 金川世外梨园",
+   "line": 30,
+   "t": 452.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "酒香",
+   "new": "九襄",
+   "level": "H",
+   "evidence": "07:57 汉源九襄梨花",
+   "line": 32,
+   "t": 477.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "王刚平雅",
+   "new": "王岗坪雅",
+   "level": "M",
+   "evidence": "08:15 雅安王岗坪观贡嘎",
+   "line": 33,
+   "t": 495.21,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "乐山",
+   "new": "乐山",
+   "level": "L",
+   "evidence": "08:29 疑为乐山犍为小火车",
+   "line": 34,
+   "t": 509.75,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "马岭冷旧",
+   "new": "马岭冷旧",
+   "level": "L",
+   "evidence": "09:18 黑竹沟景区名待核",
+   "line": 37,
+   "t": 558.19,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "黄岭",
+   "new": "篁岭",
+   "level": "H",
+   "evidence": "09:33 婺源篁岭",
+   "line": 38,
+   "t": 573.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "江陵",
+   "new": "江岭",
+   "level": "H",
+   "evidence": "09:33 婺源江岭",
+   "line": 38,
+   "t": 573.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "灵山蓟田",
+   "new": "灵山梯田",
+   "level": "M",
+   "evidence": "10:13 徽州灵山梯田",
+   "line": 41,
+   "t": 613.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "灵芝",
+   "new": "林芝",
+   "level": "H",
+   "evidence": "10:29 西藏林芝",
+   "line": 42,
+   "t": 629.47,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "藏邻居",
+   "new": "藏民居",
+   "level": "M",
+   "evidence": "10:46 藏民居",
+   "line": 43,
+   "t": 646.3,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "印尼河谷",
+   "new": "伊犁河谷",
+   "level": "H",
+   "evidence": "11:48 新疆伊犁河谷",
+   "line": 48,
+   "t": 708.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "库乡",
+   "new": "库科西鲁克乡",
+   "level": "L",
+   "evidence": "12:03 帕米尔杏花乡名待核",
+   "line": 49,
+   "t": 723.37,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "鹅布梁",
+   "new": "俄博梁",
+   "level": "H",
+   "evidence": "12:35 青海俄博梁雅丹",
+   "line": 51,
+   "t": 755.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "初一板",
+   "new": "搓衣板",
+   "level": "H",
+   "evidence": "12:49 搓衣板路",
+   "line": 52,
+   "t": 769.49,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大海盗",
+   "new": "大海道",
+   "level": "H",
+   "evidence": "13:04 哈密大海道",
+   "line": 53,
+   "t": 784.37,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "坎凹景",
+   "new": "坎儿井",
+   "level": "H",
+   "evidence": "13:19 吐鲁番坎儿井",
+   "line": 54,
+   "t": 799.42,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "库莫塔格",
+   "new": "库姆塔格",
+   "level": "H",
+   "evidence": "13:34 鄯善库姆塔格沙漠",
+   "line": 55,
+   "t": 814.38,
+   "valid": false,
+   "reject_reason": "old 不在字幕里"
+  },
+  {
+   "op": "replace",
+   "old": "三上县",
+   "new": "鄯善县",
+   "level": "M",
+   "evidence": "13:34 吐鲁番鄯善县",
+   "line": 55,
+   "t": 814.38,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "常尾",
+   "new": "常规",
+   "level": "M",
+   "evidence": "14:07 五大常规景区",
+   "line": 57,
+   "t": 847.8,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "龙集梯田",
+   "new": "龙脊梯田",
+   "level": "H",
+   "evidence": "14:07 桂林龙脊梯田",
+   "line": 57,
+   "t": 847.8,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "渭洲岛",
+   "new": "涠洲岛",
+   "level": "H",
+   "evidence": "14:23 北海涠洲岛",
+   "line": 58,
+   "t": 863.75,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "潍洲",
+   "new": "涠洲",
+   "level": "H",
+   "evidence": "14:40 涠洲岛",
+   "line": 59,
+   "t": 880.87,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "布什鲸",
+   "new": "布氏鲸",
+   "level": "H",
+   "evidence": "14:40 涠洲岛布氏鲸",
+   "line": 59,
+   "t": 880.87,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "喷湖南",
+   "new": "提湖南",
+   "level": "M",
+   "evidence": "15:56 疑为提湖南",
+   "line": 64,
+   "t": 956.92,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "沁园山",
+   "new": "清源山",
+   "level": "H",
+   "evidence": "16:22 泉州清源山",
+   "line": 66,
+   "t": 982.17,
+   "valid": true
+  }
+ ]
+}

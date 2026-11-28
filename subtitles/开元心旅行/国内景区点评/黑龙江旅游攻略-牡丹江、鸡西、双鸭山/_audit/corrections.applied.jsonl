@@ -1,0 +1,11 @@
+{"op": "replace-row-span", "line": 8, "t": 100.0, "old": "雪乡冬季出境", "new": "雪乡冬季出镜", "level": "H", "valid": true, "evidence": "A｜hardsub@100s「季出镜王提到雪乡我就来气啊还嫉妒它是南方人赏雪玩雪的圣地」", "applied_at": 8, "occurrences": 1}
+{"op": "replace-row-span", "line": 11, "t": 148.26, "old": "村节价格", "new": "春节价格", "level": "H", "valid": true, "evidence": "A｜hardsub@148s「格逼近3000比新疆禾木最贵的时候还离谱的多监管方负全责」", "applied_at": 11, "occurrences": 1}
+{"op": "replace-row-span", "line": 11, "t": 148.26, "old": "毕近3000", "new": "逼近3000", "level": "H", "valid": true, "evidence": "A｜hardsub@148s「格逼近3000比新疆禾木最贵的时候还离谱的多监管方负全责」", "applied_at": 11, "occurrences": 1}
+{"op": "replace-row-span", "line": 16, "t": 223.06, "old": "五十公斤左右", "new": "五十公里左右", "level": "M", "valid": true, "evidence": "A｜语义不通（A，conf 0.90）", "applied_at": 16, "occurrences": 1}
+{"op": "replace-row-span", "line": 21, "t": 283.76, "old": "东陵是亚洲", "new": "东宁是亚洲", "level": "H", "valid": true, "evidence": "C｜hardsub@283s「的中国劳工其中东宁是亚洲最大的军事要塞群当年修建东宁要塞」", "applied_at": 21, "occurrences": 1}
+{"op": "replace-row-span", "line": 22, "t": 299.92, "old": "东陵也是", "new": "东宁也是", "level": "H", "valid": true, "evidence": "C｜hardsub@299s「最大的一个面积最大的一个总之血泪史还是值得去凭吊的还不错」", "applied_at": 22, "occurrences": 1}
+{"op": "replace-row-span", "line": 32, "t": 459.09, "old": "通讯碑切断", "new": "通讯被切断", "level": "H", "valid": true, "evidence": "A｜hardsub@459s「讯被切断并不知道已经宣布投降比如东宁要塞是28号才投降的」", "applied_at": 32, "occurrences": 1}
+{"op": "replace-row-span", "line": 12, "t": 163.82, "old": "爸爸去哪个第一期", "new": "爸爸去哪儿第一期", "level": "H", "valid": true, "evidence": "C｜hardsub@163s「峰的美先做雪地摩托把南方娃弄得哎哇乱叫一然后雪龙号观光车」", "applied_at": 12, "occurrences": 1}
+{"op": "replace-row-span", "line": 23, "t": 314.36, "old": "去平调的", "new": "去凭吊的", "level": "H", "valid": true, "evidence": "A｜hardsub@314s「个总之血泪史还是值得去凭吊的还不错横道河子俄罗斯风情小镇」", "applied_at": 23, "occurrences": 1}
+{"op": "replace-row-span", "line": 28, "t": 390.5, "old": "离虎陵园很近", "new": "离虎林园很近", "level": "H", "valid": true, "evidence": "C｜hardsub@390s「威虎山是有情怀的年轻朋友不建议浪费时间最后一个绥芬河国门」", "applied_at": 28, "occurrences": 1}
+{"op": "replace-row-span", "line": 33, "t": 474.89, "old": "高邮曾一直到", "new": "高邮城一直到", "level": "H", "valid": true, "evidence": "A｜hardsub@474s「里面有3000多块当代名人的书法作品公威一存量还是很大的」", "applied_at": 33, "occurrences": 1}

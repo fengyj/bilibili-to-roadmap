@@ -1,0 +1,226 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "海水渔场",
+   "new": "海水浴场",
+   "level": "H",
+   "evidence": "00:32 上下文均为海水浴场",
+   "line": 3,
+   "t": 32.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "荣城",
+   "new": "荣成",
+   "level": "H",
+   "evidence": "01:09 标准写法荣成",
+   "line": 6,
+   "t": 69.17,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "过城",
+   "new": "荣成",
+   "level": "M",
+   "evidence": "01:09 上下文指荣成",
+   "line": 6,
+   "t": 69.17,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "榕城",
+   "new": "荣成",
+   "level": "H",
+   "evidence": "01:42 上下文指荣成市",
+   "line": 8,
+   "t": 102.68,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "榕城",
+   "new": "荣成",
+   "level": "H",
+   "evidence": "01:59 上下文指荣成市",
+   "line": 9,
+   "t": 119.08,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "铁人三巷",
+   "new": "铁人三项",
+   "level": "H",
+   "evidence": "01:59 铁人三项赛场",
+   "line": 9,
+   "t": 119.08,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "自然上海风光",
+   "new": "自然山海风光",
+   "level": "M",
+   "evidence": "03:30 应为山海风光",
+   "line": 17,
+   "t": 210.43,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "演个环岛路",
+   "new": "沿个环岛路",
+   "level": "M",
+   "evidence": "03:45 沿环岛路溜达",
+   "line": 18,
+   "t": 225.91,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "静海风光",
+   "new": "近海风光",
+   "level": "M",
+   "evidence": "04:12 近海观光",
+   "line": 21,
+   "t": 252.0,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "望岛仙姑顶",
+   "new": "仙姑顶",
+   "level": "M",
+   "evidence": "04:32 景区名仙姑顶，望岛疑为衍字",
+   "line": 23,
+   "t": 272.78,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "陈山",
+   "new": "成山",
+   "level": "H",
+   "evidence": "06:06 成山头",
+   "line": 29,
+   "t": 366.74,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "李四",
+   "new": "李斯",
+   "level": "H",
+   "evidence": "06:26 秦始皇命李斯",
+   "line": 30,
+   "t": 386.08,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "天镜头",
+   "new": "天尽头",
+   "level": "H",
+   "evidence": "06:26 下文天尽头石碑",
+   "line": 30,
+   "t": 386.08,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "天镜头",
+   "new": "天尽头",
+   "level": "H",
+   "evidence": "06:41 下文天尽头",
+   "line": 31,
+   "t": 401.8,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "落马湖",
+   "new": "骆马湖",
+   "level": "H",
+   "evidence": "06:41 江苏骆马湖",
+   "line": 31,
+   "t": 401.8,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "落马湖",
+   "new": "骆马湖",
+   "level": "H",
+   "evidence": "06:41 江苏骆马湖",
+   "line": 31,
+   "t": 401.8,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "好着环海路",
+   "new": "沿着环海路",
+   "level": "M",
+   "evidence": "07:36 沿环海路",
+   "line": 35,
+   "t": 456.63,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "烂松节",
+   "new": "烂俗的",
+   "level": "L",
+   "evidence": "08:12 疑为烂俗的网红小景点",
+   "line": 37,
+   "t": 492.29,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "航海路",
+   "new": "环海路",
+   "level": "H",
+   "evidence": "09:12 上下文为环海路",
+   "line": 42,
+   "t": 552.3,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "西山靠海",
+   "new": "靠山吃山",
+   "level": "M",
+   "evidence": "09:50 靠山吃山靠海吃海",
+   "line": 45,
+   "t": 590.43,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "凑殊",
+   "new": "凑数",
+   "level": "M",
+   "evidence": "10:14 凑数的一个点",
+   "line": 47,
+   "t": 614.82,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "幸福门",
+   "new": "幸福门",
+   "level": "H",
+   "evidence": "10:43 标准写法幸福门",
+   "line": 49,
+   "t": 643.56,
+   "valid": false,
+   "reject_reason": "空或未变"
+  }
+ ]
+}

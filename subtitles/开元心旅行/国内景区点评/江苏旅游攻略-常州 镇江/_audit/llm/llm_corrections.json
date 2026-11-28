@@ -1,0 +1,177 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "诉评",
+   "new": "点评",
+   "level": "H",
+   "evidence": "00:05 标题为国内景区点评，诉评为近音误写",
+   "line": 2,
+   "t": 5.45,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "渐渐的在唱",
+   "new": "贱贱地在唱",
+   "level": "M",
+   "evidence": "01:09 烧录字幕为贱哦的在唱，形容岳云鹏贱贱的",
+   "line": 7,
+   "t": 69.99,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "米弗",
+   "new": "米芾",
+   "level": "H",
+   "evidence": "02:20 北宋书法家米芾，与苏轼黄庭坚齐名",
+   "line": 12,
+   "t": 140.81,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "博仙公园",
+   "new": "伯先公园",
+   "level": "H",
+   "evidence": "02:59 镇江伯先公园，纪念赵伯先",
+   "line": 14,
+   "t": 179.63,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "甲骨村",
+   "new": "假古村",
+   "level": "H",
+   "evidence": "03:32 仿明清的假古村，非甲骨",
+   "line": 16,
+   "t": 212.45,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "绿中主庭",
+   "new": "律宗祖庭",
+   "level": "H",
+   "evidence": "03:32 隆昌寺为佛教律宗祖庭",
+   "line": 16,
+   "t": 212.45,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "另当别任",
+   "new": "另当别论",
+   "level": "H",
+   "evidence": "03:48 成语另当别论",
+   "line": 17,
+   "t": 228.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "千花古村",
+   "new": "千华古村",
+   "level": "H",
+   "evidence": "04:13 烧录字幕为千华古村",
+   "line": 18,
+   "t": 253.39,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "锤山",
+   "new": "圌山",
+   "level": "H",
+   "evidence": "04:42 镇江圌山，当地读锤",
+   "line": 21,
+   "t": 282.91,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "福寿花海",
+   "new": "伏热花海",
+   "level": "M",
+   "evidence": "04:42 镇江句容伏热花海，与后文芙蓉花海对应",
+   "line": 21,
+   "t": 282.91,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "这啥豆腐村",
+   "new": "得撒豆腐村",
+   "level": "M",
+   "evidence": "05:00 句容得撒石磨豆腐村",
+   "line": 22,
+   "t": 300.69,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "赤山湖",
+   "new": "赤山湖",
+   "level": "L",
+   "evidence": "05:21 疑似应为赤山湖，但拿不准",
+   "line": 23,
+   "t": 321.83,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "小母酥",
+   "new": "小马苏",
+   "level": "L",
+   "evidence": "05:21 疑为小马苏，指马苏里拉，拿不准",
+   "line": 23,
+   "t": 321.83,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "花果清园",
+   "new": "花谷奇缘",
+   "level": "M",
+   "evidence": "09:07 常州金坛花谷奇缘景区",
+   "line": 40,
+   "t": 547.87,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "芙蓉花海",
+   "new": "伏热花海",
+   "level": "M",
+   "evidence": "09:07 与前文福寿花海对应，应为伏热花海",
+   "line": 40,
+   "t": 547.87,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "果果巷",
+   "new": "青果巷",
+   "level": "H",
+   "evidence": "09:19 常州青果巷历史文化街区",
+   "line": 41,
+   "t": 559.63,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "兴隆国家森林公园",
+   "new": "新龙国家森林公园",
+   "level": "M",
+   "evidence": "09:43 常州新龙生态林/森林公园",
+   "line": 42,
+   "t": 583.46,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  }
+ ]
+}

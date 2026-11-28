@@ -1,0 +1,24 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 11,
+   "t": 144.59,
+   "old": "他",
+   "new": "它",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@152s「比其它的服务业更难做一些」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 30,
+   "t": 416.23,
+   "old": "采鲜",
+   "new": "踩线",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@424s「我们同事前段时间去踩线大连」"
+  }
+ ]
+}

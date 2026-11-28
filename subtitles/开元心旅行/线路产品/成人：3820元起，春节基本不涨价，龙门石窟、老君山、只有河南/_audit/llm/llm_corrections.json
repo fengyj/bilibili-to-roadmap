@@ -1,0 +1,195 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "五朵地城",
+   "new": "吾朵丽呈",
+   "level": "H",
+   "evidence": "01:01 烧录字幕作吾朵丽呈酒店，同音近音写错",
+   "line": 5,
+   "t": 61.56,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大通云冈",
+   "new": "大同云冈",
+   "level": "H",
+   "evidence": "01:18 四大石窟之一云冈石窟在大同",
+   "line": 7,
+   "t": 78.64,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "浮造像",
+   "new": "佛造像",
+   "level": "H",
+   "evidence": "01:18 上下文均为佛造像",
+   "line": 7,
+   "t": 78.64,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "石槽像",
+   "new": "石造像",
+   "level": "H",
+   "evidence": "01:35 同音写错，上下文为造像数量",
+   "line": 8,
+   "t": 95.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "集美",
+   "new": "吉美",
+   "level": "H",
+   "evidence": "01:53 法国吉美博物馆",
+   "line": 9,
+   "t": 113.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "万福窟",
+   "new": "万佛洞",
+   "level": "M",
+   "evidence": "02:10 龙门石窟万佛洞有大量小佛像，疑同音写错",
+   "line": 10,
+   "t": 130.06,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "古宝单位",
+   "new": "国保单位",
+   "level": "H",
+   "evidence": "02:58 烧录字幕作全国首批国保单位",
+   "line": 13,
+   "t": 178.15,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "主庭",
+   "new": "祖庭",
+   "level": "H",
+   "evidence": "02:58 中国佛教祖庭",
+   "line": 13,
+   "t": 178.15,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "誓园",
+   "new": "释源",
+   "level": "H",
+   "evidence": "02:58 烧录字幕作佛教释源",
+   "line": 13,
+   "t": 178.15,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "南川",
+   "new": "栾川",
+   "level": "H",
+   "evidence": "04:35 上下文为栾川自选酒店",
+   "line": 19,
+   "t": 275.63,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "中林",
+   "new": "中灵",
+   "level": "M",
+   "evidence": "04:54 老君山中灵索道",
+   "line": 20,
+   "t": 294.32,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "枫林索道",
+   "new": "峰林索道",
+   "level": "M",
+   "evidence": "05:17 老君山峰林索道",
+   "line": 22,
+   "t": 317.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "风选酒店",
+   "new": "凤翔酒店",
+   "level": "L",
+   "evidence": "05:31 疑为登封凤翔酒店，拿不准",
+   "line": 23,
+   "t": 331.63,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "武林第一大派",
+   "new": "武林第一大派",
+   "level": "L",
+   "evidence": "05:39 疑为武林第一大派，但不确定是否需改",
+   "line": 24,
+   "t": 339.33,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "富好肖尊",
+   "new": "妇好鸮尊",
+   "level": "H",
+   "evidence": "07:35 河南博物院镇馆之宝妇好鸮尊",
+   "line": 32,
+   "t": 455.89,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "富好墓",
+   "new": "妇好墓",
+   "level": "H",
+   "evidence": "07:35 妇好墓出土两尊鸮尊",
+   "line": 32,
+   "t": 455.89,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "王朝辉",
+   "new": "王潮歌",
+   "level": "H",
+   "evidence": "08:27 只有河南导演为王潮歌",
+   "line": 35,
+   "t": 507.35,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "几家村",
+   "new": "几个小",
+   "level": "M",
+   "evidence": "08:42 上下文为十八个小剧场，疑听错",
+   "line": 36,
+   "t": 522.45,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "警郊",
+   "new": "景交",
+   "level": "H",
+   "evidence": "09:59 景区交通车，同音写错",
+   "line": 42,
+   "t": 599.1,
+   "valid": true
+  }
+ ]
+}

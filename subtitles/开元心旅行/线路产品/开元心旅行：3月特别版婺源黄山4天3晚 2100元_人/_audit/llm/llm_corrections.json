@@ -1,0 +1,234 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "恩施华府",
+   "new": "安特华府",
+   "level": "M",
+   "evidence": "01:01 烧录字幕作安特华府酒店",
+   "line": 5,
+   "t": 61.53,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "溧阳水街",
+   "new": "黎阳水街",
+   "level": "H",
+   "evidence": "01:18 烧录字幕作黎阳水街",
+   "line": 6,
+   "t": 78.74,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "润性",
+   "new": "韧性",
+   "level": "H",
+   "evidence": "01:52 竹子韧性",
+   "line": 8,
+   "t": 112.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "刷铜油",
+   "new": "刷桐油",
+   "level": "H",
+   "evidence": "01:52 油纸伞刷桐油防水",
+   "line": 8,
+   "t": 112.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "宏观村",
+   "new": "虹关村",
+   "level": "H",
+   "evidence": "02:15 烧录字幕作虹关村",
+   "line": 9,
+   "t": 135.68,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "灰墨",
+   "new": "徽墨",
+   "level": "H",
+   "evidence": "02:26 上下文为徽墨产地",
+   "line": 10,
+   "t": 146.52,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "黄岭",
+   "new": "篁岭",
+   "level": "H",
+   "evidence": "02:44 标准景点名篁岭",
+   "line": 11,
+   "t": 164.23,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "意境桂香园",
+   "new": "驿境桂香园",
+   "level": "M",
+   "evidence": "02:49 烧录字幕作驿境桂香园",
+   "line": 12,
+   "t": 169.07,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "愿景",
+   "new": "驿境",
+   "level": "M",
+   "evidence": "03:05 同指驿境精品酒店",
+   "line": 13,
+   "t": 185.97,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "盆景市",
+   "new": "盆景式",
+   "level": "M",
+   "evidence": "03:22 形容小精品，疑为盆景式",
+   "line": 14,
+   "t": 202.38,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "南坪",
+   "new": "南屏",
+   "level": "H",
+   "evidence": "03:37 黟县南屏古村，古祠堂建筑博物馆",
+   "line": 15,
+   "t": 217.92,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "南平",
+   "new": "南屏",
+   "level": "H",
+   "evidence": "03:54 同上，南屏古村",
+   "line": 16,
+   "t": 234.77,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "文艺璧山村",
+   "new": "文艺碧山村",
+   "level": "H",
+   "evidence": "04:26 黟县碧山村、碧山书局",
+   "line": 18,
+   "t": 266.52,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "璧山书局",
+   "new": "碧山书局",
+   "level": "H",
+   "evidence": "04:26 碧山书局",
+   "line": 18,
+   "t": 266.52,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "璧山供销社",
+   "new": "碧山供销社",
+   "level": "H",
+   "evidence": "04:26 碧山供销社",
+   "line": 18,
+   "t": 266.52,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "文艺饭",
+   "new": "文艺范",
+   "level": "H",
+   "evidence": "04:26 满满的文艺范",
+   "line": 18,
+   "t": 266.52,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "油纸展",
+   "new": "油纸伞",
+   "level": "H",
+   "evidence": "05:01 上下文为油纸伞绘制",
+   "line": 21,
+   "t": 301.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "红关村",
+   "new": "虹关村",
+   "level": "H",
+   "evidence": "05:01 虹关村",
+   "line": 21,
+   "t": 301.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "达古岭",
+   "new": "打鼓岭",
+   "level": "H",
+   "evidence": "05:01 前文作打鼓岭",
+   "line": 21,
+   "t": 301.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "b山",
+   "new": "碧山",
+   "level": "M",
+   "evidence": "05:01 碧山骑行",
+   "line": 21,
+   "t": 301.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四段安池华府",
+   "new": "四晚安特华府",
+   "level": "M",
+   "evidence": "05:01 首晚住安特华府酒店",
+   "line": 21,
+   "t": 301.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "达工岭",
+   "new": "打鼓岭",
+   "level": "H",
+   "evidence": "05:36 打鼓岭景区",
+   "line": 23,
+   "t": 336.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "风团",
+   "new": "封团",
+   "level": "M",
+   "evidence": "05:36 12人封团",
+   "line": 23,
+   "t": 336.28,
+   "valid": true
+  }
+ ]
+}

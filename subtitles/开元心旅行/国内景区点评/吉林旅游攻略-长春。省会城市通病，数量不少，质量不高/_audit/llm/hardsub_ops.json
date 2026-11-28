@@ -1,0 +1,14 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 25,
+   "t": 357.13,
+   "old": "烧刺",
+   "new": "稍次",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@372s「餐食也稍次」"
+  }
+ ]
+}

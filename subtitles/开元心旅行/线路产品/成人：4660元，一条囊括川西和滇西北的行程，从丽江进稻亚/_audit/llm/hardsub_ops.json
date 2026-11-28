@@ -1,0 +1,24 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 18,
+   "t": 246.3,
+   "old": "兰亭",
+   "new": "澜庭",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@259s「今晚的酒店是澜庭别院大酒店」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 20,
+   "t": 279.64,
+   "old": "坐",
+   "new": "做",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@283s「般我做这条线的习惯」"
+  }
+ ]
+}

@@ -1,0 +1,573 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "一宁线",
+   "new": "伊犁线",
+   "level": "H",
+   "evidence": "00:00 上下文与标题均为伊犁线",
+   "line": 1,
+   "t": 0.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "湘菜清工了",
+   "new": "香菜亲工的",
+   "level": "H",
+   "evidence": "00:00 烧录字幕为香菜亲工",
+   "line": 1,
+   "t": 0.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "湘菜",
+   "new": "香菜",
+   "level": "H",
+   "evidence": "00:30 人名，烧录字幕作香菜",
+   "line": 3,
+   "t": 30.11,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "直播是赛里木湖",
+   "new": "直奔赛里木湖",
+   "level": "H",
+   "evidence": "00:59 烧录字幕为直奔",
+   "line": 5,
+   "t": 59.81,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "携程四转",
+   "new": "携程四钻",
+   "level": "H",
+   "evidence": "00:59 酒店星级钻级",
+   "line": 5,
+   "t": 59.81,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "十四改七",
+   "new": "十四座改七座",
+   "level": "M",
+   "evidence": "01:14 前文为十四座改七座",
+   "line": 6,
+   "t": 74.09,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "八天买",
+   "new": "八天版",
+   "level": "H",
+   "evidence": "01:29 版本表述",
+   "line": 7,
+   "t": 89.69,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "风车镇",
+   "new": "风车阵",
+   "level": "H",
+   "evidence": "01:44 风车阵为常见说法",
+   "line": 8,
+   "t": 104.91,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "挖挖蓝",
+   "new": "哇哇蓝",
+   "level": "M",
+   "evidence": "02:05 口语感叹",
+   "line": 9,
+   "t": 125.66,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "人见度",
+   "new": "能见度",
+   "level": "H",
+   "evidence": "02:05 能见度",
+   "line": 9,
+   "t": 125.66,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "清水滩",
+   "new": "亲水滩",
+   "level": "H",
+   "evidence": "02:05 赛里木湖景点亲水滩",
+   "line": 9,
+   "t": 125.66,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三太草原",
+   "new": "三台草原",
+   "level": "H",
+   "evidence": "02:36 烧录字幕为三台草原",
+   "line": 11,
+   "t": 156.93,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "丽城别苑",
+   "new": "丽呈别院",
+   "level": "H",
+   "evidence": "02:36 烧录字幕为丽呈别院",
+   "line": 11,
+   "t": 156.93,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "湘江假日",
+   "new": "湘疆假日",
+   "level": "H",
+   "evidence": "02:36 烧录字幕为湘疆假日",
+   "line": 11,
+   "t": 156.93,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "紧郊",
+   "new": "景交",
+   "level": "H",
+   "evidence": "03:08 景区交通车",
+   "line": 13,
+   "t": 188.08,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "特克斯",
+   "new": "特克斯",
+   "level": "L",
+   "evidence": "04:29 标准写法特克斯，此处疑为特克斯",
+   "line": 19,
+   "t": 269.99,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "特克斯上城国际",
+   "new": "特克斯上城国际",
+   "level": "L",
+   "evidence": "04:45 地名疑为特克斯",
+   "line": 20,
+   "t": 285.65,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "库克苏大峡谷",
+   "new": "阔克苏大峡谷",
+   "level": "H",
+   "evidence": "05:17 标准写法阔克苏大峡谷",
+   "line": 22,
+   "t": 317.3,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "喀拉郡",
+   "new": "喀拉峻",
+   "level": "H",
+   "evidence": "05:17 景点名喀拉峻",
+   "line": 22,
+   "t": 317.3,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "丽荫台",
+   "new": "猎鹰台",
+   "level": "H",
+   "evidence": "05:32 喀拉峻景点猎鹰台",
+   "line": 23,
+   "t": 332.4,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三星级平面",
+   "new": "三级夷平面",
+   "level": "H",
+   "evidence": "05:32 喀拉峻三级夷平面",
+   "line": 23,
+   "t": 332.4,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三级级平面",
+   "new": "三级夷平面",
+   "level": "H",
+   "evidence": "06:04 夷平面",
+   "line": 25,
+   "t": 364.23,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "自挖乱叫",
+   "new": "吱哇乱叫",
+   "level": "M",
+   "evidence": "06:21 口语",
+   "line": 26,
+   "t": 381.06,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "灵山居",
+   "new": "灵山居",
+   "level": "L",
+   "evidence": "06:39 民宿名存疑",
+   "line": 27,
+   "t": 399.06,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "三圈的民宿",
+   "new": "三钻的民宿",
+   "level": "H",
+   "evidence": "06:39 钻级",
+   "line": 27,
+   "t": 399.06,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "印尼通",
+   "new": "伊宁通",
+   "level": "H",
+   "evidence": "06:58 伊宁通往南疆",
+   "line": 28,
+   "t": 418.89,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "徒全隐患",
+   "new": "安全隐患",
+   "level": "H",
+   "evidence": "07:14 安全隐患",
+   "line": 29,
+   "t": 434.15,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "一招公路",
+   "new": "伊昭公路",
+   "level": "H",
+   "evidence": "07:43 伊昭公路",
+   "line": 31,
+   "t": 463.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小毒铺",
+   "new": "小独库",
+   "level": "H",
+   "evidence": "07:43 小独库",
+   "line": 31,
+   "t": 463.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "冰雨昆仑酒店",
+   "new": "冰雨昆仑酒店",
+   "level": "L",
+   "evidence": "07:58 酒店名存疑",
+   "line": 32,
+   "t": 478.34,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "纳拉吉",
+   "new": "那拉提",
+   "level": "H",
+   "evidence": "07:58 那拉提",
+   "line": 32,
+   "t": 478.34,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "伊尼成名",
+   "new": "伊犁成名",
+   "level": "H",
+   "evidence": "08:13 伊犁",
+   "line": 33,
+   "t": 493.29,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "盘龙古道",
+   "new": "盘龙谷道",
+   "level": "H",
+   "evidence": "08:13 那拉提盘龙谷道",
+   "line": 33,
+   "t": 493.29,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "天鹰台乌尔",
+   "new": "天鹰台沃尔",
+   "level": "L",
+   "evidence": "08:13 景点名存疑",
+   "line": 33,
+   "t": 493.29,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "那拉提花巢",
+   "new": "那拉提花巢",
+   "level": "L",
+   "evidence": "08:43 酒店名存疑",
+   "line": 35,
+   "t": 523.5,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "携城三圈",
+   "new": "携程三钻",
+   "level": "H",
+   "evidence": "08:43 携程三钻",
+   "line": 35,
+   "t": 523.5,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "牛栏餐吧",
+   "new": "牛栏餐吧",
+   "level": "L",
+   "evidence": "08:43 地名存疑",
+   "line": 35,
+   "t": 523.5,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "孟科特古道",
+   "new": "孟克特古道",
+   "level": "H",
+   "evidence": "08:59 孟克特古道",
+   "line": 36,
+   "t": 539.08,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "独瀑",
+   "new": "独库",
+   "level": "H",
+   "evidence": "08:59 独库公路",
+   "line": 36,
+   "t": 539.08,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "白女画廊",
+   "new": "百里画廊",
+   "level": "H",
+   "evidence": "08:59 唐布拉百里画廊",
+   "line": 36,
+   "t": 539.08,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "白景画廊",
+   "new": "百里画廊",
+   "level": "H",
+   "evidence": "09:14 百里画廊",
+   "line": 37,
+   "t": 554.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "白酒画廊",
+   "new": "百里画廊",
+   "level": "H",
+   "evidence": "09:14 百里画廊",
+   "line": 37,
+   "t": 554.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "孟科的索影",
+   "new": "孟克特的缩影",
+   "level": "M",
+   "evidence": "09:14 孟克特缩影",
+   "line": 37,
+   "t": 554.98,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "景郊",
+   "new": "景交",
+   "level": "H",
+   "evidence": "09:43 景交车",
+   "line": 39,
+   "t": 583.06,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "白泥画廊",
+   "new": "百里画廊",
+   "level": "H",
+   "evidence": "09:58 百里画廊",
+   "line": 40,
+   "t": 598.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "独护",
+   "new": "独库",
+   "level": "H",
+   "evidence": "09:58 独库公路",
+   "line": 40,
+   "t": 598.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "天山森林隧道",
+   "new": "天山胜利隧道",
+   "level": "H",
+   "evidence": "10:13 天山胜利隧道",
+   "line": 41,
+   "t": 613.87,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "哈希的根打板",
+   "new": "哈希勒根达坂",
+   "level": "H",
+   "evidence": "10:13 独库公路哈希勒根达坂",
+   "line": 41,
+   "t": 613.87,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "安吉海大峡谷",
+   "new": "安集海大峡谷",
+   "level": "H",
+   "evidence": "10:43 安集海大峡谷",
+   "line": 43,
+   "t": 643.25,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "百天山",
+   "new": "北天山",
+   "level": "H",
+   "evidence": "10:43 北天山",
+   "line": 43,
+   "t": 643.25,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "八碗",
+   "new": "八晚",
+   "level": "H",
+   "evidence": "10:57 住宿八晚",
+   "line": 44,
+   "t": 657.41,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三圈",
+   "new": "三钻",
+   "level": "H",
+   "evidence": "10:57 三钻民宿",
+   "line": 44,
+   "t": 657.41,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四转",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "11:12 四钻酒店",
+   "line": 45,
+   "t": 672.37,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "烧人标准团",
+   "new": "标准团",
+   "level": "M",
+   "evidence": "11:26 疑为多余字",
+   "line": 46,
+   "t": 686.92,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "孟柯的古道",
+   "new": "孟克特古道",
+   "level": "H",
+   "evidence": "11:26 孟克特古道",
+   "line": 46,
+   "t": 686.92,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "昭书",
+   "new": "昭苏",
+   "level": "H",
+   "evidence": "11:43 昭苏",
+   "line": 47,
+   "t": 703.6,
+   "valid": true
+  }
+ ]
+}

@@ -1,0 +1,309 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "风团",
+   "new": "封团",
+   "level": "H",
+   "evidence": "00:00 烧录字幕为满12名成人封团",
+   "line": 1,
+   "t": 0.15,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "3588号",
+   "new": "3580元",
+   "level": "H",
+   "evidence": "00:00 标题与烧录字幕均为3580元",
+   "line": 1,
+   "t": 0.15,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "新城四段4点7分",
+   "new": "新城区4.7分",
+   "level": "M",
+   "evidence": "00:13 酒店地址应为新城区，评分4.7分",
+   "line": 2,
+   "t": 13.39,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "闪地泊",
+   "new": "陕历博",
+   "level": "H",
+   "evidence": "00:27 烧录字幕为陕历博没有安排",
+   "line": 3,
+   "t": 27.99,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "擅长日",
+   "new": "散团日",
+   "level": "H",
+   "evidence": "00:42 烧录字幕为散团日",
+   "line": 4,
+   "t": 42.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "骊山园",
+   "new": "丽山园",
+   "level": "H",
+   "evidence": "00:57 烧录字幕为丽山园，官方称谓秦始皇陵考古遗址公园",
+   "line": 5,
+   "t": 57.24,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "秦始黄帝陵博物院",
+   "new": "秦始皇帝陵博物院",
+   "level": "H",
+   "evidence": "01:13 前文及常识为秦始皇帝陵博物院",
+   "line": 6,
+   "t": 73.5,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "龟色俑",
+   "new": "跪射俑",
+   "level": "H",
+   "evidence": "02:31 烧录字幕为跪射俑",
+   "line": 11,
+   "t": 151.34,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "散电博物院",
+   "new": "陕历博",
+   "level": "H",
+   "evidence": "03:23 上下文指陕西历史博物馆，烧录字幕为陕历博",
+   "line": 15,
+   "t": 203.8,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "唐建福寺",
+   "new": "唐荐福寺",
+   "level": "H",
+   "evidence": "03:37 小雁塔所在为荐福寺",
+   "line": 16,
+   "t": 217.88,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "建福寺",
+   "new": "荐福寺",
+   "level": "H",
+   "evidence": "03:37 同上，荐福寺",
+   "line": 16,
+   "t": 217.88,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "建福寺",
+   "new": "荐福寺",
+   "level": "H",
+   "evidence": "03:53 同上，荐福寺",
+   "line": 17,
+   "t": 233.44,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "散菜",
+   "new": "陕菜",
+   "level": "H",
+   "evidence": "04:08 长安大排档为陕菜",
+   "line": 18,
+   "t": 248.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "先取",
+   "new": "先去",
+   "level": "M",
+   "evidence": "04:20 下午先去一个凑数的点",
+   "line": 19,
+   "t": 260.34,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "烂松",
+   "new": "兰荪",
+   "level": "L",
+   "evidence": "04:35 疑为长孙皇后相关人名，拿不准",
+   "line": 20,
+   "t": 275.52,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "车速景点",
+   "new": "顺路景点",
+   "level": "M",
+   "evidence": "04:59 疑为顺路景点打卡",
+   "line": 22,
+   "t": 299.8,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "福之舍尼",
+   "new": "佛指舍利",
+   "level": "H",
+   "evidence": "05:44 法门寺地宫佛指舍利",
+   "line": 25,
+   "t": 344.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "河石首尼塔",
+   "new": "合十舍利塔",
+   "level": "H",
+   "evidence": "06:00 法门寺新建合十舍利塔",
+   "line": 26,
+   "t": 360.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "菱形建筑",
+   "new": "菱形建筑",
+   "level": "L",
+   "evidence": "06:00 合十舍利塔形制，存疑",
+   "line": 26,
+   "t": 360.19,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "呛点",
+   "new": "景点",
+   "level": "M",
+   "evidence": "06:16 坑团下货的景点",
+   "line": 27,
+   "t": 376.31,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "河池舍利塔",
+   "new": "合十舍利塔",
+   "level": "H",
+   "evidence": "06:32 同上，合十舍利塔",
+   "line": 28,
+   "t": 392.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "浮光大道",
+   "new": "佛光大道",
+   "level": "H",
+   "evidence": "06:54 法门寺佛光大道",
+   "line": 29,
+   "t": 414.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "何时舍利塔",
+   "new": "合十舍利塔",
+   "level": "H",
+   "evidence": "06:54 同上，合十舍利塔",
+   "line": 29,
+   "t": 414.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "佛之舍利",
+   "new": "佛指舍利",
+   "level": "H",
+   "evidence": "06:54 同上，佛指舍利",
+   "line": 29,
+   "t": 414.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "义德太子墓",
+   "new": "懿德太子墓",
+   "level": "H",
+   "evidence": "07:27 乾陵陪葬墓为懿德太子墓",
+   "line": 31,
+   "t": 447.09,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "易德",
+   "new": "懿德",
+   "level": "H",
+   "evidence": "07:27 同上，懿德太子",
+   "line": 31,
+   "t": 447.09,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "前程似转4点7分",
+   "new": "全程四晚连住4.7分",
+   "level": "M",
+   "evidence": "07:52 烧录字幕为四晚连住",
+   "line": 33,
+   "t": 472.09,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "酒店迷房",
+   "new": "酒店没房",
+   "level": "M",
+   "evidence": "07:52 疑为没房调同级",
+   "line": 33,
+   "t": 472.09,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "扶之舍利",
+   "new": "佛指舍利",
+   "level": "H",
+   "evidence": "08:06 同上，佛指舍利",
+   "line": 34,
+   "t": 486.75,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "3515",
+   "new": "3580",
+   "level": "H",
+   "evidence": "08:21 标题与烧录字幕为3580元",
+   "line": 35,
+   "t": 501.17,
+   "valid": true
+  }
+ ]
+}

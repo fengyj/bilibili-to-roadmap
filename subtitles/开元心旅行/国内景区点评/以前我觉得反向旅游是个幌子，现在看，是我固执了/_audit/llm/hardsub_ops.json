@@ -1,0 +1,44 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 8,
+   "t": 101.59,
+   "old": "返乡",
+   "new": "反向",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@102s「所以反向的最佳时间是」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 14,
+   "t": 188.28,
+   "old": "做",
+   "new": "坐",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@191s「这个时候坐个柳叶船」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 25,
+   "t": 359.13,
+   "old": "郊",
+   "new": "交",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@363s「也就只剩一个景交不行的问题了」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 26,
+   "t": 374.51,
+   "old": "设摊",
+   "new": "奢谈",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@376s「这个时候也很难奢谈什么服务」"
+  }
+ ]
+}

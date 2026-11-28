@@ -1,0 +1,529 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "八妈团",
+   "new": "爸妈团",
+   "level": "H",
+   "evidence": "00:00 上下文与标题均为爸妈团",
+   "line": 1,
+   "t": 0.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "贵州县",
+   "new": "贵州线",
+   "level": "H",
+   "evidence": "00:00 指线路产品",
+   "line": 1,
+   "t": 0.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "烧人精品团",
+   "new": "散拼精品团",
+   "level": "M",
+   "evidence": "00:15 疑为散拼",
+   "line": 2,
+   "t": 15.43,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "满烧民三人风团",
+   "new": "满三人民风团",
+   "level": "L",
+   "evidence": "00:15 数字与团型表述不清",
+   "line": 2,
+   "t": 15.43,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "贵阳调合",
+   "new": "贵阳集合",
+   "level": "H",
+   "evidence": "01:58 集合日",
+   "line": 9,
+   "t": 118.04,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "南约假日",
+   "new": "南岳假日",
+   "level": "H",
+   "evidence": "01:58 烧录字幕为南岳假日",
+   "line": 9,
+   "t": 118.04,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "携程四转",
+   "new": "携程四钻",
+   "level": "H",
+   "evidence": "01:58 酒店钻级",
+   "line": 9,
+   "t": 118.04,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "织心洞",
+   "new": "织金洞",
+   "level": "H",
+   "evidence": "02:11 标准景点名",
+   "line": 10,
+   "t": 131.74,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "撼洞",
+   "new": "旱洞",
+   "level": "H",
+   "evidence": "02:11 与龙宫水洞相对",
+   "line": 10,
+   "t": 131.74,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "巴巴潭",
+   "new": "爸妈团",
+   "level": "H",
+   "evidence": "02:26 上下文指爸妈团",
+   "line": 11,
+   "t": 146.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "籍的",
+   "new": "离得",
+   "level": "H",
+   "evidence": "02:26 距离近",
+   "line": 11,
+   "t": 146.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "陡坡、塘",
+   "new": "陡坡塘",
+   "level": "H",
+   "evidence": "02:42 标准景点名",
+   "line": 12,
+   "t": 162.22,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "棒巴团",
+   "new": "爸妈团",
+   "level": "H",
+   "evidence": "02:42 上下文",
+   "line": 12,
+   "t": 162.22,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "天心桥",
+   "new": "天星桥",
+   "level": "H",
+   "evidence": "02:58 标准景点名",
+   "line": 13,
+   "t": 178.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "天心洞",
+   "new": "天星洞",
+   "level": "H",
+   "evidence": "02:58 标准景点名",
+   "line": 13,
+   "t": 178.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "携程四段",
+   "new": "携程四钻",
+   "level": "H",
+   "evidence": "02:58 酒店钻级",
+   "line": 13,
+   "t": 178.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "风水期",
+   "new": "丰水期",
+   "level": "H",
+   "evidence": "03:13 烧录字幕为丰水期",
+   "line": 14,
+   "t": 193.71,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "棒妈团",
+   "new": "爸妈团",
+   "level": "H",
+   "evidence": "04:34 上下文",
+   "line": 19,
+   "t": 274.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "益林酒店",
+   "new": "宜林酒店",
+   "level": "L",
+   "evidence": "04:48 酒店名音近",
+   "line": 20,
+   "t": 288.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "邪程四断",
+   "new": "携程四钻",
+   "level": "H",
+   "evidence": "04:48 酒店钻级",
+   "line": 20,
+   "t": 288.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小气孔",
+   "new": "小七孔",
+   "level": "H",
+   "evidence": "04:48 标准景点名",
+   "line": 20,
+   "t": 288.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "黄古树",
+   "new": "黄果树",
+   "level": "H",
+   "evidence": "04:48 标准景点名",
+   "line": 20,
+   "t": 288.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "行藤",
+   "new": "行程",
+   "level": "H",
+   "evidence": "05:03 上下文",
+   "line": 21,
+   "t": 303.32,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四川的酒店",
+   "new": "四钻的酒店",
+   "level": "H",
+   "evidence": "05:18 与携程四钻对应",
+   "line": 22,
+   "t": 318.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小气孔",
+   "new": "小七孔",
+   "level": "H",
+   "evidence": "05:18 标准景点名",
+   "line": 22,
+   "t": 318.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "酒店沟",
+   "new": "九寨沟",
+   "level": "H",
+   "evidence": "05:32 与九寨沟水景类比",
+   "line": 23,
+   "t": 332.56,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "孤独。星球",
+   "new": "《孤独星球》",
+   "level": "H",
+   "evidence": "05:32 杂志名",
+   "line": 23,
+   "t": 332.56,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "大气孔",
+   "new": "大七孔",
+   "level": "H",
+   "evidence": "05:47 标准景点名",
+   "line": 24,
+   "t": 347.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "连票",
+   "new": "联票",
+   "level": "H",
+   "evidence": "05:47 门票术语",
+   "line": 24,
+   "t": 347.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "携程四转",
+   "new": "携程四钻",
+   "level": "H",
+   "evidence": "06:01 酒店钻级",
+   "line": 25,
+   "t": 361.57,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "白裤窑",
+   "new": "白裤瑶",
+   "level": "H",
+   "evidence": "06:29 瑶族支系名",
+   "line": 27,
+   "t": 389.71,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "两片窑",
+   "new": "两片瑶",
+   "level": "H",
+   "evidence": "06:43 瑶族服饰称谓",
+   "line": 28,
+   "t": 403.71,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "瑶山谷",
+   "new": "瑶山古寨",
+   "level": "H",
+   "evidence": "06:46 前文景点名",
+   "line": 29,
+   "t": 406.96,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "陶气",
+   "new": "陶艺",
+   "level": "H",
+   "evidence": "06:46 体验项目",
+   "line": 29,
+   "t": 406.96,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "心程",
+   "new": "行程",
+   "level": "H",
+   "evidence": "07:07 上下文",
+   "line": 31,
+   "t": 427.46,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "民示暗示",
+   "new": "明示暗示",
+   "level": "H",
+   "evidence": "07:07 成语",
+   "line": 31,
+   "t": 427.46,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "登点新疆",
+   "new": "景点新疆",
+   "level": "M",
+   "evidence": "07:07 疑为景点",
+   "line": 31,
+   "t": 427.46,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "飙杀苗寨",
+   "new": "岜沙苗寨",
+   "level": "H",
+   "evidence": "07:38 著名苗寨名",
+   "line": 33,
+   "t": 458.94,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "西城寺转",
+   "new": "携程四钻",
+   "level": "H",
+   "evidence": "07:53 酒店钻级",
+   "line": 34,
+   "t": 473.18,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "西江山榆树",
+   "new": "西江山语宿",
+   "level": "M",
+   "evidence": "07:53 民宿名音近",
+   "line": 34,
+   "t": 473.18,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "管购",
+   "new": "管够",
+   "level": "H",
+   "evidence": "07:53 口语管够",
+   "line": 34,
+   "t": 473.18,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "当当酒",
+   "new": "拦门酒",
+   "level": "L",
+   "evidence": "08:10 苗寨敬酒习俗",
+   "line": 35,
+   "t": 490.08,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "白景",
+   "new": "白景",
+   "level": "L",
+   "evidence": "08:23 疑为白天景",
+   "line": 36,
+   "t": 503.86,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "非礼",
+   "new": "非遗",
+   "level": "H",
+   "evidence": "08:40 非遗体验",
+   "line": 37,
+   "t": 520.24,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "苗圃",
+   "new": "苗服",
+   "level": "H",
+   "evidence": "08:53 租服装",
+   "line": 38,
+   "t": 533.08,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四、转",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "09:21 酒店钻级",
+   "line": 40,
+   "t": 561.78,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "景郊",
+   "new": "景交",
+   "level": "H",
+   "evidence": "09:21 景区交通",
+   "line": 40,
+   "t": 561.78,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "红果树",
+   "new": "黄果树",
+   "level": "H",
+   "evidence": "09:21 标准景点名",
+   "line": 40,
+   "t": 561.78,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "双城的扶梯",
+   "new": "陡坡塘的扶梯",
+   "level": "L",
+   "evidence": "09:21 疑为陡坡塘",
+   "line": 40,
+   "t": 561.78,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "农工的电瓶车",
+   "new": "龙宫的电瓶车",
+   "level": "M",
+   "evidence": "09:37 前文龙宫",
+   "line": 41,
+   "t": 577.16,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "结合日期",
+   "new": "集合日期",
+   "level": "H",
+   "evidence": "09:37 上下文",
+   "line": 41,
+   "t": 577.16,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五千303",
+   "new": "5330",
+   "level": "H",
+   "evidence": "09:37 前文价格5330",
+   "line": 41,
+   "t": 577.16,
+   "valid": true
+  }
+ ]
+}

@@ -1,0 +1,587 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "风团",
+   "new": "封团",
+   "level": "H",
+   "evidence": "00:00 烧录字幕为满20名成人封团",
+   "line": 1,
+   "t": 0.15,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "4780娃",
+   "new": "4780元",
+   "level": "H",
+   "evidence": "00:00 烧录字幕成人价4780元人",
+   "line": 1,
+   "t": 0.15,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "文部",
+   "new": "南部",
+   "level": "H",
+   "evidence": "00:13 甘肃南部，上下文对比",
+   "line": 2,
+   "t": 13.77,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "扎旮",
+   "new": "扎尕那",
+   "level": "H",
+   "evidence": "00:42 标准写法扎尕那",
+   "line": 4,
+   "t": 42.59,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "凡六幺美",
+   "new": "凡里而美",
+   "level": "H",
+   "evidence": "00:58 烧录字幕凡里而美酒店",
+   "line": 5,
+   "t": 58.71,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四转",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "00:58 携程四钻，烧录字幕",
+   "line": 5,
+   "t": 58.71,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "甘家秘境",
+   "new": "甘加秘境",
+   "level": "H",
+   "evidence": "01:12 标准写法甘加秘境",
+   "line": 6,
+   "t": 72.81,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "有三有四",
+   "new": "有寺有寺",
+   "level": "M",
+   "evidence": "01:12 烧录字幕有山有寺有古城",
+   "line": 6,
+   "t": 72.81,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "甘家草原",
+   "new": "甘加草原",
+   "level": "H",
+   "evidence": "01:12 甘加草原",
+   "line": 6,
+   "t": 72.81,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四海景区",
+   "new": "4A景区",
+   "level": "H",
+   "evidence": "01:27 烧录字幕做一个A景区，指4A",
+   "line": 7,
+   "t": 87.89,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "介于",
+   "new": "建于",
+   "level": "H",
+   "evidence": "01:27 古城建于何时",
+   "line": 7,
+   "t": 87.89,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "刀劈复砍",
+   "new": "刀劈斧砍",
+   "level": "H",
+   "evidence": "01:27 烧录字幕刀劈斧砍",
+   "line": 7,
+   "t": 87.89,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "景掉",
+   "new": "景交",
+   "level": "H",
+   "evidence": "01:42 收上门票景交",
+   "line": 8,
+   "t": 102.53,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "善绝部落",
+   "new": "善觉部落",
+   "level": "H",
+   "evidence": "01:42 烧录字幕善觉部落",
+   "line": 8,
+   "t": 102.53,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "优生生人",
+   "new": "僧人",
+   "level": "M",
+   "evidence": "01:56 拉卜楞寺僧人发起",
+   "line": 9,
+   "t": 116.17,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "牧农民",
+   "new": "牧民",
+   "level": "H",
+   "evidence": "01:56 当地牧民",
+   "line": 9,
+   "t": 116.17,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "下河",
+   "new": "夏河",
+   "level": "H",
+   "evidence": "02:11 夏河县",
+   "line": 10,
+   "t": 131.0,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "下颌县",
+   "new": "夏河县",
+   "level": "H",
+   "evidence": "02:11 夏河县",
+   "line": 10,
+   "t": 131.0,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五段",
+   "new": "五钻",
+   "level": "H",
+   "evidence": "02:11 没有五钻",
+   "line": 10,
+   "t": 131.0,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "干家秘境",
+   "new": "甘加秘境",
+   "level": "H",
+   "evidence": "02:28 甘加秘境",
+   "line": 11,
+   "t": 148.78,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "拉卜伦寺",
+   "new": "拉卜楞寺",
+   "level": "H",
+   "evidence": "02:42 标准写法拉卜楞寺",
+   "line": 12,
+   "t": 162.18,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "钻经",
+   "new": "转经",
+   "level": "H",
+   "evidence": "02:57 转经长廊",
+   "line": 13,
+   "t": 177.08,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "钻经",
+   "new": "转经",
+   "level": "H",
+   "evidence": "03:12 体验转经",
+   "line": 14,
+   "t": 192.58,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "藏铃",
+   "new": "藏民",
+   "level": "M",
+   "evidence": "03:12 感受藏民虔诚",
+   "line": 14,
+   "t": 192.58,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "拉卜伦寺",
+   "new": "拉卜楞寺",
+   "level": "H",
+   "evidence": "03:27 拉卜楞寺",
+   "line": 15,
+   "t": 207.97,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "朗布斯",
+   "new": "郎木寺",
+   "level": "H",
+   "evidence": "03:56 郎木寺镇",
+   "line": 17,
+   "t": 236.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "蓝马",
+   "new": "拉马",
+   "level": "M",
+   "evidence": "03:56 拉马一批围着场地转",
+   "line": 17,
+   "t": 236.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "朗博斯",
+   "new": "郎木寺",
+   "level": "H",
+   "evidence": "04:11 郎木寺镇",
+   "line": 18,
+   "t": 251.21,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "朗布寺",
+   "new": "郎木寺",
+   "level": "H",
+   "evidence": "04:11 郎木寺大酒店",
+   "line": 18,
+   "t": 251.21,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "贴过房",
+   "new": "退过房",
+   "level": "M",
+   "evidence": "04:25 被退房语境",
+   "line": 19,
+   "t": 265.61,
+   "valid": false,
+   "reject_reason": "old 不在字幕里"
+  },
+  {
+   "op": "replace",
+   "old": "长征当年",
+   "new": "长征",
+   "level": "L",
+   "evidence": "04:40 长征当年过的沼泽地，疑多字",
+   "line": 20,
+   "t": 280.75,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大花都",
+   "new": "大花海",
+   "level": "L",
+   "evidence": "04:57 不是大花海，是细密小花",
+   "line": 21,
+   "t": 297.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "飞行",
+   "new": "飞禽",
+   "level": "M",
+   "evidence": "05:12 奇奇怪怪的飞禽水鸟",
+   "line": 22,
+   "t": 312.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "扎旮",
+   "new": "扎尕那",
+   "level": "H",
+   "evidence": "05:12 扎尕那",
+   "line": 22,
+   "t": 312.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "藏船寺院",
+   "new": "藏传寺院",
+   "level": "H",
+   "evidence": "05:27 藏传寺院",
+   "line": 23,
+   "t": 327.93,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三号峡谷",
+   "new": "山坳峡谷",
+   "level": "L",
+   "evidence": "05:27 俯瞰是山坳峡谷，疑听错",
+   "line": 23,
+   "t": 327.93,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "扎噶那",
+   "new": "扎尕那",
+   "level": "H",
+   "evidence": "05:27 扎尕那",
+   "line": 23,
+   "t": 327.93,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "苍穹",
+   "new": "苍松",
+   "level": "M",
+   "evidence": "05:43 山间苍松翠柏",
+   "line": 24,
+   "t": 343.66,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "扎噶那",
+   "new": "扎尕那",
+   "level": "H",
+   "evidence": "05:43 扎尕那",
+   "line": 24,
+   "t": 343.66,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "扎嘎那",
+   "new": "扎尕那",
+   "level": "H",
+   "evidence": "05:43 扎尕那",
+   "line": 24,
+   "t": 343.66,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "扎嘎那",
+   "new": "扎尕那",
+   "level": "H",
+   "evidence": "05:58 扎尕那",
+   "line": 25,
+   "t": 358.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "归上天",
+   "new": "贵上天",
+   "level": "H",
+   "evidence": "05:58 旺季贵上天",
+   "line": 25,
+   "t": 358.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "洛克洲际",
+   "new": "洛克洲际",
+   "level": "L",
+   "evidence": "05:58 酒店名待核",
+   "line": 25,
+   "t": 358.62,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "格尔底市",
+   "new": "格尔底寺",
+   "level": "H",
+   "evidence": "06:28 四川侧格尔底寺",
+   "line": 27,
+   "t": 388.45,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "赛策市",
+   "new": "赛赤寺",
+   "level": "H",
+   "evidence": "06:28 甘肃侧赛赤寺",
+   "line": 27,
+   "t": 388.45,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "赛车市",
+   "new": "赛赤寺",
+   "level": "H",
+   "evidence": "06:43 赛赤寺",
+   "line": 28,
+   "t": 403.11,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "赛车寺",
+   "new": "赛赤寺",
+   "level": "H",
+   "evidence": "06:43 赛赤寺",
+   "line": 28,
+   "t": 403.11,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "高尔底寺",
+   "new": "格尔底寺",
+   "level": "H",
+   "evidence": "06:57 格尔底寺",
+   "line": 29,
+   "t": 417.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "郭榜",
+   "new": "郭莽",
+   "level": "H",
+   "evidence": "07:25 郭莽湿地",
+   "line": 31,
+   "t": 445.75,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "桐蛙",
+   "new": "同哇",
+   "level": "L",
+   "evidence": "07:25 酒店名待核",
+   "line": 31,
+   "t": 445.75,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "更墓",
+   "new": "更墓",
+   "level": "L",
+   "evidence": "07:25 酒店名待核",
+   "line": 31,
+   "t": 445.75,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "美人草原",
+   "new": "美仁草原",
+   "level": "H",
+   "evidence": "07:42 美仁草原",
+   "line": 32,
+   "t": 462.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四传",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "07:42 携程四钻",
+   "line": 32,
+   "t": 462.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "洞藏丘",
+   "new": "冻胀丘",
+   "level": "M",
+   "evidence": "07:57 冻土地貌冻胀丘",
+   "line": 33,
+   "t": 477.2,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "迪而美",
+   "new": "凡里而美",
+   "level": "M",
+   "evidence": "08:12 首晚酒店凡里而美",
+   "line": 34,
+   "t": 492.06,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "疯团",
+   "new": "封团",
+   "level": "H",
+   "evidence": "08:27 满20名成人封团",
+   "line": 35,
+   "t": 507.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "现程四转",
+   "new": "全程四钻",
+   "level": "H",
+   "evidence": "08:27 全程四钻",
+   "line": 35,
+   "t": 507.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "4780娃",
+   "new": "4780元",
+   "level": "H",
+   "evidence": "08:42 成人价4780元",
+   "line": 36,
+   "t": 522.08,
+   "valid": true
+  }
+ ]
+}

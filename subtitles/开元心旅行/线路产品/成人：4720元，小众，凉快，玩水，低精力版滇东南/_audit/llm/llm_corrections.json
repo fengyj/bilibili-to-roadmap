@@ -1,0 +1,816 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "电动南",
+   "new": "滇东南",
+   "level": "H",
+   "evidence": "00:00 标题与烧录字幕均为滇东南",
+   "line": 1,
+   "t": 0.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "电动蓝",
+   "new": "滇东南",
+   "level": "H",
+   "evidence": "00:13 同上，同音误写",
+   "line": 2,
+   "t": 13.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "帆船",
+   "new": "帆船",
+   "level": "L",
+   "evidence": "00:13 与后文抚仙湖帆船对应，暂不改",
+   "line": 2,
+   "t": 13.61,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "打水仗",
+   "new": "打水仗",
+   "level": "L",
+   "evidence": "00:27 普者黑打水仗，原样保留",
+   "line": 3,
+   "t": 27.75,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "君子餐",
+   "new": "菌子餐",
+   "level": "H",
+   "evidence": "00:41 烧录字幕为菌子餐，云南菌子",
+   "line": 4,
+   "t": 41.49,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "标集团",
+   "new": "标准团",
+   "level": "H",
+   "evidence": "00:41 烧录字幕为6日游标准团",
+   "line": 4,
+   "t": 41.49,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "团城四转",
+   "new": "携程四钻",
+   "level": "H",
+   "evidence": "00:41 后文多次出现携程四钻",
+   "line": 4,
+   "t": 41.49,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "福斯特亚路酒店",
+   "new": "福斯蒂亚诺酒店",
+   "level": "H",
+   "evidence": "00:56 烧录字幕为福斯蒂亚诺酒店",
+   "line": 5,
+   "t": 56.95,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "携程四转",
+   "new": "携程四钻",
+   "level": "H",
+   "evidence": "00:56 钻级酒店，同音误写",
+   "line": 5,
+   "t": 56.95,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "钻心农贸市场",
+   "new": "篆新农贸市场",
+   "level": "H",
+   "evidence": "01:10 烧录字幕为篆新农贸市场",
+   "line": 6,
+   "t": 70.23,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "钻心",
+   "new": "篆新",
+   "level": "H",
+   "evidence": "01:10 同上",
+   "line": 6,
+   "t": 70.23,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "钻心",
+   "new": "篆新",
+   "level": "H",
+   "evidence": "01:24 同上",
+   "line": 7,
+   "t": 84.87,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "君子",
+   "new": "菌子",
+   "level": "H",
+   "evidence": "01:24 山野菌子",
+   "line": 7,
+   "t": 84.87,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "卤膳",
+   "new": "乳扇",
+   "level": "H",
+   "evidence": "01:24 云南乳扇",
+   "line": 7,
+   "t": 84.87,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "卤饼",
+   "new": "乳饼",
+   "level": "H",
+   "evidence": "01:24 云南乳饼",
+   "line": 7,
+   "t": 84.87,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "钻心",
+   "new": "篆新",
+   "level": "H",
+   "evidence": "01:39 同上",
+   "line": 8,
+   "t": 99.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "喜愿餐厅",
+   "new": "禧院餐厅",
+   "level": "H",
+   "evidence": "01:39 烧录字幕为禧院餐厅",
+   "line": 8,
+   "t": 99.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "炒芽",
+   "new": "草芽",
+   "level": "H",
+   "evidence": "01:54 下文草芽，建水特产",
+   "line": 9,
+   "t": 114.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大宁居家",
+   "new": "大理古城",
+   "level": "M",
+   "evidence": "01:54 与建水古城对比，疑为大理古城",
+   "line": 9,
+   "t": 114.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "沃克古城",
+   "new": "建水古城",
+   "level": "M",
+   "evidence": "02:09 walk音译误入，指建水古城",
+   "line": 10,
+   "t": 129.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "西矿",
+   "new": "锡矿",
+   "level": "H",
+   "evidence": "02:25 个旧锡矿",
+   "line": 11,
+   "t": 145.34,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "翻豆腐",
+   "new": "翻豆腐",
+   "level": "L",
+   "evidence": "02:40 建水烤豆腐俗称，暂不改",
+   "line": 12,
+   "t": 160.5,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "新辰沃肯",
+   "new": "建水walk",
+   "level": "M",
+   "evidence": "03:28 建水古城walk，音译误写",
+   "line": 15,
+   "t": 208.53,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "多孔年拱桥",
+   "new": "多孔连拱桥",
+   "level": "M",
+   "evidence": "03:28 连拱桥，同音误写",
+   "line": 15,
+   "t": 208.53,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "乾隆年间建了三个孔道",
+   "new": "乾隆年间建了三个孔",
+   "level": "M",
+   "evidence": "03:28 多出“道”字",
+   "line": 15,
+   "t": 208.53,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "失败",
+   "new": "石块",
+   "level": "M",
+   "evidence": "03:43 桥面石块被磨光滑",
+   "line": 16,
+   "t": 223.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "纳梁避雨",
+   "new": "纳凉避雨",
+   "level": "H",
+   "evidence": "03:43 纳凉避雨",
+   "line": 16,
+   "t": 223.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "供销旅社",
+   "new": "供销旅社",
+   "level": "L",
+   "evidence": "03:58 酒店名，暂不改",
+   "line": 17,
+   "t": 238.05,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "四、传建水",
+   "new": "四钻建水",
+   "level": "M",
+   "evidence": "04:13 携程四钻酒店",
+   "line": 18,
+   "t": 253.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "画刻田",
+   "new": "画刻填",
+   "level": "H",
+   "evidence": "04:28 建水紫陶画刻填工艺",
+   "line": 19,
+   "t": 268.78,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "流进挖穿",
+   "new": "留神挖穿",
+   "level": "M",
+   "evidence": "04:28 别留神挖穿，疑听错",
+   "line": 19,
+   "t": 268.78,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "采泥",
+   "new": "彩泥",
+   "level": "M",
+   "evidence": "04:44 紫陶彩泥填色",
+   "line": 20,
+   "t": 284.84,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "东风韵景小镇",
+   "new": "东风韵小镇",
+   "level": "H",
+   "evidence": "05:01 弥勒东风韵",
+   "line": 22,
+   "t": 301.12,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "原阳梯田",
+   "new": "元阳梯田",
+   "level": "H",
+   "evidence": "05:01 元阳梯田",
+   "line": 22,
+   "t": 301.12,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "净面",
+   "new": "镜面",
+   "level": "H",
+   "evidence": "05:01 灌水后镜面梯田",
+   "line": 22,
+   "t": 301.12,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "采县",
+   "new": "踩线",
+   "level": "H",
+   "evidence": "05:14 踩线与老乡沟通",
+   "line": 23,
+   "t": 314.66,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "高原阳",
+   "new": "高原，元阳",
+   "level": "M",
+   "evidence": "05:14 断句误连",
+   "line": 23,
+   "t": 314.66,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "阿九克村",
+   "new": "阿者科村",
+   "level": "H",
+   "evidence": "05:28 元阳阿者科村",
+   "line": 24,
+   "t": 328.46,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "13年升级",
+   "new": "13年申遗",
+   "level": "H",
+   "evidence": "05:28 申遗重点村寨",
+   "line": 24,
+   "t": 328.46,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "穿进梯子",
+   "new": "穿进梯田",
+   "level": "H",
+   "evidence": "05:28 走进梯田",
+   "line": 24,
+   "t": 328.46,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "二者科",
+   "new": "阿者科",
+   "level": "H",
+   "evidence": "05:51 同上",
+   "line": 26,
+   "t": 351.46,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "蘑菇屋",
+   "new": "蘑菇房",
+   "level": "H",
+   "evidence": "05:51 哈尼蘑菇房",
+   "line": 26,
+   "t": 351.46,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "二者科",
+   "new": "阿者科",
+   "level": "H",
+   "evidence": "06:06 同上",
+   "line": 27,
+   "t": 366.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "黄草岭村",
+   "new": "黄草岭村",
+   "level": "L",
+   "evidence": "06:06 村名，暂不改",
+   "line": 27,
+   "t": 366.54,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "抓鱼丸摸鱼",
+   "new": "抓鱼玩摸鱼",
+   "level": "M",
+   "evidence": "06:06 多出“丸”字",
+   "line": 27,
+   "t": 366.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "缺锌",
+   "new": "缺氧",
+   "level": "H",
+   "evidence": "06:20 缺氧浮头",
+   "line": 28,
+   "t": 380.72,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "水库",
+   "new": "水裤",
+   "level": "H",
+   "evidence": "06:35 下水摸鱼穿水裤",
+   "line": 29,
+   "t": 395.91,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "携程四转",
+   "new": "携程四钻",
+   "level": "H",
+   "evidence": "07:05 钻级酒店",
+   "line": 31,
+   "t": 425.15,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "猛自",
+   "new": "蒙自",
+   "level": "H",
+   "evidence": "07:05 蒙自过桥米线",
+   "line": 31,
+   "t": 425.15,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "纽约船",
+   "new": "牛游船",
+   "level": "M",
+   "evidence": "07:20 普者黑游船，疑听错",
+   "line": 32,
+   "t": 440.35,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "水上、风林",
+   "new": "水上峰林",
+   "level": "H",
+   "evidence": "07:20 喀斯特水上峰林",
+   "line": 32,
+   "t": 440.35,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "失意",
+   "new": "诗意",
+   "level": "H",
+   "evidence": "07:20 听起来很诗意",
+   "line": 32,
+   "t": 440.35,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "稳动的中灯",
+   "new": "稳重的中年",
+   "level": "M",
+   "evidence": "07:35 中年游客",
+   "line": 33,
+   "t": 455.99,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "破翻了",
+   "new": "泼翻了",
+   "level": "H",
+   "evidence": "07:35 打水仗泼翻",
+   "line": 33,
+   "t": 455.99,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "发了瓢瓢",
+   "new": "发了瓢",
+   "level": "M",
+   "evidence": "07:50 多出“瓢”字",
+   "line": 34,
+   "t": 470.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "发钢了",
+   "new": "发缸了",
+   "level": "L",
+   "evidence": "07:50 疑为发缸，拿不准",
+   "line": 34,
+   "t": 470.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五段的",
+   "new": "五钻的",
+   "level": "H",
+   "evidence": "08:05 钻级酒店",
+   "line": 35,
+   "t": 485.82,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "西苑云上宜居酒店",
+   "new": "西苑云上宜居酒店",
+   "level": "L",
+   "evidence": "08:05 酒店名，暂不改",
+   "line": 35,
+   "t": 485.82,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "四段的",
+   "new": "四钻的",
+   "level": "H",
+   "evidence": "08:05 钻级酒店",
+   "line": 35,
+   "t": 485.82,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五转的",
+   "new": "五钻的",
+   "level": "H",
+   "evidence": "08:19 钻级酒店",
+   "line": 36,
+   "t": 499.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "荡势",
+   "new": "当真",
+   "level": "M",
+   "evidence": "08:19 别太当真",
+   "line": 36,
+   "t": 499.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五段的",
+   "new": "五钻的",
+   "level": "H",
+   "evidence": "08:19 钻级酒店",
+   "line": 36,
+   "t": 499.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四周敞篷",
+   "new": "四座敞篷",
+   "level": "H",
+   "evidence": "08:19 四座小马车",
+   "line": 36,
+   "t": 499.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "水上风铃",
+   "new": "水上峰林",
+   "level": "H",
+   "evidence": "08:19 普者黑水上峰林",
+   "line": 36,
+   "t": 499.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "两众安排",
+   "new": "两个安排",
+   "level": "M",
+   "evidence": "08:36 第五天的两个安排",
+   "line": 37,
+   "t": 516.37,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "电动栏",
+   "new": "滇东南",
+   "level": "H",
+   "evidence": "08:36 滇东南线路",
+   "line": 37,
+   "t": 516.37,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "陈江化石纪自博博馆馆",
+   "new": "澄江化石地自然博物馆",
+   "level": "H",
+   "evidence": "08:50 澄江化石地自然博物馆",
+   "line": 38,
+   "t": 530.71,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "化石纪世界遗产",
+   "new": "化石地世界遗产",
+   "level": "H",
+   "evidence": "08:50 澄江化石地",
+   "line": 38,
+   "t": 530.71,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "花师地",
+   "new": "化石地",
+   "level": "H",
+   "evidence": "09:12 澄江化石地",
+   "line": 40,
+   "t": 552.35,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "君子餐",
+   "new": "菌子餐",
+   "level": "H",
+   "evidence": "09:12 菌子餐",
+   "line": 40,
+   "t": 552.35,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "鹿茸、菇",
+   "new": "鹿茸菇",
+   "level": "M",
+   "evidence": "09:12 鹿茸菇，断句误加顿号",
+   "line": 40,
+   "t": 552.35,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "实测",
+   "new": "实操",
+   "level": "M",
+   "evidence": "09:28 一小时实操",
+   "line": 41,
+   "t": 568.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "稳重的开船",
+   "new": "稳重的开船",
+   "level": "L",
+   "evidence": "09:28 疑为稳重的开船大哥，暂不改",
+   "line": 41,
+   "t": 568.51,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "包吃哇乱叫",
+   "new": "保证哇哇乱叫",
+   "level": "M",
+   "evidence": "09:28 哇哇乱叫",
+   "line": 41,
+   "t": 568.51,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "散船日",
+   "new": "散团日",
+   "level": "H",
+   "evidence": "09:44 第六天散团",
+   "line": 42,
+   "t": 584.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "行成四转",
+   "new": "携程四钻",
+   "level": "H",
+   "evidence": "09:44 携程四钻",
+   "line": 42,
+   "t": 584.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "甲午转",
+   "new": "甲五钻",
+   "level": "M",
+   "evidence": "09:44 一晚甲五钻",
+   "line": 42,
+   "t": 584.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "六餐四盅两碗",
+   "new": "六餐四中两晚",
+   "level": "M",
+   "evidence": "09:44 含六餐四中两晚",
+   "line": 42,
+   "t": 584.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "君子餐",
+   "new": "菌子餐",
+   "level": "H",
+   "evidence": "09:59 菌子餐",
+   "line": 43,
+   "t": 599.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "4722种",
+   "new": "4720",
+   "level": "M",
+   "evidence": "09:59 标题为4720元",
+   "line": 43,
+   "t": 599.55,
+   "valid": true
+  }
+ ]
+}

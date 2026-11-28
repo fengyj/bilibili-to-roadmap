@@ -1,0 +1,290 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "降水行程的湖",
+   "new": "降水形成的湖",
+   "level": "H",
+   "evidence": "00:30 行程为形成之误",
+   "line": 3,
+   "t": 30.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "硬核悲剧",
+   "new": "硬核悲剧",
+   "level": "L",
+   "evidence": "01:01 疑为硬核悲剧/硬核巨擘，语义不通",
+   "line": 5,
+   "t": 61.12,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "客户就牛市了",
+   "new": "客户就流失了",
+   "level": "H",
+   "evidence": "01:16 上下文为流失客户",
+   "line": 6,
+   "t": 76.94,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "管景不散",
+   "new": "管景不散",
+   "level": "L",
+   "evidence": "02:13 疑为管景不严/管得松",
+   "line": 10,
+   "t": 133.35,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "管景散了",
+   "new": "管景散了",
+   "level": "L",
+   "evidence": "02:13 疑为管景严了/管得紧了",
+   "line": 10,
+   "t": 133.35,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "九大风口机",
+   "new": "九大风口之一",
+   "level": "H",
+   "evidence": "02:28 机为之一误",
+   "line": 11,
+   "t": 148.21,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "风蚀行程",
+   "new": "风蚀形成",
+   "level": "H",
+   "evidence": "03:13 行程为形成之误",
+   "line": 14,
+   "t": 193.2,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "附合一下",
+   "new": "附和一下",
+   "level": "H",
+   "evidence": "03:24 附和为正确写法",
+   "line": 15,
+   "t": 204.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "九马画山了",
+   "new": "九马画山",
+   "level": "M",
+   "evidence": "03:24 多了了字",
+   "line": 15,
+   "t": 204.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "打全全像",
+   "new": "打全全像",
+   "level": "L",
+   "evidence": "03:39 语义不通，疑为打太极/全像",
+   "line": 16,
+   "t": 219.79,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "注了水",
+   "new": "注了水",
+   "level": "L",
+   "evidence": "04:03 疑为注水/缩水",
+   "line": 18,
+   "t": 243.68,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "下塔",
+   "new": "夏塔",
+   "level": "H",
+   "evidence": "04:03 库尔德宁、夏塔为伊犁景点",
+   "line": 18,
+   "t": 243.68,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "玛纳斯湖北",
+   "new": "玛纳斯湖北",
+   "level": "L",
+   "evidence": "05:00 疑为玛纳斯湖北/玛纳斯湖",
+   "line": 22,
+   "t": 300.6,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "萨木西蓝宝",
+   "new": "萨木西蓝宝",
+   "level": "L",
+   "evidence": "05:13 疑为萨木西/蓝宝石",
+   "line": 23,
+   "t": 313.96,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "西加沟",
+   "new": "西加沟",
+   "level": "L",
+   "evidence": "05:13 疑为乌鲁木齐西山沟",
+   "line": 23,
+   "t": 313.96,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "万足绿",
+   "new": "万足绿",
+   "level": "L",
+   "evidence": "05:13 疑为万足绿/满绿",
+   "line": 23,
+   "t": 313.96,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "勒泰县",
+   "new": "阿勒泰",
+   "level": "H",
+   "evidence": "05:30 阿勒泰为地区非县",
+   "line": 24,
+   "t": 330.74,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "维语",
+   "new": "维吾尔语",
+   "level": "M",
+   "evidence": "05:54 规范写法",
+   "line": 26,
+   "t": 354.41,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "香菜",
+   "new": "香菜",
+   "level": "L",
+   "evidence": "06:50 疑为人名/队友昵称",
+   "line": 30,
+   "t": 410.42,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "往脸上踏",
+   "new": "往脸上踏",
+   "level": "L",
+   "evidence": "06:50 疑为往脸上抹",
+   "line": 30,
+   "t": 410.42,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "很徒步",
+   "new": "很徒步",
+   "level": "L",
+   "evidence": "07:48 疑为很火爆/很徒步",
+   "line": 34,
+   "t": 468.09,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "玉民",
+   "new": "裕民",
+   "level": "H",
+   "evidence": "08:18 裕民县为标准写法",
+   "line": 36,
+   "t": 498.11,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三，花开",
+   "new": "山花",
+   "level": "M",
+   "evidence": "08:18 山花为正确写法",
+   "line": 36,
+   "t": 498.11,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "跟你面唱",
+   "new": "跟你面唱",
+   "level": "L",
+   "evidence": "08:50 疑为跟你唱/那首歌",
+   "line": 38,
+   "t": 530.17,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "城里馆",
+   "new": "城里馆",
+   "level": "L",
+   "evidence": "08:50 疑为陈列馆",
+   "line": 38,
+   "t": 530.17,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "出出湾",
+   "new": "出出湾",
+   "level": "L",
+   "evidence": "09:04 疑为鹿角湾/出湾",
+   "line": 39,
+   "t": 544.77,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "意不不大",
+   "new": "意义不大",
+   "level": "H",
+   "evidence": "09:04 意义为正确写法",
+   "line": 39,
+   "t": 544.77,
+   "valid": true
+  }
+ ]
+}

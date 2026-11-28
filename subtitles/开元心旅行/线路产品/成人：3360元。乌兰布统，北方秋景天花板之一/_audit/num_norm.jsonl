@@ -1,0 +1,11 @@
+{"rule": "md", "from": "九月十九号", "to": "9月19号"}
+{"rule": "big", "from": "三千两百六", "to": "3260"}
+{"rule": "big", "from": "三千三百六", "to": "3360"}
+{"rule": "hundred", "from": "一百", "to": "100"}
+{"rule": "approx2", "from": "二三", "to": "2-3"}
+{"rule": "year2", "from": "九四年", "to": "94年"}
+{"rule": "hundred", "from": "一百", "to": "100"}
+{"rule": "hundred", "from": "一百", "to": "100"}
+{"rule": "year2", "from": "八八年", "to": "88年"}
+{"rule": "hundred", "from": "一百二十", "to": "120"}
+{"rule": "hundred", "from": "一百二十", "to": "120"}

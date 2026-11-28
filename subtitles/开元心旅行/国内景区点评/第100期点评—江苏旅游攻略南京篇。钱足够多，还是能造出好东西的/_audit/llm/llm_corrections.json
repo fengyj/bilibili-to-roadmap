@@ -1,0 +1,730 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "采线",
+   "new": "踩线",
+   "level": "H",
+   "evidence": "00:14 旅游行业术语，指实地考察线路",
+   "line": 2,
+   "t": 14.85,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "吴静子故居",
+   "new": "吴敬梓故居",
+   "level": "H",
+   "evidence": "00:46 《儒林外史》作者吴敬梓，故居在秦淮河畔",
+   "line": 4,
+   "t": 46.17,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "李香军故居",
+   "new": "李香君故居",
+   "level": "H",
+   "evidence": "00:46 秦淮八艳李香君，故居在夫子庙",
+   "line": 4,
+   "t": 46.17,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "林、孝陵",
+   "new": "明孝陵",
+   "level": "H",
+   "evidence": "01:07 中山陵、明孝陵、灵谷寺三大片区",
+   "line": 6,
+   "t": 67.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "半夜中山景生",
+   "new": "拜谒中山先生",
+   "level": "M",
+   "evidence": "01:07 上下文为爬392级台阶拜谒中山先生",
+   "line": 6,
+   "t": 67.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "方城名楼",
+   "new": "方城明楼",
+   "level": "H",
+   "evidence": "01:22 明孝陵方城明楼为固定建筑名",
+   "line": 7,
+   "t": 82.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "宝城宝定",
+   "new": "宝城宝顶",
+   "level": "H",
+   "evidence": "01:22 明孝陵宝城宝顶为固定建筑名",
+   "line": 7,
+   "t": 82.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "前朝后倾",
+   "new": "前朝后寝",
+   "level": "H",
+   "evidence": "01:22 陵宫布局术语前朝后寝",
+   "line": 7,
+   "t": 82.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "前方后园",
+   "new": "前方后圆",
+   "level": "H",
+   "evidence": "01:22 陵宫布局前方后圆",
+   "line": 7,
+   "t": 82.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "灵宫布局",
+   "new": "陵宫布局",
+   "level": "H",
+   "evidence": "01:22 陵宫布局为固定术语",
+   "line": 7,
+   "t": 82.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "出篇",
+   "new": "出片",
+   "level": "H",
+   "evidence": "01:39 网络用语出片，指拍照好看",
+   "line": 8,
+   "t": 99.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "无梁店",
+   "new": "无梁殿",
+   "level": "H",
+   "evidence": "02:06 灵谷寺明代无梁殿",
+   "line": 10,
+   "t": 126.74,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "钻石拱炫",
+   "new": "砖石拱券",
+   "level": "H",
+   "evidence": "02:06 建筑结构术语砖石拱券",
+   "line": 10,
+   "t": 126.74,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "没有娘",
+   "new": "没有梁",
+   "level": "M",
+   "evidence": "02:06 无梁殿即没有梁",
+   "line": 10,
+   "t": 126.74,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "台岩凯幕",
+   "new": "谭延闿墓",
+   "level": "M",
+   "evidence": "02:23 灵谷寺有谭延闿墓",
+   "line": 11,
+   "t": 143.12,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "邓眼达目",
+   "new": "邓演达墓",
+   "level": "H",
+   "evidence": "02:23 灵谷寺有邓演达墓",
+   "line": 11,
+   "t": 143.12,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "名国历史",
+   "new": "民国历史",
+   "level": "H",
+   "evidence": "02:23 上下文为民国历史",
+   "line": 11,
+   "t": 143.12,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "长知势",
+   "new": "长知识",
+   "level": "H",
+   "evidence": "02:46 长知识为常用词",
+   "line": 13,
+   "t": 166.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "朱大地",
+   "new": "朱大帝",
+   "level": "M",
+   "evidence": "02:46 指朱元璋，戏称朱大帝",
+   "line": 13,
+   "t": 166.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "观明轩",
+   "new": "观梅轩",
+   "level": "H",
+   "evidence": "03:02 梅花山观梅轩，原汪精卫墓",
+   "line": 14,
+   "t": 182.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "美六年讲",
+   "new": "46年蒋",
+   "level": "M",
+   "evidence": "03:02 1946年蒋介石令何应钦炸墓",
+   "line": 14,
+   "t": 182.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "出谷扬灰",
+   "new": "挫骨扬灰",
+   "level": "H",
+   "evidence": "03:02 成语挫骨扬灰",
+   "line": 14,
+   "t": 182.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "仲树中正",
+   "new": "种树中正",
+   "level": "L",
+   "evidence": "03:19 疑为种树，蒋介石名中正",
+   "line": 15,
+   "t": 199.29,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "中书大王",
+   "new": "种树大王",
+   "level": "L",
+   "evidence": "03:19 疑为种树大王",
+   "line": 15,
+   "t": 199.29,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五、想山",
+   "new": "无想山",
+   "level": "H",
+   "evidence": "03:49 溧水无想山",
+   "line": 17,
+   "t": 229.87,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "丽水",
+   "new": "溧水",
+   "level": "H",
+   "evidence": "03:49 南京溧水区",
+   "line": 17,
+   "t": 229.87,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "韩熙宅",
+   "new": "韩熙载",
+   "level": "H",
+   "evidence": "03:49 南唐韩熙载，夜宴图主角",
+   "line": 17,
+   "t": 229.87,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "无想四",
+   "new": "无想寺",
+   "level": "H",
+   "evidence": "03:49 无想山上的无想寺",
+   "line": 17,
+   "t": 229.87,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "无翔小镇",
+   "new": "无想小镇",
+   "level": "H",
+   "evidence": "04:05 与无想山对应",
+   "line": 18,
+   "t": 245.41,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "仿恐综合体",
+   "new": "仿古综合体",
+   "level": "H",
+   "evidence": "04:05 仿古建筑综合体",
+   "line": 18,
+   "t": 245.41,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "燕石河",
+   "new": "胭脂河",
+   "level": "H",
+   "evidence": "04:39 天生桥在胭脂河上",
+   "line": 20,
+   "t": 279.73,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "犹如在省省会",
+   "new": "犹如再省省会",
+   "level": "L",
+   "evidence": "04:39 疑为再，语义待核",
+   "line": 20,
+   "t": 279.73,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "亚士龙集团",
+   "new": "亚狮龙集团",
+   "level": "H",
+   "evidence": "04:56 羽毛球品牌亚狮龙",
+   "line": 21,
+   "t": 296.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "这器勉想",
+   "new": "这期勉强",
+   "level": "M",
+   "evidence": "04:56 疑为这期勉强",
+   "line": 21,
+   "t": 296.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "蜀流说法",
+   "new": "主流说法",
+   "level": "H",
+   "evidence": "05:17 主流说法",
+   "line": 22,
+   "t": 317.18,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "背手杯身杯座",
+   "new": "碑首碑身碑座",
+   "level": "H",
+   "evidence": "05:17 阳山碑材三部分",
+   "line": 22,
+   "t": 317.18,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "名文化村",
+   "new": "明文化村",
+   "level": "H",
+   "evidence": "05:33 阳山碑材旁明文化村",
+   "line": 23,
+   "t": 333.22,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "江苏教二连山",
+   "new": "江苏教二连三",
+   "level": "L",
+   "evidence": "05:48 疑为接二连三，语义待核",
+   "line": 24,
+   "t": 348.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "内河",
+   "new": "内核",
+   "level": "M",
+   "evidence": "05:48 疑为内核",
+   "line": 24,
+   "t": 348.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "头顶谷舍利",
+   "new": "头顶骨舍利",
+   "level": "H",
+   "evidence": "05:48 佛顶骨舍利",
+   "line": 24,
+   "t": 348.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "福鼎宫",
+   "new": "佛顶宫",
+   "level": "H",
+   "evidence": "05:48 牛首山佛顶宫",
+   "line": 24,
+   "t": 348.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "春牛首秋西峡",
+   "new": "春牛首秋栖霞",
+   "level": "H",
+   "evidence": "06:04 南京俗语春牛首秋栖霞",
+   "line": 25,
+   "t": 364.69,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "国际曼城",
+   "new": "国际慢城",
+   "level": "H",
+   "evidence": "06:36 高淳国际慢城",
+   "line": 27,
+   "t": 396.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "亚西曼城",
+   "new": "桠溪慢城",
+   "level": "H",
+   "evidence": "06:36 高淳桠溪慢城",
+   "line": 27,
+   "t": 396.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "兰博",
+   "new": "南博",
+   "level": "H",
+   "evidence": "07:22 南京博物院简称南博",
+   "line": 30,
+   "t": 442.04,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "贵德和府",
+   "new": "归德侯府",
+   "level": "M",
+   "evidence": "07:37 明初归德侯府",
+   "line": 31,
+   "t": 457.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "烂怂荟萃",
+   "new": "烂怂荟萃",
+   "level": "L",
+   "evidence": "07:54 疑为烂怂，待核",
+   "line": 32,
+   "t": 474.79,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "超进水军",
+   "new": "超进水军",
+   "level": "L",
+   "evidence": "08:13 疑为操练水军，待核",
+   "line": 33,
+   "t": 493.11,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "南朝480寺",
+   "new": "南朝四百八十寺",
+   "level": "M",
+   "evidence": "08:27 南朝四百八十寺",
+   "line": 34,
+   "t": 507.75,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "佛顶谷舍利",
+   "new": "佛顶骨舍利",
+   "level": "H",
+   "evidence": "08:42 佛顶骨舍利",
+   "line": 35,
+   "t": 522.29,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "朝天宫也是南京博物馆",
+   "new": "朝天宫也是南京市博物馆",
+   "level": "M",
+   "evidence": "09:07 朝天宫为南京市博物馆",
+   "line": 37,
+   "t": 547.47,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "花果滩",
+   "new": "花果山",
+   "level": "H",
+   "evidence": "09:53 连云港花果山",
+   "line": 40,
+   "t": 593.0,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "学生坛",
+   "new": "学生团",
+   "level": "H",
+   "evidence": "10:07 研学学生团",
+   "line": 41,
+   "t": 607.72,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "下了个灶",
+   "new": "下了个诏",
+   "level": "M",
+   "evidence": "10:23 朱元璋下诏",
+   "line": 42,
+   "t": 623.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大难尾",
+   "new": "大烂尾",
+   "level": "H",
+   "evidence": "10:23 烂尾工程",
+   "line": 42,
+   "t": 623.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "不评瘠",
+   "new": "不评价",
+   "level": "M",
+   "evidence": "11:08 疑为不评价",
+   "line": 46,
+   "t": 668.35,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "红叶记特",
+   "new": "红叶季特",
+   "level": "H",
+   "evidence": "11:08 红叶季特别美",
+   "line": 46,
+   "t": 668.35,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四大赏风圣地",
+   "new": "四大赏枫圣地",
+   "level": "H",
+   "evidence": "11:08 赏枫圣地",
+   "line": 46,
+   "t": 668.35,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "栖峡寺",
+   "new": "栖霞寺",
+   "level": "H",
+   "evidence": "11:23 栖霞山栖霞寺",
+   "line": 47,
+   "t": 683.25,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "自然法师",
+   "new": "寂然法师",
+   "level": "H",
+   "evidence": "11:23 栖霞寺寂然法师救难民",
+   "line": 47,
+   "t": 683.25,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "千夫岩",
+   "new": "千佛岩",
+   "level": "H",
+   "evidence": "11:37 栖霞山千佛岩",
+   "line": 48,
+   "t": 697.81,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "李智提",
+   "new": "李治题",
+   "level": "M",
+   "evidence": "11:37 唐高宗李治题栖霞碑",
+   "line": 48,
+   "t": 697.81,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "西峡两个字",
+   "new": "栖霞两个字",
+   "level": "H",
+   "evidence": "11:37 栖霞山碑刻",
+   "line": 48,
+   "t": 697.81,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "工商",
+   "new": "工伤",
+   "level": "M",
+   "evidence": "11:53 疑为工伤",
+   "line": 49,
+   "t": 713.72,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "差距化",
+   "new": "差异化",
+   "level": "H",
+   "evidence": "12:09 差异化",
+   "line": 50,
+   "t": 729.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "六、小娃",
+   "new": "六合小娃",
+   "level": "L",
+   "evidence": "12:24 疑为六合，待核",
+   "line": 51,
+   "t": 744.74,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "十三湖",
+   "new": "石臼湖",
+   "level": "L",
+   "evidence": "12:39 疑为石臼湖，跨苏皖",
+   "line": 52,
+   "t": 759.35,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "十三、荷花",
+   "new": "石臼湖荷花",
+   "level": "L",
+   "evidence": "12:39 疑为石臼湖，待核",
+   "line": 52,
+   "t": 759.35,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "山树颜色",
+   "new": "杉树颜色",
+   "level": "M",
+   "evidence": "12:54 疑为杉树变色",
+   "line": 53,
+   "t": 774.63,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "春节景区",
+   "new": "宰客景区",
+   "level": "M",
+   "evidence": "12:54 上下文为宰客",
+   "line": 53,
+   "t": 774.63,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "野山",
+   "new": "冶山",
+   "level": "H",
+   "evidence": "13:27 冶山国家矿山公园",
+   "line": 55,
+   "t": 807.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "芝麻岭",
+   "new": "止马岭",
+   "level": "H",
+   "evidence": "13:43 止马岭，烧录字幕亦作止马岭",
+   "line": 56,
+   "t": 823.16,
+   "valid": true
+  }
+ ]
+}

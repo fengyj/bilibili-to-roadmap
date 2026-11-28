@@ -1,0 +1,18 @@
+[project]
+name = "bilibili-to-roadmap"
+version = "1.0.0"
+description = "B站视频/合集 → 带时间码字幕（RAG 友好），逐条处理、完即删媒体"
+requires-python = ">=3.10"
+dependencies = [
+  "yt-dlp>=2025.1.1",
+  "faster-whisper>=1.0.0",
+  "av==16.0.0",
+  "rapidocr-onnxruntime>=1.3.0",
+  "pillow>=10.0.0",
+  "numpy>=1.26",
+  "pypinyin>=0.50",
+  "jieba>=0.42.1",
+]
+
+[tool.uv]
+# 2 核机器上 ASR 用 int8 + 2 线程即可，不需要 GPU 版依赖

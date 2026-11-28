@@ -1,0 +1,232 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "湖慢一点点大",
+   "new": "湖嘛一点点大",
+   "level": "M",
+   "evidence": "01:00 烧录字幕作\"湖嘛一点点大\"，语气词",
+   "line": 5,
+   "t": 60.08,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "拿个喇嘛庙",
+   "new": "拿个安慰奖",
+   "level": "H",
+   "evidence": "02:01 烧录字幕作\"拿个安慰奖\"，与上文\"错过喀拉峻\"呼应",
+   "line": 9,
+   "t": 121.87,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "巴仑台黄庙介于清代",
+   "new": "巴仑台黄庙建于清代",
+   "level": "H",
+   "evidence": "02:01 烧录字幕作\"建于清代\"，\"介于\"为同音误写",
+   "line": 9,
+   "t": 121.87,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "藏船佛教",
+   "new": "藏传佛教",
+   "level": "H",
+   "evidence": "02:17 上下文及烧录字幕均为藏传佛教",
+   "line": 10,
+   "t": 137.17,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大湖可沿海世界",
+   "new": "大河口莲海世界",
+   "level": "H",
+   "evidence": "02:53 烧录字幕作\"大河口莲海世界\"，博斯腾湖景点名",
+   "line": 12,
+   "t": 173.64,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "莫须有集",
+   "new": "莫须有及",
+   "level": "L",
+   "evidence": "02:53 烧录字幕作\"莫须有及\"，仍疑为景点名误写，暂标L",
+   "line": 12,
+   "t": 173.64,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "罗布人村在",
+   "new": "罗布人村寨",
+   "level": "H",
+   "evidence": "03:54 标准写法为罗布人村寨，两处均误",
+   "line": 16,
+   "t": 234.78,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "米兰古城",
+   "new": "米兰故城",
+   "level": "M",
+   "evidence": "05:57 烧录字幕作\"米兰故城\"，遗址标准称法",
+   "line": 24,
+   "t": 357.95,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三三国",
+   "new": "三国",
+   "level": "M",
+   "evidence": "05:57 重复字，疑为\"三国\"或\"汉唐\"时期城池",
+   "line": 24,
+   "t": 357.95,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "不接待外国人的景区历期",
+   "new": "不接待外国人的景区那期",
+   "level": "M",
+   "evidence": "06:24 指往期视频，\"历期\"疑为\"那期/往期\"误写",
+   "line": 26,
+   "t": 384.47,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "上世世纪",
+   "new": "上世纪",
+   "level": "H",
+   "evidence": "06:54 重复字",
+   "line": 28,
+   "t": 414.15,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "干干掉里里假盐",
+   "new": "干掉了里边的钾盐",
+   "level": "L",
+   "evidence": "06:54 疑为\"干掉/干涸，里边的钾盐\"，语音含混，标L",
+   "line": 28,
+   "t": 414.15,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "最日晷的镇子",
+   "new": "最日鬼的镇子",
+   "level": "L",
+   "evidence": "07:10 疑为方言\"日鬼\"，指奇怪，标L",
+   "line": 29,
+   "t": 430.07,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "龙城雅丹",
+   "new": "龙城雅丹",
+   "level": "L",
+   "evidence": "07:50 疑为\"龙城雅丹\"与若羌龙城雅丹地貌，写法待核",
+   "line": 32,
+   "t": 470.95,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "干湿楼兰",
+   "new": "干尸楼兰",
+   "level": "H",
+   "evidence": "07:58 上下文讲楼兰出土干尸，\"干湿\"为同音误写",
+   "line": 33,
+   "t": 478.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "千年竣工",
+   "new": "同年竣工",
+   "level": "M",
+   "evidence": "08:12 1966年开工，\"千年\"疑为\"同年\"误写",
+   "line": 34,
+   "t": 492.75,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "全疯了跑了",
+   "new": "全疯了跑了",
+   "level": "L",
+   "evidence": "08:57 疑为\"全跑了\"，\"疯了\"待核",
+   "line": 37,
+   "t": 537.84,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "送的",
+   "new": "送菜",
+   "level": "L",
+   "evidence": "08:57 疑为\"送菜\"重复，标L",
+   "line": 37,
+   "t": 537.84,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "很入鬼的镇子",
+   "new": "很日鬼的镇子",
+   "level": "L",
+   "evidence": "09:27 与29行\"日晷\"同类方言词，标L",
+   "line": 39,
+   "t": 567.25,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "在博县的",
+   "new": "在博湖县的",
+   "level": "H",
+   "evidence": "09:35 标准写法博湖县，金沙滩属博湖县",
+   "line": 40,
+   "t": 575.15,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "塔里木湖洋公园",
+   "new": "塔里木胡杨公园",
+   "level": "H",
+   "evidence": "10:08 上下文讲轮台胡杨林，\"湖洋\"为胡杨同音误写",
+   "line": 42,
+   "t": 608.17,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "西克沁千佛洞",
+   "new": "七个星千佛洞",
+   "level": "M",
+   "evidence": "10:37 与七个星佛寺遗址对应，当地称锡克沁千佛洞，写法待核",
+   "line": 44,
+   "t": 637.03,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  }
+ ]
+}

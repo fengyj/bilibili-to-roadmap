@@ -1,0 +1,16 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "各种盛宅大",
+   "new": "各种深宅大",
+   "level": "H",
+   "evidence": "第三票：烧录「各种深宅大」全片 3 次 / ASR「各种盛宅大」1 次",
+   "line": 24,
+   "t": 362.72,
+   "valid": true
+  }
+ ],
+ "pairs": 3,
+ "asr_confirmed": 0
+}

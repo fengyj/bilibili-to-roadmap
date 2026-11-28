@@ -1,0 +1,24 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 5,
+   "t": 60.26,
+   "old": "形成",
+   "new": "行程",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@64s「国另外两种团型和它行程的区别」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 26,
+   "t": 384.3,
+   "old": "在",
+   "new": "再",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@394s「这个点一定要晚的时候再进」"
+  }
+ ]
+}

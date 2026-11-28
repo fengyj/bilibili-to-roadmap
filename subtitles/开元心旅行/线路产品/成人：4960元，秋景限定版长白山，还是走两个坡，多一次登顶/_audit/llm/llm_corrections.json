@@ -1,0 +1,306 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "越兰菜",
+   "new": "越南菜",
+   "level": "H",
+   "evidence": "00:00 烧录字幕为越南菜料理体验",
+   "line": 1,
+   "t": 0.11,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "采线",
+   "new": "踩线",
+   "level": "H",
+   "evidence": "00:00 烧录字幕为踩线",
+   "line": 1,
+   "t": 0.11,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "寝三得十三",
+   "new": "请3得13",
+   "level": "M",
+   "evidence": "00:17 烧录字幕为请3得13去西葡",
+   "line": 2,
+   "t": 17.09,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "西浦",
+   "new": "西葡",
+   "level": "H",
+   "evidence": "00:17 烧录字幕为西葡",
+   "line": 2,
+   "t": 17.09,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "疯团",
+   "new": "封团",
+   "level": "H",
+   "evidence": "00:19 烧录字幕为满12名成人封团",
+   "line": 3,
+   "t": 19.89,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "云露",
+   "new": "云雾",
+   "level": "H",
+   "evidence": "00:34 烧录字幕为云雾少",
+   "line": 4,
+   "t": 34.35,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "顶集会",
+   "new": "顶机会",
+   "level": "H",
+   "evidence": "00:52 烧录字幕为多一次登顶机会",
+   "line": 5,
+   "t": 52.31,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "林字间",
+   "new": "林子间",
+   "level": "H",
+   "evidence": "01:08 烧录字幕为在林子间漂流",
+   "line": 6,
+   "t": 68.81,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "喂小路",
+   "new": "喂小鹿",
+   "level": "H",
+   "evidence": "01:08 烧录字幕为喂小鹿",
+   "line": 6,
+   "t": 68.81,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "素溪",
+   "new": "溯溪",
+   "level": "H",
+   "evidence": "01:08 烧录字幕为火山峡谷溯溪徒步",
+   "line": 6,
+   "t": 68.81,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三团",
+   "new": "散团",
+   "level": "H",
+   "evidence": "01:08 烧录字幕为最后在延吉散团",
+   "line": 6,
+   "t": 68.81,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "依春",
+   "new": "伊春",
+   "level": "H",
+   "evidence": "01:08 烧录字幕为伊春",
+   "line": 6,
+   "t": 68.81,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "混礁",
+   "new": "混交",
+   "level": "H",
+   "evidence": "01:08 烧录字幕为针叶阔叶混交林",
+   "line": 6,
+   "t": 68.81,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "过春",
+   "new": "伊春",
+   "level": "H",
+   "evidence": "01:32 烧录字幕为伊春红松",
+   "line": 7,
+   "t": 92.97,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四转",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "01:51 烧录字幕为携程4钻",
+   "line": 9,
+   "t": 111.75,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "长饮旧址",
+   "new": "长影旧址",
+   "level": "H",
+   "evidence": "01:51 烧录字幕为长影旧址博物馆",
+   "line": 9,
+   "t": 111.75,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大饭煲",
+   "new": "大饭包",
+   "level": "H",
+   "evidence": "02:08 烧录字幕为东北大饭包",
+   "line": 10,
+   "t": 128.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "挖库游湖",
+   "new": "挖参游湖",
+   "level": "L",
+   "evidence": "03:59 疑为挖参游湖，拿不准",
+   "line": 17,
+   "t": 239.87,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "汉达山温泉",
+   "new": "长白山温泉",
+   "level": "M",
+   "evidence": "04:15 上下文为长白山温泉",
+   "line": 18,
+   "t": 255.53,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "千池",
+   "new": "天池",
+   "level": "H",
+   "evidence": "04:32 烧录字幕为看天池",
+   "line": 19,
+   "t": 272.96,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "仅郊车",
+   "new": "景交车",
+   "level": "H",
+   "evidence": "04:52 景区交通车",
+   "line": 20,
+   "t": 292.48,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "在云居酒店",
+   "new": "入住云居酒店",
+   "level": "L",
+   "evidence": "05:45 疑漏字，拿不准",
+   "line": 23,
+   "t": 345.07,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "崴子",
+   "new": "Y字",
+   "level": "L",
+   "evidence": "06:06 疑为Y字形分岔，拿不准",
+   "line": 24,
+   "t": 366.3,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "续约",
+   "new": "预约",
+   "level": "H",
+   "evidence": "06:24 烧录字幕为全力预约那天的长白山门票",
+   "line": 25,
+   "t": 384.74,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "鹿院",
+   "new": "鹿苑",
+   "level": "H",
+   "evidence": "07:23 烧录字幕为鹿苑",
+   "line": 29,
+   "t": 443.2,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "鹿西牧场",
+   "new": "鹿溪牧场",
+   "level": "L",
+   "evidence": "07:23 疑为鹿溪牧场，拿不准",
+   "line": 29,
+   "t": 443.2,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "凯利顿",
+   "new": "凯利顿",
+   "level": "L",
+   "evidence": "09:01 酒店名拿不准",
+   "line": 35,
+   "t": 541.64,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "鞋程似钻",
+   "new": "携程四钻",
+   "level": "H",
+   "evidence": "09:01 烧录字幕为携程四钻",
+   "line": 35,
+   "t": 541.64,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "厨门口岸",
+   "new": "图们口岸",
+   "level": "M",
+   "evidence": "09:17 延吉周边口岸应为图们口岸",
+   "line": 36,
+   "t": 557.97,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四转",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "09:34 烧录字幕为携程四钻",
+   "line": 37,
+   "t": 574.19,
+   "valid": true
+  }
+ ]
+}

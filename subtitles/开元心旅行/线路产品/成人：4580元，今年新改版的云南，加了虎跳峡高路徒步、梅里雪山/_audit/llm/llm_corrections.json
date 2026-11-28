@@ -1,0 +1,340 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "大宁帝江迪青",
+   "new": "大理丽江迪庆",
+   "level": "H",
+   "evidence": "00:00 上下文为滇西北线路，与烧录字幕一致",
+   "line": 1,
+   "t": 0.49,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "七天烧人标准团",
+   "new": "七天小团标准团",
+   "level": "M",
+   "evidence": "00:00 后文提到十二人团，疑为小团",
+   "line": 1,
+   "t": 0.49,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "石宝山石窟",
+   "new": "石钟山石窟",
+   "level": "H",
+   "evidence": "00:59 后文及烧录字幕均为石钟山石窟",
+   "line": 5,
+   "t": 59.84,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "十山峰",
+   "new": "十三峰",
+   "level": "H",
+   "evidence": "00:59 梅里雪山十三峰为固定说法",
+   "line": 5,
+   "t": 59.84,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "携程四转",
+   "new": "携程四钻",
+   "level": "H",
+   "evidence": "01:16 钻级酒店，后文多次出现四钻",
+   "line": 6,
+   "t": 76.07,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "崇山市",
+   "new": "崇圣寺",
+   "level": "H",
+   "evidence": "02:02 大理地标崇圣寺三塔",
+   "line": 9,
+   "t": 122.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "崇盛寺",
+   "new": "崇圣寺",
+   "level": "H",
+   "evidence": "02:02 同上，烧录字幕为崇圣寺",
+   "line": 9,
+   "t": 122.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "烧香起伏",
+   "new": "烧香祈福",
+   "level": "H",
+   "evidence": "02:32 上下文为讲解员推销烧香祈福",
+   "line": 11,
+   "t": 152.23,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "洱海无嫌万古情",
+   "new": "洱海无弦万古琴",
+   "level": "H",
+   "evidence": "03:01 烧录字幕为洱海无弦万古琴",
+   "line": 13,
+   "t": 181.6,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "喜字古镇",
+   "new": "喜洲古镇",
+   "level": "H",
+   "evidence": "03:51 大理喜洲古镇，与束河并列",
+   "line": 17,
+   "t": 231.81,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "私人街",
+   "new": "寺登街",
+   "level": "M",
+   "evidence": "04:31 沙溪古镇核心街道为寺登街",
+   "line": 20,
+   "t": 271.25,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "玉金桥",
+   "new": "玉津桥",
+   "level": "H",
+   "evidence": "04:46 沙溪村口古桥为玉津桥",
+   "line": 21,
+   "t": 286.5,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "沙溪兰陵阁花园酒店",
+   "new": "沙溪兰林阁花园酒店",
+   "level": "M",
+   "evidence": "04:46 沙溪酒店名，疑为兰林阁",
+   "line": 21,
+   "t": 286.5,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "石中山石窟",
+   "new": "石钟山石窟",
+   "level": "H",
+   "evidence": "04:58 同前，石钟山石窟",
+   "line": 22,
+   "t": 298.32,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "翼龙切成四传",
+   "new": "怡程酒店四钻",
+   "level": "L",
+   "evidence": "06:34 香格里拉酒店名，疑为怡程",
+   "line": 29,
+   "t": 394.1,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "独库森古城",
+   "new": "独克宗古城",
+   "level": "H",
+   "evidence": "06:34 香格里拉独克宗古城",
+   "line": 29,
+   "t": 394.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三江病流",
+   "new": "三江并流",
+   "level": "H",
+   "evidence": "06:34 世界自然遗产三江并流",
+   "line": 29,
+   "t": 394.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "贝塔海",
+   "new": "碧塔海",
+   "level": "H",
+   "evidence": "06:54 普达措国际重要湿地碧塔海",
+   "line": 30,
+   "t": 414.82,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "费莱斯",
+   "new": "飞来寺",
+   "level": "H",
+   "evidence": "07:14 梅里雪山观景地飞来寺",
+   "line": 32,
+   "t": 434.68,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "巨谷十三",
+   "new": "既下山",
+   "level": "L",
+   "evidence": "07:28 飞来寺酒店名，疑为既下山",
+   "line": 33,
+   "t": 448.98,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "费莱斯",
+   "new": "飞来寺",
+   "level": "H",
+   "evidence": "07:43 同前",
+   "line": 34,
+   "t": 463.72,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "菲莱斯",
+   "new": "飞来寺",
+   "level": "H",
+   "evidence": "08:12 同前",
+   "line": 36,
+   "t": 492.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "美里雪山",
+   "new": "梅里雪山",
+   "level": "H",
+   "evidence": "08:12 同前",
+   "line": 36,
+   "t": 492.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "梅女十山峰",
+   "new": "梅里十三峰",
+   "level": "H",
+   "evidence": "08:12 梅里雪山十三峰",
+   "line": 36,
+   "t": 492.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "卡瓦格波峰",
+   "new": "卡瓦格博峰",
+   "level": "H",
+   "evidence": "08:39 梅里雪山主峰卡瓦格博",
+   "line": 38,
+   "t": 519.42,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "依山鳌建",
+   "new": "依山而建",
+   "level": "H",
+   "evidence": "09:38 松赞林寺依山而建",
+   "line": 42,
+   "t": 578.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "拉帕海",
+   "new": "纳帕海",
+   "level": "H",
+   "evidence": "09:38 香格里拉纳帕海",
+   "line": 42,
+   "t": 578.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "香格里拉圾龙",
+   "new": "香格里拉怡程",
+   "level": "L",
+   "evidence": "10:14 同前酒店名，疑为怡程",
+   "line": 45,
+   "t": 614.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "哈佛卫",
+   "new": "哈夫韦",
+   "level": "L",
+   "evidence": "10:29 虎跳峡高路徒步地名，疑为Halfway",
+   "line": 46,
+   "t": 629.32,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "天纳斯",
+   "new": "天梯",
+   "level": "L",
+   "evidence": "10:29 高路徒步路段名，拿不准",
+   "line": 46,
+   "t": 629.32,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "双四里大阳台",
+   "new": "爽死你大阳台",
+   "level": "L",
+   "evidence": "10:44 虎跳峡高路著名观景阳台，拿不准",
+   "line": 47,
+   "t": 644.34,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "希尔顿汇亭",
+   "new": "希尔顿欢朋",
+   "level": "M",
+   "evidence": "10:59 丽江酒店品牌，疑为欢朋",
+   "line": 48,
+   "t": 659.74,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "五碗",
+   "new": "五晚",
+   "level": "H",
+   "evidence": "10:59 住宿五晚，与用餐五餐对应",
+   "line": 48,
+   "t": 659.74,
+   "valid": true
+  }
+ ]
+}

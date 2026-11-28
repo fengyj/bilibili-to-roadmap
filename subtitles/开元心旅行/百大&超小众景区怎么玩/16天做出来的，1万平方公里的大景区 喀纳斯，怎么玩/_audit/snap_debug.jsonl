@@ -1,0 +1,7 @@
+{"cue": 1, "state": 2, "t": 190.8, "d": 127.22, "static": true, "chars": 52, "layout": 1.0, "action": "kept"}
+{"cue": 1, "state": 5, "t": 194.3, "d": 15.0, "static": false, "chars": 52, "layout": 1.0, "action": "kept"}
+{"cue": 2, "state": 2, "t": 238.4, "d": 127.78, "static": true, "chars": 309, "layout": 0.86, "action": "kept"}
+{"cue": 2, "state": 3, "t": 239.9, "d": 33.02, "static": true, "chars": 394, "layout": 0.86, "action": "kept"}
+{"cue": 2, "state": 4, "t": 241.9, "d": 31.13, "static": true, "chars": 447, "layout": 0.86, "action": "kept"}
+{"cue": 4, "state": 1, "t": 835.23, "d": 0.0, "static": true, "chars": 320, "layout": 1.0, "action": "kept"}
+{"cue": 4, "state": 2, "t": 837.73, "d": 54.16, "static": true, "chars": 700, "layout": 1.0, "action": "dup"}

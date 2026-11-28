@@ -1,0 +1,735 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "里崩越坏",
+   "new": "礼崩乐坏",
+   "level": "H",
+   "evidence": "00:00 成语，烧录字幕作礼崩乐坏",
+   "line": 1,
+   "t": 0.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "叠庆州",
+   "new": "迪庆州",
+   "level": "H",
+   "evidence": "00:30 上下文及烧录字幕均为迪庆",
+   "line": 3,
+   "t": 30.3,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "明笛雪山",
+   "new": "梅里雪山",
+   "level": "H",
+   "evidence": "00:30 与白马、哈巴、玉龙并列，烧录字幕作梅里",
+   "line": 3,
+   "t": 30.3,
+   "valid": false,
+   "reject_reason": "old 不在字幕里"
+  },
+  {
+   "op": "replace",
+   "old": "路宿板",
+   "new": "路书板",
+   "level": "H",
+   "evidence": "00:30 烧录字幕作路书板块",
+   "line": 3,
+   "t": 30.3,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大宁丽江",
+   "new": "大理丽江",
+   "level": "H",
+   "evidence": "00:46 主干道为大理丽江香格里拉德钦",
+   "line": 4,
+   "t": 46.64,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "天气栈道",
+   "new": "天梯栈道",
+   "level": "M",
+   "evidence": "01:16 虎跳峡中虎跳知名栈道，烧录字幕作天精栈道疑误",
+   "line": 6,
+   "t": 76.12,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "净化段",
+   "new": "精华段",
+   "level": "H",
+   "evidence": "01:16 烧录字幕作晴华段，语义为精华",
+   "line": 6,
+   "t": 76.12,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "哈佛卫",
+   "new": "哈巴",
+   "level": "M",
+   "evidence": "01:30 疑为哈巴村/哈巴雪山附近地名，烧录字幕作哈巴",
+   "line": 7,
+   "t": 90.96,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "纳斯",
+   "new": "纳西",
+   "level": "M",
+   "evidence": "01:30 疑为纳西雅阁，烧录字幕作纳斯",
+   "line": 7,
+   "t": 90.96,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "荒木泽路",
+   "new": "慌不择路",
+   "level": "H",
+   "evidence": "02:02 成语，烧录字幕作不择路",
+   "line": 9,
+   "t": 122.72,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "麻屎",
+   "new": "马屎",
+   "level": "H",
+   "evidence": "02:02 上下文为马粪，烧录字幕作马屎",
+   "line": 9,
+   "t": 122.72,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "普达索",
+   "new": "普达措",
+   "level": "H",
+   "evidence": "02:18 标准景点名，烧录字幕作普达搭/普达措",
+   "line": 10,
+   "t": 138.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "松丹林寺",
+   "new": "松赞林寺",
+   "level": "H",
+   "evidence": "02:18 标准景点名，烧录字幕作松旦林寺",
+   "line": 10,
+   "t": 138.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "独城古城",
+   "new": "独克宗古城",
+   "level": "H",
+   "evidence": "02:18 标准景点名，烧录字幕作独荒宗古城",
+   "line": 10,
+   "t": 138.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三江病流",
+   "new": "三江并流",
+   "level": "H",
+   "evidence": "02:18 世界自然遗产名，烧录字幕作三江井流",
+   "line": 10,
+   "t": 138.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "泥湖区",
+   "new": "尼汝",
+   "level": "M",
+   "evidence": "02:33 烧录字幕作尼汝，普达措背面村子",
+   "line": 11,
+   "t": 153.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "阿布奇措",
+   "new": "阿布吉措",
+   "level": "M",
+   "evidence": "02:48 香格里拉知名高山湖泊，烧录字幕作阿布奇措",
+   "line": 12,
+   "t": 168.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "广义有一点大小白",
+   "new": "光义有一点大小白",
+   "level": "L",
+   "evidence": "02:48 疑为光义，语义不通待确认",
+   "line": 12,
+   "t": 168.6,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "采县",
+   "new": "采线",
+   "level": "H",
+   "evidence": "03:03 上下文为踩线，烧录字幕作采县",
+   "line": 13,
+   "t": 183.7,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "云山坪",
+   "new": "云杉坪",
+   "level": "H",
+   "evidence": "03:34 玉龙雪山索道名，烧录字幕作云山坪",
+   "line": 15,
+   "t": 214.09,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "玉部连通",
+   "new": "互不连通",
+   "level": "H",
+   "evidence": "03:34 上下文为三个索道独立，烧录字幕作玉部连通",
+   "line": 15,
+   "t": 214.09,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "永安",
+   "new": "远观",
+   "level": "M",
+   "evidence": "03:47 语义为远观玉龙雪山",
+   "line": 16,
+   "t": 227.99,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "骨维费",
+   "new": "古维费",
+   "level": "H",
+   "evidence": "04:03 丽江古城维护费，烧录字幕作骨维费",
+   "line": 17,
+   "t": 243.57,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大营商城",
+   "new": "大研古城",
+   "level": "H",
+   "evidence": "04:19 丽江古城主体，烧录字幕作大营商城",
+   "line": 18,
+   "t": 259.2,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "青多了",
+   "new": "青多了",
+   "level": "L",
+   "evidence": "05:02 疑为请多了，语义不通待确认",
+   "line": 21,
+   "t": 302.1,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "宜溪",
+   "new": "维西",
+   "level": "H",
+   "evidence": "05:28 上下文为维西，烧录字幕作宜溪",
+   "line": 23,
+   "t": 328.84,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "尼溪",
+   "new": "维西",
+   "level": "H",
+   "evidence": "05:28 上下文为维西，烧录字幕作尼溪",
+   "line": 23,
+   "t": 328.84,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "黑桃",
+   "new": "核桃",
+   "level": "H",
+   "evidence": "05:42 维西特产核桃",
+   "line": 24,
+   "t": 342.34,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "都克、中、松、旦、林寺",
+   "new": "独克宗、松赞林寺",
+   "level": "M",
+   "evidence": "05:56 景点名连读误切，烧录字幕作都克、中、松、旦、林寺",
+   "line": 25,
+   "t": 356.06,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "魔术文化",
+   "new": "摩梭文化",
+   "level": "H",
+   "evidence": "06:10 泸沽湖摩梭人文化",
+   "line": 26,
+   "t": 370.58,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "西门加",
+   "new": "西伯利亚",
+   "level": "H",
+   "evidence": "06:25 红嘴鸥越冬来源，烧录字幕作西门加",
+   "line": 27,
+   "t": 385.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "接鸟屎人啸鸟叫",
+   "new": "接鸟屎人笑鸟叫",
+   "level": "M",
+   "evidence": "06:25 语义为喂鸟时人笑鸟叫",
+   "line": 27,
+   "t": 385.19,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "香塘嘴国家公园",
+   "new": "滇金丝猴国家公园",
+   "level": "M",
+   "evidence": "06:54 上下文为塔城滇金丝猴国家公园，烧录字幕作香塘嘴",
+   "line": 29,
+   "t": 414.55,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "隶粟族",
+   "new": "傈僳族",
+   "level": "H",
+   "evidence": "07:09 云南少数民族名，烧录字幕作隶粟族",
+   "line": 30,
+   "t": 429.39,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "木认房",
+   "new": "木楞房",
+   "level": "H",
+   "evidence": "07:09 傈僳族传统民居，烧录字幕作木认房",
+   "line": 30,
+   "t": 429.39,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "采迁",
+   "new": "踩线",
+   "level": "H",
+   "evidence": "07:25 上下文为踩线，烧录字幕作采迁",
+   "line": 31,
+   "t": 445.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "慈中教堂",
+   "new": "茨中教堂",
+   "level": "H",
+   "evidence": "07:52 维西知名教堂，烧录字幕作慈中教堂",
+   "line": 33,
+   "t": 472.15,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "德清县",
+   "new": "德钦县",
+   "level": "H",
+   "evidence": "08:05 标准地名，烧录字幕作德清县",
+   "line": 34,
+   "t": 485.69,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "星坑里面",
+   "new": "行程里面",
+   "level": "M",
+   "evidence": "08:05 语义为行程里，烧录字幕作星坑",
+   "line": 34,
+   "t": 485.69,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "该崩",
+   "new": "雨崩",
+   "level": "H",
+   "evidence": "08:36 上下文为雨崩，烧录字幕作该崩",
+   "line": 36,
+   "t": 516.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "慌当慌当",
+   "new": "晃当晃当",
+   "level": "M",
+   "evidence": "08:50 拟声词，烧录字幕作慌当慌当",
+   "line": 37,
+   "t": 530.56,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "包子挖烂椒",
+   "new": "包子挖烂脚",
+   "level": "L",
+   "evidence": "09:05 语义不通，疑为方言表达待确认",
+   "line": 38,
+   "t": 545.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "民永冰川",
+   "new": "明永冰川",
+   "level": "H",
+   "evidence": "09:05 雨崩附近冰川名，烧录字幕作民永冰川",
+   "line": 38,
+   "t": 545.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "民永冰川",
+   "new": "明永冰川",
+   "level": "H",
+   "evidence": "09:19 同上",
+   "line": 39,
+   "t": 559.69,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "二幺五国道",
+   "new": "215国道",
+   "level": "H",
+   "evidence": "09:49 数字读法，烧录字幕作二幺五国道",
+   "line": 41,
+   "t": 589.17,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "诺邓",
+   "new": "诺邓",
+   "level": "H",
+   "evidence": "09:49 标准村名，烧录字幕作诺邓",
+   "line": 41,
+   "t": 589.17,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "白竹古村落",
+   "new": "白族古村落",
+   "level": "H",
+   "evidence": "10:05 诺邓为白族村落，烧录字幕作白竹",
+   "line": 42,
+   "t": 605.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "南坪县",
+   "new": "南涧县",
+   "level": "M",
+   "evidence": "10:20 大理州南涧县，烧录字幕作南坪县",
+   "line": 43,
+   "t": 620.82,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "罗鼓庆",
+   "new": "罗古箐",
+   "level": "M",
+   "evidence": "10:20 南涧/兰坪景点名，烧录字幕作罗鼓庆",
+   "line": 43,
+   "t": 620.82,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "徒个布",
+   "new": "徒个步",
+   "level": "H",
+   "evidence": "10:20 语义为徒步",
+   "line": 43,
+   "t": 620.82,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "比弱鸡潭还弱",
+   "new": "比若鸡潭还弱",
+   "level": "L",
+   "evidence": "10:20 语义不通，疑为地名待确认",
+   "line": 43,
+   "t": 620.82,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "石保山",
+   "new": "石宝山",
+   "level": "H",
+   "evidence": "10:35 剑川石宝山，烧录字幕作石保山",
+   "line": 44,
+   "t": 635.78,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "过宝单位",
+   "new": "国保单位",
+   "level": "H",
+   "evidence": "10:35 全国重点文物保护单位，烧录字幕作过宝",
+   "line": 44,
+   "t": 635.78,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "佛照像",
+   "new": "佛像",
+   "level": "H",
+   "evidence": "10:51 石钟山石窟造像，烧录字幕作佛照像",
+   "line": 45,
+   "t": 651.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "加山塔",
+   "new": "崇圣寺三塔",
+   "level": "M",
+   "evidence": "10:51 大理标志性三塔，烧录字幕作加山塔",
+   "line": 45,
+   "t": 651.19,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "喜子古镇",
+   "new": "喜洲古镇",
+   "level": "H",
+   "evidence": "11:04 标准景点名，烧录字幕作喜子古镇",
+   "line": 46,
+   "t": 664.97,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "通电",
+   "new": "诺邓",
+   "level": "M",
+   "evidence": "11:10 上下文为诺邓，烧录字幕作通电",
+   "line": 47,
+   "t": 670.96,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "维西线",
+   "new": "维西县",
+   "level": "H",
+   "evidence": "11:10 标准地名，烧录字幕作维西线",
+   "line": 47,
+   "t": 670.96,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "超环环",
+   "new": "超环线",
+   "level": "H",
+   "evidence": "11:32 上下文为环线，烧录字幕作超环环",
+   "line": 48,
+   "t": 692.72,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "西西",
+   "new": "维西",
+   "level": "H",
+   "evidence": "11:32 上下文为维西，烧录字幕作西西",
+   "line": 48,
+   "t": 692.72,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大锦",
+   "new": "大理",
+   "level": "H",
+   "evidence": "11:48 上下文为大理，烧录字幕作大锦",
+   "line": 49,
+   "t": 708.72,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "泉州免门票",
+   "new": "全州免门票",
+   "level": "H",
+   "evidence": "12:05 语义为全州，烧录字幕作泉州",
+   "line": 50,
+   "t": 725.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "灯梗澡堂会",
+   "new": "登埂澡堂会",
+   "level": "H",
+   "evidence": "12:05 怒江登埂澡堂会，烧录字幕作灯梗",
+   "line": 50,
+   "t": 725.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "陆竹",
+   "new": "傈僳",
+   "level": "M",
+   "evidence": "12:37 老姆登为傈僳族村子，烧录字幕作陆竹",
+   "line": 53,
+   "t": 757.28,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "隶粟族",
+   "new": "傈僳族",
+   "level": "H",
+   "evidence": "12:50 少数民族名，烧录字幕作隶粟族",
+   "line": 54,
+   "t": 770.7,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "张大桶",
+   "new": "扎那桶",
+   "level": "M",
+   "evidence": "12:50 怒江桃花岛村名，烧录字幕作张大桶",
+   "line": 54,
+   "t": 770.7,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "陆族",
+   "new": "傈僳族",
+   "level": "M",
+   "evidence": "12:50 上下文为傈僳族，烧录字幕作陆族",
+   "line": 54,
+   "t": 770.7,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "独龙乡",
+   "new": "独龙江乡",
+   "level": "H",
+   "evidence": "13:34 标准地名，烧录字幕作独龙乡",
+   "line": 57,
+   "t": 814.58,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "必绿",
+   "new": "碧绿",
+   "level": "H",
+   "evidence": "13:49 语义为碧绿",
+   "line": 58,
+   "t": 829.5,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "德公公路",
+   "new": "德贡公路",
+   "level": "H",
+   "evidence": "14:25 德钦至贡山公路，烧录字幕作德公公路",
+   "line": 61,
+   "t": 865.72,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "费来寺",
+   "new": "飞来寺",
+   "level": "H",
+   "evidence": "14:25 标准景点名，烧录字幕作费来寺",
+   "line": 61,
+   "t": 865.72,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "青年路集团",
+   "new": "青年路集团",
+   "level": "L",
+   "evidence": "15:17 疑为青旅集团，待确认",
+   "line": 64,
+   "t": 917.47,
+   "valid": false,
+   "reject_reason": "空或未变"
+  }
+ ]
+}

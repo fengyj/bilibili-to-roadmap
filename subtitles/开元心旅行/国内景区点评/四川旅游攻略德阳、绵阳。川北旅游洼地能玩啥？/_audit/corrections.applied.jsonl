@@ -1,0 +1,5 @@
+{"op": "replace", "old": "该制徒", "new": "该之徒", "level": "H", "evidence": "00:14 烧录字幕作该之徒，指亡命之徒", "line": 2, "t": 14.89, "valid": true, "applied_at": 2, "occurrences": 1}
+{"op": "replace", "old": "川板吴哥窟", "new": "川版吴哥窟", "level": "H", "evidence": "02:06 川版即四川版，同音误写", "line": 9, "t": 126.44, "valid": true, "applied_at": 9, "occurrences": 1}
+{"op": "replace", "old": "景交寸步难行", "new": "景交车步难行", "level": "M", "evidence": "04:37 景交即景交车，漏字", "line": 19, "t": 277.42, "valid": true, "applied_at": 19, "occurrences": 1}
+{"op": "replace", "old": "被定足的", "new": "被定族的", "level": "M", "evidence": "08:51 指民族认定，定族", "line": 35, "t": 531.9, "valid": true, "applied_at": 35, "occurrences": 1}
+{"op": "replace", "old": "古代附建名楼", "new": "古代仿建名楼", "level": "M", "evidence": "09:38 仿建即仿古新建，同音误写", "line": 38, "t": 578.14, "valid": true, "applied_at": 38, "occurrences": 1}

@@ -1,0 +1,14 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 27,
+   "t": 377.2,
+   "old": "下场",
+   "new": "瞎唱",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@391s「晚上会带着大家一起瞎唱乱嗨」"
+  }
+ ]
+}

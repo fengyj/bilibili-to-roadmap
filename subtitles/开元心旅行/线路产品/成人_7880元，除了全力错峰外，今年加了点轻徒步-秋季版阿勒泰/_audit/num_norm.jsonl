@@ -1,0 +1,7 @@
+{"rule": "big", "from": "七千八百八十二", "to": "7882"}
+{"rule": "big", "from": "八千四百五", "to": "8450"}
+{"rule": "md", "from": "四月十五号", "to": "4月15号"}
+{"rule": "big", "from": "一千零六十八", "to": "1068"}
+{"rule": "time", "from": "一点", "to": "1点"}
+{"rule": "time", "from": "七点四十", "to": "7点40"}
+{"rule": "time", "from": "八点十分", "to": "8点10分"}

@@ -1,0 +1,34 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 4,
+   "t": 45.74,
+   "old": "芽萌",
+   "new": "牙明",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@58s「定因为条山上条树的新牙明发出米丁」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 41,
+   "t": 613.51,
+   "old": "菜花",
+   "new": "采化",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@628s「比如灭山梯田油采化」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 53,
+   "t": 784.37,
+   "old": "它",
+   "new": "他",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@798s「大键他拉了网次」"
+  }
+ ]
+}

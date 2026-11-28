@@ -1,0 +1,453 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "斯季兰卡",
+   "new": "斯里兰卡",
+   "level": "H",
+   "evidence": "00:00 国名标准写法",
+   "line": 1,
+   "t": 0.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五转",
+   "new": "五钻",
+   "level": "H",
+   "evidence": "00:00 酒店星级，烧录字幕为五钻",
+   "line": 1,
+   "t": 0.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "街道行程",
+   "new": "介绍行程",
+   "level": "H",
+   "evidence": "00:00 烧录字幕为介绍行程",
+   "line": 1,
+   "t": 0.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "微效国",
+   "new": "微笑国",
+   "level": "H",
+   "evidence": "00:00 烧录字幕为微笑国度",
+   "line": 1,
+   "t": 0.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三崩子",
+   "new": "三蹦子",
+   "level": "H",
+   "evidence": "00:13 烧录字幕为三蹦子",
+   "line": 2,
+   "t": 13.91,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "海平线路",
+   "new": "海边线路",
+   "level": "H",
+   "evidence": "00:50 烧录字幕为海边线路",
+   "line": 5,
+   "t": 50.71,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "事宜",
+   "new": "世遗",
+   "level": "H",
+   "evidence": "01:48 世界遗产简称，上下文并列",
+   "line": 9,
+   "t": 108.64,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "发办",
+   "new": "发班",
+   "level": "H",
+   "evidence": "02:04 烧录字幕为发班日期",
+   "line": 10,
+   "t": 124.02,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "人民觉得",
+   "new": "移民局",
+   "level": "H",
+   "evidence": "02:31 烧录字幕为移民局的老大",
+   "line": 12,
+   "t": 151.38,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "圣奇朵",
+   "new": "森缇朵",
+   "level": "M",
+   "evidence": "02:46 烧录字幕为森缇朵承传尼甘布酒店",
+   "line": 13,
+   "t": 166.32,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "乘船",
+   "new": "承传",
+   "level": "M",
+   "evidence": "02:46 酒店名，烧录字幕为承传",
+   "line": 13,
+   "t": 166.32,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "携程不转",
+   "new": "",
+   "level": "L",
+   "evidence": "02:46 疑为垃圾串，烧录字幕无对应",
+   "line": 13,
+   "t": 166.32,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "麋鹿",
+   "new": "",
+   "level": "L",
+   "evidence": "03:16 疑为漏字/听错，烧录字幕为重伤的大象",
+   "line": 15,
+   "t": 196.52,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "公鹿",
+   "new": "公母",
+   "level": "M",
+   "evidence": "03:16 分为两个部分，疑为公母",
+   "line": 15,
+   "t": 196.52,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "武断",
+   "new": "五钻",
+   "level": "H",
+   "evidence": "04:15 酒店星级，烧录字幕为五钻",
+   "line": 19,
+   "t": 255.44,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "接受威虎",
+   "new": "",
+   "level": "L",
+   "evidence": "04:15 酒店名疑误，烧录字幕无对应",
+   "line": 19,
+   "t": 255.44,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "通济杯",
+   "new": "",
+   "level": "L",
+   "evidence": "04:15 酒店名疑误，烧录字幕无对应",
+   "line": 19,
+   "t": 255.44,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "康吉",
+   "new": "康提",
+   "level": "H",
+   "evidence": "04:15 圣城康提",
+   "line": 19,
+   "t": 255.44,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "李赞",
+   "new": "",
+   "level": "L",
+   "evidence": "04:34 疑为听错，烧录字幕无对应",
+   "line": 20,
+   "t": 274.45,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "沙尼佛",
+   "new": "",
+   "level": "L",
+   "evidence": "04:52 疑为听错，烧录字幕无对应",
+   "line": 21,
+   "t": 292.33,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "盛世",
+   "new": "盛事",
+   "level": "M",
+   "evidence": "04:52 参观宗教盛事",
+   "line": 21,
+   "t": 292.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "测速点",
+   "new": "",
+   "level": "L",
+   "evidence": "05:07 疑为听错，语义不通",
+   "line": 22,
+   "t": 307.05,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "双椰子树",
+   "new": "",
+   "level": "L",
+   "evidence": "05:36 植物名疑误，烧录字幕无对应",
+   "line": 24,
+   "t": 336.81,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "金黄湾",
+   "new": "",
+   "level": "L",
+   "evidence": "05:55 酒店名疑误，烧录字幕无对应",
+   "line": 26,
+   "t": 355.23,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "全国最高层撸瓦啦",
+   "new": "",
+   "level": "L",
+   "evidence": "06:05 地名疑误，烧录字幕为全国最高",
+   "line": 27,
+   "t": 365.1,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "卢瓦",
+   "new": "努沃勒埃利耶",
+   "level": "L",
+   "evidence": "06:20 茶山小镇简称，标准名努沃勒埃利耶",
+   "line": 28,
+   "t": 380.7,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "英殖名",
+   "new": "英殖民",
+   "level": "H",
+   "evidence": "06:50 殖民时期",
+   "line": 30,
+   "t": 410.35,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "梅花草话术",
+   "new": "",
+   "level": "L",
+   "evidence": "07:17 疑为听错，语义不通",
+   "line": 32,
+   "t": 437.39,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "小亚狼峰",
+   "new": "",
+   "level": "L",
+   "evidence": "07:45 徒步地名疑误，烧录字幕无对应",
+   "line": 34,
+   "t": 465.5,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "南度",
+   "new": "难度",
+   "level": "H",
+   "evidence": "07:45 难度很小",
+   "line": 34,
+   "t": 465.5,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "伊拉片",
+   "new": "",
+   "level": "L",
+   "evidence": "07:45 茶园地名疑误，疑为埃拉",
+   "line": 34,
+   "t": 465.5,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "赤刹湖",
+   "new": "提萨湖",
+   "level": "M",
+   "evidence": "07:59 上下文为提萨湖",
+   "line": 35,
+   "t": 479.42,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "汉曼托塔",
+   "new": "",
+   "level": "L",
+   "evidence": "08:14 地名疑误，烧录字幕无对应",
+   "line": 36,
+   "t": 494.48,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "挺慌的",
+   "new": "挺荒的",
+   "level": "M",
+   "evidence": "08:14 原来挺荒的",
+   "line": 36,
+   "t": 494.48,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "不滩海边",
+   "new": "",
+   "level": "L",
+   "evidence": "08:28 疑为听错，语义不通",
+   "line": 37,
+   "t": 508.51,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "西兰花报",
+   "new": "",
+   "level": "L",
+   "evidence": "08:57 疑为听错，语义不通",
+   "line": 39,
+   "t": 537.5,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "知名",
+   "new": "殖民",
+   "level": "H",
+   "evidence": "09:10 被葡萄牙荷兰英国殖民过",
+   "line": 40,
+   "t": 550.58,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "镇雅南边",
+   "new": "",
+   "level": "L",
+   "evidence": "09:26 疑为听错，语义不通",
+   "line": 41,
+   "t": 566.56,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "卢币",
+   "new": "卢比",
+   "level": "H",
+   "evidence": "09:40 货币单位卢比",
+   "line": 42,
+   "t": 580.9,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "维尼格莫湾",
+   "new": "",
+   "level": "L",
+   "evidence": "10:29 酒店名疑误，烧录字幕无对应",
+   "line": 46,
+   "t": 629.83,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "五站酒店",
+   "new": "五钻酒店",
+   "level": "H",
+   "evidence": "11:27 酒店星级",
+   "line": 50,
+   "t": 687.69,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "分团",
+   "new": "封团",
+   "level": "H",
+   "evidence": "11:27 满六名成人封团",
+   "line": 50,
+   "t": 687.69,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "娃的费用",
+   "new": "",
+   "level": "L",
+   "evidence": "11:41 疑为儿童费用，烧录字幕无对应",
+   "line": 51,
+   "t": 701.93,
+   "valid": false,
+   "reject_reason": "空或未变"
+  }
+ ]
+}

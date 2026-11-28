@@ -1,0 +1,54 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 8,
+   "t": 105.1,
+   "old": "山晴",
+   "new": "煽情",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@107s「历史博士写的还怪煽情的」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 16,
+   "t": 231.08,
+   "old": "附件",
+   "new": "复建",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@232s「这个寺是复建的」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 23,
+   "t": 330.83,
+   "old": "怡珍",
+   "new": "颐臻",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@340s「今晚住在君颐臻品酒店」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 27,
+   "t": 394.79,
+   "old": "起伏",
+   "new": "祈福",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@395s「我们会沿着当地人祈福的小路」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 35,
+   "t": 518.43,
+   "old": "做",
+   "new": "坐",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@526s「第六天的计划上午是坐越野车游玩丝绸古」"
+  }
+ ]
+}

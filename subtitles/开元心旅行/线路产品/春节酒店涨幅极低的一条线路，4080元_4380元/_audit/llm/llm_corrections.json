@@ -1,0 +1,465 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "风团",
+   "new": "封团",
+   "level": "H",
+   "evidence": "00:15 烧录字幕为满12名成人封团",
+   "line": 2,
+   "t": 15.73,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "结合日期",
+   "new": "集合日期",
+   "level": "H",
+   "evidence": "00:15 烧录字幕为集合日期",
+   "line": 2,
+   "t": 15.73,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "结合地点",
+   "new": "集合地点",
+   "level": "H",
+   "evidence": "00:15 烧录字幕为集合地点",
+   "line": 2,
+   "t": 15.73,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四转",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "00:45 烧录字幕为携程四钻",
+   "line": 4,
+   "t": 45.85,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "定的持",
+   "new": "订得迟",
+   "level": "M",
+   "evidence": "00:45 烧录字幕为订的迟酒店没房",
+   "line": 4,
+   "t": 45.85,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "通济杯",
+   "new": "同级别",
+   "level": "H",
+   "evidence": "00:45 烧录字幕为调到同级别酒店",
+   "line": 4,
+   "t": 45.85,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "天堂名堂",
+   "new": "天堂明堂",
+   "level": "H",
+   "evidence": "00:45 标准写法为明堂天堂",
+   "line": 4,
+   "t": 45.85,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "主庭",
+   "new": "祖庭",
+   "level": "H",
+   "evidence": "01:15 烧录字幕为中国佛教的祖庭",
+   "line": 6,
+   "t": 75.87,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "文保单位",
+   "new": "国保单位",
+   "level": "M",
+   "evidence": "01:15 烧录字幕为全国首批国保单位",
+   "line": 6,
+   "t": 75.87,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "师园",
+   "new": "寺院",
+   "level": "M",
+   "evidence": "01:15 上下文为东南亚国家的佛教师园，疑为寺院",
+   "line": 6,
+   "t": 75.87,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "马匹",
+   "new": "马屁",
+   "level": "H",
+   "evidence": "02:20 烧录字幕为拍武则天马屁",
+   "line": 10,
+   "t": 140.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "心辰",
+   "new": "行程",
+   "level": "M",
+   "evidence": "02:20 烧录字幕为开始行程",
+   "line": 10,
+   "t": 140.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四大石窟之类",
+   "new": "四大石窟之一",
+   "level": "H",
+   "evidence": "02:20 烧录字幕为四大石窟之一",
+   "line": 10,
+   "t": 140.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "云岗",
+   "new": "云冈",
+   "level": "H",
+   "evidence": "02:35 标准写法为大同云冈",
+   "line": 11,
+   "t": 155.29,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "石灶像",
+   "new": "石造像",
+   "level": "H",
+   "evidence": "02:35 烧录字幕为石造像数量最多",
+   "line": 11,
+   "t": 155.29,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "仙神寺传",
+   "new": "携程四钻",
+   "level": "M",
+   "evidence": "03:09 烧录字幕为携程四钻评分4.8",
+   "line": 13,
+   "t": 189.81,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "游来老",
+   "new": "游览老",
+   "level": "M",
+   "evidence": "03:09 上下文为开始游览老君山",
+   "line": 13,
+   "t": 189.81,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "登峰",
+   "new": "登封",
+   "level": "H",
+   "evidence": "03:54 标准写法为登封",
+   "line": 16,
+   "t": 234.46,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "嵩藏书院",
+   "new": "嵩阳书院",
+   "level": "H",
+   "evidence": "03:54 标准写法为嵩阳书院",
+   "line": 16,
+   "t": 234.46,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "映天书院",
+   "new": "应天书院",
+   "level": "H",
+   "evidence": "03:54 四大书院之一应天书院",
+   "line": 16,
+   "t": 234.46,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "白鹭洞书院",
+   "new": "白鹿洞书院",
+   "level": "H",
+   "evidence": "03:54 四大书院之一白鹿洞书院",
+   "line": 16,
+   "t": 234.46,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "陈朱理学",
+   "new": "程朱理学",
+   "level": "H",
+   "evidence": "03:54 标准写法为程朱理学",
+   "line": 16,
+   "t": 234.46,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "陈门立学",
+   "new": "程门立雪",
+   "level": "H",
+   "evidence": "03:54 典故为程门立雪",
+   "line": 16,
+   "t": 234.46,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "遗舍酒店",
+   "new": "颐舍酒店",
+   "level": "L",
+   "evidence": "04:10 登封酒店名，疑为颐舍",
+   "line": 17,
+   "t": 250.99,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "始践于北魏",
+   "new": "始建于北魏",
+   "level": "H",
+   "evidence": "04:16 烧录字幕为始建于北魏",
+   "line": 18,
+   "t": 256.85,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "名差",
+   "new": "名刹",
+   "level": "H",
+   "evidence": "04:16 天下第一名刹",
+   "line": 18,
+   "t": 256.85,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "须与委夷",
+   "new": "须臾委蛇",
+   "level": "L",
+   "evidence": "04:16 疑为成语须臾委蛇，读音纠错",
+   "line": 18,
+   "t": 256.85,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "须与尾蛇",
+   "new": "须臾委蛇",
+   "level": "L",
+   "evidence": "04:16 同上，疑为须臾委蛇",
+   "line": 18,
+   "t": 256.85,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "残重",
+   "new": "禅宗",
+   "level": "H",
+   "evidence": "04:32 少林寺是禅宗发祥地",
+   "line": 19,
+   "t": 272.91,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "定点",
+   "new": "定点",
+   "level": "L",
+   "evidence": "04:32 疑为定时/定点，拿不准",
+   "line": 19,
+   "t": 272.91,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "永泰静社",
+   "new": "永泰净舍",
+   "level": "L",
+   "evidence": "05:02 素斋馆名，疑为永泰净舍",
+   "line": 21,
+   "t": 302.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "永泰进社",
+   "new": "永泰净舍",
+   "level": "L",
+   "evidence": "05:02 同上，疑为永泰净舍",
+   "line": 21,
+   "t": 302.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "假湖古笛",
+   "new": "贾湖骨笛",
+   "level": "H",
+   "evidence": "05:23 标准写法为贾湖骨笛",
+   "line": 22,
+   "t": 323.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "富豪霄尊",
+   "new": "妇好鸮尊",
+   "level": "H",
+   "evidence": "05:23 标准写法为妇好鸮尊",
+   "line": 22,
+   "t": 323.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "应虚富好墓",
+   "new": "殷墟妇好墓",
+   "level": "H",
+   "evidence": "05:45 标准写法为殷墟妇好墓",
+   "line": 23,
+   "t": 345.06,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "武则天赎罪",
+   "new": "武则天除罪",
+   "level": "L",
+   "evidence": "05:45 疑为武则天除罪金简，拿不准",
+   "line": 23,
+   "t": 345.06,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "每人酒店",
+   "new": "美豪酒店",
+   "level": "L",
+   "evidence": "06:19 会展中心酒店名，疑为美豪",
+   "line": 26,
+   "t": 379.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四转",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "06:19 烧录字幕为四钻",
+   "line": 26,
+   "t": 379.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "年住两晚",
+   "new": "连住两晚",
+   "level": "H",
+   "evidence": "06:35 上下文为连住两晚不用带行李",
+   "line": 27,
+   "t": 395.88,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "王朝歌",
+   "new": "王潮歌",
+   "level": "H",
+   "evidence": "06:50 导演标准写法为王潮歌",
+   "line": 28,
+   "t": 410.8,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "自转",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "07:19 烧录字幕为携程四钻",
+   "line": 30,
+   "t": 439.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "不喊",
+   "new": "不含",
+   "level": "H",
+   "evidence": "07:19 上下文为晚餐都不含",
+   "line": 30,
+   "t": 439.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "唐三才首座",
+   "new": "唐三彩首座",
+   "level": "M",
+   "evidence": "07:33 上下文为唐三彩",
+   "line": 31,
+   "t": 453.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "结合郑州",
+   "new": "洛阳集合郑州",
+   "level": "M",
+   "evidence": "07:33 烧录字幕为洛阳集合郑州散团",
+   "line": 31,
+   "t": 453.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "满烧名",
+   "new": "满12名",
+   "level": "H",
+   "evidence": "07:50 烧录字幕为满12名成人封团",
+   "line": 32,
+   "t": 470.21,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "疯团",
+   "new": "封团",
+   "level": "H",
+   "evidence": "07:50 烧录字幕为封团",
+   "line": 32,
+   "t": 470.21,
+   "valid": true
+  }
+ ]
+}

@@ -1,0 +1,157 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "雄狮峡",
+   "new": "雄狮峡",
+   "level": "L",
+   "evidence": "04:02 鲁布革三峡峡谷名，字幕写法待画面确认",
+   "line": 17,
+   "t": 242.48,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "滴灵峡",
+   "new": "滴灵峡",
+   "level": "L",
+   "evidence": "04:02 鲁布革三峡峡谷名，疑为听写，待画面确认",
+   "line": 17,
+   "t": 242.48,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "多",
+   "new": "多依河",
+   "level": "M",
+   "evidence": "04:19 上下文讲罗平多依河，字幕漏字",
+   "line": 18,
+   "t": 259.55,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "一一河河",
+   "new": "多依河",
+   "level": "M",
+   "evidence": "04:19 同段讲多依河竹筏，疑听错",
+   "line": 18,
+   "t": 259.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "雨碌",
+   "new": "雨碌",
+   "level": "L",
+   "evidence": "06:41 会泽雨碌大地缝，写法待确认",
+   "line": 28,
+   "t": 401.12,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "大地缝",
+   "new": "大地缝",
+   "level": "L",
+   "evidence": "06:41 会泽雨碌大地缝景点名",
+   "line": 28,
+   "t": 401.12,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "英武山",
+   "new": "英武山",
+   "level": "L",
+   "evidence": "07:26 菌子山现名，待画面确认",
+   "line": 31,
+   "t": 446.56,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "麒麟水乡",
+   "new": "麒麟水乡",
+   "level": "L",
+   "evidence": "07:40 曲靖麒麟区景点名",
+   "line": 32,
+   "t": 460.04,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "东山",
+   "new": "东山",
+   "level": "L",
+   "evidence": "07:54 宣威东山景点名",
+   "line": 33,
+   "t": 474.2,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "豆沙关",
+   "new": "豆沙关",
+   "level": "H",
+   "evidence": "08:31 昭通盐津豆沙关，标准写法",
+   "line": 35,
+   "t": 511.87,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "文关楼",
+   "new": "文关楼",
+   "level": "L",
+   "evidence": "08:44 豆沙关关楼名，待画面确认",
+   "line": 36,
+   "t": 524.79,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "五尺道",
+   "new": "五尺道",
+   "level": "H",
+   "evidence": "08:44 豆沙关古道标准写法",
+   "line": 36,
+   "t": 524.79,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "大山包",
+   "new": "大山包",
+   "level": "H",
+   "evidence": "09:35 昭通大山包保护区标准写法",
+   "line": 39,
+   "t": 575.93,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "龙云",
+   "new": "龙云",
+   "level": "H",
+   "evidence": "09:52 云南王龙云，标准写法",
+   "line": 40,
+   "t": 592.83,
+   "valid": false,
+   "reject_reason": "空或未变"
+  }
+ ]
+}

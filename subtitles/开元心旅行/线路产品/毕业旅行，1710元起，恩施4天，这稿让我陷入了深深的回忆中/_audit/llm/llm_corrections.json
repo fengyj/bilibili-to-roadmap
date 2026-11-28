@@ -1,0 +1,180 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "流年民宿",
+   "new": "榴莲民宿",
+   "level": "M",
+   "evidence": "01:17 后文第24行称坑内民宿为榴莲和录影",
+   "line": 6,
+   "t": 77.78,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "陆影名居",
+   "new": "录影民宿",
+   "level": "M",
+   "evidence": "01:17 后文第24行作录影",
+   "line": 6,
+   "t": 77.78,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "平山",
+   "new": "屏山",
+   "level": "H",
+   "evidence": "01:47 上下文为屏山峡谷",
+   "line": 8,
+   "t": 107.18,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "平山大峡谷",
+   "new": "屏山峡谷",
+   "level": "H",
+   "evidence": "02:14 标准写法为屏山峡谷",
+   "line": 10,
+   "t": 134.59,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "坪山",
+   "new": "屏山",
+   "level": "H",
+   "evidence": "02:14 同段后文作平山，指屏山",
+   "line": 10,
+   "t": 134.59,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "平山",
+   "new": "屏山",
+   "level": "H",
+   "evidence": "02:30 指屏山峡谷",
+   "line": 11,
+   "t": 150.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "平山",
+   "new": "屏山",
+   "level": "H",
+   "evidence": "02:45 指屏山峡谷",
+   "line": 12,
+   "t": 165.73,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "平山",
+   "new": "屏山",
+   "level": "H",
+   "evidence": "03:01 指屏山峡谷",
+   "line": 13,
+   "t": 181.53,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "宣金源国际酒店",
+   "new": "宣恩金源国际酒店",
+   "level": "H",
+   "evidence": "03:16 漏恩字，前文烧录字幕作宣恩金源国际酒店",
+   "line": 14,
+   "t": 196.35,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "轩恩",
+   "new": "宣恩",
+   "level": "H",
+   "evidence": "03:32 同段后文作宣恩",
+   "line": 15,
+   "t": 212.09,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "清江古河床",
+   "new": "清江古河床",
+   "level": "L",
+   "evidence": "04:02 专名存疑，暂保留",
+   "line": 17,
+   "t": 242.29,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "爱情谷山庄",
+   "new": "爱情谷山庄",
+   "level": "L",
+   "evidence": "04:18 专名存疑，暂保留",
+   "line": 18,
+   "t": 258.68,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "鹿院坪",
+   "new": "鹿院坪",
+   "level": "L",
+   "evidence": "05:06 标准写法为鹿院坪，字幕多处一致",
+   "line": 21,
+   "t": 306.46,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "榴莲",
+   "new": "榴莲",
+   "level": "L",
+   "evidence": "05:45 疑为流年/榴莲民宿，待画面确认",
+   "line": 24,
+   "t": 345.76,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "录影",
+   "new": "录影",
+   "level": "L",
+   "evidence": "05:45 疑为陆影民宿，待画面确认",
+   "line": 24,
+   "t": 345.76,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "悬露地缝",
+   "new": "悬瀑地缝",
+   "level": "L",
+   "evidence": "08:00 疑为悬瀑地缝，待确认",
+   "line": 33,
+   "t": 480.5,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "平三",
+   "new": "屏山",
+   "level": "H",
+   "evidence": "08:15 指屏山门票差价",
+   "line": 34,
+   "t": 495.98,
+   "valid": true
+  }
+ ]
+}

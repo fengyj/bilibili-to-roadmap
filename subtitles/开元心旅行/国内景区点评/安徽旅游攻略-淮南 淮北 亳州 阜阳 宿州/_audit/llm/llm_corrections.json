@@ -1,0 +1,176 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "完美的城市",
+   "new": "皖北的城市",
+   "level": "H",
+   "evidence": "00:00 上下文为皖北五市，与烧录字幕一致",
+   "line": 1,
+   "t": 0.85,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "灵山大川",
+   "new": "名山大川",
+   "level": "H",
+   "evidence": "00:16 固定搭配，烧录字幕作名山大川",
+   "line": 2,
+   "t": 16.7,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "纽约大巴",
+   "new": "旅游大巴",
+   "level": "H",
+   "evidence": "01:32 上下文谈车队投入，烧录字幕作旅游大巴",
+   "line": 8,
+   "t": 92.47,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "赏菊花",
+   "new": "赏梨花",
+   "level": "H",
+   "evidence": "01:46 砀山梨树王景区，烧录字幕作赏梨花",
+   "line": 9,
+   "t": 106.45,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "黄常峪",
+   "new": "皇藏峪",
+   "level": "H",
+   "evidence": "02:23 宿州皇藏峪景区，标准名",
+   "line": 12,
+   "t": 143.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "滑到",
+   "new": "滑道",
+   "level": "H",
+   "evidence": "02:23 玻璃桥滑道标配",
+   "line": 12,
+   "t": 143.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "灵璧。其实文化园",
+   "new": "灵璧奇石文化园",
+   "level": "H",
+   "evidence": "02:43 标准景点名，烧录字幕作灵璧奇石文化园",
+   "line": 14,
+   "t": 163.27,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "高新级酒店",
+   "new": "高星级酒店",
+   "level": "H",
+   "evidence": "02:43 高星级酒店为常用说法",
+   "line": 14,
+   "t": 163.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "灵璧施展",
+   "new": "灵璧石展",
+   "level": "H",
+   "evidence": "03:05 上下文为灵璧石展览",
+   "line": 15,
+   "t": 185.07,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四面楚沟",
+   "new": "四面楚歌",
+   "level": "H",
+   "evidence": "03:20 成语，与十面埋伏并列",
+   "line": 16,
+   "t": 200.38,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "新汴河景区就汴河景区",
+   "new": "新汴河景区",
+   "level": "M",
+   "evidence": "03:51 重复赘余，疑为就新汴河景区",
+   "line": 19,
+   "t": 231.6,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "八里河五a级",
+   "new": "八里河5A级",
+   "level": "H",
+   "evidence": "04:01 景区等级写法",
+   "line": 20,
+   "t": 241.08,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "花溪楼",
+   "new": "花戏楼",
+   "level": "H",
+   "evidence": "05:46 亳州花戏楼，标准名",
+   "line": 29,
+   "t": 346.39,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "天津宫",
+   "new": "天静宫",
+   "level": "M",
+   "evidence": "06:14 亳州天静宫，道教景点",
+   "line": 31,
+   "t": 374.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "运兵到",
+   "new": "运兵道",
+   "level": "H",
+   "evidence": "06:14 曹操运兵道，标准名",
+   "line": 31,
+   "t": 374.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "香山景区",
+   "new": "相山景区",
+   "level": "H",
+   "evidence": "07:26 淮北相山公园，烧录字幕作相山景区",
+   "line": 34,
+   "t": 446.3,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "安丰堂",
+   "new": "安丰塘",
+   "level": "H",
+   "evidence": "09:15 寿县安丰塘，古代水利工程",
+   "line": 42,
+   "t": 555.74,
+   "valid": true
+  }
+ ]
+}

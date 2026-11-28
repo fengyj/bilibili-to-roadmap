@@ -1,0 +1,325 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "盛世",
+   "new": "嵊泗",
+   "level": "H",
+   "evidence": "00:00 上下文舟山群岛、嵊泗列岛",
+   "line": 1,
+   "t": 0.53,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "百伦港",
+   "new": "北仑港",
+   "level": "H",
+   "evidence": "00:15 宁波北仑港，烧录字幕作北仑电厂",
+   "line": 2,
+   "t": 15.21,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "深水两港",
+   "new": "深水良港",
+   "level": "H",
+   "evidence": "00:15 烧录字幕作深水良港",
+   "line": 2,
+   "t": 15.21,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "百伦电厂",
+   "new": "北仑电厂",
+   "level": "H",
+   "evidence": "00:15 烧录字幕作北仑电厂",
+   "line": 2,
+   "t": 15.21,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "兵部佑侍郎",
+   "new": "兵部右侍郎",
+   "level": "H",
+   "evidence": "00:31 官职名右侍郎",
+   "line": 4,
+   "t": 31.31,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "范青",
+   "new": "范钦",
+   "level": "H",
+   "evidence": "00:31 天一阁创建者范钦",
+   "line": 4,
+   "t": 31.31,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五爱",
+   "new": "五A",
+   "level": "H",
+   "evidence": "01:40 上下文景区等级",
+   "line": 9,
+   "t": 100.95,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "藤头",
+   "new": "滕头",
+   "level": "H",
+   "evidence": "02:01 溪口滕头景区",
+   "line": 10,
+   "t": 121.66,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "雪都寺",
+   "new": "雪窦寺",
+   "level": "H",
+   "evidence": "02:22 雪窦山雪窦寺",
+   "line": 11,
+   "t": 142.93,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "明伟古镇",
+   "new": "鸣鹤古镇",
+   "level": "H",
+   "evidence": "02:54 烧录字幕作鸣鹤古镇",
+   "line": 13,
+   "t": 174.94,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "石城古县城",
+   "new": "慈城古县城",
+   "level": "H",
+   "evidence": "03:38 下文慈城，宁波慈城古县城",
+   "line": 16,
+   "t": 218.67,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "古仙衙",
+   "new": "古县衙",
+   "level": "H",
+   "evidence": "03:56 慈城古县衙",
+   "line": 17,
+   "t": 236.69,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "景明山",
+   "new": "四明山",
+   "level": "H",
+   "evidence": "04:18 烧录字幕作四明山森林公园",
+   "line": 18,
+   "t": 258.45,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "知林",
+   "new": "芝林",
+   "level": "M",
+   "evidence": "05:08 浙东小九寨在余姚芝林村",
+   "line": 22,
+   "t": 308.66,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "天下御苑",
+   "new": "天下玉苑",
+   "level": "H",
+   "evidence": "05:46 烧录字幕作天下玉苑",
+   "line": 24,
+   "t": 346.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "景郊",
+   "new": "景交",
+   "level": "H",
+   "evidence": "06:01 景区交通车",
+   "line": 25,
+   "t": 361.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "双南山",
+   "new": "松兰山",
+   "level": "H",
+   "evidence": "06:53 上文松兰山旅游度假区",
+   "line": 28,
+   "t": 413.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "达鹏山",
+   "new": "达蓬山",
+   "level": "H",
+   "evidence": "06:53 烧录字幕作达蓬山",
+   "line": 28,
+   "t": 413.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "营造法事",
+   "new": "营造法式",
+   "level": "H",
+   "evidence": "07:49 宋《营造法式》",
+   "line": 31,
+   "t": 469.59,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "营造法师",
+   "new": "营造法式",
+   "level": "H",
+   "evidence": "07:49 同上",
+   "line": 31,
+   "t": 469.59,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "无梁店",
+   "new": "无梁殿",
+   "level": "H",
+   "evidence": "07:49 保国寺无梁殿",
+   "line": 31,
+   "t": 469.59,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "女首山",
+   "new": "牛首山",
+   "level": "H",
+   "evidence": "09:04 南京牛首山",
+   "line": 36,
+   "t": 544.93,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "盛泗列岛",
+   "new": "嵊泗列岛",
+   "level": "H",
+   "evidence": "09:20 舟山嵊泗列岛",
+   "line": 37,
+   "t": 560.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "岛盛市",
+   "new": "嵊泗县",
+   "level": "M",
+   "evidence": "09:20 疑为嵊泗县",
+   "line": 37,
+   "t": 560.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "圣市",
+   "new": "嵊泗",
+   "level": "H",
+   "evidence": "09:35 上下文嵊泗列岛",
+   "line": 38,
+   "t": 575.88,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "盛市",
+   "new": "嵊泗",
+   "level": "H",
+   "evidence": "09:35 同上",
+   "line": 38,
+   "t": 575.88,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "市郊岛",
+   "new": "泗礁岛",
+   "level": "H",
+   "evidence": "09:52 嵊泗县城所在泗礁岛",
+   "line": 39,
+   "t": 592.7,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "圣山岛",
+   "new": "嵊山岛",
+   "level": "H",
+   "evidence": "10:05 嵊泗嵊山岛",
+   "line": 40,
+   "t": 605.73,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "田奥村",
+   "new": "田岙村",
+   "level": "H",
+   "evidence": "11:11 东海渔村田岙村",
+   "line": 44,
+   "t": 671.44,
+   "valid": false,
+   "reject_reason": "old 不在字幕里"
+  },
+  {
+   "op": "replace",
+   "old": "渔明化",
+   "new": "渔民俗",
+   "level": "M",
+   "evidence": "11:11 疑为渔家民俗",
+   "line": 44,
+   "t": 671.44,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "西湖沙滩",
+   "new": "基湖沙滩",
+   "level": "M",
+   "evidence": "11:11 嵊泗基湖沙滩",
+   "line": 44,
+   "t": 671.44,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "国际岛",
+   "new": "桃花岛",
+   "level": "M",
+   "evidence": "11:44 上下文与桃花岛比较",
+   "line": 47,
+   "t": 704.31,
+   "valid": true
+  }
+ ]
+}

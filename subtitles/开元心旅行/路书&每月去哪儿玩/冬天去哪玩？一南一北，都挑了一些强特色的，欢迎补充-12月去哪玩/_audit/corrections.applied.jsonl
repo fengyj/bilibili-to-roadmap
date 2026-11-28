@@ -1,0 +1,14 @@
+{"op": "replace-row-span", "line": 3, "t": 28.18, "old": "框一口", "new": "哐一口", "level": "M", "valid": true, "evidence": "A｜语义不通（A，conf 0.90）", "applied_at": 3, "occurrences": 1}
+{"op": "replace-row-span", "line": 4, "t": 35.82, "old": "弱智的慈祥", "new": "睿智的慈祥", "level": "M", "valid": true, "evidence": "A｜语义不通（A，conf 0.95）", "applied_at": 4, "occurrences": 1}
+{"op": "replace-row-span", "line": 11, "t": 125.74, "old": "自蛙乱叫", "new": "青蛙乱叫", "level": "M", "valid": true, "evidence": "A｜语义不通（A，conf 0.90）", "applied_at": 11, "occurrences": 1}
+{"op": "replace-row-span", "line": 23, "t": 305.21, "old": "中国的血都", "new": "中国的雪都", "level": "H", "valid": true, "evidence": "C｜hardsub@305s「就可以尽情的在雪地里打滚新疆勒泰冬季阿勒泰旅游重点在禾木」", "applied_at": 23, "occurrences": 1}
+{"op": "replace-row-span", "line": 42, "t": 584.17, "old": "原阳", "new": "元阳", "level": "H", "valid": true, "evidence": "C｜hardsub@584s「阳要更壮阔更磅礴但是层次感丰富感不如元阳也好几年没有去了」", "applied_at": 42, "occurrences": 1}
+{"op": "replace-row-span", "line": 44, "t": 614.12, "old": "客在老板娘", "new": "客栈老板娘", "level": "H", "valid": true, "evidence": "A｜hardsub@614s「还得看你唯唯喝有一点不好感觉有点热情好色内容实在是太多了」", "applied_at": 44, "occurrences": 1}
+{"op": "replace-row-span", "line": 46, "t": 644.9, "old": "冬年", "new": "侗年", "level": "H", "valid": true, "evidence": "C｜hardsub@644s「天有很多少数民族的节目贵非常建议参与一下贵比春节热闹的多」", "applied_at": 46, "occurrences": 1}
+{"op": "replace-row-span", "line": 48, "t": 674.97, "old": "压响底", "new": "压箱底", "level": "H", "valid": true, "evidence": "A｜hardsub@674s「方阵堂安何赛然后叮铃眶螂的一起走还有丢猪腿打糍粑各种活动」", "applied_at": 48, "occurrences": 1}
+{"op": "replace-row-span", "line": 54, "t": 749.84, "old": "东景", "new": "冬景", "level": "H", "valid": true, "evidence": "A｜hardsub@749s「的天鹅湖河南峡这个地方是拍鹅圣地河南门峡中国最大的迁徒地」", "applied_at": 54, "occurrences": 1}
+{"op": "replace-row-span", "line": 60, "t": 840.15, "old": "何些山沟沟", "new": "有些山沟沟", "level": "H", "valid": true, "evidence": "A｜hardsub@840s「湖北武当山这么好的资源湖北冬天却没有发光发热朱棣北建故宫」", "applied_at": 60, "occurrences": 1}
+{"op": "replace-row-span", "line": 61, "t": 854.81, "old": "鉴议", "new": "建议", "level": "H", "valid": true, "evidence": "A｜hardsub@854s「家拯救武当就聊一下山西壶口瀑布冬天的冰瀑玉壶是有点看头的」；全片用法：建议×4 / 鉴议×1", "applied_at": 61, "occurrences": 1}
+{"op": "replace-row-span", "line": 62, "t": 869.94, "old": "瀑布建出来", "new": "瀑布溅出来", "level": "H", "valid": true, "evidence": "A｜hardsub@869s「都离的不是特别远山西那位清流大姐她今年又邀请我冬天去山西」", "applied_at": 62, "occurrences": 1}
+{"op": "replace-row-span", "line": 66, "t": 929.96, "old": "红石坝", "new": "红池坝", "level": "H", "valid": true, "evidence": "C｜hardsub@929s「山我比较喜欢有一种特殊的山叫桌山重一般山顶上面都是尖尖的」", "applied_at": 66, "occurrences": 1}
+{"op": "replace-row-span", "line": 43, "t": 599.99, "old": "原阳", "new": "元阳", "level": "H", "valid": true, "evidence": "同形扩散（原阳×5 → 元阳×2，源自行 42）", "applied_at": 43, "occurrences": 4}

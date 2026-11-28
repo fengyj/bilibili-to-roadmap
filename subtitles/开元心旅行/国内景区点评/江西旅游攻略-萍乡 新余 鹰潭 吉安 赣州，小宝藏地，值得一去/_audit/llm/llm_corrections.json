@@ -1,0 +1,418 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "赣个板块",
+   "new": "这个板块",
+   "level": "M",
+   "evidence": "00:00 上下文应为'这个板块是个宝藏地'，赣/这近音",
+   "line": 1,
+   "t": 0.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "赣州很态",
+   "new": "赣州很大",
+   "level": "M",
+   "evidence": "00:16 后文'有上海的七倍'指面积，态/大近音",
+   "line": 2,
+   "t": 16.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "移村",
+   "new": "宜春",
+   "level": "H",
+   "evidence": "00:57 上下文讲宜春的明月山，烧录字幕作'宜春'",
+   "line": 5,
+   "t": 57.53,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "宜村",
+   "new": "宜春",
+   "level": "H",
+   "evidence": "01:21 排宜春行程，烧录字幕作'宜春'",
+   "line": 7,
+   "t": 81.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "井色",
+   "new": "景色",
+   "level": "H",
+   "evidence": "01:57 红色大于景色，烧录字幕作'景色'",
+   "line": 10,
+   "t": 117.63,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "比价山",
+   "new": "笔架山",
+   "level": "H",
+   "evidence": "01:57 井冈山笔架山，烧录字幕作'笔架山'",
+   "line": 10,
+   "t": 117.63,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "美碑古村",
+   "new": "渼陂古村",
+   "level": "M",
+   "evidence": "02:18 吉安渼陂古村，红色景点，烧录字幕作'汉陂古村'",
+   "line": 12,
+   "t": 138.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "奥期会议",
+   "new": "二七会议",
+   "level": "M",
+   "evidence": "02:18 渼陂古村召开的是二七会议，奥期/二七近音",
+   "line": 12,
+   "t": 138.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "调云古村",
+   "new": "钓源古村",
+   "level": "M",
+   "evidence": "02:40 吉安钓源古村为赣派古村，调云/钓源近音",
+   "line": 13,
+   "t": 160.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "干派",
+   "new": "赣派",
+   "level": "H",
+   "evidence": "02:40 赣派建筑，烧录字幕作'赣派'",
+   "line": 13,
+   "t": 160.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "干派",
+   "new": "赣派",
+   "level": "H",
+   "evidence": "02:58 赣派建筑，烧录字幕作'赣派'",
+   "line": 14,
+   "t": 178.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "干派",
+   "new": "赣派",
+   "level": "H",
+   "evidence": "03:21 赣派更古朴，烧录字幕作'赣派'",
+   "line": 15,
+   "t": 201.53,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "木叶展",
+   "new": "木叶盏",
+   "level": "H",
+   "evidence": "03:31 吉州窑木叶盏，烧录字幕作'木叶盏'",
+   "line": 16,
+   "t": 211.18,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "木叶仔",
+   "new": "木叶盏",
+   "level": "H",
+   "evidence": "03:31 同上，木叶盏",
+   "line": 16,
+   "t": 211.18,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "雁坊古村",
+   "new": "燕坊古村",
+   "level": "H",
+   "evidence": "03:46 烧录字幕作'燕坊古村'",
+   "line": 17,
+   "t": 226.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "杨师墓",
+   "new": "杨岐山",
+   "level": "M",
+   "evidence": "04:02 上下文讲萍乡杨岐山，师墓/岐山近音",
+   "line": 18,
+   "t": 242.2,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "永兴三湾",
+   "new": "永新三湾",
+   "level": "H",
+   "evidence": "04:24 烧录字幕作'永新三湾'，永新县",
+   "line": 20,
+   "t": 264.22,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "龙虎珠筏",
+   "new": "龙虎山竹筏",
+   "level": "M",
+   "evidence": "04:41 竹筏漂流，珠筏/竹筏近音",
+   "line": 21,
+   "t": 281.2,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "杨树",
+   "new": "杨树",
+   "level": "L",
+   "evidence": "04:41 疑为'阳朔'遇龙河漂流，杨树/阳朔近音",
+   "line": 21,
+   "t": 281.2,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "玉龙河",
+   "new": "遇龙河",
+   "level": "M",
+   "evidence": "04:41 阳朔遇龙河漂流",
+   "line": 21,
+   "t": 281.2,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "上饶洞",
+   "new": "上凿洞",
+   "level": "L",
+   "evidence": "04:41 疑为'在悬崖上凿洞'，上饶/上凿近音",
+   "line": 21,
+   "t": 281.2,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "商葬",
+   "new": "丧葬",
+   "level": "M",
+   "evidence": "04:57 悬棺丧葬方式，商/丧近音",
+   "line": 22,
+   "t": 297.4,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "玄棺葬",
+   "new": "悬棺葬",
+   "level": "H",
+   "evidence": "04:57 悬棺葬发源地",
+   "line": 22,
+   "t": 297.4,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "303",
+   "new": "三百山",
+   "level": "M",
+   "evidence": "05:57 赣州三百山5A景区，ASR读作303",
+   "line": 26,
+   "t": 357.78,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "303",
+   "new": "三百山",
+   "level": "M",
+   "evidence": "06:42 同上",
+   "line": 30,
+   "t": 402.25,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "磨牙时刻",
+   "new": "摩崖石刻",
+   "level": "H",
+   "evidence": "06:42 通天岩摩崖石刻",
+   "line": 30,
+   "t": 402.25,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "栏杆市",
+   "new": "吊脚楼",
+   "level": "L",
+   "evidence": "07:17 五大民居中广西应为干栏式/吊脚楼，栏杆市疑听错",
+   "line": 33,
+   "t": 437.53,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "武龙客家风情园",
+   "new": "五龙客家风情园",
+   "level": "H",
+   "evidence": "07:45 烧录字幕作'五龙客家风情园'",
+   "line": 35,
+   "t": 465.14,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "围物",
+   "new": "围屋",
+   "level": "H",
+   "evidence": "07:45 仿建围屋，物/屋近音",
+   "line": 35,
+   "t": 465.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "龙仙岩",
+   "new": "汉仙岩",
+   "level": "H",
+   "evidence": "07:45 汉仙岩主景区，龙/汉近音",
+   "line": 35,
+   "t": 465.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "画坊",
+   "new": "画舫",
+   "level": "H",
+   "evidence": "08:03 坐画舫游湖",
+   "line": 36,
+   "t": 483.2,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "鸭山",
+   "new": "丫山",
+   "level": "H",
+   "evidence": "08:03 赣州丫山景区",
+   "line": 36,
+   "t": 483.2,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "鸭山",
+   "new": "丫山",
+   "level": "H",
+   "evidence": "08:18 丫山景区",
+   "line": 37,
+   "t": 498.88,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大蛇古村",
+   "new": "大畲古村",
+   "level": "M",
+   "evidence": "08:27 通天寨附近大畲古村，蛇/畲近音",
+   "line": 38,
+   "t": 507.8,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "阳明口",
+   "new": "阳明湖",
+   "level": "M",
+   "evidence": "09:09 赣州阳明湖景区，似千岛湖",
+   "line": 41,
+   "t": 549.35,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "平山",
+   "new": "屏山",
+   "level": "H",
+   "evidence": "09:26 烧录字幕作'屏山'，高山草甸",
+   "line": 43,
+   "t": 566.38,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "平山",
+   "new": "屏山",
+   "level": "H",
+   "evidence": "09:41 屏山牛奶品牌",
+   "line": 44,
+   "t": 581.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "埃级",
+   "new": "A级",
+   "level": "M",
+   "evidence": "09:53 5A级景区，埃/ A近音",
+   "line": 45,
+   "t": 593.12,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "关系围",
+   "new": "关西围",
+   "level": "H",
+   "evidence": "10:44 赣南关西围，关系/关西近音",
+   "line": 48,
+   "t": 644.12,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "关系围",
+   "new": "关西围",
+   "level": "H",
+   "evidence": "11:02 关西围最有知名度",
+   "line": 49,
+   "t": 662.24,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "南武当山",
+   "new": "南武当山",
+   "level": "L",
+   "evidence": "11:09 赣州南武当山，存疑是否应为小武当山",
+   "line": 50,
+   "t": 669.67,
+   "valid": false,
+   "reject_reason": "空或未变"
+  }
+ ]
+}

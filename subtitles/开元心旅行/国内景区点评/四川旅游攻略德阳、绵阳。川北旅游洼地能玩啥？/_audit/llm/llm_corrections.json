@@ -1,0 +1,197 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "小版红灵堡",
+   "new": "小版洪金宝",
+   "level": "H",
+   "evidence": "00:14 烧录字幕作洪金宝，指体型像洪金宝",
+   "line": 2,
+   "t": 14.89,
+   "valid": false,
+   "reject_reason": "old 不在字幕里"
+  },
+  {
+   "op": "replace",
+   "old": "该制徒",
+   "new": "该之徒",
+   "level": "H",
+   "evidence": "00:14 烧录字幕作该之徒，指亡命之徒",
+   "line": 2,
+   "t": 14.89,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "各种碾",
+   "new": "各种面具",
+   "level": "M",
+   "evidence": "00:47 上下文讲三星堆面具，疑为面具",
+   "line": 4,
+   "t": 47.01,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "雒城遗址",
+   "new": "雒城遗址",
+   "level": "L",
+   "evidence": "00:47 三星堆附近遗址名，写法待画面确认",
+   "line": 4,
+   "t": 47.01,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "三国凤雏陨落的地方",
+   "new": "三国凤雏陨落的地方",
+   "level": "L",
+   "evidence": "01:02 凤雏指庞统，疑为庞统祠/落凤坡，待确认",
+   "line": 5,
+   "t": 62.71,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "川板吴哥窟",
+   "new": "川版吴哥窟",
+   "level": "H",
+   "evidence": "02:06 川版即四川版，同音误写",
+   "line": 9,
+   "t": 126.44,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "武a",
+   "new": "",
+   "level": "L",
+   "evidence": "02:58 疑似ASR垃圾字符，待确认",
+   "line": 13,
+   "t": 178.71,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "芝加盖",
+   "new": "",
+   "level": "L",
+   "evidence": "04:21 疑为照片尺寸相关词，写法待确认",
+   "line": 18,
+   "t": 261.98,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "景交寸步难行",
+   "new": "景交车步难行",
+   "level": "M",
+   "evidence": "04:37 景交即景交车，漏字",
+   "line": 19,
+   "t": 277.42,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "捡芝麻",
+   "new": "捡芝麻",
+   "level": "L",
+   "evidence": "05:11 疑为捡芝麻丢西瓜，语义待确认",
+   "line": 21,
+   "t": 311.03,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "窦圌山",
+   "new": "窦圌山",
+   "level": "L",
+   "evidence": "06:37 当地发音团，标准写法窦圌山，待确认",
+   "line": 26,
+   "t": 397.35,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "云岩寺",
+   "new": "云岩寺",
+   "level": "L",
+   "evidence": "06:52 窦圌山国宝飞天藏所在寺，写法待确认",
+   "line": 27,
+   "t": 412.6,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "最劣级",
+   "new": "最劣级",
+   "level": "L",
+   "evidence": "07:51 疑为最劣级/最差级，待确认",
+   "line": 31,
+   "t": 471.15,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "纯木零八年地震",
+   "new": "纯木结构零八年地震",
+   "level": "M",
+   "evidence": "08:06 漏字，报恩寺为纯木结构",
+   "line": 32,
+   "t": 486.39,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "被定足的",
+   "new": "被定族的",
+   "level": "M",
+   "evidence": "08:51 指民族认定，定族",
+   "line": 35,
+   "t": 531.9,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "越王楼",
+   "new": "越王楼",
+   "level": "L",
+   "evidence": "09:22 绵阳名楼，标准写法越王楼，待确认",
+   "line": 37,
+   "t": 562.58,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "古代附建名楼",
+   "new": "古代仿建名楼",
+   "level": "M",
+   "evidence": "09:38 仿建即仿古新建，同音误写",
+   "line": 38,
+   "t": 578.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "罗浮山",
+   "new": "罗浮山",
+   "level": "L",
+   "evidence": "10:10 绵阳安县罗浮山，与惠州罗浮山同名，待确认",
+   "line": 40,
+   "t": 610.54,
+   "valid": false,
+   "reject_reason": "空或未变"
+  }
+ ]
+}

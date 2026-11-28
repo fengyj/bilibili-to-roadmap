@@ -1,0 +1,64 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 13,
+   "t": 183.23,
+   "old": "的",
+   "new": "得",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@188s「眼睛忙得要死」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 20,
+   "t": 294.28,
+   "old": "他",
+   "new": "它",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@300s「去不可非它不可的景区」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 34,
+   "t": 508.95,
+   "old": "保健",
+   "new": "宝剑",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@521s「雅鱼有一个像宝剑那样的骨刺」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 43,
+   "t": 651.43,
+   "old": "其实",
+   "new": "奇石",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@663s「汤旺河林海奇石是当地的一个头部景区」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 44,
+   "t": 666.25,
+   "old": "它",
+   "new": "他",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@674s「想喂他们还要破费一点」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 61,
+   "t": 918.42,
+   "old": "得",
+   "new": "的",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@918s「夸人家羊长的好看」"
+  }
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "黄果树瀑布布",
+   "new": "黄果树瀑布",
+   "level": "H",
+   "evidence": "00:14 叠字多字，专名应为黄果树瀑布",
+   "line": 2,
+   "t": 14.67,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "翻船",
+   "new": "翻建",
+   "level": "M",
+   "evidence": "02:02 上下文是改造建筑，疑为翻建/翻新",
+   "line": 9,
+   "t": 122.43,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "杨氏",
+   "new": "杨氏",
+   "level": "L",
+   "evidence": "04:31 土司姓氏存疑，画面可能有正确写法",
+   "line": 18,
+   "t": 271.37,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "四度、涉水第一度",
+   "new": "四渡、赤水第一渡",
+   "level": "M",
+   "evidence": "05:07 上下文为四渡赤水，涉水疑为赤水",
+   "line": 20,
+   "t": 307.59,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "茅台酒镇",
+   "new": "茅台镇",
+   "level": "H",
+   "evidence": "05:24 标准写法为茅台镇",
+   "line": 21,
+   "t": 324.36,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "第三度",
+   "new": "第三渡",
+   "level": "H",
+   "evidence": "05:44 四渡赤水应为渡",
+   "line": 22,
+   "t": 344.91,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "没路可见",
+   "new": "没路可走",
+   "level": "L",
+   "evidence": "05:55 语义不通，疑为没路可走",
+   "line": 23,
+   "t": 355.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "没价钱",
+   "new": "没看头",
+   "level": "L",
+   "evidence": "06:56 语义不通，疑为没看头",
+   "line": 27,
+   "t": 416.58,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "云峰八寨",
+   "new": "云峰屯堡",
+   "level": "L",
+   "evidence": "09:19 标准名有云峰屯堡，八寨存疑",
+   "line": 37,
+   "t": 559.21,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "云山屯",
+   "new": "云山屯",
+   "level": "L",
+   "evidence": "09:57 屯堡寨名存疑，画面可能有正确写法",
+   "line": 40,
+   "t": 597.86,
+   "valid": false,
+   "reject_reason": "空或未变"
+  }
+ ]
+}

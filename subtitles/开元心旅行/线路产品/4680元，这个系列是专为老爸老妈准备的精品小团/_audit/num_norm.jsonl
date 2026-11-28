@@ -1,0 +1,15 @@
+{"rule": "md", "from": "三月二十三号", "to": "3月23号"}
+{"rule": "approx_k", "from": "四千五六", "to": "4500多"}
+{"rule": "big", "from": "四千六百八", "to": "4680"}
+{"rule": "approx_duo", "from": "六百多", "to": "600多"}
+{"rule": "hundred", "from": "一百", "to": "100"}
+{"rule": "hundred", "from": "五六百一", "to": "601"}
+{"rule": "hundred", "from": "六百", "to": "600"}
+{"rule": "pct", "from": "百分之百", "to": "100%"}
+{"rule": "pct", "from": "百分之九十五", "to": "95%"}
+{"rule": "pct", "from": "百分之七十", "to": "70%"}
+{"rule": "hundred", "from": "一百", "to": "100"}
+{"rule": "hundred", "from": "五六百", "to": "600"}
+{"rule": "md", "from": "三月二十三号", "to": "3月23号"}
+{"rule": "big", "from": "四千五百", "to": "4500"}
+{"rule": "big", "from": "四千六百八十", "to": "4680"}

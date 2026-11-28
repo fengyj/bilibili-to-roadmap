@@ -1,0 +1,499 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "满烧少成成人团",
+   "new": "满少成成人团",
+   "level": "L",
+   "evidence": "00:00 疑为满12人成团/成人团，烧字疑为衍字",
+   "line": 1,
+   "t": 0.27,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "急着上手",
+   "new": "提得上手",
+   "level": "M",
+   "evidence": "00:14 烧录字幕作提得上手",
+   "line": 2,
+   "t": 14.71,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小屁点",
+   "new": "小景点",
+   "level": "M",
+   "evidence": "00:14 上下文指潮汕景点小",
+   "line": 2,
+   "t": 14.71,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "今常有一",
+   "new": "经常有一",
+   "level": "M",
+   "evidence": "00:14 今常为经常近音误写",
+   "line": 2,
+   "t": 14.71,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "不用用队",
+   "new": "不用排队",
+   "level": "H",
+   "evidence": "00:29 上下文排队王餐厅",
+   "line": 3,
+   "t": 29.99,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "提安安排",
+   "new": "提前安排",
+   "level": "H",
+   "evidence": "00:29 烧录字幕作提前安排人去排队",
+   "line": 3,
+   "t": 29.99,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "采线",
+   "new": "踩线",
+   "level": "H",
+   "evidence": "00:43 烧录字幕作踩线",
+   "line": 4,
+   "t": 43.83,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "西城四段",
+   "new": "携程四钻",
+   "level": "H",
+   "evidence": "00:59 烧录字幕作携程四钻",
+   "line": 5,
+   "t": 59.4,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "德胜道夫",
+   "new": "德盛道夫",
+   "level": "H",
+   "evidence": "00:59 烧录字幕作德盛道夫酒店",
+   "line": 5,
+   "t": 59.4,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "街机接站",
+   "new": "接机接站",
+   "level": "H",
+   "evidence": "00:59 烧录字幕作有接机接站",
+   "line": 5,
+   "t": 59.4,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "头部被低估",
+   "new": "很头部",
+   "level": "L",
+   "evidence": "01:14 烧录字幕作很头部心，疑多字",
+   "line": 6,
+   "t": 74.3,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "散宁博",
+   "new": "陕历博",
+   "level": "H",
+   "evidence": "01:29 上下文比陕历博多一件",
+   "line": 7,
+   "t": 89.21,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "苏杀单一",
+   "new": "素纱单衣",
+   "level": "H",
+   "evidence": "01:29 马王堆国宝素纱单衣",
+   "line": 7,
+   "t": 89.21,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "七型博画",
+   "new": "T形帛画",
+   "level": "H",
+   "evidence": "01:29 马王堆T形帛画",
+   "line": 7,
+   "t": 89.21,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "闵芳蕾",
+   "new": "皿方罍",
+   "level": "M",
+   "evidence": "01:29 商周青铜器皿方罍",
+   "line": 7,
+   "t": 89.21,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "星锥",
+   "new": "辛追",
+   "level": "H",
+   "evidence": "01:29 马王堆辛追",
+   "line": 7,
+   "t": 89.21,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "预楼东",
+   "new": "玉楼东",
+   "level": "H",
+   "evidence": "02:02 烧录字幕作玉楼东",
+   "line": 9,
+   "t": 122.56,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "乡村饭",
+   "new": "乡村范",
+   "level": "M",
+   "evidence": "02:02 烧录字幕作乡村范",
+   "line": 9,
+   "t": 122.56,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "潮中街",
+   "new": "潮宗街",
+   "level": "H",
+   "evidence": "02:41 烧录字幕作潮宗街",
+   "line": 11,
+   "t": 161.49,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "city work",
+   "new": "citywalk",
+   "level": "H",
+   "evidence": "02:41 英文误写",
+   "line": 11,
+   "t": 161.49,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "六大街",
+   "new": "老麻石街",
+   "level": "L",
+   "evidence": "02:41 烧录字幕作老麻石街",
+   "line": 11,
+   "t": 161.49,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "3000年臣",
+   "new": "3000年城",
+   "level": "H",
+   "evidence": "02:41 城名城址不变",
+   "line": 11,
+   "t": 161.49,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "闻溪大火",
+   "new": "文夕大火",
+   "level": "H",
+   "evidence": "02:58 烧录字幕作文夕大火",
+   "line": 12,
+   "t": 178.37,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "老麻食街",
+   "new": "老麻石街",
+   "level": "H",
+   "evidence": "02:58 烧录字幕作老麻石街",
+   "line": 12,
+   "t": 178.37,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "食物学堂",
+   "new": "时务学堂",
+   "level": "H",
+   "evidence": "02:58 烧录字幕作时务学堂",
+   "line": 12,
+   "t": 178.37,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "经九活动",
+   "new": "金九活动",
+   "level": "H",
+   "evidence": "02:58 烧录字幕作金九活动旧址",
+   "line": 12,
+   "t": 178.37,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "闻戏大火",
+   "new": "文夕大火",
+   "level": "H",
+   "evidence": "03:14 烧录字幕作文夕大火",
+   "line": 13,
+   "t": 194.35,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "县城四段",
+   "new": "携程四钻",
+   "level": "H",
+   "evidence": "03:52 烧录字幕作携程四钻",
+   "line": 16,
+   "t": 232.47,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "美术粤之",
+   "new": "美宿悦致",
+   "level": "L",
+   "evidence": "03:52 酒店名疑为美宿悦致",
+   "line": 16,
+   "t": 232.47,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "湖仙",
+   "new": "湖鲜",
+   "level": "H",
+   "evidence": "04:46 洞庭湖流派以湖鲜为特色",
+   "line": 20,
+   "t": 286.72,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "巴陵鱼席",
+   "new": "巴陵全鱼席",
+   "level": "M",
+   "evidence": "04:46 下文作巴陵全鱼鳍",
+   "line": 20,
+   "t": 286.72,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "200元一克",
+   "new": "200元一客",
+   "level": "M",
+   "evidence": "04:46 餐标按人计",
+   "line": 20,
+   "t": 286.72,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "国丰乐园",
+   "new": "国风乐园",
+   "level": "H",
+   "evidence": "05:18 下文作国风乐园",
+   "line": 22,
+   "t": 318.46,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "右下彩",
+   "new": "釉下彩",
+   "level": "H",
+   "evidence": "05:18 铜官窑釉下彩",
+   "line": 22,
+   "t": 318.46,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "右上彩",
+   "new": "釉上彩",
+   "level": "H",
+   "evidence": "05:18 与釉下彩对应",
+   "line": 22,
+   "t": 318.46,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "季红郎虹",
+   "new": "霁红郎窑红",
+   "level": "L",
+   "evidence": "05:27 瓷器釉色名",
+   "line": 23,
+   "t": 327.94,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "仿恐流",
+   "new": "仿古流",
+   "level": "L",
+   "evidence": "05:27 疑为仿古文旅综合体",
+   "line": 23,
+   "t": 327.94,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "爱婉亭",
+   "new": "爱晚亭",
+   "level": "H",
+   "evidence": "06:07 岳麓山爱晚亭",
+   "line": 26,
+   "t": 367.0,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "所是",
+   "new": "所以",
+   "level": "M",
+   "evidence": "06:07 语义应为所以",
+   "line": 26,
+   "t": 367.0,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "名正环宇",
+   "new": "名震寰宇",
+   "level": "M",
+   "evidence": "06:21 近音误写",
+   "line": 27,
+   "t": 381.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "滥虫典",
+   "new": "滥觞典",
+   "level": "L",
+   "evidence": "06:38 疑为滥觞典故",
+   "line": 28,
+   "t": 398.36,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "太白餐厅",
+   "new": "太白餐厅",
+   "level": "L",
+   "evidence": "06:54 店名待核",
+   "line": 29,
+   "t": 414.19,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "中国第一州",
+   "new": "中国第一洲",
+   "level": "H",
+   "evidence": "07:10 橘子洲",
+   "line": 30,
+   "t": 430.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "生出命",
+   "new": "生出豪情",
+   "level": "L",
+   "evidence": "07:26 语义断裂疑漏字",
+   "line": 31,
+   "t": 446.77,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "天下课",
+   "new": "天下客",
+   "level": "M",
+   "evidence": "07:44 疑为餐厅名天下客",
+   "line": 33,
+   "t": 464.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "对楼东",
+   "new": "玉楼东",
+   "level": "H",
+   "evidence": "08:05 前文玉楼东",
+   "line": 34,
+   "t": 485.32,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "岳阳鱼席",
+   "new": "巴陵全鱼席",
+   "level": "M",
+   "evidence": "08:05 前文巴陵全鱼席",
+   "line": 34,
+   "t": 485.32,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "前程四转",
+   "new": "携程四钻",
+   "level": "H",
+   "evidence": "08:22 烧录字幕作携程四钻",
+   "line": 35,
+   "t": 502.04,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "经酒活动",
+   "new": "金九活动",
+   "level": "H",
+   "evidence": "08:22 烧录字幕作金九活动旧址",
+   "line": 35,
+   "t": 502.04,
+   "valid": true
+  }
+ ]
+}

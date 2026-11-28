@@ -1,0 +1,44 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 2,
+   "t": 14.38,
+   "old": "他",
+   "new": "她",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@20s「教她做这个产品」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 8,
+   "t": 115.74,
+   "old": "他",
+   "new": "它",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@123s「怕你抢不过它们」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 15,
+   "t": 222.51,
+   "old": "铺着",
+   "new": "普者",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@225s「杉木河漂流一在普者黑打水仗的那个是一」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 34,
+   "t": 512.85,
+   "old": "得",
+   "new": "的",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@526s「小七孔脆皮弱鸡们不大划的动」"
+  }
+ ]
+}

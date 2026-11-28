@@ -1,0 +1,4 @@
+{"op": "replace-row-span", "line": 2, "t": 14.95, "old": "分", "new": "份", "level": "H", "valid": true, "evidence": "hardsub@20s「独立支撑起一条几乎不含水份的」", "applied_at": 2, "occurrences": 1}
+{"op": "replace-row-span", "line": 3, "t": 30.65, "old": "在", "new": "再", "level": "H", "valid": true, "evidence": "hardsub@41s「完美的峰林再和漓江水融为一体」", "applied_at": 3, "occurrences": 1}
+{"op": "replace-row-span", "line": 12, "t": 156.6, "old": "做", "new": "坐", "level": "H", "valid": true, "evidence": "hardsub@157s「我也没坐过」", "applied_at": 12, "occurrences": 1}
+{"op": "replace-row-span", "line": 16, "t": 218.61, "old": "他", "new": "它", "level": "H", "valid": true, "evidence": "hardsub@226s「其它的都让我觉得很压抑」", "applied_at": 16, "occurrences": 1}

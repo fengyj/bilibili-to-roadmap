@@ -1,0 +1,405 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "西双版纳纳",
+   "new": "西双版纳",
+   "level": "H",
+   "evidence": "00:00 叠字误写",
+   "line": 1,
+   "t": 0.23,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "烧精精品团",
+   "new": "精品团",
+   "level": "M",
+   "evidence": "00:00 烧精为衍字误识",
+   "line": 1,
+   "t": 0.23,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "十二名车人风团",
+   "new": "十二人精品团",
+   "level": "M",
+   "evidence": "00:00 与烧录字幕12人精品团对应",
+   "line": 1,
+   "t": 0.23,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "不要宁湿的贵",
+   "new": "不要脸式的贵",
+   "level": "H",
+   "evidence": "00:00 烧录字幕为不要脸式的贵",
+   "line": 1,
+   "t": 0.23,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "兴盛时代",
+   "new": "鑫盛时代",
+   "level": "H",
+   "evidence": "00:44 烧录字幕为景洪鑫盛时代酒店",
+   "line": 4,
+   "t": 44.32,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "携程四转",
+   "new": "携程四钻",
+   "level": "H",
+   "evidence": "00:44 钻级酒店",
+   "line": 4,
+   "t": 44.32,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "携去告状",
+   "new": "别去告庄",
+   "level": "H",
+   "evidence": "00:44 告庄西双景",
+   "line": 4,
+   "t": 44.32,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "蒙个酒店",
+   "new": "这个酒店",
+   "level": "M",
+   "evidence": "00:59 指代酒店",
+   "line": 5,
+   "t": 59.5,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "烧钱粗糙",
+   "new": "稍嫌粗糙",
+   "level": "H",
+   "evidence": "00:59 烧录字幕为稍嫌粗糙",
+   "line": 5,
+   "t": 59.5,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "云南，最难",
+   "new": "云南最南",
+   "level": "H",
+   "evidence": "00:59 勐腊为最南端",
+   "line": 5,
+   "t": 59.5,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "农脑相科",
+   "new": "龙脑香科",
+   "level": "H",
+   "evidence": "01:17 龙脑香科植物",
+   "line": 6,
+   "t": 77.02,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "龙脑相科",
+   "new": "龙脑香科",
+   "level": "H",
+   "evidence": "01:17 同上",
+   "line": 6,
+   "t": 77.02,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "龙脑相科",
+   "new": "龙脑香科",
+   "level": "H",
+   "evidence": "01:31 同上",
+   "line": 7,
+   "t": 91.66,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "旺天树",
+   "new": "望天树",
+   "level": "H",
+   "evidence": "01:31 景区名",
+   "line": 7,
+   "t": 91.66,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "百纳",
+   "new": "版纳",
+   "level": "H",
+   "evidence": "01:46 西双版纳",
+   "line": 8,
+   "t": 106.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "有倒版纳",
+   "new": "有到版纳",
+   "level": "M",
+   "evidence": "01:46 到版纳",
+   "line": 8,
+   "t": 106.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "携程四转",
+   "new": "携程四钻",
+   "level": "H",
+   "evidence": "02:17 钻级酒店",
+   "line": 10,
+   "t": 137.83,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "勐腊合金酒店",
+   "new": "勐腊和锦酒店",
+   "level": "H",
+   "evidence": "02:17 烧录字幕为勐腊和锦酒店",
+   "line": 10,
+   "t": 137.83,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "毕达卡地",
+   "new": "必打卡地",
+   "level": "H",
+   "evidence": "02:33 必打卡地",
+   "line": 11,
+   "t": 153.7,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "蔡西陶",
+   "new": "蔡希陶",
+   "level": "H",
+   "evidence": "02:57 植物学家蔡希陶",
+   "line": 12,
+   "t": 177.94,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "兴盛时代",
+   "new": "鑫盛时代",
+   "level": "H",
+   "evidence": "03:30 酒店名",
+   "line": 14,
+   "t": 210.63,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "歹王",
+   "new": "傣王",
+   "level": "H",
+   "evidence": "03:45 傣王御花园",
+   "line": 15,
+   "t": 225.94,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "养场",
+   "new": "夜场",
+   "level": "H",
+   "evidence": "03:45 夜场",
+   "line": 15,
+   "t": 225.94,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "漫厅",
+   "new": "曼听",
+   "level": "H",
+   "evidence": "04:17 曼听公园",
+   "line": 17,
+   "t": 257.84,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "满堂新城",
+   "new": "版纳行程",
+   "level": "L",
+   "evidence": "04:48 疑为版纳行程",
+   "line": 19,
+   "t": 288.41,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "一代",
+   "new": "傣楼",
+   "level": "L",
+   "evidence": "05:05 疑为傣楼一代",
+   "line": 20,
+   "t": 305.41,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "曼能制陶",
+   "new": "慢轮制陶",
+   "level": "M",
+   "evidence": "05:34 傣族慢轮制陶",
+   "line": 22,
+   "t": 334.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "为野象谷",
+   "new": "野象谷",
+   "level": "M",
+   "evidence": "05:49 衍字",
+   "line": 23,
+   "t": 349.71,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "长期饮诱",
+   "new": "长期引诱",
+   "level": "M",
+   "evidence": "06:06 投放食物引诱",
+   "line": 24,
+   "t": 366.02,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "top五十",
+   "new": "top50",
+   "level": "L",
+   "evidence": "06:22 英文数字",
+   "line": 25,
+   "t": 382.08,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "被定足",
+   "new": "被定族",
+   "level": "M",
+   "evidence": "06:37 确定民族",
+   "line": 26,
+   "t": 397.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "1点乱",
+   "new": "一点乱",
+   "level": "M",
+   "evidence": "06:51 口语",
+   "line": 27,
+   "t": 411.73,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "聚龙文化",
+   "new": "基诺文化",
+   "level": "H",
+   "evidence": "07:27 基诺族文化",
+   "line": 29,
+   "t": 447.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "苏溪",
+   "new": "溯溪",
+   "level": "H",
+   "evidence": "07:57 溯溪",
+   "line": 31,
+   "t": 477.11,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "采水",
+   "new": "踩水",
+   "level": "H",
+   "evidence": "07:57 踩水",
+   "line": 31,
+   "t": 477.11,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "告状",
+   "new": "告庄",
+   "level": "H",
+   "evidence": "08:13 告庄西双景",
+   "line": 32,
+   "t": 493.04,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "携程自转",
+   "new": "携程四钻",
+   "level": "H",
+   "evidence": "08:30 钻级酒店",
+   "line": 33,
+   "t": 510.12,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "寒热的",
+   "new": "含热的",
+   "level": "M",
+   "evidence": "08:30 含热餐",
+   "line": 33,
+   "t": 510.12,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "漫天公园",
+   "new": "曼听公园",
+   "level": "H",
+   "evidence": "08:44 曼听公园",
+   "line": 34,
+   "t": 524.88,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "漫厅漫长",
+   "new": "曼听曼掌",
+   "level": "H",
+   "evidence": "08:44 曼听公园、曼掌村",
+   "line": 34,
+   "t": 524.88,
+   "valid": true
+  }
+ ]
+}

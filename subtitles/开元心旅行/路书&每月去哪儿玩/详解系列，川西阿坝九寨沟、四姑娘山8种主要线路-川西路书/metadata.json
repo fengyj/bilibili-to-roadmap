@@ -1,0 +1,162 @@
+{
+  "bvid": "BV1S8sYefEMT",
+  "url": "https://www.bilibili.com/video/BV1S8sYefEMT",
+  "title": "详解系列，川西阿坝九寨沟、四姑娘山8种主要线路-川西路书",
+  "uploader": "开元心旅行",
+  "uploader_id": "570095551",
+  "collection": "路书&每月去哪儿玩",
+  "part": null,
+  "duration_s": 713.248,
+  "upload_date": "20240924",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-11-15T23:51:58+00:00",
+  "video_height_limit": 720,
+  "video_role": "720p：烧录字幕 OCR + 截图检测（同一份，复用）",
+  "subtitle_source": "asr-paraformer",
+  "asr_engines": [
+    "paraformer"
+  ],
+  "asr_model": null,
+  "hotwords": [],
+  "hotwords_source": "llm:title+desc+tags",
+  "media_files": [
+    "video-hs.mp4",
+    "audio.m4a"
+  ],
+  "ocr_frames_with_text": 0,
+  "segment_count": 49,
+  "files": [
+    "_audit/corrections.applied.jsonl",
+    "_audit/evidence.md",
+    "_audit/hardsub.jsonl",
+    "_audit/hardsub.srt",
+    "_audit/hardsub_samples.jsonl",
+    "_audit/hotwords.txt",
+    "_audit/latin_keep.jsonl",
+    "_audit/llm/hardsub_ops.json",
+    "_audit/llm/llm_corrections.json",
+    "_audit/llm/llm_issues.json",
+    "_audit/llm/llm_pass.raw.json",
+    "_audit/llm/llm_review.md",
+    "_audit/llm/llm_shots.json",
+    "_audit/llm/ocr_ops.json",
+    "_audit/llm/review_ops.json",
+    "_audit/llm/third_vote_ops.json",
+    "_audit/num_norm.jsonl",
+    "_audit/ocr.txt",
+    "_audit/pre_repunct_20261116-141511.jsonl",
+    "_audit/pre_repunct_20261116-141511.srt",
+    "_audit/repunct_ctpunc.json",
+    "_audit/review.md",
+    "_audit/snap_20261116-140101.jsonl",
+    "_audit/snap_20261116-140101.srt",
+    "_audit/snaprev_20261116-225020.jsonl",
+    "_audit/snaprev_20261116-225020.srt",
+    "_audit/subtitle.ai-en.srt",
+    "_audit/subtitle.prenum.jsonl",
+    "_audit/subtitle.prenum.srt",
+    "_audit/subtitle.raw.jsonl",
+    "_audit/subtitle.raw.srt",
+    "metadata.json",
+    "snap/0001_000095.jpg",
+    "snap/0002_000150.jpg",
+    "snap/0003_000265.jpg",
+    "snap/0004_000365.jpg",
+    "snap/0005_000450.jpg",
+    "snap/shots.jsonl",
+    "snap/shots.md",
+    "详解系列，川西阿坝九寨沟、四姑娘山8种主要线路-川西路书.jsonl",
+    "详解系列，川西阿坝九寨沟、四姑娘山8种主要线路-川西路书.srt"
+  ],
+  "hardsub": {
+    "blocks": 315,
+    "coverage": 0.654,
+    "strip": [
+      0.86,
+      1.0
+    ],
+    "watermark_char": null,
+    "step": 0.7,
+    "upscale": 1.0,
+    "min_votes": 1,
+    "min_span": 0.4,
+    "mask_diff": 0.02,
+    "recapture": true,
+    "lines": [
+      {
+        "y0": 0.135,
+        "y1": 0.335,
+        "votes": 2,
+        "cy": 0.235
+      },
+      {
+        "y0": 0.241,
+        "y1": 0.88,
+        "votes": 8,
+        "cy": 0.56
+      }
+    ],
+    "refine": true,
+    "layout_check": 20,
+    "rows": 49,
+    "rows_with_evidence": 48,
+    "hit_rate": 0.98,
+    "gap_rows": 0,
+    "weak_rows": 1,
+    "covered": 49,
+    "replace": 0,
+    "review": 49,
+    "keep": 0,
+    "sim_median": 0.761,
+    "cue_match_median": 0.889,
+    "verdict": "usable",
+    "cue_ops": 1
+  },
+  "correction": {
+    "applied": 13,
+    "skipped": 0,
+    "trailing_period_stripped": 0,
+    "shots_resynced": 2,
+    "latin_cleaned": 0,
+    "swept_extra": 0,
+    "deduped": 0,
+    "ops_total": 13,
+    "min_level": "M",
+    "ops_file": "_audit/llm/review_ops.json",
+    "raw_backup": "subtitle.raw.srt"
+  },
+  "ocr_confirmed": {
+    "issues": 2,
+    "ops": 0,
+    "missed": 3,
+    "applied_ops": []
+  },
+  "shots": 5,
+  "shot_step_s": 5.0,
+  "shot_height": 1080,
+  "ai_en_reference": true,
+  "repunct_at": "2026-11-16T14:43:09",
+  "llm_usage": {
+    "hotwords": {
+      "calls": 1,
+      "prompt_tokens": 470,
+      "completion_tokens": 257,
+      "total_tokens": 727,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 1,
+      "prompt_tokens": 5185,
+      "completion_tokens": 2752,
+      "total_tokens": 7937,
+      "cost": 0.00478264
+    },
+    "total": {
+      "calls": 2,
+      "prompt_tokens": 5655,
+      "completion_tokens": 3009,
+      "total_tokens": 8664,
+      "cost": 0.00478264
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 12,
+   "t": 167.08,
+   "old": "做",
+   "new": "作",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@179s「个是体验过兵马俑手作以后」"
+  }
+ ]
+}

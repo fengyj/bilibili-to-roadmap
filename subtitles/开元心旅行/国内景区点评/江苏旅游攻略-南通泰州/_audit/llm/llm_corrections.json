@@ -1,0 +1,351 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "琴湖",
+   "new": "溱湖",
+   "level": "H",
+   "evidence": "00:15 泰州5A级湿地景区，标准写法为溱湖",
+   "line": 2,
+   "t": 15.74,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "琴湖",
+   "new": "溱湖",
+   "level": "H",
+   "evidence": "00:30 同上，泰州唯一5A级景区",
+   "line": 3,
+   "t": 30.34,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "琴潼古镇",
+   "new": "溱潼古镇",
+   "level": "H",
+   "evidence": "02:15 泰州姜堰古镇，标准写法溱潼",
+   "line": 12,
+   "t": 135.92,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "孔上任",
+   "new": "孔尚任",
+   "level": "H",
+   "evidence": "02:15 《桃花扇》作者孔尚任",
+   "line": 12,
+   "t": 135.92,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "琴湖",
+   "new": "溱湖",
+   "level": "H",
+   "evidence": "02:40 同上，指溱湖湿地",
+   "line": 13,
+   "t": 160.95,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "水山",
+   "new": "水杉",
+   "level": "H",
+   "evidence": "02:40 下文磁山对应池杉，此处为水杉",
+   "line": 13,
+   "t": 160.95,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "磁山",
+   "new": "池杉",
+   "level": "H",
+   "evidence": "02:40 李中水上森林种植水杉池杉",
+   "line": 13,
+   "t": 160.95,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "天德湖",
+   "new": "天德湖",
+   "level": "L",
+   "evidence": "03:01 疑为天德湖公园，但字幕写法待核",
+   "line": 14,
+   "t": 181.94,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "道河古街",
+   "new": "稻河古街",
+   "level": "H",
+   "evidence": "03:59 烧录字幕作稻河古街",
+   "line": 18,
+   "t": 239.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "海军诞生记纪念馆",
+   "new": "海军诞生地纪念馆",
+   "level": "H",
+   "evidence": "04:18 烧录字幕作海军诞生地纪念",
+   "line": 19,
+   "t": 258.42,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "沙洲古镇",
+   "new": "沙沟古镇",
+   "level": "H",
+   "evidence": "04:54 烧录字幕作沙沟古镇",
+   "line": 21,
+   "t": 294.49,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "兴花",
+   "new": "兴化",
+   "level": "H",
+   "evidence": "04:54 泰州兴化市",
+   "line": 21,
+   "t": 294.49,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "桥园",
+   "new": "乔园",
+   "level": "H",
+   "evidence": "06:06 泰州园林标准写法乔园",
+   "line": 26,
+   "t": 366.42,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "学政四院",
+   "new": "学政试院",
+   "level": "H",
+   "evidence": "06:06 泰州科举考场学政试院",
+   "line": 26,
+   "t": 366.42,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大洋洲",
+   "new": "大扬州",
+   "level": "M",
+   "evidence": "06:06 疑为扬州地区，非大洋洲",
+   "line": 26,
+   "t": 366.42,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "江南公院",
+   "new": "江南贡院",
+   "level": "H",
+   "evidence": "06:32 南京科举考场江南贡院",
+   "line": 27,
+   "t": 392.36,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "千垛景区",
+   "new": "千垛景区",
+   "level": "L",
+   "evidence": "06:48 标准为千垛菜花，字幕写法待核",
+   "line": 28,
+   "t": 408.67,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "国际景区",
+   "new": "5A级景区",
+   "level": "M",
+   "evidence": "07:25 濠河为南通唯一5A级景区",
+   "line": 30,
+   "t": 445.53,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "骆宾王",
+   "new": "骆宾王",
+   "level": "L",
+   "evidence": "07:50 狼山有骆宾王墓，写法待核",
+   "line": 31,
+   "t": 470.45,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "社园",
+   "new": "啬园",
+   "level": "H",
+   "evidence": "08:07 张謇安葬地啬园",
+   "line": 32,
+   "t": 487.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "张俭",
+   "new": "张謇",
+   "level": "H",
+   "evidence": "08:07 南通实业家张謇",
+   "line": 32,
+   "t": 487.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "张俭",
+   "new": "张謇",
+   "level": "H",
+   "evidence": "08:23 同上",
+   "line": 33,
+   "t": 503.53,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "南通博物院",
+   "new": "南通博物苑",
+   "level": "H",
+   "evidence": "08:23 中国第一座公共博物馆南通博物苑",
+   "line": 33,
+   "t": 503.53,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "社园",
+   "new": "啬园",
+   "level": "H",
+   "evidence": "08:39 同上",
+   "line": 34,
+   "t": 519.78,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "八彦",
+   "new": "八艳",
+   "level": "H",
+   "evidence": "08:39 秦淮八艳董小宛",
+   "line": 34,
+   "t": 519.78,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "冒皮江",
+   "new": "冒辟疆",
+   "level": "H",
+   "evidence": "08:39 才子冒辟疆",
+   "line": 34,
+   "t": 519.78,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "张柬纪念馆",
+   "new": "张謇纪念馆",
+   "level": "H",
+   "evidence": "09:30 张謇纪念馆",
+   "line": 37,
+   "t": 570.81,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "张戬",
+   "new": "张謇",
+   "level": "H",
+   "evidence": "09:30 同上",
+   "line": 37,
+   "t": 570.81,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "七战七节",
+   "new": "七战七捷",
+   "level": "H",
+   "evidence": "09:48 苏中七战七捷",
+   "line": 38,
+   "t": 588.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "谭的林",
+   "new": "谭震林",
+   "level": "H",
+   "evidence": "09:48 粟裕谭震林指挥",
+   "line": 38,
+   "t": 588.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "唐闸古镇",
+   "new": "唐闸古镇",
+   "level": "L",
+   "evidence": "10:08 标准唐闸，字幕写法待核",
+   "line": 39,
+   "t": 608.67,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "张戬",
+   "new": "张謇",
+   "level": "H",
+   "evidence": "10:08 同上",
+   "line": 39,
+   "t": 608.67,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "碧海银沙",
+   "new": "碧海银沙",
+   "level": "L",
+   "evidence": "10:46 启东沙滩名，写法待核",
+   "line": 42,
+   "t": 646.37,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "盆景园",
+   "new": "盆景园",
+   "level": "L",
+   "evidence": "11:14 南通盆景园，写法待核",
+   "line": 45,
+   "t": 674.78,
+   "valid": false,
+   "reject_reason": "空或未变"
+  }
+ ]
+}

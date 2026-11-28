@@ -1,0 +1,137 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "版纳",
+   "new": "版纳",
+   "level": "L",
+   "evidence": "00:00 英文为Xishuangbanna，疑为西双版纳简称，但字幕原样保留",
+   "line": 1,
+   "t": 0.13,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "小气孔",
+   "new": "小七孔",
+   "level": "H",
+   "evidence": "00:42 上下文与英文对照均为小七孔",
+   "line": 4,
+   "t": 42.78,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "官岭冰臼",
+   "new": "关岭冰臼",
+   "level": "H",
+   "evidence": "00:58 后文多次出现关岭冰臼，贵州关岭地名",
+   "line": 5,
+   "t": 58.32,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "南约假日酒店",
+   "new": "南悦假日酒店",
+   "level": "M",
+   "evidence": "01:18 后文第35行作南月假日，疑为南悦假日酒店",
+   "line": 6,
+   "t": 78.56,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "清明寺集",
+   "new": "黔明寺",
+   "level": "M",
+   "evidence": "01:18 贵阳甲秀楼附近有黔明寺，疑听错",
+   "line": 6,
+   "t": 78.56,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "酷安森林",
+   "new": "酷玩森林",
+   "level": "H",
+   "evidence": "02:45 前文第7行作酷玩森林，同一景点",
+   "line": 12,
+   "t": 165.72,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小气孔",
+   "new": "小七孔",
+   "level": "H",
+   "evidence": "04:05 同第4行，应为小七孔",
+   "line": 18,
+   "t": 245.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小气孔",
+   "new": "小七孔",
+   "level": "H",
+   "evidence": "04:13 同第4行，应为小七孔",
+   "line": 19,
+   "t": 253.74,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "利益酒店",
+   "new": "丽怡酒店",
+   "level": "M",
+   "evidence": "05:00 携程四钻酒店，疑为丽怡酒店",
+   "line": 22,
+   "t": 300.06,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "正川",
+   "new": "正穿",
+   "level": "M",
+   "evidence": "06:43 与反穿对应，应为正穿",
+   "line": 29,
+   "t": 403.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "董闸村",
+   "new": "董家村",
+   "level": "M",
+   "evidence": "07:52 后文第31行作董家村，同一村寨",
+   "line": 34,
+   "t": 472.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "南月假日",
+   "new": "南悦假日",
+   "level": "M",
+   "evidence": "08:11 与第6行南约假日对应，疑为南悦假日酒店",
+   "line": 35,
+   "t": 491.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "青云市集",
+   "new": "青云市集",
+   "level": "L",
+   "evidence": "08:26 贵阳有青云市集，保留原样存疑",
+   "line": 36,
+   "t": 506.74,
+   "valid": false,
+   "reject_reason": "空或未变"
+  }
+ ]
+}

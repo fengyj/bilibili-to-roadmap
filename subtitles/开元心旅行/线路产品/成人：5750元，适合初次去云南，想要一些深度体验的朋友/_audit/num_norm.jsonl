@@ -1,0 +1,13 @@
+{"rule": "md", "from": "六月十号", "to": "6月10号"}
+{"rule": "big", "from": "五千零三十七", "to": "5037"}
+{"rule": "big", "from": "五千", "to": "5000"}
+{"rule": "md", "from": "八月十八号", "to": "8月18号"}
+{"rule": "big", "from": "五千七百五", "to": "5750"}
+{"rule": "hundred", "from": "三百三", "to": "303"}
+{"rule": "time", "from": "一点", "to": "1点"}
+{"rule": "time", "from": "十一点", "to": "11点"}
+{"rule": "big", "from": "三千六", "to": "3600"}
+{"rule": "big", "from": "三千两百四", "to": "3240"}
+{"rule": "big", "from": "三千七", "to": "3700"}
+{"rule": "big", "from": "三千", "to": "3000"}
+{"rule": "hundred", "from": "一百二十", "to": "120"}

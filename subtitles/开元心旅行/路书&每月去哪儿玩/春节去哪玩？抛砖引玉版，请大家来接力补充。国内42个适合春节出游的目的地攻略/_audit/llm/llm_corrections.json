@@ -1,0 +1,1128 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "12月4号",
+   "new": "2月4号",
+   "level": "H",
+   "evidence": "00:47 烧录字幕为2月4号，春节申遗成功日期",
+   "line": 4,
+   "t": 47.68,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "一枪打出来",
+   "new": "一枪打出来",
+   "level": "L",
+   "evidence": "00:47 疑为'一下打出来'，但不确定",
+   "line": 4,
+   "t": 47.68,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "落下红",
+   "new": "落下闳",
+   "level": "H",
+   "evidence": "00:47 西汉天文学家落下闳，阆中人",
+   "line": 4,
+   "t": 47.68,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "青年盐都",
+   "new": "千年盐都",
+   "level": "H",
+   "evidence": "01:20 自贡为千年盐都",
+   "line": 6,
+   "t": 80.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "灯盏",
+   "new": "灯展",
+   "level": "H",
+   "evidence": "01:41 烧录字幕为灯展",
+   "line": 7,
+   "t": 101.58,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "无处其右",
+   "new": "无出其右",
+   "level": "H",
+   "evidence": "01:41 成语无出其右",
+   "line": 7,
+   "t": 101.58,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "厕所吐",
+   "new": "厕所兔",
+   "level": "H",
+   "evidence": "01:41 自贡盐帮菜厕所兔",
+   "line": 7,
+   "t": 101.58,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "新路桥",
+   "new": "新都桥",
+   "level": "H",
+   "evidence": "02:14 川西小环线新都桥",
+   "line": 9,
+   "t": 134.4,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "打谷冰川",
+   "new": "达古冰川",
+   "level": "H",
+   "evidence": "02:30 毕棚沟附近达古冰川",
+   "line": 10,
+   "t": 150.46,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "露书",
+   "new": "路书",
+   "level": "H",
+   "evidence": "02:30 合集名路书",
+   "line": 10,
+   "t": 150.46,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "你崩约会",
+   "new": "你崩约会的",
+   "level": "L",
+   "evidence": "02:47 疑为'云贵'相关，语义不通",
+   "line": 11,
+   "t": 167.55,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "黄小溪",
+   "new": "黄果树",
+   "level": "H",
+   "evidence": "03:02 贵州三大名片：黄果树、小七孔、西江千户苗寨",
+   "line": 12,
+   "t": 182.81,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小气孔",
+   "new": "小七孔",
+   "level": "H",
+   "evidence": "03:02 荔波小七孔",
+   "line": 12,
+   "t": 182.81,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "师长",
+   "new": "师长",
+   "level": "L",
+   "evidence": "03:11 疑为'水库'相关表述，不通",
+   "line": 13,
+   "t": 191.63,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "局长",
+   "new": "局长",
+   "level": "L",
+   "evidence": "03:11 疑为'枯水期'相关，不通",
+   "line": 13,
+   "t": 191.63,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "西江清湖苗寨",
+   "new": "西江千户苗寨",
+   "level": "H",
+   "evidence": "03:11 标准名西江千户苗寨",
+   "line": 13,
+   "t": 191.63,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "过渡沙县化",
+   "new": "过度商业化",
+   "level": "H",
+   "evidence": "03:26 语义为过度商业化",
+   "line": 14,
+   "t": 206.06,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "琅德苗寨",
+   "new": "郎德苗寨",
+   "level": "H",
+   "evidence": "03:26 黔东南郎德苗寨",
+   "line": 14,
+   "t": 206.06,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "边沙苗寨",
+   "new": "岜沙苗寨",
+   "level": "H",
+   "evidence": "03:26 从江岜沙苗寨，合法持枪",
+   "line": 14,
+   "t": 206.06,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "造心洞寨",
+   "new": "肇兴侗寨",
+   "level": "M",
+   "evidence": "03:26 黔东南肇兴侗寨",
+   "line": 14,
+   "t": 206.06,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "新日万峰林",
+   "new": "兴义万峰林",
+   "level": "H",
+   "evidence": "03:41 万峰林在兴义",
+   "line": 15,
+   "t": 221.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "想开了",
+   "new": "盛开了",
+   "level": "M",
+   "evidence": "03:56 油菜花盛开",
+   "line": 16,
+   "t": 236.96,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大地丽江",
+   "new": "大理丽江",
+   "level": "H",
+   "evidence": "04:29 云南黄金线大理丽江",
+   "line": 18,
+   "t": 269.43,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "西伯尼亚",
+   "new": "西伯利亚",
+   "level": "H",
+   "evidence": "04:29 西伯利亚海鸥",
+   "line": 18,
+   "t": 269.43,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "巴拉格中",
+   "new": "巴拉格宗",
+   "level": "M",
+   "evidence": "04:45 香格里拉巴拉格宗",
+   "line": 19,
+   "t": 285.37,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "米勒",
+   "new": "弥勒",
+   "level": "H",
+   "evidence": "05:02 滇东南弥勒",
+   "line": 20,
+   "t": 302.85,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "原阳梯田",
+   "new": "元阳梯田",
+   "level": "H",
+   "evidence": "05:18 世界遗产元阳梯田",
+   "line": 21,
+   "t": 318.97,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "西双版纳县",
+   "new": "西双版纳",
+   "level": "H",
+   "evidence": "05:35 多字'县'",
+   "line": 22,
+   "t": 335.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "芒市县",
+   "new": "芒市",
+   "level": "H",
+   "evidence": "05:35 多字'县'",
+   "line": 22,
+   "t": 335.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "赏雪管雪",
+   "new": "赏雪玩雪",
+   "level": "M",
+   "evidence": "06:09 语义为玩雪",
+   "line": 24,
+   "t": 369.12,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "马丁尔冰问",
+   "new": "马迭尔冰棍",
+   "level": "H",
+   "evidence": "06:36 哈尔滨中央大街马迭尔冰棍",
+   "line": 26,
+   "t": 396.58,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "开源闭原",
+   "new": "开园闭园",
+   "level": "H",
+   "evidence": "06:53 冰雪大世界开园闭园",
+   "line": 27,
+   "t": 413.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "马拉爬栗",
+   "new": "马拉爬犁",
+   "level": "H",
+   "evidence": "07:24 东北雪上项目马拉爬犁",
+   "line": 29,
+   "t": 444.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "打冰喀",
+   "new": "打冰嘎",
+   "level": "H",
+   "evidence": "07:24 东北打冰嘎",
+   "line": 29,
+   "t": 444.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "宁海雪原",
+   "new": "林海雪原",
+   "level": "H",
+   "evidence": "07:24 林海雪原",
+   "line": 29,
+   "t": 444.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "静博湖",
+   "new": "镜泊湖",
+   "level": "H",
+   "evidence": "07:50 牡丹江镜泊湖",
+   "line": 31,
+   "t": 470.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "亚东会",
+   "new": "亚冬会",
+   "level": "H",
+   "evidence": "08:12 亚洲冬季运动会",
+   "line": 33,
+   "t": 492.96,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "静静湖湖",
+   "new": "镜泊湖",
+   "level": "H",
+   "evidence": "08:12 镜泊湖",
+   "line": 33,
+   "t": 492.96,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "漠河县",
+   "new": "漠河",
+   "level": "M",
+   "evidence": "08:24 漠河市，多字'县'",
+   "line": 34,
+   "t": 504.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "北洪村",
+   "new": "北红村",
+   "level": "H",
+   "evidence": "08:24 漠河北红村",
+   "line": 34,
+   "t": 504.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "鄂文克",
+   "new": "鄂温克",
+   "level": "H",
+   "evidence": "08:24 鄂温克驯鹿园",
+   "line": 34,
+   "t": 504.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "南方蓝土豆",
+   "new": "南方小土豆",
+   "level": "H",
+   "evidence": "09:24 网络语南方小土豆",
+   "line": 38,
+   "t": 564.94,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "百达湖",
+   "new": "北大湖",
+   "level": "H",
+   "evidence": "09:33 吉林北大湖度假区",
+   "line": 39,
+   "t": 573.29,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "亡命急",
+   "new": "高级",
+   "level": "M",
+   "evidence": "09:40 初中高级雪道",
+   "line": 40,
+   "t": 580.41,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "巨龙火山温泉",
+   "new": "聚龙火山温泉",
+   "level": "H",
+   "evidence": "10:17 长白山聚龙火山温泉",
+   "line": 43,
+   "t": 617.23,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "汉达山",
+   "new": "汉拿山",
+   "level": "H",
+   "evidence": "10:17 万达度假区汉拿山温泉",
+   "line": 43,
+   "t": 617.23,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "使里雾凇长廊",
+   "new": "十里雾凇长廊",
+   "level": "H",
+   "evidence": "10:32 吉林市十里雾凇长廊",
+   "line": 44,
+   "t": 632.89,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "水色",
+   "new": "水色",
+   "level": "L",
+   "evidence": "10:32 疑为漂流名，不确定",
+   "line": 44,
+   "t": 632.89,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "三农架",
+   "new": "神农架",
+   "level": "H",
+   "evidence": "10:48 湖北神农架林区",
+   "line": 45,
+   "t": 648.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "综合天宴",
+   "new": "中和国际",
+   "level": "L",
+   "evidence": "11:05 神农架滑雪场名，不确定",
+   "line": 46,
+   "t": 665.72,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "王炸街",
+   "new": "王炸级",
+   "level": "M",
+   "evidence": "11:21 王炸级目的地",
+   "line": 47,
+   "t": 681.78,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "人文机电",
+   "new": "人文积淀",
+   "level": "M",
+   "evidence": "11:21 人文积淀",
+   "line": 47,
+   "t": 681.78,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五爱景区",
+   "new": "5A景区",
+   "level": "H",
+   "evidence": "11:21 5A景区",
+   "line": 47,
+   "t": 681.78,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "剩在石灶像",
+   "new": "胜在石雕像",
+   "level": "M",
+   "evidence": "11:38 胜在石雕像数量",
+   "line": 48,
+   "t": 698.32,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "前山",
+   "new": "前三",
+   "level": "M",
+   "evidence": "12:10 排进全国前三",
+   "line": 50,
+   "t": 730.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "路易古城",
+   "new": "洛邑古城",
+   "level": "H",
+   "evidence": "12:10 洛阳洛邑古城",
+   "line": 50,
+   "t": 730.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "天子加六",
+   "new": "天子驾六",
+   "level": "H",
+   "evidence": "12:56 洛阳天子驾六博物馆",
+   "line": 53,
+   "t": 776.49,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "身在苏杭藏在北芒",
+   "new": "生在苏杭葬在北邙",
+   "level": "H",
+   "evidence": "12:56 俗语生在苏杭葬在北邙",
+   "line": 53,
+   "t": 776.49,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "鹤壁曹哥",
+   "new": "鹤壁朝歌",
+   "level": "M",
+   "evidence": "13:16 鹤壁朝歌，淇县",
+   "line": 54,
+   "t": 796.17,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "射火",
+   "new": "社火",
+   "level": "H",
+   "evidence": "13:16 浚县古庙会社火",
+   "line": 54,
+   "t": 796.17,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "云岗石窟",
+   "new": "云冈石窟",
+   "level": "H",
+   "evidence": "13:39 大同云冈石窟",
+   "line": 55,
+   "t": 819.64,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "基剑狂魔",
+   "new": "基建狂魔",
+   "level": "H",
+   "evidence": "13:39 基建狂魔",
+   "line": 55,
+   "t": 819.64,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "国之中",
+   "new": "国宝",
+   "level": "L",
+   "evidence": "13:56 疑为'国宝'，不确定",
+   "line": 56,
+   "t": 836.34,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "宝华岩寺",
+   "new": "华严寺",
+   "level": "H",
+   "evidence": "13:56 大同华严寺",
+   "line": 56,
+   "t": 836.34,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "古剑",
+   "new": "古建",
+   "level": "H",
+   "evidence": "13:56 古建彩塑壁画",
+   "line": 56,
+   "t": 836.34,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "彩树",
+   "new": "彩塑",
+   "level": "H",
+   "evidence": "13:56 华严寺彩塑",
+   "line": 56,
+   "t": 836.34,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "牧齿观音",
+   "new": "木雕观音",
+   "level": "L",
+   "evidence": "13:56 疑为木雕观音，不确定",
+   "line": 56,
+   "t": 836.34,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "曾震罗",
+   "new": "郑振铎",
+   "level": "H",
+   "evidence": "13:56 郑振铎赞东方维纳斯",
+   "line": 56,
+   "t": 836.34,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "东方维大寺",
+   "new": "东方维纳斯",
+   "level": "H",
+   "evidence": "14:12 东方维纳斯",
+   "line": 57,
+   "t": 852.68,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "辽津建筑",
+   "new": "辽金建筑",
+   "level": "H",
+   "evidence": "14:12 辽金建筑",
+   "line": 57,
+   "t": 852.68,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "彩书",
+   "new": "彩塑",
+   "level": "H",
+   "evidence": "14:12 善化寺彩塑",
+   "line": 57,
+   "t": 852.68,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "起伏的法会",
+   "new": "祈福的法会",
+   "level": "H",
+   "evidence": "14:12 祈福法会",
+   "line": 57,
+   "t": 852.68,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "满世烟火气",
+   "new": "满是烟火气",
+   "level": "M",
+   "evidence": "14:36 满是烟火气",
+   "line": 58,
+   "t": 876.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "吉的古建",
+   "new": "级的古建",
+   "level": "M",
+   "evidence": "14:36 王炸级的古建",
+   "line": 58,
+   "t": 876.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三花聚岭五器草原",
+   "new": "三花聚顶五气朝元",
+   "level": "L",
+   "evidence": "15:39 疑为道教术语，不确定",
+   "line": 63,
+   "t": 939.75,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "大泥江",
+   "new": "大漓江",
+   "level": "M",
+   "evidence": "15:57 漓江全程",
+   "line": 64,
+   "t": 957.53,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小丽江",
+   "new": "小漓江",
+   "level": "H",
+   "evidence": "15:57 不要小漓江",
+   "line": 64,
+   "t": 957.53,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "喀斯的地貌",
+   "new": "喀斯特地貌",
+   "level": "H",
+   "evidence": "15:57 喀斯特地貌",
+   "line": 64,
+   "t": 957.53,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "怪岩",
+   "new": "冠岩",
+   "level": "H",
+   "evidence": "15:57 桂林冠岩",
+   "line": 64,
+   "t": 957.53,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "泸地岩",
+   "new": "芦笛岩",
+   "level": "H",
+   "evidence": "15:57 桂林芦笛岩",
+   "line": 64,
+   "t": 957.53,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "牛三姐大观园",
+   "new": "刘三姐大观园",
+   "level": "M",
+   "evidence": "16:15 刘三姐大观园",
+   "line": 65,
+   "t": 975.85,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "卖淫器和鸡婚",
+   "new": "卖银器和结婚",
+   "level": "L",
+   "evidence": "16:15 疑为卖银器，不确定",
+   "line": 65,
+   "t": 975.85,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "玉龙河",
+   "new": "遇龙河",
+   "level": "H",
+   "evidence": "16:15 阳朔遇龙河漂流",
+   "line": 65,
+   "t": 975.85,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "玉龙河",
+   "new": "遇龙河",
+   "level": "H",
+   "evidence": "16:34 遇龙河漂流",
+   "line": 66,
+   "t": 994.57,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "蓟马",
+   "new": "骥马",
+   "level": "H",
+   "evidence": "16:34 遇龙河骥马段",
+   "line": 66,
+   "t": 994.57,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "农机梯田",
+   "new": "龙脊梯田",
+   "level": "H",
+   "evidence": "16:49 桂林龙脊梯田",
+   "line": 67,
+   "t": 1009.41,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "退而去刺崇左",
+   "new": "退而求其次崇左",
+   "level": "L",
+   "evidence": "16:49 疑为退而求其次，不确定",
+   "line": 67,
+   "t": 1009.41,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "白头叶核",
+   "new": "白头叶猴",
+   "level": "H",
+   "evidence": "17:08 崇左白头叶猴保护区",
+   "line": 68,
+   "t": 1028.49,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "华山岩化",
+   "new": "花山岩画",
+   "level": "H",
+   "evidence": "17:23 广西世界文化遗产花山岩画",
+   "line": 69,
+   "t": 1043.71,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "渭洲岛",
+   "new": "涠洲岛",
+   "level": "H",
+   "evidence": "17:23 北海涠洲岛",
+   "line": 69,
+   "t": 1043.71,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "最彪的岛",
+   "new": "最大的岛",
+   "level": "M",
+   "evidence": "17:23 广西最大的岛",
+   "line": 69,
+   "t": 1043.71,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "广福地区",
+   "new": "广府地区",
+   "level": "H",
+   "evidence": "17:45 广府地区",
+   "line": 71,
+   "t": 1065.96,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "尹姥爷",
+   "new": "迎老爷",
+   "level": "H",
+   "evidence": "18:01 潮汕迎老爷",
+   "line": 72,
+   "t": 1081.56,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "莺",
+   "new": "英歌",
+   "level": "H",
+   "evidence": "18:01 潮汕英歌舞",
+   "line": 72,
+   "t": 1081.56,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "五鱼",
+   "new": "舞鱼",
+   "level": "H",
+   "evidence": "18:01 舞鱼舞龙",
+   "line": 72,
+   "t": 1081.56,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "东广潮汕古城",
+   "new": "潮州古城",
+   "level": "H",
+   "evidence": "18:25 潮州古城",
+   "line": 74,
+   "t": 1105.66,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "海龙公祠",
+   "new": "韩文公祠",
+   "level": "H",
+   "evidence": "18:25 潮州韩文公祠",
+   "line": 74,
+   "t": 1105.66,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "广福地区",
+   "new": "广府地区",
+   "level": "H",
+   "evidence": "18:41 广府地区",
+   "line": 75,
+   "t": 1121.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "惠州",
+   "new": "佛山",
+   "level": "L",
+   "evidence": "18:41 疑为佛山，不确定",
+   "line": 75,
+   "t": 1121.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "云武村",
+   "new": "蟳埔村",
+   "level": "H",
+   "evidence": "19:13 泉州蟳埔村簪花",
+   "line": 77,
+   "t": 1153.37,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "张华为",
+   "new": "蟳埔",
+   "level": "L",
+   "evidence": "19:29 疑为蟳埔相关，不确定",
+   "line": 78,
+   "t": 1169.37,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "南生",
+   "new": "南音",
+   "level": "L",
+   "evidence": "19:29 疑为南音，不确定",
+   "line": 78,
+   "t": 1169.37,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "天河宫",
+   "new": "天后宫",
+   "level": "H",
+   "evidence": "19:29 泉州天后宫",
+   "line": 78,
+   "t": 1169.37,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "闽开源博物馆",
+   "new": "闽台缘博物馆",
+   "level": "H",
+   "evidence": "19:29 泉州闽台缘博物馆",
+   "line": 78,
+   "t": 1169.37,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "城祥灯会",
+   "new": "城墙灯会",
+   "level": "H",
+   "evidence": "20:08 西安城墙灯会",
+   "line": 80,
+   "t": 1208.97,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大唐灯具城",
+   "new": "大唐不夜城",
+   "level": "H",
+   "evidence": "20:08 西安大唐不夜城",
+   "line": 80,
+   "t": 1208.97,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "老尼克湖",
+   "new": "老里克湖",
+   "level": "H",
+   "evidence": "20:41 吉林老里克湖",
+   "line": 82,
+   "t": 1241.78,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "玩前灾后灾",
+   "new": "玩雪",
+   "level": "L",
+   "evidence": "20:41 疑为玩雪相关，不通",
+   "line": 82,
+   "t": 1241.78,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "椰风海运",
+   "new": "椰风海韵",
+   "level": "H",
+   "evidence": "21:20 椰风海韵",
+   "line": 84,
+   "t": 1280.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "临水",
+   "new": "陵水",
+   "level": "H",
+   "evidence": "21:20 海南陵水",
+   "line": 84,
+   "t": 1280.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "采鲜的香菜",
+   "new": "踩线的先遣",
+   "level": "L",
+   "evidence": "21:48 疑为踩线先遣，不确定",
+   "line": 86,
+   "t": 1308.84,
+   "valid": true
+  }
+ ]
+}

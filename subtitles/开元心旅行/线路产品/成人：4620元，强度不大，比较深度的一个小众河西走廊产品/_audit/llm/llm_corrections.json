@@ -1,0 +1,609 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "洞尼博士",
+   "new": "冻梨博士",
+   "level": "H",
+   "evidence": "00:00 烧录字幕作冻梨博士",
+   "line": 1,
+   "t": 0.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "青徒步",
+   "new": "轻徒步",
+   "level": "H",
+   "evidence": "00:00 标题与烧录字幕均为轻徒步",
+   "line": 1,
+   "t": 0.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "观岭兵就",
+   "new": "关岭冰臼",
+   "level": "M",
+   "evidence": "00:28 烧录字幕作关岭冰臼",
+   "line": 3,
+   "t": 28.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "漫长于孤寂",
+   "new": "漫长与孤寂",
+   "level": "H",
+   "evidence": "00:28 于应为与",
+   "line": 3,
+   "t": 28.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "京东南",
+   "new": "晋东南",
+   "level": "H",
+   "evidence": "00:44 烧录字幕作晋东南",
+   "line": 4,
+   "t": 44.56,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "青土木",
+   "new": "轻徒步",
+   "level": "H",
+   "evidence": "00:59 板块名应为轻徒步",
+   "line": 5,
+   "t": 59.74,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "乌梢岭",
+   "new": "乌鞘岭",
+   "level": "H",
+   "evidence": "01:18 标准写法乌鞘岭",
+   "line": 7,
+   "t": 78.44,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "悬壁长城",
+   "new": "悬臂长城",
+   "level": "M",
+   "evidence": "01:18 烧录字幕作悬臂长城",
+   "line": 7,
+   "t": 78.44,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "官防体系",
+   "new": "关防体系",
+   "level": "H",
+   "evidence": "01:18 烧录字幕作关防体系",
+   "line": 7,
+   "t": 78.44,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "亚轴",
+   "new": "雅丹",
+   "level": "M",
+   "evidence": "01:18 疑为雅丹地貌",
+   "line": 7,
+   "t": 78.44,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "历史不是写的",
+   "new": "历史博士写的",
+   "level": "M",
+   "evidence": "01:45 烧录字幕作历史博士写的",
+   "line": 8,
+   "t": 105.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "评济",
+   "new": "平季",
+   "level": "M",
+   "evidence": "02:04 与旺季淡季对应",
+   "line": 9,
+   "t": 124.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "携程三段",
+   "new": "携程三钻",
+   "level": "M",
+   "evidence": "02:19 酒店钻级",
+   "line": 10,
+   "t": 139.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "寄送机",
+   "new": "接送机",
+   "level": "H",
+   "evidence": "02:19 接送机",
+   "line": 10,
+   "t": 139.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "乌哨岭",
+   "new": "乌鞘岭",
+   "level": "H",
+   "evidence": "02:33 标准写法乌鞘岭",
+   "line": 11,
+   "t": 153.63,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "第二街",
+   "new": "第二阶梯",
+   "level": "H",
+   "evidence": "02:33 阶梯分界线",
+   "line": 11,
+   "t": 153.63,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "汉民长",
+   "new": "汉明长城",
+   "level": "M",
+   "evidence": "02:50 汉长城与明长城",
+   "line": 12,
+   "t": 170.25,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "原南新铁路",
+   "new": "兰新铁路",
+   "level": "H",
+   "evidence": "02:50 兰新铁路",
+   "line": 12,
+   "t": 170.25,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "天津山石窟",
+   "new": "天梯山石窟",
+   "level": "H",
+   "evidence": "03:20 武威天梯山石窟",
+   "line": 14,
+   "t": 200.39,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "北梁",
+   "new": "北凉",
+   "level": "H",
+   "evidence": "03:20 十六国北凉",
+   "line": 14,
+   "t": 200.39,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "高山谈要",
+   "new": "高僧昙曜",
+   "level": "M",
+   "evidence": "03:20 昙曜开凿石窟",
+   "line": 14,
+   "t": 200.39,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "扬州工匠",
+   "new": "凉州工匠",
+   "level": "M",
+   "evidence": "03:20 凉州模式",
+   "line": 14,
+   "t": 200.39,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "扬州模式",
+   "new": "凉州模式",
+   "level": "H",
+   "evidence": "03:20 凉州模式",
+   "line": 14,
+   "t": 200.39,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "天津山石窟",
+   "new": "天梯山石窟",
+   "level": "H",
+   "evidence": "03:35 天梯山石窟",
+   "line": 15,
+   "t": 215.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "鸠木罗石寺",
+   "new": "鸠摩罗什寺",
+   "level": "H",
+   "evidence": "03:35 武威鸠摩罗什寺",
+   "line": 15,
+   "t": 215.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "鸠木罗石",
+   "new": "鸠摩罗什",
+   "level": "H",
+   "evidence": "03:51 鸠摩罗什",
+   "line": 16,
+   "t": 231.08,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四个河尚四条河",
+   "new": "四个和尚四条河",
+   "level": "M",
+   "evidence": "03:51 谐音梗",
+   "line": 16,
+   "t": 231.08,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "工航与天马明珠",
+   "new": "公航旅天马明珠",
+   "level": "M",
+   "evidence": "04:07 酒店名",
+   "line": 17,
+   "t": 247.16,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "携程四转",
+   "new": "携程四钻",
+   "level": "M",
+   "evidence": "04:07 钻级",
+   "line": 17,
+   "t": 247.16,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "七小龙海",
+   "new": "柴龙沟海",
+   "level": "L",
+   "evidence": "04:17 疑为柴龙沟海",
+   "line": 18,
+   "t": 257.92,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "柴小龙海",
+   "new": "柴龙沟海",
+   "level": "L",
+   "evidence": "04:17 疑为柴龙沟海",
+   "line": 18,
+   "t": 257.92,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "犀流",
+   "new": "溪流",
+   "level": "H",
+   "evidence": "04:31 草原森林溪流",
+   "line": 19,
+   "t": 271.46,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "彩铃",
+   "new": "彩林",
+   "level": "H",
+   "evidence": "04:31 入秋彩林",
+   "line": 19,
+   "t": 271.46,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "张益",
+   "new": "张掖",
+   "level": "H",
+   "evidence": "04:48 张掖",
+   "line": 20,
+   "t": 288.4,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "返乡旅游",
+   "new": "反向旅游",
+   "level": "M",
+   "evidence": "05:02 反向旅游",
+   "line": 21,
+   "t": 302.99,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "彩色秋陵",
+   "new": "彩色丘陵",
+   "level": "M",
+   "evidence": "05:02 丹霞彩色丘陵",
+   "line": 21,
+   "t": 302.99,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "张国毕易",
+   "new": "张掖古称",
+   "level": "L",
+   "evidence": "05:30 疑为张掖古称",
+   "line": 23,
+   "t": 330.83,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "君怡珍品",
+   "new": "君悦臻品",
+   "level": "L",
+   "evidence": "05:30 酒店名",
+   "line": 23,
+   "t": 330.83,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "仙村三传",
+   "new": "携程三钻",
+   "level": "M",
+   "evidence": "05:30 钻级",
+   "line": 23,
+   "t": 330.83,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "玉户族",
+   "new": "裕固族",
+   "level": "H",
+   "evidence": "05:46 裕固族风情",
+   "line": 24,
+   "t": 346.71,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "天山山石窟",
+   "new": "天梯山石窟",
+   "level": "H",
+   "evidence": "06:01 天梯山石窟",
+   "line": 25,
+   "t": 361.97,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "林松谢骨",
+   "new": "林松薤谷",
+   "level": "L",
+   "evidence": "06:01 疑为林松薤谷",
+   "line": 25,
+   "t": 361.97,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "林松谢骨",
+   "new": "林松薤谷",
+   "level": "L",
+   "evidence": "06:17 疑为林松薤谷",
+   "line": 26,
+   "t": 377.59,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "彩灵",
+   "new": "彩林",
+   "level": "H",
+   "evidence": "06:17 彩林漫山",
+   "line": 26,
+   "t": 377.59,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "藏船佛叫经帆",
+   "new": "藏传佛教经幡",
+   "level": "M",
+   "evidence": "06:34 经幡",
+   "line": 27,
+   "t": 394.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "欣受",
+   "new": "感受",
+   "level": "M",
+   "evidence": "06:34 感受多元文化",
+   "line": 27,
+   "t": 394.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "爬山三天石窟",
+   "new": "爬上三十三天石窟",
+   "level": "M",
+   "evidence": "06:34 马蹄寺三十三天石窟",
+   "line": 27,
+   "t": 394.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "史内尼塑",
+   "new": "室内泥塑",
+   "level": "M",
+   "evidence": "07:07 室内泥塑卧佛",
+   "line": 29,
+   "t": 427.07,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "原世主霍布列",
+   "new": "元世祖忽必烈",
+   "level": "M",
+   "evidence": "07:07 忽必烈降生地",
+   "line": 29,
+   "t": 427.07,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "尽晚",
+   "new": "今晚",
+   "level": "H",
+   "evidence": "07:22 今晚破个例",
+   "line": 30,
+   "t": 442.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "甘肃的那个粟",
+   "new": "甘肃的那个肃",
+   "level": "H",
+   "evidence": "07:22 肃州",
+   "line": 30,
+   "t": 442.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "康博酒店",
+   "new": "康铂酒店",
+   "level": "L",
+   "evidence": "07:22 酒店名",
+   "line": 30,
+   "t": 442.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "观程",
+   "new": "关城",
+   "level": "H",
+   "evidence": "07:52 嘉峪关关城",
+   "line": 32,
+   "t": 472.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "明月景区",
+   "new": "鸣沙山月牙泉景区",
+   "level": "M",
+   "evidence": "08:23 鸣沙山月牙泉",
+   "line": 34,
+   "t": 503.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "约登酒店",
+   "new": "悦敦酒店",
+   "level": "L",
+   "evidence": "08:38 酒店名",
+   "line": 35,
+   "t": 518.43,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "洪",
+   "new": "红",
+   "level": "M",
+   "evidence": "08:52 乌兰湖的红",
+   "line": 36,
+   "t": 532.59,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "耸略",
+   "new": "耸立",
+   "level": "M",
+   "evidence": "09:08 耸立",
+   "line": 37,
+   "t": 548.32,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "风水",
+   "new": "烽燧",
+   "level": "M",
+   "evidence": "09:08 文化遗迹烽燧",
+   "line": 37,
+   "t": 548.32,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "周热",
+   "new": "中午热",
+   "level": "M",
+   "evidence": "09:24 中午不冷",
+   "line": 38,
+   "t": 564.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "饭团",
+   "new": "散团",
+   "level": "M",
+   "evidence": "09:39 散团",
+   "line": 39,
+   "t": 579.32,
+   "valid": true
+  }
+ ]
+}

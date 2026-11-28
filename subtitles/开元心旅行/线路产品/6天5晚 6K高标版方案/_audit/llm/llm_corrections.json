@@ -1,0 +1,410 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "关心之旅",
+   "new": "观星之旅",
+   "level": "H",
+   "evidence": "00:51 上下文为宁夏沙漠观星主题",
+   "line": 4,
+   "t": 51.78,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "6200多天五晚",
+   "new": "6天5晚",
+   "level": "H",
+   "evidence": "01:00 标题与烧录字幕均为6天5晚",
+   "line": 5,
+   "t": 60.1,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "观心",
+   "new": "观星",
+   "level": "H",
+   "evidence": "01:07 上下文观星小课堂",
+   "line": 6,
+   "t": 67.41,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "微徒地",
+   "new": "微徒步",
+   "level": "H",
+   "evidence": "01:07 后文沙漠微徒步",
+   "line": 6,
+   "t": 67.41,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "沙海驼陵",
+   "new": "沙海驼铃",
+   "level": "H",
+   "evidence": "01:07 烧录字幕为沙海驼铃",
+   "line": 6,
+   "t": 67.41,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五转凯悦嘉轩",
+   "new": "五钻凯悦嘉轩",
+   "level": "H",
+   "evidence": "01:24 烧录字幕为五钻",
+   "line": 7,
+   "t": 84.35,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大悦城",
+   "new": "大阅城",
+   "level": "H",
+   "evidence": "01:24 烧录字幕为大阅城商圈",
+   "line": 7,
+   "t": 84.35,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "早晚娘",
+   "new": "早晚凉",
+   "level": "H",
+   "evidence": "01:49 烧录字幕为早晚凉",
+   "line": 8,
+   "t": 109.64,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "踏片",
+   "new": "拓片",
+   "level": "H",
+   "evidence": "02:10 贺兰石拓片",
+   "line": 10,
+   "t": 130.5,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "首座",
+   "new": "手作",
+   "level": "M",
+   "evidence": "02:10 烧录字幕为贺兰石拓片画的首作，疑为手作",
+   "line": 10,
+   "t": 130.5,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "108塔",
+   "new": "一百零八塔",
+   "level": "M",
+   "evidence": "02:52 黄河大峡谷景点为一百零八塔",
+   "line": 13,
+   "t": 172.49,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "关心",
+   "new": "观星",
+   "level": "H",
+   "evidence": "03:25 天文学会老师带观星",
+   "line": 15,
+   "t": 205.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "十之光",
+   "new": "十之光",
+   "level": "L",
+   "evidence": "03:39 疑为星光房/玻璃房名称，拿不准",
+   "line": 16,
+   "t": 219.76,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "鞋程",
+   "new": "携程",
+   "level": "H",
+   "evidence": "04:02 上下文为携程价格",
+   "line": 17,
+   "t": 242.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "公具房",
+   "new": "工具房",
+   "level": "M",
+   "evidence": "04:38 疑为工具房可充电",
+   "line": 19,
+   "t": 278.45,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "充如是",
+   "new": "充电",
+   "level": "M",
+   "evidence": "04:38 语义为充电",
+   "line": 19,
+   "t": 278.45,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "邻地",
+   "new": "营地",
+   "level": "H",
+   "evidence": "04:54 营地有wifi",
+   "line": 20,
+   "t": 294.91,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "无步步徒步",
+   "new": "微徒步",
+   "level": "M",
+   "evidence": "05:24 前文沙漠微徒步",
+   "line": 22,
+   "t": 324.53,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "沙滩",
+   "new": "沙丘",
+   "level": "M",
+   "evidence": "05:24 翻越沙丘更通顺",
+   "line": 22,
+   "t": 324.53,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "宝藏越野车",
+   "new": "保障越野车",
+   "level": "M",
+   "evidence": "05:50 后文全程保藏疑为保障",
+   "line": 23,
+   "t": 350.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "保藏",
+   "new": "保障",
+   "level": "H",
+   "evidence": "05:50 全程保障",
+   "line": 23,
+   "t": 350.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "制沙",
+   "new": "治沙",
+   "level": "H",
+   "evidence": "06:08 治沙研究所",
+   "line": 25,
+   "t": 368.02,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "冲浪",
+   "new": "冲沙",
+   "level": "H",
+   "evidence": "06:24 沙坡头项目为冲沙",
+   "line": 26,
+   "t": 384.94,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "风捡游轮",
+   "new": "风帆游轮",
+   "level": "M",
+   "evidence": "07:01 疑为风帆游轮",
+   "line": 28,
+   "t": 421.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "沙海驼林",
+   "new": "沙海驼铃",
+   "level": "H",
+   "evidence": "07:07 烧录字幕为沙海驼铃",
+   "line": 29,
+   "t": 427.63,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小尖尖",
+   "new": "小尖尖",
+   "level": "L",
+   "evidence": "07:07 疑为房型名，拿不准",
+   "line": 29,
+   "t": 427.63,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "三碗五赚",
+   "new": "三晚五钻",
+   "level": "H",
+   "evidence": "08:43 银川三晚五钻酒店",
+   "line": 36,
+   "t": 523.31,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "菠罗哥",
+   "new": "摩洛哥",
+   "level": "H",
+   "evidence": "08:43 前文摩洛哥帐篷",
+   "line": 36,
+   "t": 523.31,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "十之光",
+   "new": "十之光",
+   "level": "L",
+   "evidence": "09:06 疑为星光房名称，拿不准",
+   "line": 37,
+   "t": 546.19,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "三k的沙漠驼铃",
+   "new": "沙海驼铃",
+   "level": "M",
+   "evidence": "09:06 酒店名沙海驼铃",
+   "line": 37,
+   "t": 546.19,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "正北堡",
+   "new": "镇北堡",
+   "level": "H",
+   "evidence": "09:21 镇北堡西部影城",
+   "line": 38,
+   "t": 561.7,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "踏片",
+   "new": "拓片",
+   "level": "H",
+   "evidence": "09:21 贺兰石拓片",
+   "line": 38,
+   "t": 561.7,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "沙漠歌喉晚会",
+   "new": "沙漠篝火晚会",
+   "level": "H",
+   "evidence": "09:21 前文篝火晚会",
+   "line": 38,
+   "t": 561.7,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "麦方格",
+   "new": "麦草方格",
+   "level": "H",
+   "evidence": "09:40 麦草方格治沙",
+   "line": 39,
+   "t": 580.04,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "自沙",
+   "new": "治沙",
+   "level": "H",
+   "evidence": "09:40 治沙活动",
+   "line": 39,
+   "t": 580.04,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "套摄",
+   "new": "套票",
+   "level": "H",
+   "evidence": "09:40 299套票",
+   "line": 39,
+   "t": 580.04,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "水洞沟物",
+   "new": "水洞沟",
+   "level": "H",
+   "evidence": "09:40 多字",
+   "line": 39,
+   "t": 580.04,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "不喊",
+   "new": "不含",
+   "level": "H",
+   "evidence": "09:40 不含餐",
+   "line": 39,
+   "t": 580.04,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "第一碗",
+   "new": "第一晚",
+   "level": "H",
+   "evidence": "09:59 第一晚帐篷",
+   "line": 40,
+   "t": 599.41,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "第二碗",
+   "new": "第二晚",
+   "level": "H",
+   "evidence": "09:59 第二晚小火锅",
+   "line": 40,
+   "t": 599.41,
+   "valid": true
+  }
+ ]
+}

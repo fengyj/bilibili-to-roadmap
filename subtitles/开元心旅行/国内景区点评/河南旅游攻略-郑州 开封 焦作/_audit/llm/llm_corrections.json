@@ -1,0 +1,77 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "飞黄旅游区",
+   "new": "飞黄旅游区",
+   "level": "L",
+   "evidence": "02:58 疑为浮戏山或飞黄景区，字幕与烧录一致，暂存疑",
+   "line": 16,
+   "t": 178.32,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "一个英雄富豪墓",
+   "new": "一个英豪墓",
+   "level": "L",
+   "evidence": "03:46 疑为巩义宋陵或某名人墓，语义不通",
+   "line": 19,
+   "t": 226.6,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "皇帝千古情",
+   "new": "黄帝千古情",
+   "level": "H",
+   "evidence": "05:23 上下文为黄帝故里、轩辕黄帝，应为黄帝",
+   "line": 26,
+   "t": 323.29,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "打包平的",
+   "new": "打包评的",
+   "level": "M",
+   "evidence": "08:04 疑为打包评五A，语音近音",
+   "line": 37,
+   "t": 484.5,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "神龙",
+   "new": "神农",
+   "level": "H",
+   "evidence": "08:04 前文为神农山，此处应为神农山",
+   "line": 37,
+   "t": 484.5,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "城市太极",
+   "new": "陈氏太极",
+   "level": "M",
+   "evidence": "08:39 陈家沟为陈氏太极拳发源地，疑听错",
+   "line": 40,
+   "t": 519.81,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "雍正治水",
+   "new": "雍正治水",
+   "level": "L",
+   "evidence": "08:39 嘉应观为雍正治黄，治水可通，暂不改",
+   "line": 40,
+   "t": 519.81,
+   "valid": false,
+   "reject_reason": "空或未变"
+  }
+ ]
+}

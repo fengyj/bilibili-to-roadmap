@@ -1,0 +1,205 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "一湖一心",
+   "new": "一湖一星",
+   "level": "H",
+   "evidence": "00:00 英文与烧录字幕均为“一湖一星一海”，星指西昌卫星基地",
+   "line": 1,
+   "t": 0.25,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "互操作月",
+   "new": "互抄作业",
+   "level": "H",
+   "evidence": "00:15 烧录字幕为“互抄作业”，ASR误听",
+   "line": 2,
+   "t": 15.97,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小卤猪",
+   "new": "小乳猪",
+   "level": "H",
+   "evidence": "00:32 烧录字幕为“彝族小乳猪烧烤”",
+   "line": 3,
+   "t": 32.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "光福寺",
+   "new": "光福寺",
+   "level": "L",
+   "evidence": "00:48 泸山古刹名待核，暂存疑",
+   "line": 4,
+   "t": 48.75,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "按点火箭",
+   "new": "按点火键",
+   "level": "M",
+   "evidence": "01:21 烧录字幕为“按点火键”",
+   "line": 6,
+   "t": 81.07,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "十九、五四三号一",
+   "new": "19、54、3号",
+   "level": "L",
+   "evidence": "01:41 疑为发射塔编号，数字断句不清",
+   "line": 7,
+   "t": 101.93,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "大石板古村",
+   "new": "大石板古村",
+   "level": "L",
+   "evidence": "02:20 专名待核，暂存疑",
+   "line": 10,
+   "t": 140.43,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "螺髻。九十九里",
+   "new": "螺髻九十九里",
+   "level": "H",
+   "evidence": "02:50 景区名“螺髻九十九里温泉瀑布”，句号误断",
+   "line": 12,
+   "t": 170.37,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "礼州古镇",
+   "new": "礼州古镇",
+   "level": "L",
+   "evidence": "04:42 烧录字幕亦作礼州古镇，暂存疑",
+   "line": 20,
+   "t": 282.05,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "安哈一带仙人洞",
+   "new": "安哈彝寨仙人洞",
+   "level": "H",
+   "evidence": "04:42 烧录字幕为“安哈彝寨仙人洞”",
+   "line": 20,
+   "t": 282.05,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "大小相岭",
+   "new": "小相岭",
+   "level": "M",
+   "evidence": "04:56 下文均作小相岭/大相岭，此处疑多字",
+   "line": 21,
+   "t": 296.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "尼龙湖",
+   "new": "尼龙湖",
+   "level": "L",
+   "evidence": "05:25 疑为“泸沽湖”或他名，待核",
+   "line": 23,
+   "t": 325.84,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "阿惹妞",
+   "new": "阿惹妞",
+   "level": "L",
+   "evidence": "06:11 民俗村名待核",
+   "line": 26,
+   "t": 371.9,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "爱情事故",
+   "new": "爱情故事",
+   "level": "H",
+   "evidence": "06:11 上下文为演出内容，应为故事",
+   "line": 26,
+   "t": 371.9,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "王潮歌倒的",
+   "new": "王潮歌导的",
+   "level": "H",
+   "evidence": "06:28 “导演”误听为“倒”",
+   "line": 27,
+   "t": 388.08,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "会宁",
+   "new": "会理",
+   "level": "H",
+   "evidence": "07:26 上下文为会理古城，四川最南小城",
+   "line": 31,
+   "t": 446.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "天泉洞",
+   "new": "天泉洞",
+   "level": "L",
+   "evidence": "09:08 兴文石海溶洞名待核",
+   "line": 38,
+   "t": 548.91,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "主庭",
+   "new": "主庭",
+   "level": "L",
+   "evidence": "09:54 疑为“主庭/祖庭”，待核",
+   "line": 41,
+   "t": 594.54,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "喀斯特特",
+   "new": "喀斯特",
+   "level": "H",
+   "evidence": "10:25 多字，术语应为喀斯特",
+   "line": 43,
+   "t": 625.84,
+   "valid": true
+  }
+ ]
+}

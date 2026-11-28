@@ -1,0 +1,148 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "四转起步",
+   "new": "四钻起步",
+   "level": "H",
+   "evidence": "00:16 烧录字幕作四钻，酒店星级用钻",
+   "line": 2,
+   "t": 16.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五转",
+   "new": "五钻",
+   "level": "H",
+   "evidence": "00:16 同上，钻级",
+   "line": 2,
+   "t": 16.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "哈亚雪",
+   "new": "哈亚雪",
+   "level": "L",
+   "evidence": "00:22 疑为产品简称，暂不改",
+   "line": 3,
+   "t": 22.45,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "四段",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "01:36 烧录字幕作四钻，指酒店钻级",
+   "line": 9,
+   "t": 96.15,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "马蒂尔",
+   "new": "马迭尔",
+   "level": "H",
+   "evidence": "01:51 标准写法马迭尔",
+   "line": 10,
+   "t": 111.92,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五s级",
+   "new": "5S级",
+   "level": "M",
+   "evidence": "02:15 滑雪场等级5S",
+   "line": 12,
+   "t": 135.2,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "马拉帕利",
+   "new": "马拉爬犁",
+   "level": "H",
+   "evidence": "02:15 标准写法马拉爬犁",
+   "line": 12,
+   "t": 135.2,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "雪鞋手账",
+   "new": "雪鞋手杖",
+   "level": "H",
+   "evidence": "02:36 滑雪装备为雪杖",
+   "line": 13,
+   "t": 156.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "映山公寓",
+   "new": "映山公寓",
+   "level": "L",
+   "evidence": "03:09 酒店名拿不准，暂不改",
+   "line": 16,
+   "t": 189.8,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "县城四段",
+   "new": "县城四钻",
+   "level": "H",
+   "evidence": "03:09 钻级，烧录字幕作四钻",
+   "line": 16,
+   "t": 189.8,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "狗拉爬尼",
+   "new": "狗拉爬犁",
+   "level": "H",
+   "evidence": "04:25 标准写法爬犁",
+   "line": 21,
+   "t": 265.48,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "雪箱避寒",
+   "new": "雪乡必含",
+   "level": "L",
+   "evidence": "04:46 疑为雪乡必含项目，拿不准",
+   "line": 22,
+   "t": 286.66,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "马拉、爬利",
+   "new": "马拉爬犁",
+   "level": "H",
+   "evidence": "05:51 标准写法马拉爬犁",
+   "line": 26,
+   "t": 351.18,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "形成包含",
+   "new": "行程包含",
+   "level": "H",
+   "evidence": "05:51 上下文为行程包含项目",
+   "line": 26,
+   "t": 351.18,
+   "valid": false,
+   "reject_reason": "old 不在字幕里"
+  }
+ ]
+}

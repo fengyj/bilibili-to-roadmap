@@ -1,0 +1,295 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "应核",
+   "new": "硬核",
+   "level": "H",
+   "evidence": "00:21 烧录字幕作硬核，上下文为点评用语",
+   "line": 2,
+   "t": 21.06,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "西湖馆上",
+   "new": "西湖晚上",
+   "level": "H",
+   "evidence": "00:34 烧录字幕作西湖晚上，指夜间演出",
+   "line": 3,
+   "t": 34.97,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "映象",
+   "new": "印象",
+   "level": "H",
+   "evidence": "00:34 演出名《印象西湖》",
+   "line": 3,
+   "t": 34.97,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "黄巧玲",
+   "new": "黄巧灵",
+   "level": "H",
+   "evidence": "00:44 宋城老板姓名标准写法",
+   "line": 4,
+   "t": 44.53,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "千年冥煞",
+   "new": "千年名刹",
+   "level": "H",
+   "evidence": "01:09 烧录字幕作千年名刹，指灵隐寺",
+   "line": 6,
+   "t": 69.25,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "西林映社",
+   "new": "西泠印社",
+   "level": "H",
+   "evidence": "02:02 标准景点名，烧录字幕作西泠印社",
+   "line": 9,
+   "t": 122.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "西林映社",
+   "new": "西泠印社",
+   "level": "H",
+   "evidence": "02:02 同上，第二处",
+   "line": 9,
+   "t": 122.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "映射",
+   "new": "印社",
+   "level": "H",
+   "evidence": "02:20 中国第一印社",
+   "line": 10,
+   "t": 140.63,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "新杭州实景",
+   "new": "新杭州实景",
+   "level": "L",
+   "evidence": "02:40 疑为某演出名，拿不准",
+   "line": 11,
+   "t": 160.38,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "九溪十八件",
+   "new": "九溪十八涧",
+   "level": "H",
+   "evidence": "02:59 标准景点名",
+   "line": 12,
+   "t": 179.49,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "梅家屋",
+   "new": "梅家坞",
+   "level": "H",
+   "evidence": "02:59 西湖龙井核心产区村名",
+   "line": 12,
+   "t": 179.49,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "梅家屋村",
+   "new": "梅家坞村",
+   "level": "H",
+   "evidence": "03:25 同上",
+   "line": 14,
+   "t": 205.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "云溪竹径",
+   "new": "云栖竹径",
+   "level": "H",
+   "evidence": "03:36 标准景点名，烧录字幕作云栖竹径",
+   "line": 16,
+   "t": 216.93,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "九袍界",
+   "new": "九咆界",
+   "level": "H",
+   "evidence": "04:41 临安景区名，以瀑布著称",
+   "line": 22,
+   "t": 281.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "浙江大龙湾",
+   "new": "浙西大龙湾",
+   "level": "H",
+   "evidence": "05:25 烧录字幕作浙西大龙湾",
+   "line": 25,
+   "t": 325.24,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五越古道",
+   "new": "吴越古道",
+   "level": "H",
+   "evidence": "06:05 标准古道名",
+   "line": 27,
+   "t": 365.08,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五越古道",
+   "new": "吴越古道",
+   "level": "H",
+   "evidence": "06:05 同上，第二处",
+   "line": 27,
+   "t": 365.08,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "东天墓",
+   "new": "东天目",
+   "level": "H",
+   "evidence": "07:03 指东天目山",
+   "line": 30,
+   "t": 423.72,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "黄沟望",
+   "new": "黄公望",
+   "level": "H",
+   "evidence": "07:53 《富春山居图》作者",
+   "line": 34,
+   "t": 473.69,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "富春山街图",
+   "new": "富春山居图",
+   "level": "H",
+   "evidence": "07:53 名画名",
+   "line": 34,
+   "t": 473.69,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大岐山",
+   "new": "大明山",
+   "level": "M",
+   "evidence": "08:37 疑为大明山国家森林公园",
+   "line": 38,
+   "t": 517.88,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大名山",
+   "new": "大明山",
+   "level": "H",
+   "evidence": "08:37 前文已提大明山",
+   "line": 38,
+   "t": 517.88,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "摇铃仙境",
+   "new": "瑶琳仙境",
+   "level": "H",
+   "evidence": "08:37 桐庐溶洞景点名",
+   "line": 38,
+   "t": 517.88,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "同炉",
+   "new": "桐庐",
+   "level": "H",
+   "evidence": "08:56 瑶琳仙境所在县",
+   "line": 39,
+   "t": 536.53,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "岩子陵钓台",
+   "new": "严子陵钓台",
+   "level": "H",
+   "evidence": "09:15 富春江景点名",
+   "line": 41,
+   "t": 555.21,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "岩子林",
+   "new": "严子陵",
+   "level": "H",
+   "evidence": "09:15 东汉隐士严子陵",
+   "line": 41,
+   "t": 555.21,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大池岩",
+   "new": "大慈岩",
+   "level": "H",
+   "evidence": "09:15 建德景点，山是一尊佛",
+   "line": 41,
+   "t": 555.21,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "灵溪洞",
+   "new": "灵栖洞",
+   "level": "H",
+   "evidence": "09:41 建德溶洞景点名",
+   "line": 43,
+   "t": 581.53,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "梁园峡漂流",
+   "new": "凉源峡漂流",
+   "level": "M",
+   "evidence": "10:01 临安漂流项目名",
+   "line": 45,
+   "t": 601.56,
+   "valid": true
+  }
+ ]
+}

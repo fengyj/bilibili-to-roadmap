@@ -1,0 +1,517 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "弯山提",
+   "new": "万山蹄",
+   "level": "H",
+   "evidence": "00:30 周庄特产万三蹄，同音误写",
+   "line": 3,
+   "t": 30.71,
+   "valid": false,
+   "reject_reason": "old 不在字幕里"
+  },
+  {
+   "op": "replace",
+   "old": "阮锡山",
+   "new": "阮仪三",
+   "level": "H",
+   "evidence": "00:45 烧录字幕作阮仪三，保护古镇的教授",
+   "line": 4,
+   "t": 45.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "竹镇园",
+   "new": "拙政园",
+   "level": "H",
+   "evidence": "01:01 上下文讲拙政园，同音误写",
+   "line": 5,
+   "t": 61.11,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "肇园",
+   "new": "造园",
+   "level": "H",
+   "evidence": "01:16 造园手法，同音误写",
+   "line": 6,
+   "t": 76.91,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小家碧居",
+   "new": "小家碧玉",
+   "level": "H",
+   "evidence": "02:20 成语小家碧玉",
+   "line": 11,
+   "t": 140.87,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "文字季",
+   "new": "蚊子季",
+   "level": "H",
+   "evidence": "02:51 下文担心下山贫血，指蚊虫",
+   "line": 13,
+   "t": 171.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三塘街",
+   "new": "山塘街",
+   "level": "H",
+   "evidence": "03:05 苏州山塘街，烧录字幕亦作山塘街",
+   "line": 14,
+   "t": 185.97,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "桂园寺",
+   "new": "归元寺",
+   "level": "H",
+   "evidence": "03:36 武汉归元寺数罗汉，同音误写",
+   "line": 16,
+   "t": 216.75,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "贝玉明",
+   "new": "贝聿铭",
+   "level": "H",
+   "evidence": "03:51 建筑师贝聿铭",
+   "line": 17,
+   "t": 231.34,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "成品书店",
+   "new": "诚品书店",
+   "level": "H",
+   "evidence": "04:36 苏州诚品书店",
+   "line": 20,
+   "t": 276.93,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "李公基",
+   "new": "李公堤",
+   "level": "H",
+   "evidence": "04:36 金鸡湖李公堤",
+   "line": 20,
+   "t": 276.93,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "望山",
+   "new": "旺山",
+   "level": "H",
+   "evidence": "04:58 吴中太湖旅游区含东山、穹窿山、旺山",
+   "line": 22,
+   "t": 298.57,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "常熟镇",
+   "new": "常熟",
+   "level": "M",
+   "evidence": "05:30 常熟为县级市，非镇",
+   "line": 24,
+   "t": 330.07,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "钟买城",
+   "new": "仲雍",
+   "level": "L",
+   "evidence": "05:30 疑为仲雍读书故事，拿不准",
+   "line": 24,
+   "t": 330.07,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "公山牛雾洞",
+   "new": "穹窿山茅蓬坞",
+   "level": "L",
+   "evidence": "06:17 疑为西山景点名，拿不准",
+   "line": 27,
+   "t": 377.08,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "太湖山",
+   "new": "太湖三白",
+   "level": "M",
+   "evidence": "06:17 太湖三白指白鱼白虾银鱼",
+   "line": 27,
+   "t": 377.08,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "金亭",
+   "new": "金庭",
+   "level": "H",
+   "evidence": "06:32 西山改名金庭镇",
+   "line": 28,
+   "t": 392.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "曾印",
+   "new": "硬是",
+   "level": "M",
+   "evidence": "06:52 疑为硬是，非专名",
+   "line": 30,
+   "t": 412.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "韩式",
+   "new": "韩世忠",
+   "level": "M",
+   "evidence": "07:08 沧浪亭曾为韩世忠宅",
+   "line": 31,
+   "t": 428.18,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "旧济院",
+   "new": "救济院",
+   "level": "M",
+   "evidence": "07:08 救济院，同音误写",
+   "line": 31,
+   "t": 428.18,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "往师园",
+   "new": "网师园",
+   "level": "H",
+   "evidence": "07:40 苏州网师园",
+   "line": 33,
+   "t": 460.36,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "王师园",
+   "new": "网师园",
+   "level": "H",
+   "evidence": "07:55 苏州网师园",
+   "line": 34,
+   "t": 475.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "同陵",
+   "new": "同里",
+   "level": "H",
+   "evidence": "08:26 下文讲同里古镇",
+   "line": 36,
+   "t": 506.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "入职",
+   "new": "甪直",
+   "level": "H",
+   "evidence": "08:26 甪直古镇，同音误写",
+   "line": 36,
+   "t": 506.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "宝盛寺",
+   "new": "保圣寺",
+   "level": "H",
+   "evidence": "08:44 甪直保圣寺，有唐代泥塑",
+   "line": 37,
+   "t": 524.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "泥宿",
+   "new": "泥塑",
+   "level": "H",
+   "evidence": "08:44 唐代泥塑罗汉",
+   "line": 37,
+   "t": 524.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "过报单位",
+   "new": "国保单位",
+   "level": "H",
+   "evidence": "08:44 全国重点文物保护单位",
+   "line": 37,
+   "t": 524.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "红岭山房",
+   "new": "虹饮山房",
+   "level": "H",
+   "evidence": "08:59 木渎虹饮山房",
+   "line": 38,
+   "t": 539.31,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "古松原",
+   "new": "古松园",
+   "level": "H",
+   "evidence": "08:59 木渎古松园",
+   "line": 38,
+   "t": 539.31,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "连江花园",
+   "new": "严家花园",
+   "level": "M",
+   "evidence": "08:59 上下文严家花园，疑听错",
+   "line": 38,
+   "t": 539.31,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "退寺园",
+   "new": "退思园",
+   "level": "H",
+   "evidence": "09:15 同里退思园",
+   "line": 39,
+   "t": 555.16,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "乐塘",
+   "new": "乐堂",
+   "level": "L",
+   "evidence": "09:15 珍珠塔景园内乐堂，拿不准",
+   "line": 39,
+   "t": 555.16,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "近思园",
+   "new": "静思园",
+   "level": "M",
+   "evidence": "09:30 同里静思园",
+   "line": 40,
+   "t": 570.64,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "曾经根",
+   "new": "陈金根",
+   "level": "M",
+   "evidence": "09:30 静思园主人陈金根",
+   "line": 40,
+   "t": 570.64,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "正泽古镇",
+   "new": "震泽古镇",
+   "level": "H",
+   "evidence": "09:46 吴江震泽古镇",
+   "line": 41,
+   "t": 586.38,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "仁里古镇",
+   "new": "黎里古镇",
+   "level": "H",
+   "evidence": "10:00 吴江黎里古镇",
+   "line": 42,
+   "t": 600.43,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "万山旗",
+   "new": "万三蹄",
+   "level": "H",
+   "evidence": "10:00 周庄万三蹄",
+   "line": 42,
+   "t": 600.43,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "临白县",
+   "new": "灵白线",
+   "level": "M",
+   "evidence": "10:15 灵岩山到白马涧徒步线",
+   "line": 43,
+   "t": 615.53,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "白马界",
+   "new": "白马涧",
+   "level": "H",
+   "evidence": "10:15 苏州白马涧",
+   "line": 43,
+   "t": 615.53,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "晋三堂",
+   "new": "山塘街",
+   "level": "L",
+   "evidence": "10:31 疑为山塘街，白居易主持，拿不准",
+   "line": 44,
+   "t": 631.35,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "赏风胜迹",
+   "new": "赏枫胜地",
+   "level": "H",
+   "evidence": "11:16 四大赏枫胜地",
+   "line": 47,
+   "t": 676.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "范式",
+   "new": "范氏",
+   "level": "H",
+   "evidence": "11:16 范氏后人",
+   "line": 47,
+   "t": 676.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "鱼山上湖",
+   "new": "虞山尚湖",
+   "level": "H",
+   "evidence": "12:03 常熟虞山尚湖",
+   "line": 50,
+   "t": 723.25,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "余山",
+   "new": "虞山",
+   "level": "H",
+   "evidence": "12:34 常熟虞山",
+   "line": 53,
+   "t": 754.96,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "60024点四米",
+   "new": "624.4米",
+   "level": "M",
+   "evidence": "12:34 花果山玉女峰海拔624.4米",
+   "line": 53,
+   "t": 754.96,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "阿信扫",
+   "new": "阿庆嫂",
+   "level": "H",
+   "evidence": "12:48 沙家浜阿庆嫂",
+   "line": 54,
+   "t": 768.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "腾云园",
+   "new": "亭林园",
+   "level": "H",
+   "evidence": "13:02 昆山亭林园",
+   "line": 55,
+   "t": 782.96,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "顾园武",
+   "new": "顾炎武",
+   "level": "H",
+   "evidence": "13:18 昆山顾炎武",
+   "line": 56,
+   "t": 798.4,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "顾园五",
+   "new": "顾炎武",
+   "level": "H",
+   "evidence": "13:18 昆山顾炎武",
+   "line": 56,
+   "t": 798.4,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "盐湖海",
+   "new": "香雪海",
+   "level": "H",
+   "evidence": "13:34 光福香雪海赏梅",
+   "line": 57,
+   "t": 814.22,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "江前的学",
+   "new": "江前的学",
+   "level": "L",
+   "evidence": "13:34 疑为地名，拿不准",
+   "line": 57,
+   "t": 814.22,
+   "valid": false,
+   "reject_reason": "空或未变"
+  }
+ ]
+}

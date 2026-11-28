@@ -1,0 +1,522 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "伊尼",
+   "new": "伊犁",
+   "level": "H",
+   "evidence": "00:00 上下文与伊犁并列",
+   "line": 1,
+   "t": 0.59,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "草草收藏",
+   "new": "草草收场",
+   "level": "H",
+   "evidence": "00:16 烧录字幕作草草收场",
+   "line": 2,
+   "t": 16.17,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "长江之大",
+   "new": "疆之大",
+   "level": "H",
+   "evidence": "00:33 烧录字幕为疆之大",
+   "line": 4,
+   "t": 33.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "车轮来张扬",
+   "new": "车轮来丈量",
+   "level": "H",
+   "evidence": "00:33 烧录字幕为丈量",
+   "line": 4,
+   "t": 33.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "草原关心",
+   "new": "草原观星",
+   "level": "H",
+   "evidence": "00:49 烧录字幕为草原观星",
+   "line": 5,
+   "t": 49.2,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "海龙泉酒店",
+   "new": "海龙泉酒店",
+   "level": "L",
+   "evidence": "01:10 酒店名待画面确认",
+   "line": 7,
+   "t": 70.28,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "四转",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "01:10 钻级酒店",
+   "line": 7,
+   "t": 70.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "携程的分",
+   "new": "携程评分",
+   "level": "H",
+   "evidence": "01:10 评分",
+   "line": 7,
+   "t": 70.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "占德酒店",
+   "new": "瞻德酒店",
+   "level": "H",
+   "evidence": "02:24 烧录字幕为瞻德酒店",
+   "line": 12,
+   "t": 144.8,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三、转",
+   "new": "三钻",
+   "level": "H",
+   "evidence": "02:24 钻级",
+   "line": 12,
+   "t": 144.8,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "新疆坡",
+   "new": "新疆",
+   "level": "M",
+   "evidence": "02:40 坡为衍字",
+   "line": 13,
+   "t": 160.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "喀旦旗",
+   "new": "喀赞其",
+   "level": "H",
+   "evidence": "02:54 标准写法喀赞其",
+   "line": 14,
+   "t": 174.5,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大廊",
+   "new": "打馕",
+   "level": "M",
+   "evidence": "03:14 体验打馕",
+   "line": 16,
+   "t": 194.75,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "喀旦集",
+   "new": "喀赞其",
+   "level": "H",
+   "evidence": "03:14 标准写法喀赞其",
+   "line": 16,
+   "t": 194.75,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "凑宿",
+   "new": "凑数",
+   "level": "H",
+   "evidence": "03:34 凑数",
+   "line": 17,
+   "t": 214.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "下塔乡馆",
+   "new": "夏塔乡",
+   "level": "M",
+   "evidence": "03:47 夏塔乡",
+   "line": 18,
+   "t": 227.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "浦东央地酒店",
+   "new": "浦东央地酒店",
+   "level": "L",
+   "evidence": "03:47 酒店名待确认",
+   "line": 18,
+   "t": 227.86,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "二转",
+   "new": "二钻",
+   "level": "H",
+   "evidence": "03:47 钻级",
+   "line": 18,
+   "t": 227.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "二站",
+   "new": "二钻",
+   "level": "H",
+   "evidence": "03:47 钻级",
+   "line": 18,
+   "t": 227.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "下塔古道",
+   "new": "夏塔古道",
+   "level": "H",
+   "evidence": "04:02 标准写法夏塔",
+   "line": 19,
+   "t": 242.78,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "十一飞",
+   "new": "十一飞",
+   "level": "L",
+   "evidence": "04:16 疑为十一次飞行",
+   "line": 20,
+   "t": 256.54,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "江域",
+   "new": "疆域",
+   "level": "M",
+   "evidence": "04:16 疆域",
+   "line": 20,
+   "t": 256.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "群江",
+   "new": "全疆",
+   "level": "M",
+   "evidence": "04:16 全疆",
+   "line": 20,
+   "t": 256.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "解达温泉站",
+   "new": "夏塔温泉站",
+   "level": "M",
+   "evidence": "04:39 夏塔景区温泉站",
+   "line": 22,
+   "t": 279.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "木占道",
+   "new": "木栈道",
+   "level": "H",
+   "evidence": "04:39 木栈道",
+   "line": 22,
+   "t": 279.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "卡拉房子",
+   "new": "卡拉房子",
+   "level": "L",
+   "evidence": "04:58 待画面确认",
+   "line": 23,
+   "t": 298.81,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "穆扎尔特冰川",
+   "new": "木扎尔特冰川",
+   "level": "H",
+   "evidence": "05:09 标准写法木扎尔特",
+   "line": 24,
+   "t": 309.67,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "天沃酒店",
+   "new": "天沃酒店",
+   "level": "L",
+   "evidence": "05:22 酒店名待确认",
+   "line": 25,
+   "t": 322.74,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "琼库石台",
+   "new": "琼库什台",
+   "level": "H",
+   "evidence": "05:22 标准写法琼库什台",
+   "line": 25,
+   "t": 322.74,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "起马",
+   "new": "骑马",
+   "level": "H",
+   "evidence": "05:38 骑马",
+   "line": 26,
+   "t": 338.2,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "草原起码",
+   "new": "草原骑马",
+   "level": "H",
+   "evidence": "05:55 骑马",
+   "line": 27,
+   "t": 355.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "宝林山庄",
+   "new": "宝林山庄",
+   "level": "L",
+   "evidence": "06:10 山庄名待确认",
+   "line": 28,
+   "t": 370.55,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "草原关心",
+   "new": "草原观星",
+   "level": "H",
+   "evidence": "06:30 观星课程",
+   "line": 29,
+   "t": 390.45,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "观心老师",
+   "new": "观星老师",
+   "level": "H",
+   "evidence": "06:30 观星",
+   "line": 29,
+   "t": 390.45,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "琼库石台",
+   "new": "琼库什台",
+   "level": "H",
+   "evidence": "06:30 标准写法琼库什台",
+   "line": 29,
+   "t": 390.45,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "霍克苏大峡谷",
+   "new": "阔克苏大峡谷",
+   "level": "H",
+   "evidence": "06:49 标准写法阔克苏",
+   "line": 30,
+   "t": 409.8,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "巩牛县",
+   "new": "巩留县",
+   "level": "H",
+   "evidence": "07:04 巩留县",
+   "line": 31,
+   "t": 424.44,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "亚强酒店",
+   "new": "亚强酒店",
+   "level": "L",
+   "evidence": "07:04 酒店名待确认",
+   "line": 31,
+   "t": 424.44,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "南拉体",
+   "new": "那拉提",
+   "level": "H",
+   "evidence": "07:04 那拉提",
+   "line": 31,
+   "t": 424.44,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "纳拉提镇",
+   "new": "那拉提镇",
+   "level": "H",
+   "evidence": "07:04 那拉提",
+   "line": 31,
+   "t": 424.44,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "木星酒店",
+   "new": "木星酒店",
+   "level": "L",
+   "evidence": "07:33 酒店名待确认",
+   "line": 33,
+   "t": 453.54,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "两转",
+   "new": "两钻",
+   "level": "H",
+   "evidence": "07:33 钻级",
+   "line": 33,
+   "t": 453.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五转",
+   "new": "五钻",
+   "level": "H",
+   "evidence": "07:33 钻级",
+   "line": 33,
+   "t": 453.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "深转",
+   "new": "升钻",
+   "level": "M",
+   "evidence": "07:33 升钻",
+   "line": 33,
+   "t": 453.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "牙口",
+   "new": "垭口",
+   "level": "H",
+   "evidence": "08:03 垭口",
+   "line": 35,
+   "t": 483.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "职接",
+   "new": "直接",
+   "level": "H",
+   "evidence": "08:17 直接",
+   "line": 36,
+   "t": 497.3,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "喀赞旗",
+   "new": "喀赞其",
+   "level": "H",
+   "evidence": "08:33 标准写法喀赞其",
+   "line": 37,
+   "t": 513.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "琼库视台",
+   "new": "琼库什台",
+   "level": "H",
+   "evidence": "08:33 标准写法琼库什台",
+   "line": 37,
+   "t": 513.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "观心课程",
+   "new": "观星课程",
+   "level": "H",
+   "evidence": "08:33 观星",
+   "line": 37,
+   "t": 513.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四转",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "08:33 钻级",
+   "line": 37,
+   "t": 513.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "试转",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "08:33 钻级",
+   "line": 37,
+   "t": 513.6,
+   "valid": true
+  }
+ ]
+}

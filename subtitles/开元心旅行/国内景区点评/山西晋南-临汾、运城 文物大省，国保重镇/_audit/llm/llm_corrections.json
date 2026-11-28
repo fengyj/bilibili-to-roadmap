@@ -1,0 +1,223 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "国宝单位",
+   "new": "国保单位",
+   "level": "H",
+   "evidence": "00:00 上下文明确指全国重点文物保护单位，简称国保",
+   "line": 1,
+   "t": 0.56,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五位",
+   "new": "5A",
+   "level": "H",
+   "evidence": "01:38 上下文指壶口瀑布两个景区都是5A级",
+   "line": 8,
+   "t": 98.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "登峰之作",
+   "new": "登峰造极之作",
+   "level": "M",
+   "evidence": "02:10 常见搭配为登峰造极，但字幕烧录为登封之作，存疑",
+   "line": 10,
+   "t": 130.85,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "蒲县",
+   "new": "蒲县",
+   "level": "H",
+   "evidence": "03:20 标准写法为蒲县，字幕正确无需改",
+   "line": 15,
+   "t": 200.45,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "历的首屈一指",
+   "new": "数一数二",
+   "level": "L",
+   "evidence": "03:27 语义应为首屈一指，但字幕多出历的，疑为听错",
+   "line": 16,
+   "t": 207.75,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "天马遗址",
+   "new": "天马遗址",
+   "level": "H",
+   "evidence": "04:01 晋国博物馆所在为天马遗址，写法正确",
+   "line": 18,
+   "t": 241.78,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "吕梁风光",
+   "new": "吕梁风光",
+   "level": "H",
+   "evidence": "04:20 人祖山属吕梁山，写法正确",
+   "line": 20,
+   "t": 260.96,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "广圣三绝",
+   "new": "广胜三绝",
+   "level": "H",
+   "evidence": "04:44 广胜寺三绝，广圣为同音误写",
+   "line": 22,
+   "t": 284.21,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "头部",
+   "new": "洪洞",
+   "level": "M",
+   "evidence": "04:44 广胜寺位于洪洞，头部疑为洪洞听错",
+   "line": 22,
+   "t": 284.21,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "播报单位",
+   "new": "国保单位",
+   "level": "H",
+   "evidence": "06:02 上下文指全国重点文物保护单位，播报为同音误写",
+   "line": 27,
+   "t": 362.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "西乡",
+   "new": "西厢",
+   "level": "H",
+   "evidence": "06:02 西厢记故事发生地，西乡为同音误写",
+   "line": 27,
+   "t": 362.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "观景庙",
+   "new": "关帝庙",
+   "level": "H",
+   "evidence": "06:21 解州关帝庙，观景为同音误写",
+   "line": 28,
+   "t": 381.52,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "埃及景区",
+   "new": "5A景区",
+   "level": "M",
+   "evidence": "06:28 上下文指创建5A景区，埃及为听错",
+   "line": 29,
+   "t": 388.32,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "草原图",
+   "new": "朝元图",
+   "level": "H",
+   "evidence": "06:45 永乐宫三清殿壁画代表作《朝元图》，草原为同音误写",
+   "line": 31,
+   "t": 405.58,
+   "valid": false,
+   "reject_reason": "old 不在字幕里"
+  },
+  {
+   "op": "replace",
+   "old": "痛苦横飞",
+   "new": "唾沫横飞",
+   "level": "M",
+   "evidence": "07:00 形容讲解生动，痛苦为听错",
+   "line": 32,
+   "t": 420.98,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "烂熟不如",
+   "new": "略输一筹",
+   "level": "L",
+   "evidence": "07:27 语义应为评价不高，烂熟不如疑为听错",
+   "line": 34,
+   "t": 447.94,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "小紫金",
+   "new": "小紫禁",
+   "level": "H",
+   "evidence": "07:43 王家大院号称山西小紫禁，紫金为同音误写",
+   "line": 35,
+   "t": 463.08,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "厚土娘娘",
+   "new": "后土娘娘",
+   "level": "H",
+   "evidence": "08:18 后土祠祭祀后土娘娘，厚土为同音误写",
+   "line": 37,
+   "t": 498.45,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "沾一点堂的边",
+   "new": "沾一点唐的边",
+   "level": "H",
+   "evidence": "08:48 指唐代木构，堂为同音误写",
+   "line": 39,
+   "t": 528.75,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "测素",
+   "new": "厕所",
+   "level": "M",
+   "evidence": "09:21 上下文指景区设施，测素为听错",
+   "line": 42,
+   "t": 561.78,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "色素",
+   "new": "设施",
+   "level": "M",
+   "evidence": "09:21 上下文指景区设施老旧，色素为听错",
+   "line": 42,
+   "t": 561.78,
+   "valid": true
+  }
+ ]
+}

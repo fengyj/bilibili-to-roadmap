@@ -1,0 +1,585 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "风团",
+   "new": "封团",
+   "level": "M",
+   "evidence": "00:00 上下文为成团人数上限，疑为封团",
+   "line": 1,
+   "t": 0.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "百纳",
+   "new": "版纳",
+   "level": "H",
+   "evidence": "00:13 西双版纳简称版纳，全文多处同误",
+   "line": 2,
+   "t": 13.25,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "去呈现",
+   "new": "去踩线",
+   "level": "M",
+   "evidence": "00:13 英文scouting the route，疑为踩线",
+   "line": 2,
+   "t": 13.25,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "形成",
+   "new": "行程",
+   "level": "H",
+   "evidence": "00:35 撑起几天行程，同音误写",
+   "line": 4,
+   "t": 35.73,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "基龙山",
+   "new": "基诺山",
+   "level": "H",
+   "evidence": "00:50 标准写法基诺山",
+   "line": 5,
+   "t": 50.16,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "亚洲巷",
+   "new": "亚洲象",
+   "level": "H",
+   "evidence": "00:50 上下文为野象谷看象",
+   "line": 5,
+   "t": 50.16,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "客户老师",
+   "new": "科普老师",
+   "level": "M",
+   "evidence": "01:03 后文多次出现科普老师",
+   "line": 6,
+   "t": 63.5,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "进产",
+   "new": "进店",
+   "level": "M",
+   "evidence": "01:17 集合日无购物店，疑为进店",
+   "line": 7,
+   "t": 77.88,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "嘉斯顿豪庭",
+   "new": "嘉斯顿豪庭",
+   "level": "L",
+   "evidence": "01:17 酒店名拿不准，保留待核",
+   "line": 7,
+   "t": 77.88,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "西城四转",
+   "new": "西双版纳四钻",
+   "level": "M",
+   "evidence": "01:17 上下文为版纳四钻酒店",
+   "line": 7,
+   "t": 77.88,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "飞机老师",
+   "new": "非遗老师",
+   "level": "H",
+   "evidence": "01:33 国家级非遗传承人，同音误写",
+   "line": 8,
+   "t": 93.38,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "逮刀傣棍",
+   "new": "傣刀傣棍",
+   "level": "M",
+   "evidence": "01:33 傣族传统武术器械",
+   "line": 8,
+   "t": 93.38,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "企业象脚鼓舞",
+   "new": "体验象脚鼓舞",
+   "level": "M",
+   "evidence": "01:49 上下文为体验活动",
+   "line": 9,
+   "t": 109.56,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "毕叶经",
+   "new": "贝叶经",
+   "level": "H",
+   "evidence": "02:04 标准写法贝叶经",
+   "line": 10,
+   "t": 124.23,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "经脉",
+   "new": "经脉",
+   "level": "M",
+   "evidence": "02:04 贝叶经刻写的经脉",
+   "line": 10,
+   "t": 124.23,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "不华明",
+   "new": "波罕炳",
+   "level": "M",
+   "evidence": "02:20 前文波含炳，同一人",
+   "line": 11,
+   "t": 140.39,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "勐腊线",
+   "new": "勐腊县",
+   "level": "H",
+   "evidence": "02:20 勐腊为县",
+   "line": 11,
+   "t": 140.39,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "蔡西",
+   "new": "蔡希陶",
+   "level": "H",
+   "evidence": "02:57 科学家蔡希陶",
+   "line": 14,
+   "t": 177.85,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "裴胜基",
+   "new": "裴盛基",
+   "level": "H",
+   "evidence": "02:57 科学家裴盛基",
+   "line": 14,
+   "t": 177.85,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "龙脑相科",
+   "new": "龙脑香科",
+   "level": "H",
+   "evidence": "02:57 植物科名龙脑香科",
+   "line": 14,
+   "t": 177.85,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "内岛",
+   "new": "呢到",
+   "level": "L",
+   "evidence": "03:27 口语，拿不准",
+   "line": 16,
+   "t": 207.35,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "拆西桃小道",
+   "new": "蔡希陶小道",
+   "level": "H",
+   "evidence": "03:51 以蔡希陶命名的小道",
+   "line": 18,
+   "t": 231.17,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "蛙窖",
+   "new": "蛙叫",
+   "level": "M",
+   "evidence": "04:06 鸟鸣蛙叫",
+   "line": 19,
+   "t": 246.07,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "脚沙",
+   "new": "绞杀",
+   "level": "H",
+   "evidence": "04:06 热带雨林绞杀现象",
+   "line": 19,
+   "t": 246.07,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "枯木逢村",
+   "new": "枯木逢春",
+   "level": "M",
+   "evidence": "04:06 成语枯木逢春",
+   "line": 19,
+   "t": 246.07,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "建图墓",
+   "new": "见血封喉",
+   "level": "L",
+   "evidence": "04:21 疑为植物名，拿不准",
+   "line": 20,
+   "t": 261.85,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "藤野",
+   "new": "藤本",
+   "level": "L",
+   "evidence": "04:21 疑为藤本植物，拿不准",
+   "line": 20,
+   "t": 261.85,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "土城乡",
+   "new": "土沉香",
+   "level": "M",
+   "evidence": "04:21 热带植物土沉香",
+   "line": 20,
+   "t": 261.85,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "南纳河",
+   "new": "南腊河",
+   "level": "M",
+   "evidence": "04:36 勐腊南腊河",
+   "line": 21,
+   "t": 276.11,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "南澜江",
+   "new": "澜沧江",
+   "level": "H",
+   "evidence": "04:36 澜沧江出境为湄公河",
+   "line": 21,
+   "t": 276.11,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "弗斯",
+   "new": "福斯蒂亚诺",
+   "level": "L",
+   "evidence": "04:50 酒店名拿不准",
+   "line": 22,
+   "t": 290.69,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "携程五转",
+   "new": "携程五钻",
+   "level": "M",
+   "evidence": "04:50 五钻酒店",
+   "line": 22,
+   "t": 290.69,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "猛龙植物园",
+   "new": "勐仑植物园",
+   "level": "H",
+   "evidence": "05:24 中科院勐仑植物园",
+   "line": 25,
+   "t": 324.92,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "王年",
+   "new": "王莲",
+   "level": "M",
+   "evidence": "06:08 睡莲王莲",
+   "line": 28,
+   "t": 368.89,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "南沧江",
+   "new": "澜沧江",
+   "level": "H",
+   "evidence": "06:08 澜沧江",
+   "line": 28,
+   "t": 368.89,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "曼带",
+   "new": "曼旦",
+   "level": "H",
+   "evidence": "06:23 前文曼旦村",
+   "line": 29,
+   "t": 383.39,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "波寒明",
+   "new": "波罕炳",
+   "level": "M",
+   "evidence": "06:23 同一传承人",
+   "line": 29,
+   "t": 383.39,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "甘蓝式",
+   "new": "干栏式",
+   "level": "H",
+   "evidence": "06:39 傣族干栏式建筑",
+   "line": 30,
+   "t": 399.77,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "甘蓝市",
+   "new": "干栏式",
+   "level": "H",
+   "evidence": "06:39 干栏式建筑",
+   "line": 30,
+   "t": 399.77,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "金色的袈裟",
+   "new": "金色的袈裟",
+   "level": "L",
+   "evidence": "06:52 疑为骑着摩托，拿不准",
+   "line": 31,
+   "t": 412.8,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "去和这",
+   "new": "嘉斯顿",
+   "level": "L",
+   "evidence": "07:38 疑为酒店名，拿不准",
+   "line": 34,
+   "t": 458.35,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "南哈",
+   "new": "南糯山",
+   "level": "M",
+   "evidence": "08:07 疑为南糯山水果基地",
+   "line": 36,
+   "t": 487.53,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小猪肉",
+   "new": "小篓子",
+   "level": "M",
+   "evidence": "08:22 后文小篓子",
+   "line": 37,
+   "t": 502.02,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "科普姜演员",
+   "new": "科普讲解员",
+   "level": "H",
+   "evidence": "08:22 科普讲解员",
+   "line": 37,
+   "t": 502.02,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小树溪",
+   "new": "小树蜥",
+   "level": "M",
+   "evidence": "09:05 热带小动物树蜥",
+   "line": 40,
+   "t": 545.87,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "前子",
+   "new": "钳子",
+   "level": "H",
+   "evidence": "09:20 螃蟹钳子",
+   "line": 41,
+   "t": 560.31,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "液态",
+   "new": "夜探",
+   "level": "H",
+   "evidence": "09:34 夜探原始森林公园",
+   "line": 42,
+   "t": 574.73,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "客户老师",
+   "new": "科普老师",
+   "level": "M",
+   "evidence": "09:34 科普老师",
+   "line": 42,
+   "t": 574.73,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "基肉山",
+   "new": "基诺山",
+   "level": "H",
+   "evidence": "10:04 基诺山",
+   "line": 44,
+   "t": 604.15,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "肌肉族",
+   "new": "基诺族",
+   "level": "H",
+   "evidence": "10:04 基诺族",
+   "line": 44,
+   "t": 604.15,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "定足",
+   "new": "定族",
+   "level": "M",
+   "evidence": "10:04 最后一个被认定的民族",
+   "line": 44,
+   "t": 604.15,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "景观上面",
+   "new": "景观、安全",
+   "level": "L",
+   "evidence": "10:19 拿不准",
+   "line": 45,
+   "t": 619.55,
+   "valid": false,
+   "reject_reason": "old 不在字幕里"
+  },
+  {
+   "op": "replace",
+   "old": "包食",
+   "new": "包烧",
+   "level": "M",
+   "evidence": "10:53 傣味包烧",
+   "line": 48,
+   "t": 653.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "风骨",
+   "new": "风格",
+   "level": "M",
+   "evidence": "11:20 商业化也是一种风格",
+   "line": 50,
+   "t": 680.69,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五碗",
+   "new": "五晚",
+   "level": "H",
+   "evidence": "11:20 五晚酒店",
+   "line": 50,
+   "t": 680.69,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四碗",
+   "new": "四晚",
+   "level": "H",
+   "evidence": "11:20 四晚四钻",
+   "line": 50,
+   "t": 680.69,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四转",
+   "new": "四钻",
+   "level": "M",
+   "evidence": "11:20 四钻酒店",
+   "line": 50,
+   "t": 680.69,
+   "valid": true
+  }
+ ]
+}

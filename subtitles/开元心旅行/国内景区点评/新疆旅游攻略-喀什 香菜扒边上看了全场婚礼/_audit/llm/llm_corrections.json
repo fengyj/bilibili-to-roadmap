@@ -1,0 +1,413 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "不体",
+   "new": "不提",
+   "level": "L",
+   "evidence": "00:29 疑为“别提多开心”的口语，但无法确定",
+   "line": 3,
+   "t": 29.29,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "老大",
+   "new": "老大爷",
+   "level": "M",
+   "evidence": "00:44 前文为“晒太阳的老大爷”，此处漏字",
+   "line": 4,
+   "t": 44.21,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "古迹探索",
+   "new": "",
+   "level": "L",
+   "evidence": "00:59 疑为ASR误插入的垃圾词，非专名",
+   "line": 5,
+   "t": 59.14,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "你是凤凰",
+   "new": "你是风儿",
+   "level": "H",
+   "evidence": "02:12 《还珠格格》歌词“你是风儿我是沙”",
+   "line": 10,
+   "t": 132.9,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "我是杀",
+   "new": "我是沙",
+   "level": "H",
+   "evidence": "02:12 同上歌词",
+   "line": 10,
+   "t": 132.9,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "阿帕克霍",
+   "new": "阿帕克霍加",
+   "level": "M",
+   "evidence": "02:12 白山派首领阿帕克霍加，跨行断字",
+   "line": 10,
+   "t": 132.9,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "骑士大",
+   "new": "其士大",
+   "level": "L",
+   "evidence": "02:44 疑为“其士大观园”或“骑士大观园”，拿不准",
+   "line": 12,
+   "t": 164.4,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "香菜",
+   "new": "香菜扒边上",
+   "level": "M",
+   "evidence": "03:01 UP主名“香菜扒边上”，此处简称",
+   "line": 13,
+   "t": 181.84,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "南方",
+   "new": "男方",
+   "level": "H",
+   "evidence": "03:23 婚礼语境，新娘家对男方家",
+   "line": 15,
+   "t": 203.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "古堡邦杰",
+   "new": "",
+   "level": "L",
+   "evidence": "03:23 疑为维吾尔族舞蹈名，无法确定写法",
+   "line": 15,
+   "t": 203.76,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "没有框框的上",
+   "new": "",
+   "level": "L",
+   "evidence": "03:37 语义不通，疑为听错",
+   "line": 16,
+   "t": 217.86,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "盘橐城",
+   "new": "盘橐城",
+   "level": "H",
+   "evidence": "03:59 班超驻守的盘橐城，写法正确无需改",
+   "line": 18,
+   "t": 239.98,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "鼓励自己",
+   "new": "",
+   "level": "L",
+   "evidence": "03:59 疑为“故里自己”或听错",
+   "line": 18,
+   "t": 239.98,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "唐城山",
+   "new": "",
+   "level": "L",
+   "evidence": "04:29 疑为“唐城”相关地名，拿不准",
+   "line": 20,
+   "t": 269.52,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "石石城",
+   "new": "石头城",
+   "level": "H",
+   "evidence": "04:36 前文为石头城，叠字误",
+   "line": 21,
+   "t": 276.78,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "视县",
+   "new": "视线",
+   "level": "M",
+   "evidence": "04:36 “位置较高视线比较好”",
+   "line": 21,
+   "t": 276.78,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "世纪草原",
+   "new": "",
+   "level": "L",
+   "evidence": "04:36 疑为“金草滩草原”相关，拿不准",
+   "line": 21,
+   "t": 276.78,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "4000大戟",
+   "new": "4000多米",
+   "level": "L",
+   "evidence": "04:52 疑为海拔数字，拿不准",
+   "line": 22,
+   "t": 292.38,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "攀平角",
+   "new": "",
+   "level": "L",
+   "evidence": "05:20 疑为“盘龙古道”相关描述，拿不准",
+   "line": 24,
+   "t": 320.72,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "三十四公里",
+   "new": "三十多公里",
+   "level": "M",
+   "evidence": "05:20 盘龙古道约30多公里",
+   "line": 24,
+   "t": 320.72,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "干道伐险",
+   "new": "",
+   "level": "L",
+   "evidence": "05:50 疑为“干道”相关，语义不通",
+   "line": 26,
+   "t": 350.84,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "班掉蓝湖",
+   "new": "",
+   "level": "L",
+   "evidence": "06:05 疑为“班迪尔蓝湖”，拿不准",
+   "line": 27,
+   "t": 365.27,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "真够难的",
+   "new": "真够蓝的",
+   "level": "M",
+   "evidence": "06:05 蓝湖语境，应为“蓝”",
+   "line": 27,
+   "t": 365.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "坚议",
+   "new": "建议",
+   "level": "H",
+   "evidence": "06:44 “建议骑马”",
+   "line": 30,
+   "t": 404.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "单层",
+   "new": "单程",
+   "level": "H",
+   "evidence": "06:44 骑马单程100元",
+   "line": 30,
+   "t": 404.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "塔哈曼苏冻公路",
+   "new": "塔合曼树洞公路",
+   "level": "H",
+   "evidence": "07:25 烧录字幕为“塔合曼树洞公路”",
+   "line": 33,
+   "t": 445.54,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "西克尔大峡谷",
+   "new": "",
+   "level": "L",
+   "evidence": "07:25 疑为“天门神秘大峡谷”别名，拿不准",
+   "line": 33,
+   "t": 445.54,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "嘉湿瓜",
+   "new": "伽师瓜",
+   "level": "H",
+   "evidence": "07:25 伽师县特产伽师瓜",
+   "line": 33,
+   "t": 445.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "地震线路",
+   "new": "地震裂谷",
+   "level": "M",
+   "evidence": "07:25 后文“长裂谷”，应为裂谷",
+   "line": 33,
+   "t": 445.54,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "月浦湖县",
+   "new": "岳普湖县",
+   "level": "H",
+   "evidence": "07:46 喀什岳普湖县，中国毛驴之乡",
+   "line": 34,
+   "t": 466.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "n三九",
+   "new": "N39",
+   "level": "M",
+   "evidence": "08:17 塔克拉玛干N39越野起点",
+   "line": 36,
+   "t": 497.42,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "药枪亡灵",
+   "new": "",
+   "level": "L",
+   "evidence": "08:37 疑为“叶尔羌王陵”相关，拿不准",
+   "line": 37,
+   "t": 517.54,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "十号穆卡姆",
+   "new": "十二木卡姆",
+   "level": "H",
+   "evidence": "08:51 标准写法十二木卡姆",
+   "line": 38,
+   "t": 531.68,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "王菲",
+   "new": "王妃",
+   "level": "H",
+   "evidence": "08:51 墓葬语境应为王妃",
+   "line": 38,
+   "t": 531.68,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "十成星",
+   "new": "",
+   "level": "L",
+   "evidence": "09:05 疑为“叶尔羌”相关，拿不准",
+   "line": 39,
+   "t": 545.48,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "刹车",
+   "new": "莎车",
+   "level": "H",
+   "evidence": "09:05 地名莎车县",
+   "line": 39,
+   "t": 545.48,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "金湖杨",
+   "new": "金湖杨",
+   "level": "H",
+   "evidence": "09:25 泽普金湖杨景区，写法正确",
+   "line": 40,
+   "t": 565.18,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "沙岩洲",
+   "new": "",
+   "level": "L",
+   "evidence": "09:39 疑为“沙雅”或“轮台”胡杨林，拿不准",
+   "line": 41,
+   "t": 579.36,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "中南龙泉",
+   "new": "",
+   "level": "L",
+   "evidence": "09:53 疑为“中水库”或湿地名，拿不准",
+   "line": 42,
+   "t": 593.55,
+   "valid": false,
+   "reject_reason": "空或未变"
+  }
+ ]
+}

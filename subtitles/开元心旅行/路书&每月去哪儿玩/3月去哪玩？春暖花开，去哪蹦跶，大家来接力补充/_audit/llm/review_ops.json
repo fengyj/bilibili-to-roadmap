@@ -1,0 +1,626 @@
+{
+ "issues": [
+  {
+   "line": 1,
+   "span": "吱身",
+   "guess": "吱声",
+   "kind": "C",
+   "why": "应为「吱声」，指开口说话",
+   "conf": 0.95
+  },
+  {
+   "line": 4,
+   "span": "新牙",
+   "guess": "新芽",
+   "kind": "C",
+   "why": "茶树新芽，非「牙」",
+   "conf": 0.95
+  },
+  {
+   "line": 4,
+   "span": "你连片",
+   "guess": "被连片",
+   "kind": "A",
+   "why": "「被连片的古茶林震撼到」，误作「你」",
+   "conf": 0.9
+  },
+  {
+   "line": 5,
+   "span": "三名",
+   "guess": "茶农",
+   "kind": "A",
+   "why": "「热情的三名」应为「热情的茶农」",
+   "conf": 0.85
+  },
+  {
+   "line": 6,
+   "span": "景白山",
+   "guess": "景迈山",
+   "kind": "C",
+   "why": "前文为景迈山，此处写错",
+   "conf": 0.95
+  },
+  {
+   "line": 7,
+   "span": "挨带植物园",
+   "guess": "热带植物园",
+   "kind": "C",
+   "why": "西双版纳热带植物园",
+   "conf": 0.9
+  },
+  {
+   "line": 8,
+   "span": "泉州",
+   "guess": "全州",
+   "kind": "C",
+   "why": "「云南唯一一个全州免门票」，非泉州",
+   "conf": 0.9
+  },
+  {
+   "line": 9,
+   "span": "扎那桶村",
+   "guess": "扎那桶村",
+   "kind": "C",
+   "why": "怒江桃花岛村名常见写法为「扎那桶」，存疑不报",
+   "conf": 0.3
+  },
+  {
+   "line": 11,
+   "span": "被线踩了",
+   "guess": "被线踩了",
+   "kind": "A",
+   "why": "疑为「被线坑了」，拿不准",
+   "conf": 0.4
+  },
+  {
+   "line": 13,
+   "span": "荆棘蜂丛",
+   "guess": "峰丛",
+   "kind": "C",
+   "why": "喀斯特峰丛，非蜂丛",
+   "conf": 0.9
+  },
+  {
+   "line": 13,
+   "span": "锥形小三",
+   "guess": "锥形小山",
+   "kind": "C",
+   "why": "应为锥形小山",
+   "conf": 0.95
+  },
+  {
+   "line": 15,
+   "span": "守护密蜂",
+   "guess": "守护蜜蜂",
+   "kind": "C",
+   "why": "蜜蜂误作密蜂",
+   "conf": 0.9
+  },
+  {
+   "line": 15,
+   "span": "精雀花",
+   "guess": "金雀花",
+   "kind": "C",
+   "why": "云南食用花为金雀花",
+   "conf": 0.9
+  },
+  {
+   "line": 16,
+   "span": "岳阳哈林梯田",
+   "guess": "元阳哈尼梯田",
+   "kind": "C",
+   "why": "元阳哈尼梯田，地名写错",
+   "conf": 0.95
+  },
+  {
+   "line": 18,
+   "span": "多一术老虎嘴巴达",
+   "guess": "多依树老虎嘴坝达",
+   "kind": "C",
+   "why": "元阳梯田景点名写错",
+   "conf": 0.85
+  },
+  {
+   "line": 20,
+   "span": "盐湖",
+   "guess": "盐湖",
+   "kind": "C",
+   "why": "疑为「盐湖」或「沿湖」，拿不准",
+   "conf": 0.3
+  },
+  {
+   "line": 21,
+   "span": "鸟屎花香",
+   "guess": "鸟语花香",
+   "kind": "C",
+   "why": "成语鸟语花香",
+   "conf": 0.9
+  },
+  {
+   "line": 23,
+   "span": "幸菊花",
+   "guess": "辛夷花",
+   "kind": "C",
+   "why": "后文为辛夷花",
+   "conf": 0.9
+  },
+  {
+   "line": 24,
+   "span": "废物新鱼花",
+   "guess": "废物辛夷花",
+   "kind": "C",
+   "why": "辛夷花误作新鱼花",
+   "conf": 0.85
+  },
+  {
+   "line": 27,
+   "span": "上在中",
+   "guess": "上寨中",
+   "kind": "C",
+   "why": "丹巴甲居、中路、上寨等寨名",
+   "conf": 0.6
+  },
+  {
+   "line": 28,
+   "span": "雪米节",
+   "guess": "选美节",
+   "kind": "C",
+   "why": "丹巴选美节，非雪米节",
+   "conf": 0.85
+  },
+  {
+   "line": 29,
+   "span": "讨论到了这里",
+   "guess": "逃到了这里",
+   "kind": "A",
+   "why": "西夏皇族逃到此地",
+   "conf": 0.85
+  },
+  {
+   "line": 31,
+   "span": "雅安有三亚",
+   "guess": "雅安有三雅",
+   "kind": "C",
+   "why": "雅安三雅：雅雨雅鱼雅女",
+   "conf": 0.9
+  },
+  {
+   "line": 32,
+   "span": "小月份",
+   "guess": "三月份",
+   "kind": "C",
+   "why": "应为三月份",
+   "conf": 0.85
+  },
+  {
+   "line": 33,
+   "span": "c位王岗坪",
+   "guess": "C位王岗坪",
+   "kind": "A",
+   "why": "「C位」误作c位，属字形",
+   "conf": 0.5
+  },
+  {
+   "line": 33,
+   "span": "索到",
+   "guess": "索道",
+   "kind": "C",
+   "why": "没有索道",
+   "conf": 0.9
+  },
+  {
+   "line": 34,
+   "span": "剩小火车",
+   "guess": "这小火",
+   "kind": "A",
+   "why": "疑为「这小火车」，拿不准",
+   "conf": 0.4
+  },
+  {
+   "line": 36,
+   "span": "划船很多大西洋5500公里",
+   "guess": "划船横渡大西洋5500公里",
+   "kind": "A",
+   "why": "语句不通，疑漏字",
+   "conf": 0.6
+  },
+  {
+   "line": 37,
+   "span": "进口大峡谷",
+   "guess": "金口大峡谷",
+   "kind": "C",
+   "why": "四川金口大峡谷",
+   "conf": 0.9
+  },
+  {
+   "line": 38,
+   "span": "想开了",
+   "guess": "开了",
+   "kind": "A",
+   "why": "花「想开了」不通，应为「开了」",
+   "conf": 0.6
+  },
+  {
+   "line": 39,
+   "span": "腾统妖娆",
+   "guess": "藤统妖娆",
+   "kind": "A",
+   "why": "疑为「藤蔓妖娆」，拿不准",
+   "conf": 0.4
+  },
+  {
+   "line": 41,
+   "span": "油采化",
+   "guess": "油菜花",
+   "kind": "C",
+   "why": "油菜花误作油采化",
+   "conf": 0.9
+  },
+  {
+   "line": 41,
+   "span": "黑白饭",
+   "guess": "黑白灰",
+   "kind": "A",
+   "why": "徽派建筑黑白灰",
+   "conf": 0.7
+  },
+  {
+   "line": 43,
+   "span": "密密喳喳",
+   "guess": "密密麻麻",
+   "kind": "C",
+   "why": "应为密密麻麻",
+   "conf": 0.85
+  },
+  {
+   "line": 47,
+   "span": "高压养舱",
+   "guess": "高压氧舱",
+   "kind": "C",
+   "why": "高压氧舱",
+   "conf": 0.95
+  },
+  {
+   "line": 49,
+   "span": "性欲很强",
+   "guess": "杏欲很强",
+   "kind": "A",
+   "why": "应为「杏花很盛」，明显误写",
+   "conf": 0.9
+  },
+  {
+   "line": 49,
+   "span": "库乡",
+   "guess": "库科西鲁克乡",
+   "kind": "C",
+   "why": "帕米尔杏花乡名，存疑",
+   "conf": 0.4
+  },
+  {
+   "line": 50,
+   "span": "吐奶茶",
+   "guess": "奶茶",
+   "kind": "A",
+   "why": "疑为「喝奶茶」，多字",
+   "conf": 0.5
+  },
+  {
+   "line": 52,
+   "span": "市区",
+   "guess": "四驱",
+   "kind": "C",
+   "why": "越野应用四驱车",
+   "conf": 0.9
+  },
+  {
+   "line": 53,
+   "span": "吐鲁番折腾",
+   "guess": "吐鲁番串",
+   "kind": "A",
+   "why": "疑为「串」，拿不准",
+   "conf": 0.4
+  },
+  {
+   "line": 55,
+   "span": "库莫塔格",
+   "guess": "库木塔格",
+   "kind": "C",
+   "why": "鄯善库木塔格沙漠",
+   "conf": 0.95
+  },
+  {
+   "line": 56,
+   "span": "老坑王桂林",
+   "guess": "老坑王桂林",
+   "kind": "A",
+   "why": "疑为「老坑王」调侃，拿不准",
+   "conf": 0.3
+  },
+  {
+   "line": 57,
+   "span": "穿云",
+   "guess": "穿山",
+   "kind": "C",
+   "why": "桂林穿山景区",
+   "conf": 0.7
+  },
+  {
+   "line": 57,
+   "span": "大泥江",
+   "guess": "大漓江",
+   "kind": "C",
+   "why": "漓江误作泥江",
+   "conf": 0.9
+  },
+  {
+   "line": 57,
+   "span": "龙集漂流",
+   "guess": "龙颈漂流",
+   "kind": "C",
+   "why": "龙脊漂流",
+   "conf": 0.6
+  },
+  {
+   "line": 57,
+   "span": "东瀑瀑",
+   "guess": "东瀑布",
+   "kind": "C",
+   "why": "疑为「东瀑布」",
+   "conf": 0.5
+  },
+  {
+   "line": 58,
+   "span": "最标的岛",
+   "guess": "最大的岛",
+   "kind": "A",
+   "why": "应为最大",
+   "conf": 0.7
+  },
+  {
+   "line": 59,
+   "span": "观景期",
+   "guess": "观鲸期",
+   "kind": "C",
+   "why": "观鲸期",
+   "conf": 0.85
+  },
+  {
+   "line": 60,
+   "span": "川普到",
+   "guess": "穿不到",
+   "kind": "A",
+   "why": "疑为「穿」，拿不准",
+   "conf": 0.4
+  },
+  {
+   "line": 63,
+   "span": "大一望无际",
+   "guess": "一望无际",
+   "kind": "A",
+   "why": "多字「大」",
+   "conf": 0.6
+  },
+  {
+   "line": 66,
+   "span": "股市配樱花",
+   "guess": "古寺配樱花",
+   "kind": "A",
+   "why": "开元寺应为古寺",
+   "conf": 0.95
+  },
+  {
+   "line": 6,
+   "span": "猪酵",
+   "guess": "猪叫",
+   "kind": "C",
+   "why": "听到猪叫的概率大",
+   "conf": 0.9
+  },
+  {
+   "line": 9,
+   "span": "话痨杨村长",
+   "guess": "话痨杨村长",
+   "kind": "A",
+   "why": "「话痨」形容村长，语义可通，不报",
+   "conf": 0.2
+  },
+  {
+   "line": 16,
+   "span": "君子",
+   "guess": "菌子",
+   "kind": "C",
+   "why": "云南吃菌子",
+   "conf": 0.9
+  },
+  {
+   "line": 23,
+   "span": "毕雷一冬天",
+   "guess": "毕节一冬天",
+   "kind": "C",
+   "why": "疑为毕节，但上下文不清，不报",
+   "conf": 0.3
+  },
+  {
+   "line": 29,
+   "span": "楠的",
+   "guess": "男的",
+   "kind": "C",
+   "why": "男的也长得好看",
+   "conf": 0.9
+  },
+  {
+   "line": 36,
+   "span": "划船很多大西洋5500公里王中王",
+   "guess": "划船横渡大西洋5500公里",
+   "kind": "A",
+   "why": "语句不通，疑为横渡大西洋",
+   "conf": 0.6
+  },
+  {
+   "line": 44,
+   "span": "男性大发",
+   "guess": "男性大发",
+   "kind": "A",
+   "why": "语义不明，拿不准不报",
+   "conf": 0.2
+  },
+  {
+   "line": 53,
+   "span": "青甘年",
+   "guess": "青甘线",
+   "kind": "C",
+   "why": "线路",
+   "conf": 0.85
+  },
+  {
+   "line": 66,
+   "span": "股市",
+   "guess": "古寺",
+   "kind": "A",
+   "why": "古寺配樱花",
+   "conf": 0.95
+  }
+ ],
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 4,
+   "t": 45.74,
+   "old": "你连片",
+   "new": "被连片",
+   "level": "M",
+   "valid": true,
+   "evidence": "A｜语义不通（A，conf 0.90）"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 6,
+   "t": 75.38,
+   "old": "景白山",
+   "new": "景迈山",
+   "level": "H",
+   "valid": true,
+   "evidence": "C｜全片用法：景迈山×3 / 景白山×1"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 8,
+   "t": 106.86,
+   "old": "泉州",
+   "new": "全州",
+   "level": "H",
+   "valid": true,
+   "evidence": "C｜hardsub@106s「期时令学小依清依绿从山月份开始艾绿到了4月份逐渐进入雨季」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 13,
+   "t": 187.13,
+   "old": "锥形小三",
+   "new": "锥形小山",
+   "level": "H",
+   "valid": true,
+   "evidence": "C｜hardsub@187s「住开网油采化时金巴入地上再配点村庄小路老牛灿禾速上延化人」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 18,
+   "t": 261.12,
+   "old": "多一术老虎嘴巴达",
+   "new": "多依树老虎嘴坝达",
+   "level": "H",
+   "valid": true,
+   "evidence": "C｜hardsub@261s「一些没有来得反圈起来的地方也不错像人瓦巡发利利这些都可以」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 32,
+   "t": 477.13,
+   "old": "小月份",
+   "new": "三月份",
+   "level": "H",
+   "valid": true,
+   "evidence": "C｜全片用法：三月份×14 / 小月份×1"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 49,
+   "t": 723.37,
+   "old": "性欲很强",
+   "new": "杏欲很强",
+   "level": "M",
+   "valid": true,
+   "evidence": "A｜语义不通（A，conf 0.90）"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 52,
+   "t": 769.49,
+   "old": "市区",
+   "new": "四驱",
+   "level": "H",
+   "valid": true,
+   "evidence": "C｜hardsub@769s「牧野时区域比如罗布拍之眼还定用四驱比牧对最对定别入时四驱」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 57,
+   "t": 847.8,
+   "old": "大泥江",
+   "new": "大漓江",
+   "level": "H",
+   "valid": true,
+   "evidence": "C｜hardsub@847s「防越安迎现四上像老中新三代现生性林公南张家乔哪个不定土作」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 59,
+   "t": 880.87,
+   "old": "观景期",
+   "new": "观鲸期",
+   "level": "H",
+   "valid": true,
+   "evidence": "C｜hardsub@880s「双仕观鲸期五外北海银滩不错沙于依细依目沙顶见侍定非吊对时」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 66,
+   "t": 982.17,
+   "old": "股市配樱花",
+   "new": "古寺配樱花",
+   "level": "M",
+   "valid": true,
+   "evidence": "A｜语义不通（A，conf 0.95）"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 6,
+   "t": 75.38,
+   "old": "猪酵",
+   "new": "猪叫",
+   "level": "H",
+   "valid": true,
+   "evidence": "C｜hardsub@75s「山一条非吊原生态时大线始挨着普洱的西双版纳也适合3月份去」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 16,
+   "t": 227.93,
+   "old": "君子",
+   "new": "菌子",
+   "level": "H",
+   "valid": true,
+   "evidence": "C｜hardsub@227s「弟二个壳点定元阳哈化讶出他们秋天稻子收割完以后1月份灌示」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 66,
+   "t": 982.17,
+   "old": "股市",
+   "new": "古寺",
+   "level": "M",
+   "valid": true,
+   "evidence": "A｜语义不通（A，conf 0.95）"
+  }
+ ]
+}

@@ -1,0 +1,530 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "满烧名成人风团",
+   "new": "满16人成人封团",
+   "level": "L",
+   "evidence": "00:00 疑为人数/封团表述，画面烧录字幕作'满烧名成人风团'，无法确定",
+   "line": 1,
+   "t": 0.13,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "湘菜",
+   "new": "香菜",
+   "level": "H",
+   "evidence": "00:15 烧录字幕作'香菜'，指UP主本人",
+   "line": 2,
+   "t": 15.31,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "江浙大老",
+   "new": "江浙大佬",
+   "level": "M",
+   "evidence": "00:30 近音，指江浙一带游客",
+   "line": 3,
+   "t": 30.59,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "湘菜",
+   "new": "香菜",
+   "level": "H",
+   "evidence": "00:30 烧录字幕作'香菜'",
+   "line": 3,
+   "t": 30.59,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "百丽酒店",
+   "new": "百丽酒店",
+   "level": "L",
+   "evidence": "01:15 烧录字幕同作百丽酒店，暂不改",
+   "line": 6,
+   "t": 75.86,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "携程四转酒店",
+   "new": "携程四钻酒店",
+   "level": "M",
+   "evidence": "01:15 钻级酒店，烧录字幕作'四转'为同音误写",
+   "line": 6,
+   "t": 75.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "乌鲁木木齐",
+   "new": "乌鲁木齐",
+   "level": "H",
+   "evidence": "01:15 多字",
+   "line": 6,
+   "t": 75.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "塞林木湖",
+   "new": "赛里木湖",
+   "level": "H",
+   "evidence": "01:29 标准写法赛里木湖",
+   "line": 7,
+   "t": 89.66,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "救护车",
+   "new": "接驳车",
+   "level": "H",
+   "evidence": "01:29 烧录字幕作'接驳车'，景区短驳",
+   "line": 7,
+   "t": 89.66,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "十九改五",
+   "new": "十九改十五",
+   "level": "H",
+   "evidence": "01:29 前文为19座改15座",
+   "line": 7,
+   "t": 89.66,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "赛里木湖",
+   "new": "赛里木湖",
+   "level": "L",
+   "evidence": "01:45 原文'塞塞木木由'为ASR垃圾，疑为赛里木湖",
+   "line": 8,
+   "t": 105.74,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "潘阿畔",
+   "new": "盼啊盼",
+   "level": "M",
+   "evidence": "01:59 烧录字幕作'盼啊盼的赛里木湖'",
+   "line": 9,
+   "t": 119.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "清关大环线",
+   "new": "青甘大环线",
+   "level": "H",
+   "evidence": "02:15 烧录字幕作'青甘大环线'",
+   "line": 10,
+   "t": 135.89,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "云海湖畔酒店",
+   "new": "云海湖畔酒店",
+   "level": "L",
+   "evidence": "02:46 烧录字幕同，暂不改",
+   "line": 12,
+   "t": 166.08,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "三转",
+   "new": "三钻",
+   "level": "H",
+   "evidence": "02:46 钻级酒店",
+   "line": 12,
+   "t": 166.08,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三转",
+   "new": "三钻",
+   "level": "H",
+   "evidence": "03:00 钻级酒店",
+   "line": 13,
+   "t": 180.92,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三段",
+   "new": "三钻",
+   "level": "H",
+   "evidence": "03:00 烧录字幕作'三段'，实为三钻",
+   "line": 13,
+   "t": 180.92,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "3400000",
+   "new": "3400000",
+   "level": "L",
+   "evidence": "03:16 每米造价数字疑有误，无法确定",
+   "line": 14,
+   "t": 196.91,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "喀赞其",
+   "new": "喀赞其",
+   "level": "L",
+   "evidence": "03:48 标准写法喀赞其，原文近音，暂不改",
+   "line": 16,
+   "t": 228.93,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "哈利克马车",
+   "new": "哈迪克马车",
+   "level": "M",
+   "evidence": "04:04 喀赞其特色马车名",
+   "line": 17,
+   "t": 244.99,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "携程似转",
+   "new": "携程四钻",
+   "level": "H",
+   "evidence": "04:20 钻级酒店",
+   "line": 18,
+   "t": 260.37,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "离街凤凰国际酒店",
+   "new": "离街凤凰国际酒店",
+   "level": "L",
+   "evidence": "04:20 酒店名无法确认",
+   "line": 18,
+   "t": 260.37,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "猎奇草原",
+   "new": "喀拉峻草原",
+   "level": "M",
+   "evidence": "04:35 上下文讲喀拉峻",
+   "line": 19,
+   "t": 275.56,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "各成的多骑景",
+   "new": "合成的多奇景",
+   "level": "L",
+   "evidence": "04:35 语义不通，疑为多奇景",
+   "line": 19,
+   "t": 275.56,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "人奇草原",
+   "new": "人体草原",
+   "level": "M",
+   "evidence": "05:07 阔克苏大峡谷著名景点人体草原",
+   "line": 21,
+   "t": 307.88,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "雅强酒店",
+   "new": "雅强酒店",
+   "level": "L",
+   "evidence": "05:07 酒店名无法确认",
+   "line": 21,
+   "t": 307.88,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "库尔德林",
+   "new": "库尔德宁",
+   "level": "H",
+   "evidence": "05:23 标准写法库尔德宁",
+   "line": 22,
+   "t": 323.42,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "库尔德林",
+   "new": "库尔德宁",
+   "level": "H",
+   "evidence": "05:38 标准写法库尔德宁",
+   "line": 23,
+   "t": 338.74,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "库尔德林",
+   "new": "库尔德宁",
+   "level": "H",
+   "evidence": "05:54 标准写法库尔德宁",
+   "line": 24,
+   "t": 354.31,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "托宝峰",
+   "new": "托木尔峰",
+   "level": "H",
+   "evidence": "05:54 天山世界遗产片区托木尔峰",
+   "line": 24,
+   "t": 354.31,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "雪岭云山",
+   "new": "雪岭云杉",
+   "level": "H",
+   "evidence": "05:54 树种雪岭云杉",
+   "line": 24,
+   "t": 354.31,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "库尔德林",
+   "new": "库尔德宁",
+   "level": "H",
+   "evidence": "06:16 标准写法库尔德宁",
+   "line": 25,
+   "t": 376.59,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "溪牛",
+   "new": "溪流",
+   "level": "M",
+   "evidence": "06:16 森林草原雪山溪流",
+   "line": 25,
+   "t": 376.59,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "污渍",
+   "new": "拓印",
+   "level": "L",
+   "evidence": "06:30 植物踏染语境，疑为拓印",
+   "line": 26,
+   "t": 390.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "垂",
+   "new": "捶",
+   "level": "M",
+   "evidence": "06:30 植物踏染用捶打",
+   "line": 26,
+   "t": 390.55,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "宝科",
+   "new": "宝柯",
+   "level": "L",
+   "evidence": "06:46 秘境公路名无法确认",
+   "line": 27,
+   "t": 406.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "仙程寺转成越波亭酒店",
+   "new": "",
+   "level": "L",
+   "evidence": "07:01 酒店名疑为听错，无法确定",
+   "line": 28,
+   "t": 421.22,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "五爱景区",
+   "new": "5A景区",
+   "level": "H",
+   "evidence": "07:18 5A级景区",
+   "line": 29,
+   "t": 438.56,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "塔夫萨尼",
+   "new": "塔吾萨尼",
+   "level": "M",
+   "evidence": "07:32 那拉提景点塔吾萨尼",
+   "line": 30,
+   "t": 452.38,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "乌村大营",
+   "new": "乌孙大营",
+   "level": "H",
+   "evidence": "07:32 那拉提乌孙大营",
+   "line": 30,
+   "t": 452.38,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "根塞",
+   "new": "",
+   "level": "L",
+   "evidence": "07:32 疑为景点名听错，无法确定",
+   "line": 30,
+   "t": 452.38,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "孔乃斯河",
+   "new": "巩乃斯河",
+   "level": "H",
+   "evidence": "07:49 巩乃斯河",
+   "line": 31,
+   "t": 469.64,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "景郊区",
+   "new": "景区车",
+   "level": "M",
+   "evidence": "08:20 坐景区车",
+   "line": 33,
+   "t": 500.92,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "娜娜集镇",
+   "new": "那拉提镇",
+   "level": "H",
+   "evidence": "08:20 那拉提镇",
+   "line": 33,
+   "t": 500.92,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "南海御庭酒店",
+   "new": "南海御庭酒店",
+   "level": "L",
+   "evidence": "08:36 酒店名无法确认",
+   "line": 34,
+   "t": 516.64,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "天鹰台",
+   "new": "天鹰台",
+   "level": "L",
+   "evidence": "08:36 景点名无法确认",
+   "line": 34,
+   "t": 516.64,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "天音台",
+   "new": "天鹰台",
+   "level": "M",
+   "evidence": "08:52 前后应一致",
+   "line": 35,
+   "t": 532.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "一交业精品酒店",
+   "new": "",
+   "level": "L",
+   "evidence": "09:10 酒店名疑为听错，无法确定",
+   "line": 36,
+   "t": 550.61,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "汉人巴扎",
+   "new": "汉人街",
+   "level": "M",
+   "evidence": "09:10 伊宁汉人街",
+   "line": 36,
+   "t": 550.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "喀拉句",
+   "new": "喀拉峻",
+   "level": "H",
+   "evidence": "09:39 标准写法喀拉峻",
+   "line": 38,
+   "t": 579.96,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "满烧名名人凤团",
+   "new": "满16人成人封团",
+   "level": "L",
+   "evidence": "09:55 疑为人数封团表述，无法确定",
+   "line": 39,
+   "t": 595.0,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 3,
+   "t": 30.71,
+   "old": "的",
+   "new": "得",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@34s「这段时间红叶红得像火」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 20,
+   "t": 294.11,
+   "old": "排放",
+   "new": "牌坊",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@301s「在一个叫大牌坊的地方下」"
+  }
+ ]
+}

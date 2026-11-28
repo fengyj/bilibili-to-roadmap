@@ -1,0 +1,12 @@
+{"rule": "big", "from": "四千零八十", "to": "4080"}
+{"rule": "big", "from": "四千七百八十", "to": "4780"}
+{"rule": "approx_duo", "from": "一百多", "to": "100多"}
+{"rule": "time", "from": "四点", "to": "4点"}
+{"rule": "time", "from": "八点半", "to": "8点半"}
+{"rule": "hundred", "from": "五百二十四", "to": "524"}
+{"rule": "year", "from": "二零二零年", "to": "2020年"}
+{"rule": "approx_duo", "from": "百多", "to": "100多"}
+{"rule": "hundred", "from": "三百六十", "to": "360"}
+{"rule": "md", "from": "二月十号", "to": "2月10号"}
+{"rule": "big", "from": "四千零八十", "to": "4080"}
+{"rule": "big", "from": "四千七百八十", "to": "4780"}

@@ -1,0 +1,6 @@
+{"op": "replace-row-span", "line": 2, "t": 15.31, "old": "他", "new": "她", "level": "H", "valid": true, "evidence": "hardsub@28s「好处就是她确实懂新疆了」", "applied_at": 2, "occurrences": 1}
+{"op": "replace-row-span", "line": 16, "t": 228.93, "old": "娃娃", "new": "哇哇", "level": "H", "valid": true, "evidence": "hardsub@234s「复就是这个蓝哇哇的房子」", "applied_at": 16, "occurrences": 1}
+{"op": "replace-row-span", "line": 22, "t": 323.42, "old": "的", "new": "得", "level": "H", "valid": true, "evidence": "hardsub@336s「但是知名度却差得很远」", "applied_at": 22, "occurrences": 3}
+{"op": "replace-row-span", "line": 33, "t": 500.92, "old": "坐", "new": "做", "level": "H", "valid": true, "evidence": "hardsub@501s「这个区域可以自驾或者是做景交去」", "applied_at": 33, "occurrences": 1}
+{"op": "replace-row-span", "line": 36, "t": 550.61, "old": "一交业", "new": "伊蕉叶", "level": "H", "valid": true, "evidence": "hardsub@558s「晚上住在伊宁伊蕉叶精品酒店4钻」", "applied_at": 36, "occurrences": 1}
+{"op": "replace-row-span", "line": 37, "t": 566.29, "old": "他", "new": "它", "level": "H", "valid": true, "evidence": "hardsub@575s「济其它六晚都是携程钻」", "applied_at": 37, "occurrences": 1}

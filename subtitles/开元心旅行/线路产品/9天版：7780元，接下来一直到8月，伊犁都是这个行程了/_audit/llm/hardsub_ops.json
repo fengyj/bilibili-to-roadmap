@@ -1,0 +1,24 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 10,
+   "t": 139.56,
+   "old": "做",
+   "new": "坐",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@144s「不过还是不坐景区配套的那种区间车」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 14,
+   "t": 209.85,
+   "old": "他",
+   "new": "它",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@211s「其实它有正经名字叫」"
+  }
+ ]
+}

@@ -1,0 +1,5 @@
+{"op": "replace-row-span", "line": 6, "t": 74.05, "old": "他", "new": "她", "level": "H", "valid": true, "evidence": "hardsub@82s「看她现场火急火燎的样子」", "applied_at": 6, "occurrences": 3}
+{"op": "replace-row-span", "line": 29, "t": 427.34, "old": "蓝月", "new": "澜悦", "level": "H", "valid": true, "evidence": "hardsub@434s「我们赶到镜泊湖的澜悦酒店入住」", "applied_at": 29, "occurrences": 1}
+{"op": "replace-row-span", "line": 34, "t": 490.15, "old": "坐", "new": "做", "level": "H", "valid": true, "evidence": "hardsub@494s「我们青年团第一次做羊草山穿越」", "applied_at": 34, "occurrences": 1}
+{"op": "replace-row-span", "line": 45, "t": 649.39, "old": "他", "new": "它", "level": "H", "valid": true, "evidence": "hardsub@663s「因为第一轮它布草还没有到位真」", "applied_at": 45, "occurrences": 1}
+{"op": "replace-row-span", "line": 56, "t": 780.65, "old": "在", "new": "再", "level": "H", "valid": true, "evidence": "hardsub@782s「我们没有再用万达的原因是真」", "applied_at": 56, "occurrences": 1}

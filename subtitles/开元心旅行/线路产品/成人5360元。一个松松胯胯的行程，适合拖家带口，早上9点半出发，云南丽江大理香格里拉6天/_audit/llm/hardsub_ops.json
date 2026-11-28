@@ -1,0 +1,14 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 10,
+   "t": 126.3,
+   "old": "他",
+   "new": "它",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@128s「因为我后面安排了比它们都强的古镇」"
+  }
+ ]
+}

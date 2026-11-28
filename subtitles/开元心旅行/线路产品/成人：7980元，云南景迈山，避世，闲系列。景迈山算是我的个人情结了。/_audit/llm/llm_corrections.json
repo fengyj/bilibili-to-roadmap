@@ -1,0 +1,389 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "景白山",
+   "new": "景迈山",
+   "level": "H",
+   "evidence": "00:00 标题与烧录字幕均为景迈山",
+   "line": 1,
+   "t": 0.38,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "景拜山",
+   "new": "景迈山",
+   "level": "H",
+   "evidence": "00:32 同音误写，上下文为景迈山",
+   "line": 3,
+   "t": 32.94,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "景麦山",
+   "new": "景迈山",
+   "level": "H",
+   "evidence": "00:32 同音误写",
+   "line": 3,
+   "t": 32.94,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "情节",
+   "new": "情结",
+   "level": "H",
+   "evidence": "00:32 烧录字幕作情结",
+   "line": 3,
+   "t": 32.94,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "泛涌了",
+   "new": "翻涌",
+   "level": "M",
+   "evidence": "00:49 云海翻涌，疑同音误写",
+   "line": 4,
+   "t": 49.08,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "各项",
+   "new": "构想",
+   "level": "M",
+   "evidence": "00:49 烧录字幕作构想",
+   "line": 4,
+   "t": 49.08,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "穿沙",
+   "new": "穿插",
+   "level": "M",
+   "evidence": "01:06 烧录字幕作穿插",
+   "line": 5,
+   "t": 66.34,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "这理位置",
+   "new": "地理位置",
+   "level": "H",
+   "evidence": "01:22 漏字，应为地理位置",
+   "line": 6,
+   "t": 82.82,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "景白山",
+   "new": "景迈山",
+   "level": "H",
+   "evidence": "01:37 同音误写",
+   "line": 7,
+   "t": 97.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "像你样子",
+   "new": "像样子的",
+   "level": "M",
+   "evidence": "01:37 烧录字幕作像点样子的",
+   "line": 7,
+   "t": 97.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "博年酒店",
+   "new": "柏联酒店",
+   "level": "H",
+   "evidence": "01:53 烧录字幕作柏联酒店",
+   "line": 8,
+   "t": 113.59,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "老拿堡",
+   "new": "老达堡",
+   "level": "H",
+   "evidence": "01:53 烧录字幕作老达堡",
+   "line": 8,
+   "t": 113.59,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "老拉堡",
+   "new": "老达堡",
+   "level": "H",
+   "evidence": "01:53 同音误写",
+   "line": 8,
+   "t": 113.59,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "拉扈族",
+   "new": "拉祜族",
+   "level": "H",
+   "evidence": "02:09 标准写法拉祜族",
+   "line": 9,
+   "t": 129.77,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "卢生武",
+   "new": "芦笙舞",
+   "level": "H",
+   "evidence": "02:09 拉祜族芦笙舞",
+   "line": 9,
+   "t": 129.77,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "尼娜罗",
+   "new": "李娜保",
+   "level": "H",
+   "evidence": "02:25 烧录字幕作李娜保",
+   "line": 10,
+   "t": 145.29,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "张扎渣",
+   "new": "张扎阿",
+   "level": "H",
+   "evidence": "02:25 烧录字幕作张阿/张扎阿",
+   "line": 10,
+   "t": 145.29,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "拉扈族",
+   "new": "拉祜族",
+   "level": "H",
+   "evidence": "02:25 标准写法拉祜族",
+   "line": 10,
+   "t": 145.29,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "老大堡",
+   "new": "老达堡",
+   "level": "H",
+   "evidence": "02:43 同音误写",
+   "line": 11,
+   "t": 163.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "拉扈族",
+   "new": "拉祜族",
+   "level": "H",
+   "evidence": "03:05 标准写法拉祜族",
+   "line": 12,
+   "t": 185.94,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "张扎拉",
+   "new": "张扎阿",
+   "level": "H",
+   "evidence": "03:05 烧录字幕作张阿",
+   "line": 12,
+   "t": 185.94,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "拉吽族",
+   "new": "拉祜族",
+   "level": "H",
+   "evidence": "03:21 同音误写",
+   "line": 13,
+   "t": 201.58,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "姐姐的哀乐之城",
+   "new": "姐姐的爱乐之程",
+   "level": "M",
+   "evidence": "03:21 综艺名《姐姐的爱乐之程》",
+   "line": 13,
+   "t": 201.58,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "倪大裸",
+   "new": "李娜保",
+   "level": "M",
+   "evidence": "03:57 上下文指李娜保",
+   "line": 15,
+   "t": 237.44,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "景白山",
+   "new": "景迈山",
+   "level": "H",
+   "evidence": "04:13 同音误写",
+   "line": 16,
+   "t": 253.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "探石路面",
+   "new": "弹石路面",
+   "level": "M",
+   "evidence": "04:29 云南山路弹石路面",
+   "line": 17,
+   "t": 269.5,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "景冈山",
+   "new": "景迈山",
+   "level": "H",
+   "evidence": "04:45 同音误写",
+   "line": 18,
+   "t": 285.35,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "若干古寨",
+   "new": "糯干古寨",
+   "level": "H",
+   "evidence": "05:01 标准写法糯干古寨",
+   "line": 19,
+   "t": 301.49,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "洛冈",
+   "new": "糯干",
+   "level": "M",
+   "evidence": "05:01 糯干别称",
+   "line": 19,
+   "t": 301.49,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "方屋之外",
+   "new": "方外之物",
+   "level": "L",
+   "evidence": "05:49 酒店名疑为方外之物",
+   "line": 22,
+   "t": 349.27,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "阿柏纳",
+   "new": "阿百纳",
+   "level": "H",
+   "evidence": "05:49 烧录字幕作阿百纳",
+   "line": 22,
+   "t": 349.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "阿百纳",
+   "new": "阿百纳",
+   "level": "L",
+   "evidence": "06:05 与后文阿百纳写法不一致，疑同一酒店",
+   "line": 23,
+   "t": 365.41,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "鱼干树番茄",
+   "new": "鱼干巴树番茄",
+   "level": "L",
+   "evidence": "07:09 疑漏字，当地食材",
+   "line": 27,
+   "t": 429.15,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "飞鱼考察",
+   "new": "飞鱼考茶",
+   "level": "L",
+   "evidence": "07:43 疑为布朗族茶礼",
+   "line": 29,
+   "t": 463.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "苏博文",
+   "new": "苏国文",
+   "level": "M",
+   "evidence": "07:43 布朗族末代王子苏国文",
+   "line": 29,
+   "t": 463.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "拉麸族",
+   "new": "拉祜族",
+   "level": "H",
+   "evidence": "09:16 同音误写",
+   "line": 35,
+   "t": 556.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "每味",
+   "new": "每位",
+   "level": "M",
+   "evidence": "09:45 餐标每位",
+   "line": 38,
+   "t": 585.17,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "阿百纳",
+   "new": "阿百纳",
+   "level": "L",
+   "evidence": "09:45 与前文阿柏纳写法不一致",
+   "line": 38,
+   "t": 585.17,
+   "valid": false,
+   "reject_reason": "空或未变"
+  }
+ ]
+}

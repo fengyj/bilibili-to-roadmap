@@ -1,0 +1,284 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "结合",
+   "new": "集合",
+   "level": "H",
+   "evidence": "00:00 烧录字幕为4月29号集合",
+   "line": 1,
+   "t": 0.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "整班",
+   "new": "整搬",
+   "level": "M",
+   "evidence": "00:00 烧录字幕为整搬的去年国庆节产品",
+   "line": 1,
+   "t": 0.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四转",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "00:44 酒店星级钻级，烧录字幕为四钻",
+   "line": 4,
+   "t": 44.09,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "珊湖酒店",
+   "new": "杉湖酒店",
+   "level": "H",
+   "evidence": "00:44 烧录字幕为杉湖酒店，桂林杉湖",
+   "line": 4,
+   "t": 44.09,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "预定池",
+   "new": "预定迟",
+   "level": "H",
+   "evidence": "00:44 烧录字幕为预定迟的朋友",
+   "line": 4,
+   "t": 44.09,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小泥江",
+   "new": "小漓江",
+   "level": "H",
+   "evidence": "00:58 上下文漓江，烧录字幕为小漓江",
+   "line": 5,
+   "t": 58.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大泥江",
+   "new": "大漓江",
+   "level": "H",
+   "evidence": "01:20 上下文漓江，烧录字幕为大漓江",
+   "line": 6,
+   "t": 80.43,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "上仓",
+   "new": "上舱",
+   "level": "H",
+   "evidence": "01:45 烧录字幕为上舱/上舵舱",
+   "line": 8,
+   "t": 105.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "上仓",
+   "new": "上舱",
+   "level": "H",
+   "evidence": "02:01 同上，舱位",
+   "line": 9,
+   "t": 121.21,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "放下心李",
+   "new": "放下行李",
+   "level": "H",
+   "evidence": "02:05 烧录字幕为放下行李",
+   "line": 10,
+   "t": 125.71,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "杨树",
+   "new": "阳朔",
+   "level": "H",
+   "evidence": "02:19 上下文阳朔西街",
+   "line": 11,
+   "t": 139.21,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "山水诗景",
+   "new": "山水实景",
+   "level": "H",
+   "evidence": "02:19 烧录字幕为山水实景演出",
+   "line": 11,
+   "t": 139.21,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "松舍",
+   "new": "崧舍",
+   "level": "H",
+   "evidence": "02:33 烧录字幕为崧舍",
+   "line": 12,
+   "t": 153.77,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四转",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "02:33 酒店钻级",
+   "line": 12,
+   "t": 153.77,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "樊博",
+   "new": "梵泊",
+   "level": "H",
+   "evidence": "02:33 烧录字幕为梵泊",
+   "line": 12,
+   "t": 153.77,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "玉龙河",
+   "new": "遇龙河",
+   "level": "H",
+   "evidence": "02:54 标准写法遇龙河",
+   "line": 14,
+   "t": 174.21,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "蓟马综合段",
+   "new": "骥马综合段",
+   "level": "M",
+   "evidence": "03:07 遇龙河漂流段名，疑为骥马",
+   "line": 15,
+   "t": 187.81,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "龙集区",
+   "new": "龙脊",
+   "level": "H",
+   "evidence": "03:25 上下文龙脊梯田",
+   "line": 16,
+   "t": 205.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "龙吟酒店",
+   "new": "龙颖酒店",
+   "level": "L",
+   "evidence": "03:25 龙脊平安村酒店名，拿不准",
+   "line": 16,
+   "t": 205.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三转",
+   "new": "三钻",
+   "level": "H",
+   "evidence": "03:40 酒店钻级",
+   "line": 17,
+   "t": 220.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五官",
+   "new": "观感",
+   "level": "M",
+   "evidence": "03:40 疑为观感说得过去",
+   "line": 17,
+   "t": 220.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "今坑",
+   "new": "进坑",
+   "level": "M",
+   "evidence": "03:40 疑为进坑不能进",
+   "line": 17,
+   "t": 220.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "稻此",
+   "new": "稻子",
+   "level": "M",
+   "evidence": "03:57 疑为稻子成熟",
+   "line": 18,
+   "t": 237.2,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "控谈",
+   "new": "控团",
+   "level": "H",
+   "evidence": "03:57 上下文控团",
+   "line": 18,
+   "t": 237.2,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "叶桂林",
+   "new": "夜桂林",
+   "level": "H",
+   "evidence": "04:36 坐船欣赏夜桂林",
+   "line": 21,
+   "t": 276.73,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大堤",
+   "new": "大漓",
+   "level": "H",
+   "evidence": "04:36 船游大漓江",
+   "line": 21,
+   "t": 276.73,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "农机梯田",
+   "new": "龙脊梯田",
+   "level": "H",
+   "evidence": "04:56 上下文龙脊梯田",
+   "line": 22,
+   "t": 296.92,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "申团",
+   "new": "参团",
+   "level": "M",
+   "evidence": "04:56 疑为参团跟客服交流",
+   "line": 22,
+   "t": 296.92,
+   "valid": true
+  }
+ ]
+}

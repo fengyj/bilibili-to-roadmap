@@ -1,0 +1,258 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "古歪",
+   "new": "古往",
+   "level": "M",
+   "evidence": "00:13 上下文为十大江南古镇排名，疑为古往",
+   "line": 2,
+   "t": 13.69,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "竹香",
+   "new": "竹乡",
+   "level": "H",
+   "evidence": "00:56 中国十大竹乡，安吉为竹乡",
+   "line": 5,
+   "t": 56.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "正景景区",
+   "new": "正经景区",
+   "level": "M",
+   "evidence": "02:26 烧录字幕作正经景区",
+   "line": 12,
+   "t": 146.46,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "亚洲安吉建筑",
+   "new": "亚洲单体建筑",
+   "level": "H",
+   "evidence": "02:59 烧录字幕作亚洲单体建筑最大博物馆",
+   "line": 14,
+   "t": 179.4,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大祠堂",
+   "new": "大池塘",
+   "level": "H",
+   "evidence": "03:14 烧录字幕作山上的大池塘，指天池",
+   "line": 15,
+   "t": 194.74,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "太湖山白白鱼",
+   "new": "太湖三白",
+   "level": "H",
+   "evidence": "03:38 太湖三白为白鱼银鱼白虾",
+   "line": 16,
+   "t": 218.3,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "湖仙",
+   "new": "湖鲜",
+   "level": "H",
+   "evidence": "03:38 太湖湖鲜",
+   "line": 16,
+   "t": 218.3,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "浙比大峡谷",
+   "new": "浙北大峡谷",
+   "level": "H",
+   "evidence": "04:06 湖州安吉浙北大峡谷",
+   "line": 18,
+   "t": 246.31,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "渔村",
+   "new": "余村",
+   "level": "H",
+   "evidence": "04:22 绿水青山就是金山银山出自安吉余村",
+   "line": 19,
+   "t": 262.49,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小树",
+   "new": "避暑",
+   "level": "M",
+   "evidence": "04:22 上下文度假民宿发达，疑为避暑",
+   "line": 19,
+   "t": 262.49,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "奥迪g",
+   "new": "奥陶纪",
+   "level": "H",
+   "evidence": "05:03 地质年代奥陶纪",
+   "line": 21,
+   "t": 303.56,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "三迪g",
+   "new": "志留纪",
+   "level": "M",
+   "evidence": "05:03 奥陶纪与志留纪断层，疑为志留纪",
+   "line": 21,
+   "t": 303.56,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "CD景区",
+   "new": "地质景区",
+   "level": "M",
+   "evidence": "05:03 上下文为地质科普景区",
+   "line": 21,
+   "t": 303.56,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "扬子鄂村",
+   "new": "扬子鳄村",
+   "level": "H",
+   "evidence": "05:15 扬子鳄自然保护区",
+   "line": 22,
+   "t": 315.59,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "一番",
+   "new": "一般",
+   "level": "M",
+   "evidence": "05:15 评级用语，只能算一般",
+   "line": 22,
+   "t": 315.59,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "珠环",
+   "new": "朱鹮",
+   "level": "H",
+   "evidence": "06:01 下渚湖湿地看朱鹮",
+   "line": 25,
+   "t": 361.77,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "杨家乐",
+   "new": "农家乐",
+   "level": "H",
+   "evidence": "06:49 莫干山民宿农家乐",
+   "line": 27,
+   "t": 409.2,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "多藏还是多藏",
+   "new": "藏还是藏",
+   "level": "L",
+   "evidence": "07:24 藏龙百瀑读音存疑，字幕重复多字",
+   "line": 29,
+   "t": 444.72,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "扎持",
+   "new": "扎堆",
+   "level": "M",
+   "evidence": "08:18 互联网大会扎堆",
+   "line": 32,
+   "t": 498.47,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "包公堤",
+   "new": "鲍公堤",
+   "level": "M",
+   "evidence": "09:20 南北湖中湖堤为鲍公堤",
+   "line": 37,
+   "t": 560.38,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "潮溪",
+   "new": "潮汐",
+   "level": "H",
+   "evidence": "09:37 太阳月亮引力作用的潮汐",
+   "line": 39,
+   "t": 577.16,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "十字槽",
+   "new": "十字潮",
+   "level": "H",
+   "evidence": "09:37 钱塘江观潮十字潮",
+   "line": 39,
+   "t": 577.16,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "一线槽",
+   "new": "一线潮",
+   "level": "M",
+   "evidence": "09:37 钱塘江一线潮",
+   "line": 39,
+   "t": 577.16,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小浪起源",
+   "new": "小莲庄",
+   "level": "H",
+   "evidence": "09:57 南浔小莲庄江南园林",
+   "line": 41,
+   "t": 597.7,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "只能联想",
+   "new": "小莲庄",
+   "level": "M",
+   "evidence": "09:57 上下文指小莲庄，疑为小莲庄",
+   "line": 41,
+   "t": 597.7,
+   "valid": true
+  }
+ ]
+}

@@ -1,0 +1,748 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "满烧民成人风团",
+   "new": "满12名成人封团",
+   "level": "H",
+   "evidence": "00:14 烧录字幕为'满12名成人封团'，语音识别误写",
+   "line": 2,
+   "t": 14.4,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "结合日期",
+   "new": "集合日期",
+   "level": "H",
+   "evidence": "00:14 烧录字幕为'集合日期'，同音误写",
+   "line": 2,
+   "t": 14.4,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "甲谷",
+   "new": "峡谷",
+   "level": "H",
+   "evidence": "00:42 标题与烧录字幕均为'峡谷溯溪'，同音误写",
+   "line": 4,
+   "t": 42.0,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "苏溪",
+   "new": "溯溪",
+   "level": "H",
+   "evidence": "00:42 标准写法为'溯溪'，同音误写",
+   "line": 4,
+   "t": 42.0,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "长白山产生体验",
+   "new": "长白山采参体验",
+   "level": "H",
+   "evidence": "00:42 烧录字幕为'采参体验'，同音误写",
+   "line": 4,
+   "t": 42.0,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "七天满",
+   "new": "七天版",
+   "level": "H",
+   "evidence": "00:42 上下文为'六天版/七天版'，同音误写",
+   "line": 4,
+   "t": 42.0,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "通话",
+   "new": "通化",
+   "level": "H",
+   "evidence": "01:10 吉林地名通化，同音误写",
+   "line": 6,
+   "t": 70.82,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "丛名",
+   "new": "重名",
+   "level": "H",
+   "evidence": "01:10 烧录字幕为'重名的还特别多'，同音误写",
+   "line": 6,
+   "t": 70.82,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "头顶子",
+   "new": "大顶子",
+   "level": "M",
+   "evidence": "01:10 烧录字幕为'大秀顶子二锅盔'，疑为'大顶子'类山名",
+   "line": 6,
+   "t": 70.82,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "凹锅盔",
+   "new": "二锅盔",
+   "level": "H",
+   "evidence": "01:10 烧录字幕为'二锅盔'，同音误写",
+   "line": 6,
+   "t": 70.82,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "曾经进来",
+   "new": "层林尽染",
+   "level": "H",
+   "evidence": "01:25 烧录字幕为'层林尽染'，同音误写",
+   "line": 7,
+   "t": 85.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "长枪两炮",
+   "new": "长枪短炮",
+   "level": "H",
+   "evidence": "01:41 烧录字幕为'长枪短炮'，同音误写",
+   "line": 8,
+   "t": 101.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "法师",
+   "new": "法师",
+   "level": "L",
+   "evidence": "01:57 烧录字幕亦作'摄影法师'，疑为'发烧友'谐称，暂不改",
+   "line": 9,
+   "t": 117.05,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "背面涂上去",
+   "new": "背面徒上去",
+   "level": "H",
+   "evidence": "01:57 烧录字幕为'从背面徒上去'，同音误写",
+   "line": 9,
+   "t": 117.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "坐锦标车",
+   "new": "坐景交车",
+   "level": "H",
+   "evidence": "02:12 景区交通车，同音误写",
+   "line": 10,
+   "t": 132.02,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "南江",
+   "new": "拦江",
+   "level": "H",
+   "evidence": "02:12 烧录字幕为'大坝拦江'，同音误写",
+   "line": 10,
+   "t": 132.02,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "出速点",
+   "new": "住宿点",
+   "level": "M",
+   "evidence": "02:12 上下文为当晚住宿，疑为'住宿点'",
+   "line": 10,
+   "t": 132.02,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "北方小泥江",
+   "new": "北方小漓江",
+   "level": "H",
+   "evidence": "02:26 烧录字幕为'北方小漓江'，同音误写",
+   "line": 11,
+   "t": 146.06,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "泥将",
+   "new": "漓江",
+   "level": "H",
+   "evidence": "02:26 同上，同音误写",
+   "line": 11,
+   "t": 146.06,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "天目戴斯温泉酒店",
+   "new": "天沐戴斯温泉酒店",
+   "level": "H",
+   "evidence": "02:26 烧录字幕为'天沐戴斯温泉酒店'，同音误写",
+   "line": 11,
+   "t": 146.06,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "形政",
+   "new": "行政",
+   "level": "H",
+   "evidence": "02:41 烧录字幕为'行政上是和地级市平级'，同音误写",
+   "line": 12,
+   "t": 161.16,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "几达鲁能",
+   "new": "吉达鲁能",
+   "level": "M",
+   "evidence": "02:56 长白山西坡度假区名，疑为'吉达鲁能'或'万达鲁能'，暂标M",
+   "line": 13,
+   "t": 176.28,
+   "valid": false,
+   "reject_reason": "old 不在字幕里"
+  },
+  {
+   "op": "replace",
+   "old": "警郊车",
+   "new": "景交车",
+   "level": "H",
+   "evidence": "03:16 景区交通车，同音误写",
+   "line": 14,
+   "t": 196.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "运动",
+   "new": "运动",
+   "level": "L",
+   "evidence": "03:16 疑为'徒步'，但不确定，暂不改",
+   "line": 14,
+   "t": 196.6,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "占道",
+   "new": "栈道",
+   "level": "H",
+   "evidence": "03:16 烧录字幕为'栈道修的比较好'，同音误写",
+   "line": 14,
+   "t": 196.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "不抖",
+   "new": "不陡",
+   "level": "H",
+   "evidence": "03:16 上下文为坡度，同音误写",
+   "line": 14,
+   "t": 196.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "十步一小蟹",
+   "new": "十步一小歇",
+   "level": "H",
+   "evidence": "03:30 同音误写，意为走十步歇一下",
+   "line": 15,
+   "t": 210.43,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "地子书",
+   "new": "地质书",
+   "level": "H",
+   "evidence": "03:30 上下文为植被垂直分布，同音误写",
+   "line": 15,
+   "t": 210.43,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "高山抬云带",
+   "new": "高山苔原带",
+   "level": "H",
+   "evidence": "03:46 长白山植被垂直带为苔原带，同音误写",
+   "line": 16,
+   "t": 226.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "彩云飘飘",
+   "new": "彩林飘飘",
+   "level": "M",
+   "evidence": "03:46 上下文为秋季彩林，疑为'彩林'，暂标M",
+   "line": 16,
+   "t": 226.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "包自蛙乱叫",
+   "new": "保准哇哇乱叫",
+   "level": "M",
+   "evidence": "03:46 烧录字幕为'包自蛙乱叫'，疑为'保准哇哇乱叫'，暂标M",
+   "line": 16,
+   "t": 226.03,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "包唉声叹气",
+   "new": "保准唉声叹气",
+   "level": "M",
+   "evidence": "04:01 同上，疑为'保准'，暂标M",
+   "line": 17,
+   "t": 241.47,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "独孤公路",
+   "new": "独库公路",
+   "level": "H",
+   "evidence": "04:16 新疆独库公路，同音误写",
+   "line": 18,
+   "t": 256.43,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "年票搭的景点",
+   "new": "连带搭的景点",
+   "level": "M",
+   "evidence": "04:31 疑为'连带'，暂标M",
+   "line": 19,
+   "t": 271.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "彩铃",
+   "new": "彩林",
+   "level": "H",
+   "evidence": "04:57 上下文为秋季彩林，同音误写",
+   "line": 21,
+   "t": 297.4,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "奶头山村",
+   "new": "奶头山村",
+   "level": "L",
+   "evidence": "05:11 长白山确有奶头山村，保留",
+   "line": 22,
+   "t": 311.6,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "全地行车",
+   "new": "全地形车",
+   "level": "H",
+   "evidence": "05:11 同音误写，应为全地形车",
+   "line": 22,
+   "t": 311.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "HUV",
+   "new": "UTV",
+   "level": "H",
+   "evidence": "05:11 森林穿越用车为UTV，字母误写",
+   "line": 22,
+   "t": 311.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "云水、西悦酒店",
+   "new": "云水西悦酒店",
+   "level": "M",
+   "evidence": "05:26 酒店名，顿号疑为误加",
+   "line": 23,
+   "t": 326.12,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "携程四段",
+   "new": "携程四钻",
+   "level": "H",
+   "evidence": "05:26 酒店星级'四钻'，同音误写",
+   "line": 23,
+   "t": 326.12,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "两晚年住",
+   "new": "两晚连住",
+   "level": "H",
+   "evidence": "05:26 同音误写，意为连住两晚",
+   "line": 23,
+   "t": 326.12,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "同级杯酒店",
+   "new": "同级备酒店",
+   "level": "M",
+   "evidence": "05:26 疑为'同级备选酒店'，暂标M",
+   "line": 23,
+   "t": 326.12,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "胖宝贝管",
+   "new": "胖宝贝管",
+   "level": "L",
+   "evidence": "05:41 疑为'胖宝贝'戏称，不确定，暂不改",
+   "line": 24,
+   "t": 341.41,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "连川",
+   "new": "连穿",
+   "level": "M",
+   "evidence": "05:57 疑为'连穿'，暂标M",
+   "line": 26,
+   "t": 357.8,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "紧郊车",
+   "new": "景交车",
+   "level": "H",
+   "evidence": "06:12 景区交通车，同音误写",
+   "line": 27,
+   "t": 372.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "欢城中心",
+   "new": "换乘中心",
+   "level": "H",
+   "evidence": "06:12 长白山北坡换乘中心，同音误写",
+   "line": 27,
+   "t": 372.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "一刹",
+   "new": "一岔",
+   "level": "H",
+   "evidence": "06:12 分叉口，同音误写",
+   "line": 27,
+   "t": 372.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "另一刹",
+   "new": "另一岔",
+   "level": "H",
+   "evidence": "06:12 同上，同音误写",
+   "line": 27,
+   "t": 372.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "查天池山瀑布",
+   "new": "查天池和瀑布",
+   "level": "M",
+   "evidence": "06:26 疑为'查天池、瀑布'，暂标M",
+   "line": 28,
+   "t": 386.84,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "坐岛滩车",
+   "new": "坐倒站车",
+   "level": "H",
+   "evidence": "06:26 长白山北坡倒站车，同音误写",
+   "line": 28,
+   "t": 386.84,
+   "valid": false,
+   "reject_reason": "old 不在字幕里"
+  },
+  {
+   "op": "replace",
+   "old": "岛滩车是八十块钱",
+   "new": "倒站车是八十块钱",
+   "level": "H",
+   "evidence": "06:26 同上，同音误写",
+   "line": 28,
+   "t": 386.84,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "喊了的很直的",
+   "new": "含了的很值的",
+   "level": "M",
+   "evidence": "06:26 疑为'含了很值'，暂标M",
+   "line": 28,
+   "t": 386.84,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "全程票移过关",
+   "new": "全程漂移过弯",
+   "level": "M",
+   "evidence": "06:26 形容盘山公路，疑为'漂移过弯'，暂标M",
+   "line": 28,
+   "t": 386.84,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "玉渊潭",
+   "new": "绿渊潭",
+   "level": "H",
+   "evidence": "06:48 长白山北坡景点绿渊潭，同音误写",
+   "line": 29,
+   "t": 408.75,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "泼鸡蛋",
+   "new": "剥鸡蛋",
+   "level": "M",
+   "evidence": "07:04 温泉煮鸡蛋需剥壳，疑为'剥鸡蛋'，暂标M",
+   "line": 30,
+   "t": 424.67,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大浦布",
+   "new": "大瀑布",
+   "level": "H",
+   "evidence": "07:19 长白瀑布，同音误写",
+   "line": 31,
+   "t": 439.23,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "树溪",
+   "new": "溯溪",
+   "level": "H",
+   "evidence": "07:47 标准写法为'溯溪'，同音误写",
+   "line": 33,
+   "t": 467.78,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "巨龙火山石礁",
+   "new": "聚龙泉火山石林",
+   "level": "M",
+   "evidence": "07:47 长白山聚龙泉，疑为'聚龙泉火山石林'，暂标M",
+   "line": 33,
+   "t": 467.78,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "裂裂谷",
+   "new": "裂谷",
+   "level": "H",
+   "evidence": "07:47 多字，应为'裂谷'",
+   "line": 33,
+   "t": 467.78,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "聚拢火山石林",
+   "new": "聚龙泉火山石林",
+   "level": "M",
+   "evidence": "08:17 同上，疑为'聚龙泉'，暂标M",
+   "line": 35,
+   "t": 497.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "冻到",
+   "new": "东倒",
+   "level": "H",
+   "evidence": "08:17 '东倒西歪'，同音误写",
+   "line": 35,
+   "t": 497.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "人生知识",
+   "new": "人参知识",
+   "level": "H",
+   "evidence": "08:33 上下文为人参文化，同音误写",
+   "line": 36,
+   "t": 513.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "采生人",
+   "new": "采参人",
+   "level": "H",
+   "evidence": "08:51 上下文为采参，同音误写",
+   "line": 38,
+   "t": 531.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "黑化",
+   "new": "黑话",
+   "level": "H",
+   "evidence": "08:51 上下文为行话，同音误写",
+   "line": 38,
+   "t": 531.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "极品叶",
+   "new": "几品叶",
+   "level": "H",
+   "evidence": "08:51 人参行话'几品叶'，同音误写",
+   "line": 38,
+   "t": 531.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "固保",
+   "new": "固宝",
+   "level": "M",
+   "evidence": "08:51 人参行话，疑为'固宝'，暂标M",
+   "line": 38,
+   "t": 531.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "宁夏参",
+   "new": "林下参",
+   "level": "M",
+   "evidence": "09:12 疑为'林下参'，暂标M",
+   "line": 39,
+   "t": 552.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "延吉行城",
+   "new": "延吉行程",
+   "level": "H",
+   "evidence": "09:21 同音误写",
+   "line": 40,
+   "t": 561.52,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "图门",
+   "new": "图们",
+   "level": "H",
+   "evidence": "09:36 吉林图们市，同音误写",
+   "line": 41,
+   "t": 576.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "图门口岸",
+   "new": "图们口岸",
+   "level": "H",
+   "evidence": "09:36 同上，同音误写",
+   "line": 41,
+   "t": 576.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四转",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "09:50 酒店星级'四钻'，同音误写",
+   "line": 42,
+   "t": 590.8,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "简餐结合日期",
+   "new": "简餐集合日期",
+   "level": "H",
+   "evidence": "10:05 同音误写",
+   "line": 43,
+   "t": 605.22,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "5460娃的费用",
+   "new": "5460元的费用",
+   "level": "H",
+   "evidence": "10:05 同音误写",
+   "line": 43,
+   "t": 605.22,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  }
+ ]
+}

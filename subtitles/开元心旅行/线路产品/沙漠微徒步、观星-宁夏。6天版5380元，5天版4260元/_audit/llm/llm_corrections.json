@@ -1,0 +1,499 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "相算太热",
+   "new": "不算太热",
+   "level": "H",
+   "evidence": "00:28 上下文说宁夏比很多省份凉快，应为不算太热",
+   "line": 3,
+   "t": 28.7,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "夏夏发班日期",
+   "new": "宁夏发班日期",
+   "level": "H",
+   "evidence": "00:43 烧录字幕为宁夏发班日期比较多",
+   "line": 4,
+   "t": 43.85,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五段的",
+   "new": "五天的",
+   "level": "H",
+   "evidence": "01:12 上下文对比五天和六天版本",
+   "line": 6,
+   "t": 72.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "沈博",
+   "new": "省博",
+   "level": "H",
+   "evidence": "01:27 省博物馆简称，烧录字幕为省博",
+   "line": 7,
+   "t": 87.07,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "晋江老师",
+   "new": "精讲老师",
+   "level": "H",
+   "evidence": "01:27 烧录字幕为精讲老师",
+   "line": 7,
+   "t": 87.07,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "银画馆",
+   "new": "岩画馆",
+   "level": "H",
+   "evidence": "01:27 宁夏博物馆一楼岩画馆",
+   "line": 7,
+   "t": 87.07,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "通识展厅",
+   "new": "通史展厅",
+   "level": "H",
+   "evidence": "01:27 烧录字幕为宁夏通史展厅",
+   "line": 7,
+   "t": 87.07,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "靖讲老师",
+   "new": "精讲老师",
+   "level": "H",
+   "evidence": "01:42 同前，精讲老师",
+   "line": 8,
+   "t": 102.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "复兴山",
+   "new": "父亲山",
+   "level": "H",
+   "evidence": "02:11 烧录字幕为贺兰山是宁夏的父亲山",
+   "line": 10,
+   "t": 131.97,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "净化",
+   "new": "进化",
+   "level": "H",
+   "evidence": "02:11 岩羊毛色进化得跟石头颜色像",
+   "line": 10,
+   "t": 131.97,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "岩花踏片",
+   "new": "岩画拓片",
+   "level": "H",
+   "evidence": "02:40 体验岩画拓片制作",
+   "line": 12,
+   "t": 160.41,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "时刻体验",
+   "new": "石刻体验",
+   "level": "H",
+   "evidence": "02:40 烧录字幕为石刻体验",
+   "line": 12,
+   "t": 160.41,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "曼普小镇",
+   "new": "漫葡小镇",
+   "level": "M",
+   "evidence": "02:58 贺兰山脚下沉浸式演艺小镇，应为漫葡小镇",
+   "line": 14,
+   "t": 178.83,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "曼浦小镇",
+   "new": "漫葡小镇",
+   "level": "M",
+   "evidence": "02:58 同一地名前后写法不一，应为漫葡小镇",
+   "line": 14,
+   "t": 178.83,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "曼浦天幕温泉酒店",
+   "new": "漫葡天沐温泉酒店",
+   "level": "M",
+   "evidence": "03:13 漫葡小镇内温泉酒店，应为天沐温泉",
+   "line": 15,
+   "t": 193.03,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "五转的",
+   "new": "五钻的",
+   "level": "H",
+   "evidence": "03:13 酒店钻级，五钻豪华房",
+   "line": 15,
+   "t": 193.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "付之一句",
+   "new": "付之一炬",
+   "level": "H",
+   "evidence": "03:42 被蒙古灭国后一切付之一炬",
+   "line": 17,
+   "t": 222.53,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "圣遗项目",
+   "new": "申遗项目",
+   "level": "H",
+   "evidence": "03:42 西夏陵是申遗项目",
+   "line": 17,
+   "t": 222.53,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "金讲老师",
+   "new": "精讲老师",
+   "level": "H",
+   "evidence": "03:57 同前，精讲老师",
+   "line": 18,
+   "t": 237.99,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "百度百科室",
+   "new": "百度百科式的",
+   "level": "M",
+   "evidence": "04:14 不是百度百科式的讲解",
+   "line": 20,
+   "t": 254.58,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "篝活晚会",
+   "new": "篝火晚会",
+   "level": "H",
+   "evidence": "05:25 烧录字幕为沙漠篝火晚会",
+   "line": 25,
+   "t": 325.64,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "关心",
+   "new": "观星",
+   "level": "H",
+   "evidence": "05:25 宁夏被称为星星的故乡，适合观星",
+   "line": 25,
+   "t": 325.64,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "观心老师",
+   "new": "观星老师",
+   "level": "H",
+   "evidence": "05:40 外请观星老师",
+   "line": 26,
+   "t": 340.88,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "做冲浪车",
+   "new": "坐冲浪车",
+   "level": "H",
+   "evidence": "06:09 乘坐冲浪车出沙漠",
+   "line": 28,
+   "t": 369.74,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "紧郊",
+   "new": "景交",
+   "level": "H",
+   "evidence": "06:40 景区交通车，景交",
+   "line": 30,
+   "t": 400.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "景郊",
+   "new": "景交",
+   "level": "H",
+   "evidence": "06:55 景区交通车，景交",
+   "line": 31,
+   "t": 415.3,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "桥洞子",
+   "new": "桥洞子",
+   "level": "L",
+   "evidence": "07:10 疑似桥洞子下穿包兰铁路，存疑",
+   "line": 32,
+   "t": 430.22,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "四转的民宿",
+   "new": "四钻的民宿",
+   "level": "H",
+   "evidence": "07:43 酒店钻级，四钻民宿",
+   "line": 34,
+   "t": 463.02,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "沙海驼陵",
+   "new": "沙海驼铃",
+   "level": "M",
+   "evidence": "07:43 民宿名应为沙海驼铃",
+   "line": 34,
+   "t": 463.02,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "稍早1点",
+   "new": "稍早一点",
+   "level": "H",
+   "evidence": "08:11 稍早一点起来",
+   "line": 36,
+   "t": 491.2,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "沙森植物",
+   "new": "沙生植物",
+   "level": "H",
+   "evidence": "08:41 沙漠沙生植物",
+   "line": 38,
+   "t": 521.41,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "治你",
+   "new": "治沙",
+   "level": "H",
+   "evidence": "08:41 了解沙漠治沙",
+   "line": 38,
+   "t": 521.41,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "麦草芳格",
+   "new": "麦草方格",
+   "level": "H",
+   "evidence": "08:41 麦草方格治沙",
+   "line": 38,
+   "t": 521.41,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "制沙研究所",
+   "new": "治沙研究所",
+   "level": "H",
+   "evidence": "08:56 中卫治沙研究所",
+   "line": 39,
+   "t": 536.57,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "自杀史",
+   "new": "治沙史",
+   "level": "H",
+   "evidence": "08:56 人类治沙史上的奇迹",
+   "line": 39,
+   "t": 536.57,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "吴中",
+   "new": "吴忠",
+   "level": "H",
+   "evidence": "09:12 宁夏吴忠市，美食之乡",
+   "line": 40,
+   "t": 552.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "搓铲子",
+   "new": "搓馓子",
+   "level": "M",
+   "evidence": "09:12 回族面食馓子",
+   "line": 40,
+   "t": 552.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "飞机老师",
+   "new": "非遗老师",
+   "level": "M",
+   "evidence": "09:27 花儿学唱应为非遗老师",
+   "line": 41,
+   "t": 567.43,
+   "valid": false,
+   "reject_reason": "old 不在字幕里"
+  },
+  {
+   "op": "replace",
+   "old": "集合热丽天",
+   "new": "集合日的酒店",
+   "level": "L",
+   "evidence": "09:27 语音含混，疑为集合日的酒店",
+   "line": 41,
+   "t": 567.43,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "凯悦佳轩",
+   "new": "凯悦嘉轩",
+   "level": "H",
+   "evidence": "09:27 银川凯悦嘉轩酒店",
+   "line": 41,
+   "t": 567.43,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三碗是五段的",
+   "new": "三晚是五钻的",
+   "level": "H",
+   "evidence": "09:41 三晚是五钻酒店",
+   "line": 42,
+   "t": 581.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "两碗",
+   "new": "两晚",
+   "level": "H",
+   "evidence": "09:41 沙漠里住两晚",
+   "line": 42,
+   "t": 581.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四段的",
+   "new": "四钻的",
+   "level": "H",
+   "evidence": "09:41 四钻民宿",
+   "line": 42,
+   "t": 581.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "每月",
+   "new": "每人",
+   "level": "H",
+   "evidence": "09:41 餐标每人",
+   "line": 42,
+   "t": 581.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "一碗是九十八每月",
+   "new": "一晚是九十八每人",
+   "level": "H",
+   "evidence": "09:55 自助餐每人98元",
+   "line": 43,
+   "t": 595.87,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "西夏林",
+   "new": "西夏陵",
+   "level": "H",
+   "evidence": "10:08 西夏陵",
+   "line": 44,
+   "t": 608.91,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "贺兰山饮化",
+   "new": "贺兰山岩画",
+   "level": "H",
+   "evidence": "10:08 贺兰山岩画",
+   "line": 44,
+   "t": 608.91,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "万湖小镇",
+   "new": "漫葡小镇",
+   "level": "M",
+   "evidence": "10:23 同前，漫葡小镇",
+   "line": 45,
+   "t": 623.09,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "一碗外请",
+   "new": "一晚外请",
+   "level": "H",
+   "evidence": "10:23 多了一晚外请观星老师",
+   "line": 45,
+   "t": 623.09,
+   "valid": true
+  }
+ ]
+}

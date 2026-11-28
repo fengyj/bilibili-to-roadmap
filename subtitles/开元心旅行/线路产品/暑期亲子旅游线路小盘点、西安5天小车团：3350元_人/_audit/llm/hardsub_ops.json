@@ -1,0 +1,44 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 3,
+   "t": 23.25,
+   "old": "账",
+   "new": "帐",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@28s「过流水帐式的再介绍一下」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 29,
+   "t": 368.09,
+   "old": "他",
+   "new": "它",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@369s「把我们暑期其它的一些亲子类的产品」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 34,
+   "t": 441.73,
+   "old": "得",
+   "new": "的",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@442s「高血压吃药能够稳定的住的都没事」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 38,
+   "t": 501.58,
+   "old": "经典",
+   "new": "景点",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@509s「常规景点部分呢」"
+  }
+ ]
+}

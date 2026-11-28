@@ -1,0 +1,110 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "印尼喀拉郡",
+   "new": "伊犁喀拉峻",
+   "level": "H",
+   "evidence": "00:57 上下文并列瘦西湖，且标准名有伊犁喀拉峻",
+   "line": 5,
+   "t": 57.25,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "喀拉大峻",
+   "new": "喀拉大峻",
+   "level": "L",
+   "evidence": "01:12 疑为喀拉峻的戏称，拿不准",
+   "line": 6,
+   "t": 72.49,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "交合翼坎奥景园",
+   "new": "交河驿坎儿井景园",
+   "level": "M",
+   "evidence": "03:08 上下文讲坎儿井景区，交河驿为当地景点名",
+   "line": 14,
+   "t": 188.24,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "博兹克里克",
+   "new": "柏孜克里克",
+   "level": "H",
+   "evidence": "03:47 标准名柏孜克里克千佛洞",
+   "line": 18,
+   "t": 227.05,
+   "valid": false,
+   "reject_reason": "old 不在字幕里"
+  },
+  {
+   "op": "replace",
+   "old": "阿斯塔纳古墓",
+   "new": "阿斯塔那古墓",
+   "level": "H",
+   "evidence": "06:29 标准名阿斯塔那古墓",
+   "line": 29,
+   "t": 389.04,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "火云谷",
+   "new": "火云谷",
+   "level": "L",
+   "evidence": "06:42 疑为火焰山相关景区名，拿不准",
+   "line": 30,
+   "t": 402.7,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "盘吉尔怪石林",
+   "new": "盘吉尔怪石林",
+   "level": "L",
+   "evidence": "07:43 疑为盘吉尔塔格，拿不准",
+   "line": 36,
+   "t": 463.34,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "大海盗",
+   "new": "大海道",
+   "level": "H",
+   "evidence": "08:34 上下文均为大海道",
+   "line": 40,
+   "t": 514.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "胡王府",
+   "new": "回王府",
+   "level": "H",
+   "evidence": "08:50 标准名回王府，与郡王府并列",
+   "line": 41,
+   "t": 530.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "鸣沙山",
+   "new": "鸣沙山",
+   "level": "L",
+   "evidence": "09:18 疑为哈密鸣沙山，拿不准",
+   "line": 43,
+   "t": 558.68,
+   "valid": false,
+   "reject_reason": "空或未变"
+  }
+ ]
+}

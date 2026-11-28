@@ -1,0 +1,16 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "世界博树王",
+   "new": "世界柏树王",
+   "level": "H",
+   "evidence": "第三票：烧录「世界柏树王」全片 2 次 / ASR「世界博树王」1 次",
+   "line": 42,
+   "t": 585.27,
+   "valid": true
+  }
+ ],
+ "pairs": 13,
+ "asr_confirmed": 1
+}

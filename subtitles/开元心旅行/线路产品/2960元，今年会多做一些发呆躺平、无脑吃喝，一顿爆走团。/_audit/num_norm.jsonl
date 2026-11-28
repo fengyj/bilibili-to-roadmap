@@ -1,0 +1,12 @@
+{"rule": "approx2", "from": "两三", "to": "2-3"}
+{"rule": "md", "from": "三月二十八号", "to": "3月28号"}
+{"rule": "big", "from": "两千九百六", "to": "2960"}
+{"rule": "hundred", "from": "六百", "to": "600"}
+{"rule": "approx2", "from": "两三", "to": "2-3"}
+{"rule": "hundred", "from": "两百一", "to": "201"}
+{"rule": "approx_duo", "from": "两千多", "to": "2000多"}
+{"rule": "year2", "from": "九二年", "to": "92年"}
+{"rule": "hundred", "from": "一百六十八一", "to": "161"}
+{"rule": "approx_duo", "from": "一百多", "to": "100多"}
+{"rule": "md", "from": "三月二十三号", "to": "3月23号"}
+{"rule": "big", "from": "两千九百六", "to": "2960"}

@@ -1,0 +1,34 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 6,
+   "t": 74.8,
+   "old": "他",
+   "new": "她",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@78s「回来以后换她憨皮厚脸的和谐了」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 18,
+   "t": 250.97,
+   "old": "他",
+   "new": "它",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@263s「和其它峡谷相比没有特别大的差异」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 34,
+   "t": 488.86,
+   "old": "的",
+   "new": "得",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@492s「能够看得更全面一些」"
+  }
+ ]
+}

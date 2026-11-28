@@ -1,0 +1,321 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "站床",
+   "new": "占床",
+   "level": "H",
+   "evidence": "00:00 与烧录字幕“满1岁就一定要占床”一致",
+   "line": 1,
+   "t": 0.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "问题海",
+   "new": "玻璃海",
+   "level": "H",
+   "evidence": "00:27 烧录字幕为“玻璃海梯田浮潜追海豚”",
+   "line": 3,
+   "t": 27.83,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "片吉达岛",
+   "new": "佩尼达岛",
+   "level": "H",
+   "evidence": "00:44 上下文及英文均为Nusa Penida",
+   "line": 4,
+   "t": 44.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "金陵坠崖",
+   "new": "精灵坠崖",
+   "level": "H",
+   "evidence": "00:58 烧录字幕为“精灵坠崖”",
+   "line": 5,
+   "t": 58.75,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "要个一域",
+   "new": "四个区域",
+   "level": "H",
+   "evidence": "00:58 烧录字幕为“分东南中西北四个区域”",
+   "line": 5,
+   "t": 58.75,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "深体不同天",
+   "new": "十里不同天",
+   "level": "M",
+   "evidence": "01:14 山区多雨多雾的常见说法",
+   "line": 6,
+   "t": 74.63,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "人文运输中心",
+   "new": "人文艺术中心",
+   "level": "M",
+   "evidence": "01:14 乌布为文化艺术中心",
+   "line": 6,
+   "t": 74.63,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "金华部分",
+   "new": "精华部分",
+   "level": "M",
+   "evidence": "01:30 同音误写",
+   "line": 7,
+   "t": 90.07,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "沛吉达",
+   "new": "佩尼达",
+   "level": "H",
+   "evidence": "01:44 同音误写",
+   "line": 8,
+   "t": 104.43,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "路岛",
+   "new": "鹿岛",
+   "level": "H",
+   "evidence": "01:59 后文及烧录字幕为鹿岛",
+   "line": 9,
+   "t": 119.97,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四转",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "02:16 携程四钻酒店",
+   "line": 10,
+   "t": 136.25,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "努沙杜瓦槽酒店",
+   "new": "努沙杜瓦巢酒店",
+   "level": "H",
+   "evidence": "02:16 烧录字幕为努沙杜瓦巢酒店",
+   "line": 10,
+   "t": 136.25,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "天城浴池",
+   "new": "天神浴池",
+   "level": "H",
+   "evidence": "02:58 烧录字幕为天神浴池",
+   "line": 13,
+   "t": 178.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "金陵坠崖",
+   "new": "精灵坠崖",
+   "level": "H",
+   "evidence": "02:58 同音误写",
+   "line": 13,
+   "t": 178.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "精陵坠崖",
+   "new": "精灵坠崖",
+   "level": "H",
+   "evidence": "03:13 同音误写",
+   "line": 14,
+   "t": 193.21,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "橡蕉船",
+   "new": "香蕉船",
+   "level": "H",
+   "evidence": "03:27 水上项目香蕉船",
+   "line": 15,
+   "t": 207.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "路导",
+   "new": "鹿岛",
+   "level": "H",
+   "evidence": "03:43 后文鹿岛浮潜",
+   "line": 16,
+   "t": 223.04,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "巴永山",
+   "new": "巴勇山",
+   "level": "H",
+   "evidence": "04:12 烧录字幕为巴勇山海滩",
+   "line": 18,
+   "t": 252.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "巴拉巴拉海滩",
+   "new": "Melasti海滩",
+   "level": "M",
+   "evidence": "04:43 烧录字幕为Melasti沙滩",
+   "line": 20,
+   "t": 283.31,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "盒子",
+   "new": "猴子",
+   "level": "H",
+   "evidence": "05:12 上下文为猴子偷抢物品",
+   "line": 22,
+   "t": 312.34,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "盒子",
+   "new": "猴子",
+   "level": "H",
+   "evidence": "05:28 同上",
+   "line": 23,
+   "t": 328.06,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小产品经女",
+   "new": "小产品经理",
+   "level": "H",
+   "evidence": "05:28 同音误写",
+   "line": 23,
+   "t": 328.06,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "魔王神",
+   "new": "魔王",
+   "level": "M",
+   "evidence": "05:42 疑多字",
+   "line": 24,
+   "t": 342.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "假地芦威梯田",
+   "new": "加德路易梯田",
+   "level": "M",
+   "evidence": "06:58 巴厘岛世界遗产梯田",
+   "line": 29,
+   "t": 418.35,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "阿拉斯梯田",
+   "new": "阿拉斯梯田",
+   "level": "L",
+   "evidence": "06:58 拿不准具体写法",
+   "line": 29,
+   "t": 418.35,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "维兰德拉酒店",
+   "new": "维兰德拉酒店",
+   "level": "L",
+   "evidence": "07:43 酒店名拿不准",
+   "line": 32,
+   "t": 463.69,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "鹿岛",
+   "new": "鹿岛",
+   "level": "L",
+   "evidence": "08:26 巴厘岛西部国家公园浮潜地，名称待核",
+   "line": 35,
+   "t": 506.97,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "阿贡酒店",
+   "new": "阿贡酒店",
+   "level": "L",
+   "evidence": "09:28 酒店名拿不准",
+   "line": 39,
+   "t": 568.42,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "库珀HTV",
+   "new": "库珀ATV",
+   "level": "H",
+   "evidence": "09:42 ATV越野车",
+   "line": 40,
+   "t": 582.92,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "新乐庭酒店",
+   "new": "新乐庭酒店",
+   "level": "L",
+   "evidence": "10:13 酒店名拿不准",
+   "line": 42,
+   "t": 613.14,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "站床",
+   "new": "占床",
+   "level": "H",
+   "evidence": "10:29 同音误写",
+   "line": 43,
+   "t": 629.32,
+   "valid": true
+  }
+ ]
+}

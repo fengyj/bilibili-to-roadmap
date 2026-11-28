@@ -1,0 +1,24 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 27,
+   "t": 359.12,
+   "old": "马尼",
+   "new": "嘛呢",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@361s「什么是嘛呢石」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 31,
+   "t": 418.81,
+   "old": "他",
+   "new": "它",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@431s「它跟川西的其它景区一样」"
+  }
+ ]
+}

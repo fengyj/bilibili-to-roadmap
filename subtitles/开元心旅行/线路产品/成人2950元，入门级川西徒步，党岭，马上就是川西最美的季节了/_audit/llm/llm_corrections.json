@@ -1,0 +1,511 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "秋训",
+   "new": "秋训",
+   "level": "L",
+   "evidence": "00:00 疑为秋游/秋训营，画面烧录字幕亦作秋训，暂存疑",
+   "line": 1,
+   "t": 0.21,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "新鱼",
+   "new": "新驴",
+   "level": "H",
+   "evidence": "00:00 上下文新驴/逃驴，驴友术语",
+   "line": 1,
+   "t": 0.21,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "亲自律",
+   "new": "轻自虐",
+   "level": "H",
+   "evidence": "00:00 烧录字幕作轻自虐",
+   "line": 1,
+   "t": 0.21,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "内菲泰",
+   "new": "内啡肽",
+   "level": "H",
+   "evidence": "00:00 内啡肽哇哇分泌",
+   "line": 1,
+   "t": 0.21,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "第一次汛",
+   "new": "第一次训",
+   "level": "M",
+   "evidence": "00:00 烧录字幕作第一次训",
+   "line": 1,
+   "t": 0.21,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "党领",
+   "new": "党岭",
+   "level": "H",
+   "evidence": "00:16 标准写法党岭",
+   "line": 2,
+   "t": 16.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "风团",
+   "new": "封团",
+   "level": "H",
+   "evidence": "00:16 满20人封团",
+   "line": 2,
+   "t": 16.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "新余",
+   "new": "新驴",
+   "level": "H",
+   "evidence": "00:47 新驴术语",
+   "line": 4,
+   "t": 47.46,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小格力",
+   "new": "小格聂",
+   "level": "H",
+   "evidence": "01:03 标准写法小格聂",
+   "line": 5,
+   "t": 63.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "长川壁",
+   "new": "长穿毕",
+   "level": "H",
+   "evidence": "01:03 烧录字幕作长穿毕",
+   "line": 5,
+   "t": 63.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大澳风",
+   "new": "大二峰",
+   "level": "H",
+   "evidence": "01:03 四姑娘山大二峰",
+   "line": 5,
+   "t": 63.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "新余",
+   "new": "新驴",
+   "level": "H",
+   "evidence": "01:19 新驴术语",
+   "line": 6,
+   "t": 79.96,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "贡嘎钻山",
+   "new": "贡嘎转山",
+   "level": "H",
+   "evidence": "01:19 转山术语",
+   "line": 6,
+   "t": 79.96,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "哑丁",
+   "new": "亚丁",
+   "level": "H",
+   "evidence": "01:19 稻城亚丁",
+   "line": 6,
+   "t": 79.96,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大钻山",
+   "new": "大转山",
+   "level": "H",
+   "evidence": "01:19 亚丁大转山",
+   "line": 6,
+   "t": 79.96,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "街人",
+   "new": "J人",
+   "level": "H",
+   "evidence": "01:19 烧录字幕J人和P人",
+   "line": 6,
+   "t": 79.96,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "屁人",
+   "new": "P人",
+   "level": "H",
+   "evidence": "01:19 MBTI的P人",
+   "line": 6,
+   "t": 79.96,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "400公斤",
+   "new": "400公里",
+   "level": "H",
+   "evidence": "01:57 路程单位应为公里",
+   "line": 8,
+   "t": 117.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "关景点",
+   "new": "观景点",
+   "level": "H",
+   "evidence": "01:57 观景点",
+   "line": 8,
+   "t": 117.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "嘉荣藏族",
+   "new": "嘉绒藏族",
+   "level": "H",
+   "evidence": "02:20 嘉绒藏族",
+   "line": 10,
+   "t": 140.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "碉楼",
+   "new": "碉楼",
+   "level": "L",
+   "evidence": "02:35 烧录字幕作矾楼，疑为碉楼，存疑",
+   "line": 11,
+   "t": 155.51,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "嘎达望景民宿",
+   "new": "达望景民宿",
+   "level": "M",
+   "evidence": "02:50 烧录字幕作达望景民宿",
+   "line": 12,
+   "t": 170.89,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "孔刹民宿",
+   "new": "孔萨民宿",
+   "level": "H",
+   "evidence": "02:50 烧录字幕作孔萨民宿",
+   "line": 12,
+   "t": 170.89,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "中陆藏寨",
+   "new": "中路藏寨",
+   "level": "H",
+   "evidence": "03:21 中路藏寨",
+   "line": 14,
+   "t": 201.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "甲吉拉措",
+   "new": "甲吉拉措",
+   "level": "L",
+   "evidence": "04:10 疑为甲依拉措，画面可能有正确写法，存疑",
+   "line": 17,
+   "t": 250.0,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "卓雍措",
+   "new": "卓雍措",
+   "level": "L",
+   "evidence": "04:24 疑为卓雍措/卓尤措，存疑",
+   "line": 18,
+   "t": 264.7,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "卡尔杂村",
+   "new": "卡尔杂村",
+   "level": "L",
+   "evidence": "04:40 疑为卡尔杂村/党岭沟内村名，存疑",
+   "line": 19,
+   "t": 280.44,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "贾吉拉措",
+   "new": "甲吉拉措",
+   "level": "M",
+   "evidence": "04:40 前后同一地点写法不一致",
+   "line": 19,
+   "t": 280.44,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "抬阶",
+   "new": "台阶",
+   "level": "H",
+   "evidence": "04:55 台阶",
+   "line": 20,
+   "t": 295.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "甲基拉措",
+   "new": "甲吉拉措",
+   "level": "M",
+   "evidence": "05:10 同一地点写法不一致",
+   "line": 21,
+   "t": 310.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "梦中彩铃",
+   "new": "梦中彩林",
+   "level": "H",
+   "evidence": "05:40 彩林",
+   "line": 23,
+   "t": 340.59,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "终阳美",
+   "new": "真阳美",
+   "level": "L",
+   "evidence": "05:56 疑为真·阳美/真美，存疑",
+   "line": 24,
+   "t": 356.69,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "盛世景区",
+   "new": "胜似景区",
+   "level": "M",
+   "evidence": "06:12 不是景区胜似景区",
+   "line": 25,
+   "t": 372.73,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "自蛙乱叫",
+   "new": "自哇乱叫",
+   "level": "M",
+   "evidence": "06:26 哇哇乱叫",
+   "line": 26,
+   "t": 386.91,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "有脏内胆",
+   "new": "有抓绒内胆",
+   "level": "M",
+   "evidence": "06:26 冲锋衣抓绒内胆",
+   "line": 26,
+   "t": 386.91,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "羽动服",
+   "new": "羽绒服",
+   "level": "H",
+   "evidence": "06:26 羽绒服",
+   "line": 26,
+   "t": 386.91,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "陷入配",
+   "new": "鞋",
+   "level": "M",
+   "evidence": "06:42 ",
+   "line": 27,
+   "t": 402.81,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "自卫",
+   "new": "自保",
+   "level": "M",
+   "evidence": "06:42 减轻负重自保",
+   "line": 27,
+   "t": 402.81,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "入餐",
+   "new": "路餐",
+   "level": "H",
+   "evidence": "06:57 路餐",
+   "line": 28,
+   "t": 417.23,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "党里",
+   "new": "党岭",
+   "level": "H",
+   "evidence": "07:14 党岭",
+   "line": 29,
+   "t": 434.57,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "没心没钻",
+   "new": "没心没肺",
+   "level": "L",
+   "evidence": "07:14 疑为没心没肺，存疑",
+   "line": 29,
+   "t": 434.57,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "作用",
+   "new": "卓雍措",
+   "level": "M",
+   "evidence": "07:47 下文卓雍措，海拔4300",
+   "line": 31,
+   "t": 467.38,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "飞机坪",
+   "new": "飞机坪",
+   "level": "L",
+   "evidence": "07:54 疑为飞机坪/飞鸡坪，存疑",
+   "line": 32,
+   "t": 474.96,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "乡拉",
+   "new": "夏羌拉",
+   "level": "M",
+   "evidence": "08:56 党岭雪山夏羌拉",
+   "line": 36,
+   "t": 536.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "葫葫芦海",
+   "new": "葫芦海",
+   "level": "H",
+   "evidence": "08:56 重复字",
+   "line": 36,
+   "t": 536.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "葫海海",
+   "new": "葫芦海",
+   "level": "H",
+   "evidence": "08:56 葫芦海",
+   "line": 36,
+   "t": 536.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "途到左右",
+   "new": "徒步到卓雍措",
+   "level": "L",
+   "evidence": "09:18 疑为继续徒步到卓雍措，存疑",
+   "line": 37,
+   "t": 558.82,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "西城三段",
+   "new": "行程三段",
+   "level": "M",
+   "evidence": "10:20 行程三段",
+   "line": 41,
+   "t": 620.9,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "形态",
+   "new": "形态",
+   "level": "L",
+   "evidence": "10:36 疑为身姿/形态，存疑",
+   "line": 42,
+   "t": 636.22,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "两中两晚餐票",
+   "new": "两中两晚餐",
+   "level": "M",
+   "evidence": "10:51 餐票疑为餐",
+   "line": 43,
+   "t": 651.86,
+   "valid": true
+  }
+ ]
+}

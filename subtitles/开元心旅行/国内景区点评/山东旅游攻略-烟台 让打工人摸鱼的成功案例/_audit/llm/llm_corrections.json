@@ -1,0 +1,357 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "胶通半岛",
+   "new": "胶东半岛",
+   "level": "H",
+   "evidence": "00:00 上下文反复出现胶东半岛",
+   "line": 1,
+   "t": 0.45,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "交通半岛",
+   "new": "胶东半岛",
+   "level": "H",
+   "evidence": "00:15 同上，胶东半岛",
+   "line": 2,
+   "t": 15.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "自服区",
+   "new": "芝罘区",
+   "level": "M",
+   "evidence": "00:30 烟台市芝罘区，烧录字幕作芝区",
+   "line": 3,
+   "t": 30.57,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "第二海水渔场",
+   "new": "第二海水浴场",
+   "level": "H",
+   "evidence": "00:47 浴场，非渔场",
+   "line": 4,
+   "t": 47.57,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "烟大海水渔场",
+   "new": "烟大海水浴场",
+   "level": "H",
+   "evidence": "01:15 浴场",
+   "line": 6,
+   "t": 75.37,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "海洋叫万米海滩",
+   "new": "海阳叫万米海滩",
+   "level": "H",
+   "evidence": "01:37 海阳县级市，烧录字幕作海阳",
+   "line": 8,
+   "t": 97.78,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "海洋是烟台",
+   "new": "海阳是烟台",
+   "level": "H",
+   "evidence": "01:37 海阳市",
+   "line": 8,
+   "t": 97.78,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "海洋的沙滩",
+   "new": "海阳的沙滩",
+   "level": "H",
+   "evidence": "01:56 海阳",
+   "line": 9,
+   "t": 116.44,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "山海楼风光",
+   "new": "山海关风光",
+   "level": "M",
+   "evidence": "02:28 蓬莱阁景区常称蓬莱阁·山海关？实为蓬莱阁景区，疑为山海关误；标M",
+   "line": 11,
+   "t": 148.81,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "舞爱",
+   "new": "5A",
+   "level": "H",
+   "evidence": "02:28 正经的5A景区",
+   "line": 11,
+   "t": 148.81,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四大名媛",
+   "new": "四大名园",
+   "level": "H",
+   "evidence": "02:44 与个园、留园并列，名园",
+   "line": 12,
+   "t": 164.29,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "牛元",
+   "new": "留园",
+   "level": "H",
+   "evidence": "02:44 苏州留园",
+   "line": 12,
+   "t": 164.29,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "最后一些",
+   "new": "最后一席",
+   "level": "H",
+   "evidence": "02:44 争最后一席",
+   "line": 12,
+   "t": 164.29,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "看海报",
+   "new": "看海豹",
+   "level": "H",
+   "evidence": "03:33 八仙过海景区有海豹",
+   "line": 15,
+   "t": 213.43,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "银州",
+   "new": "瀛洲",
+   "level": "H",
+   "evidence": "04:30 蓬莱、方丈、瀛洲三仙山",
+   "line": 19,
+   "t": 270.38,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "古色口香",
+   "new": "古色古香",
+   "level": "H",
+   "evidence": "04:30 古色古香",
+   "line": 19,
+   "t": 270.38,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "饿罗堡",
+   "new": "欧乐堡",
+   "level": "H",
+   "evidence": "05:04 蓬莱欧乐堡骑士酒店",
+   "line": 21,
+   "t": 304.68,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "摩奥黑",
+   "new": "牟墨林",
+   "level": "M",
+   "evidence": "05:19 牟氏庄园主人牟墨林，绰号牟二黑子；标M",
+   "line": 22,
+   "t": 319.38,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "谋士庄园",
+   "new": "牟氏庄园",
+   "level": "H",
+   "evidence": "05:19 栖霞牟氏庄园",
+   "line": 22,
+   "t": 319.38,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "踏入安好",
+   "new": "土豪恶霸",
+   "level": "L",
+   "evidence": "05:35 语义不通，疑为土豪恶霸；标L",
+   "line": 23,
+   "t": 335.64,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "海沧渔人码头",
+   "new": "烟台渔人码头",
+   "level": "M",
+   "evidence": "06:01 渔人码头在烟台，海沧疑误；标M",
+   "line": 25,
+   "t": 361.57,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "钓海水浴场",
+   "new": "第二海水浴场",
+   "level": "L",
+   "evidence": "06:01 渔人码头旁为第二海水浴场，钓疑误；标L",
+   "line": 25,
+   "t": 361.57,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "金沙馆",
+   "new": "鲸鲨馆",
+   "level": "H",
+   "evidence": "06:01 渔人码头有鲸鲨馆",
+   "line": 25,
+   "t": 361.57,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "金沙馆",
+   "new": "鲸鲨馆",
+   "level": "H",
+   "evidence": "06:17 同上",
+   "line": 26,
+   "t": 377.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "中国石墙村",
+   "new": "中国十强村",
+   "level": "M",
+   "evidence": "06:32 南山村为中国十强村；标M",
+   "line": 27,
+   "t": 392.04,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "永年村",
+   "new": "永联村",
+   "level": "M",
+   "evidence": "06:32 与华西村并列的永联村；标M",
+   "line": 27,
+   "t": 392.04,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "桥粘上去",
+   "new": "桥连上去",
+   "level": "M",
+   "evidence": "07:08 有桥相连；标M",
+   "line": 29,
+   "t": 428.58,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "鹿连岛",
+   "new": "鹿岛",
+   "level": "L",
+   "evidence": "07:24 疑为连岛或鹿岛，拿不准；标L",
+   "line": 30,
+   "t": 444.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "九张牙",
+   "new": "九丈崖",
+   "level": "H",
+   "evidence": "07:54 长岛九丈崖",
+   "line": 32,
+   "t": 474.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "种在岛上",
+   "new": "住在岛上",
+   "level": "H",
+   "evidence": "07:54 住岛上",
+   "line": 32,
+   "t": 474.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "滞牛",
+   "new": "滞留",
+   "level": "H",
+   "evidence": "08:11 台风导致滞留",
+   "line": 33,
+   "t": 491.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "滞牛钱",
+   "new": "滞留钱",
+   "level": "H",
+   "evidence": "08:11 滞留",
+   "line": 33,
+   "t": 491.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "昆仑山",
+   "new": "昆嵛山",
+   "level": "H",
+   "evidence": "09:14 昆嵛山国家森林公园",
+   "line": 36,
+   "t": 554.68,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "红景山炮台",
+   "new": "胡里山炮台",
+   "level": "H",
+   "evidence": "09:14 厦门胡里山炮台",
+   "line": 36,
+   "t": 554.68,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "克鲁姆",
+   "new": "克虏伯",
+   "level": "H",
+   "evidence": "09:28 东炮台克虏伯大炮",
+   "line": 37,
+   "t": 568.72,
+   "valid": true
+  }
+ ]
+}

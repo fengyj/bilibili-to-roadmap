@@ -1,0 +1,16 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "有被挣坏什",
+   "new": "有被震坏什",
+   "level": "H",
+   "evidence": "第三票：烧录「有被震坏什」全片 2 次 / ASR「有被挣坏什」1 次",
+   "line": 22,
+   "t": 378.82,
+   "valid": true
+  }
+ ],
+ "pairs": 9,
+ "asr_confirmed": 0
+}

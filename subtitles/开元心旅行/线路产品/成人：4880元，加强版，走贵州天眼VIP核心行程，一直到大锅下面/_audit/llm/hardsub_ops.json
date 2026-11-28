@@ -1,0 +1,34 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 4,
+   "t": 45.94,
+   "old": "风中",
+   "new": "峰终",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@48s「还有峰终体验」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 29,
+   "t": 409.61,
+   "old": "枫叶",
+   "new": "丰业",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@417s「我们赶到平塘丰业大酒店入住」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 30,
+   "t": 425.07,
+   "old": "他",
+   "new": "它",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@436s「超过世界上其它望远镜」"
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{"op": "replace-row-span", "line": 1, "t": 0.15, "old": "现在三个方面", "new": "先说三个方面", "level": "M", "valid": true, "evidence": "A｜语义不通（A，conf 0.90）", "applied_at": 1, "occurrences": 1}
+{"op": "replace-row-span", "line": 13, "t": 178.55, "old": "长平沟", "new": "长坪沟", "level": "H", "valid": true, "evidence": "C｜hardsub@178s「一般需要用三天最的是第三天要翻越海拔4600的叉子沟垭口」", "applied_at": 13, "occurrences": 2}
+{"op": "replace-row-span", "line": 14, "t": 195.53, "old": "叉子沟崖口", "new": "叉子沟垭口", "level": "H", "valid": true, "evidence": "C｜hardsub@195s「峰然后全程一半是自己走一半是趴在骤子身上由骡子走到了垭回」", "applied_at": 14, "occurrences": 1}
+{"op": "replace-row-span", "line": 15, "t": 210.45, "old": "罗子", "new": "骡子", "level": "H", "valid": true, "evidence": "C｜hardsub@210s「大佛皖眉山海螺沟乐山大佛然后第二站一路向南往新都桥方向走」", "applied_at": 15, "occurrences": 2}
+{"op": "replace-row-span", "line": 16, "t": 225.71, "old": "公弄村", "new": "姑弄村", "level": "H", "valid": true, "evidence": "C｜hardsub@225s「都等等皖眉山海螺沟乐山大佛这些网红的小村子也都在这条路上」", "applied_at": 16, "occurrences": 1}
+{"op": "replace-row-span", "line": 19, "t": 272.12, "old": "干孜", "new": "甘孜", "level": "H", "valid": true, "evidence": "C｜hardsub@272s「甘孜皖眉山海螺沟乐山大佛第一种走法一般呢需要4天或者5天」", "applied_at": 19, "occurrences": 1}
+{"op": "replace-row-span", "line": 24, "t": 347.11, "old": "达谷冰川", "new": "达古冰川", "level": "H", "valid": true, "evidence": "C｜hardsub@347s「称八十里彩林峨眉山海螺沟乐山大佛下一站就是从马尔康到丹巴」；全片用法：达古冰川×3 / 达谷冰川×1", "applied_at": 24, "occurrences": 1}
+{"op": "replace-row-span", "line": 24, "t": 347.11, "old": "彩铃", "new": "彩林", "level": "H", "valid": true, "evidence": "C｜hardsub@347s「称八十里彩林峨眉山海螺沟乐山大佛下一站就是从马尔康到丹巴」；全片用法：彩林×3 / 彩铃×1", "applied_at": 24, "occurrences": 1}
+{"op": "replace-row-span", "line": 30, "t": 427.84, "old": "四姑梁山", "new": "四姑娘山", "level": "H", "valid": true, "evidence": "C｜hardsub@427s「走四姑娘山的一个沟眉山海螺沟乐山大佛然后第二天走刚刚开通」；全片用法：四姑娘山×17 / 四姑梁山×1", "applied_at": 30, "occurrences": 1}
+{"op": "replace-row-span", "line": 38, "t": 544.54, "old": "澧县", "new": "理县", "level": "H", "valid": true, "evidence": "C｜hardsub@544s「路还是比较热闹的皖眉山海螺沟乐山大佛首先会经过俄么塘花海」；全片用法：理县×2 / 澧县×1", "applied_at": 38, "occurrences": 1}
+{"op": "replace-row-span", "line": 45, "t": 655.22, "old": "一天半半成", "new": "一天半完成", "level": "H", "valid": true, "evidence": "D｜hardsub@655s「案也是一个非常传统非常经典的走法我20年前刚做旅游的时候」", "applied_at": 45, "occurrences": 1}
+{"op": "replace-row-span", "line": 48, "t": 697.44, "old": "变速", "new": "变数", "level": "H", "valid": true, "evidence": "A｜hardsub@697s「个春季版的一个很好的解法等到这个高速通车以后再给大家介绍」", "applied_at": 48, "occurrences": 1}
+{"op": "replace-row-span", "line": 28, "t": 406.55, "old": "山西竞品团", "new": "山西精品团", "level": "H", "valid": true, "evidence": "A｜hardsub@406s「路市建分晋南晋北和晋东南三条线我们是可以确保报三次山西团」", "applied_at": 28, "occurrences": 1}

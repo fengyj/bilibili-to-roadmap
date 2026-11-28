@@ -1,0 +1,408 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "清干",
+   "new": "青甘",
+   "level": "H",
+   "evidence": "00:00 上下文与云贵川内蒙新疆并列，指青海甘肃",
+   "line": 1,
+   "t": 0.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "清干",
+   "new": "青甘",
+   "level": "H",
+   "evidence": "00:14 同上，服务意识最弱的是青甘",
+   "line": 2,
+   "t": 14.59,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "一点零版",
+   "new": "10版",
+   "level": "M",
+   "evidence": "00:14 烧录字幕为10版，ASR把10听成一点零",
+   "line": 2,
+   "t": 14.59,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "承认的价格",
+   "new": "成人的价格",
+   "level": "H",
+   "evidence": "01:32 烧录字幕为成人的价格",
+   "line": 7,
+   "t": 92.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "瓦的费用",
+   "new": "娃的费用",
+   "level": "H",
+   "evidence": "01:32 烧录字幕为娃的费用，指儿童",
+   "line": 7,
+   "t": 92.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "琅的苗寨",
+   "new": "郎德苗寨",
+   "level": "H",
+   "evidence": "01:46 烧录字幕为郎德苗寨",
+   "line": 8,
+   "t": 106.32,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三木河漂流",
+   "new": "杉木河漂流",
+   "level": "H",
+   "evidence": "02:02 标准写法杉木河漂流",
+   "line": 9,
+   "t": 122.38,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "酷岸森林",
+   "new": "酷玩森林",
+   "level": "H",
+   "evidence": "02:02 标准写法酷玩森林",
+   "line": 9,
+   "t": 122.38,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小气孔",
+   "new": "小七孔",
+   "level": "H",
+   "evidence": "02:02 标准写法小七孔",
+   "line": 9,
+   "t": 122.38,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "希小顿汇庭酒店",
+   "new": "希尔顿惠庭酒店",
+   "level": "H",
+   "evidence": "02:16 烧录字幕为希尔顿惠庭酒店",
+   "line": 10,
+   "t": 136.91,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "其成四转",
+   "new": "携程四钻",
+   "level": "H",
+   "evidence": "02:16 烧录字幕为携程四钻",
+   "line": 10,
+   "t": 136.91,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三木河",
+   "new": "杉木河",
+   "level": "H",
+   "evidence": "02:16 标准写法杉木河",
+   "line": 10,
+   "t": 136.91,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "野冻河",
+   "new": "野洞河",
+   "level": "H",
+   "evidence": "02:31 烧录字幕为野洞河",
+   "line": 11,
+   "t": 151.69,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "开源心",
+   "new": "开元心",
+   "level": "H",
+   "evidence": "03:02 标准写法开元心旅行",
+   "line": 13,
+   "t": 182.48,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "锦州江城酒店",
+   "new": "锦州江城酒店",
+   "level": "L",
+   "evidence": "04:07 疑似酒店名，拿不准正确写法",
+   "line": 17,
+   "t": 247.89,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "琅德苗寨",
+   "new": "郎德苗寨",
+   "level": "H",
+   "evidence": "04:25 烧录字幕为郎德苗寨",
+   "line": 18,
+   "t": 265.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "琅德苗寨",
+   "new": "郎德苗寨",
+   "level": "H",
+   "evidence": "04:33 同上",
+   "line": 19,
+   "t": 273.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "琅德旅游",
+   "new": "郎德旅游",
+   "level": "H",
+   "evidence": "04:33 同上",
+   "line": 19,
+   "t": 273.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "朗德苗寨",
+   "new": "郎德苗寨",
+   "level": "H",
+   "evidence": "04:48 统一为郎德苗寨",
+   "line": 20,
+   "t": 288.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "十二道南门酒",
+   "new": "十二道拦门酒",
+   "level": "H",
+   "evidence": "04:48 苗寨习俗为拦门酒",
+   "line": 20,
+   "t": 288.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "长苗群",
+   "new": "长裙苗",
+   "level": "M",
+   "evidence": "05:04 郎德属长裙苗支系",
+   "line": 21,
+   "t": 304.73,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "十二道南门酒",
+   "new": "十二道拦门酒",
+   "level": "H",
+   "evidence": "05:10 同上",
+   "line": 22,
+   "t": 310.72,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "十二道南门酒",
+   "new": "十二道拦门酒",
+   "level": "H",
+   "evidence": "05:24 同上",
+   "line": 23,
+   "t": 324.24,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "喀斯的溶洞",
+   "new": "喀斯特溶洞",
+   "level": "H",
+   "evidence": "05:40 标准写法喀斯特",
+   "line": 25,
+   "t": 340.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "农场舞道",
+   "new": "龙场悟道",
+   "level": "H",
+   "evidence": "05:40 王阳明龙场悟道",
+   "line": 25,
+   "t": 340.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "内菲泰多巴胺",
+   "new": "内啡肽多巴胺",
+   "level": "H",
+   "evidence": "05:56 内啡肽与多巴胺并列",
+   "line": 27,
+   "t": 356.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "荔波军规酒店",
+   "new": "荔波军规酒店",
+   "level": "L",
+   "evidence": "07:42 疑似酒店名，拿不准正确写法",
+   "line": 34,
+   "t": 462.18,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "切个孔",
+   "new": "七个孔",
+   "level": "H",
+   "evidence": "07:57 小七孔因七孔古桥得名",
+   "line": 35,
+   "t": 477.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "历城围栏",
+   "new": "荔城围栏",
+   "level": "L",
+   "evidence": "08:35 疑似酒店名，拿不准",
+   "line": 38,
+   "t": 515.45,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "埃级景区",
+   "new": "A级景区",
+   "level": "H",
+   "evidence": "08:49 国有A级景区免票政策",
+   "line": 39,
+   "t": 529.21,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "景郊",
+   "new": "景交",
+   "level": "H",
+   "evidence": "09:04 景交指景区交通车，不免",
+   "line": 40,
+   "t": 544.06,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "凹级景区",
+   "new": "A级景区",
+   "level": "H",
+   "evidence": "09:17 黄果树由三个A级景区构成",
+   "line": 41,
+   "t": 557.96,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "早1点出发",
+   "new": "早7点出发",
+   "level": "M",
+   "evidence": "09:32 疑为早7点，ASR漏字",
+   "line": 42,
+   "t": 572.94,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "黄古树",
+   "new": "黄果树",
+   "level": "H",
+   "evidence": "09:49 标准写法黄果树",
+   "line": 43,
+   "t": 589.38,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "黄古树",
+   "new": "黄果树",
+   "level": "H",
+   "evidence": "10:05 同上",
+   "line": 44,
+   "t": 605.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "机和日历天",
+   "new": "希尔顿惠庭",
+   "level": "L",
+   "evidence": "10:12 疑为希尔顿惠庭酒店，拿不准",
+   "line": 45,
+   "t": 612.58,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小社团",
+   "new": "小车团",
+   "level": "H",
+   "evidence": "10:12 全文主题为小车团",
+   "line": 45,
+   "t": 612.58,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "关天炭地",
+   "new": "关天探地",
+   "level": "M",
+   "evidence": "10:35 疑为亲子探洞产品名，拿不准",
+   "line": 47,
+   "t": 635.64,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "酷玩森林河",
+   "new": "酷玩森林和",
+   "level": "M",
+   "evidence": "10:50 河疑为和的误听",
+   "line": 48,
+   "t": 650.4,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "拿到苗寨",
+   "new": "郎德苗寨",
+   "level": "M",
+   "evidence": "10:50 疑为郎德苗寨",
+   "line": 48,
+   "t": 650.4,
+   "valid": true
+  }
+ ]
+}

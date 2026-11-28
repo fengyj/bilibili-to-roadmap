@@ -1,0 +1,7 @@
+{"rule": "pct", "from": "百分之六十", "to": "60%"}
+{"rule": "time", "from": "一点", "to": "1点"}
+{"rule": "time", "from": "一点", "to": "1点"}
+{"rule": "time", "from": "三点半", "to": "3点半"}
+{"rule": "time", "from": "一点半", "to": "1点半"}
+{"rule": "big", "from": "一万", "to": "10000"}
+{"rule": "big", "from": "六千", "to": "6000"}

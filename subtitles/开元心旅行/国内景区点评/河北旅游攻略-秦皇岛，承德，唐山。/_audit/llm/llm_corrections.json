@@ -1,0 +1,96 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "东态",
+   "new": "动态",
+   "level": "M",
+   "evidence": "00:56 上下文指公众号里的线路图，疑为“动态”",
+   "line": 5,
+   "t": 56.74,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "秦皇囚仙入海处",
+   "new": "秦皇求仙入海处",
+   "level": "H",
+   "evidence": "04:02 秦皇岛著名景点秦皇求仙入海处",
+   "line": 18,
+   "t": 242.3,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "华沙",
+   "new": "滑沙",
+   "level": "H",
+   "evidence": "04:39 前文讲滑沙项目，此处应为滑沙",
+   "line": 20,
+   "t": 279.71,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五大飞机",
+   "new": "五大飞地",
+   "level": "H",
+   "evidence": "05:40 上下文讲北三县飞地，应为飞地",
+   "line": 24,
+   "t": 340.95,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "冷不上塔",
+   "new": "轮不上它",
+   "level": "M",
+   "evidence": "05:54 语义为头衔轮不到它，疑为轮不上它",
+   "line": 25,
+   "t": 354.73,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "建外八庙",
+   "new": "建外八庙",
+   "level": "L",
+   "evidence": "06:31 疑为“建外八庙的原因”，此处存疑",
+   "line": 27,
+   "t": 391.24,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "种植地森林",
+   "new": "种植的森林",
+   "level": "M",
+   "evidence": "08:21 应为“人工种植的森林”",
+   "line": 35,
+   "t": 501.57,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "野山",
+   "new": "冶山",
+   "level": "L",
+   "evidence": "10:39 南京冶山有矿坑景区，疑为冶山",
+   "line": 46,
+   "t": 639.18,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "鸡类型",
+   "new": "鸡肋型",
+   "level": "M",
+   "evidence": "10:56 上下文评价景区一般，疑为鸡肋型",
+   "line": 47,
+   "t": 656.97,
+   "valid": true
+  }
+ ]
+}

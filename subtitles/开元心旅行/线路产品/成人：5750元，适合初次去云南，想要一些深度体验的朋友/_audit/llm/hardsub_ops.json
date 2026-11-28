@@ -1,0 +1,44 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 23,
+   "t": 322.26,
+   "old": "得",
+   "new": "的",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@336s「躺板板一般都长的好看」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 27,
+   "t": 375.24,
+   "old": "他",
+   "new": "它",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@378s「只有早上它们进食的时候才能看得到」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 37,
+   "t": 517.14,
+   "old": "他",
+   "new": "她",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@528s「各种带反正也不用她拎」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 45,
+   "t": 631.52,
+   "old": "莞市",
+   "new": "晚是",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@640s「酒店方面除了塔城镇那晚是二钻」"
+  }
+ ]
+}

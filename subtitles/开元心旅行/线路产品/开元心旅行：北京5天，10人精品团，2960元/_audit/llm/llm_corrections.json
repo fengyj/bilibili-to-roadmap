@@ -1,0 +1,154 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "五转",
+   "new": "五钻",
+   "level": "H",
+   "evidence": "00:17 烧录字幕为五钻酒店",
+   "line": 2,
+   "t": 17.72,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "当环",
+   "new": "二环",
+   "level": "H",
+   "evidence": "00:17 烧录字幕为二环位置绝佳",
+   "line": 2,
+   "t": 17.72,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "难以回",
+   "new": "难以回避",
+   "level": "M",
+   "evidence": "00:17 与下句导游卖烤鸭衔接，烧录字幕为难以回避",
+   "line": 2,
+   "t": 17.72,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "轨街",
+   "new": "簋街",
+   "level": "H",
+   "evidence": "02:46 北京美食第一街为簋街",
+   "line": 12,
+   "t": 166.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "鬼街",
+   "new": "簋街",
+   "level": "H",
+   "evidence": "03:03 同上，簋街",
+   "line": 13,
+   "t": 183.83,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "狄楼",
+   "new": "敌楼",
+   "level": "H",
+   "evidence": "03:37 长城上的敌楼",
+   "line": 15,
+   "t": 217.85,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "狄楼",
+   "new": "敌楼",
+   "level": "H",
+   "evidence": "04:00 同上，敌楼",
+   "line": 16,
+   "t": 240.52,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "叠楼",
+   "new": "敌楼",
+   "level": "H",
+   "evidence": "04:00 同上，敌楼",
+   "line": 16,
+   "t": 240.52,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "攻式",
+   "new": "工事",
+   "level": "M",
+   "evidence": "04:00 战斗工事",
+   "line": 16,
+   "t": 240.52,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "合珅",
+   "new": "和珅",
+   "level": "H",
+   "evidence": "04:15 恭王府为和珅宅子",
+   "line": 17,
+   "t": 255.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "一心",
+   "new": "奕䜣",
+   "level": "H",
+   "evidence": "04:15 恭亲王奕䜣",
+   "line": 17,
+   "t": 255.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "清巢史",
+   "new": "清朝史",
+   "level": "M",
+   "evidence": "04:15 一座恭王府半部清朝史",
+   "line": 17,
+   "t": 255.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三镇餐",
+   "new": "三正餐",
+   "level": "M",
+   "evidence": "05:37 正餐餐标五十元",
+   "line": 22,
+   "t": 337.02,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五幢",
+   "new": "五钻",
+   "level": "H",
+   "evidence": "05:50 五钻酒店",
+   "line": 23,
+   "t": 350.21,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "疯团",
+   "new": "封团",
+   "level": "M",
+   "evidence": "06:08 十二名成人封团",
+   "line": 24,
+   "t": 368.07,
+   "valid": true
+  }
+ ]
+}

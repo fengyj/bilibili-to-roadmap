@@ -1,0 +1,181 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "稻亚",
+   "new": "稻城亚丁",
+   "level": "H",
+   "evidence": "00:00 甘孜名片是稻城亚丁，简称稻亚",
+   "line": 1,
+   "t": 0.69,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "爱情海",
+   "new": "爱琴海",
+   "level": "H",
+   "evidence": "01:11 景区名，烧录字幕为爱琴海",
+   "line": 6,
+   "t": 71.94,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "入瓦盖",
+   "new": "若尔盖",
+   "level": "H",
+   "evidence": "01:47 上下文为川西地名，若尔盖",
+   "line": 9,
+   "t": 107.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "佳一",
+   "new": "佳一",
+   "level": "L",
+   "evidence": "02:57 疑为景区名，但无法确定",
+   "line": 13,
+   "t": 177.23,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "分四川零八年",
+   "new": "汶川零八年",
+   "level": "M",
+   "evidence": "03:17 上下文为汶川地震，疑听错",
+   "line": 14,
+   "t": 197.73,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五、i",
+   "new": "5A",
+   "level": "H",
+   "evidence": "03:33 评级术语，5A",
+   "line": 15,
+   "t": 213.67,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "去四川的路上",
+   "new": "去色达的路上",
+   "level": "M",
+   "evidence": "04:34 金川观音桥在去色达路上，疑听错",
+   "line": 18,
+   "t": 274.77,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "二级级",
+   "new": "二级",
+   "level": "L",
+   "evidence": "05:03 疑为二级，但不确定",
+   "line": 20,
+   "t": 303.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "加绒",
+   "new": "嘉绒",
+   "level": "H",
+   "evidence": "05:39 藏族分支标准写法嘉绒",
+   "line": 23,
+   "t": 339.07,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "家人文化",
+   "new": "嘉绒文化",
+   "level": "H",
+   "evidence": "05:53 上下文为嘉绒藏族",
+   "line": 24,
+   "t": 353.73,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "竹柯基吐司关寨",
+   "new": "卓克基土司官寨",
+   "level": "H",
+   "evidence": "06:44 烧录字幕为卓克基土司官寨",
+   "line": 27,
+   "t": 404.81,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "四级",
+   "new": "4A",
+   "level": "M",
+   "evidence": "07:54 评级术语，疑为4A",
+   "line": 31,
+   "t": 474.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "稍型单调",
+   "new": "稍显单调",
+   "level": "M",
+   "evidence": "08:11 语义应为稍显单调",
+   "line": 32,
+   "t": 491.02,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "莲宝业泽",
+   "new": "莲宝叶则",
+   "level": "H",
+   "evidence": "09:01 景区标准写法莲宝叶则",
+   "line": 35,
+   "t": 541.93,
+   "valid": false,
+   "reject_reason": "old 不在字幕里"
+  },
+  {
+   "op": "replace",
+   "old": "这个年呢是过年的年",
+   "new": "这个莲呢是莲花的莲",
+   "level": "M",
+   "evidence": "09:17 解释莲宝叶则的莲字，疑听错",
+   "line": 36,
+   "t": 557.61,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "郎依寺",
+   "new": "郎依寺",
+   "level": "L",
+   "evidence": "09:43 寺名，无法确定",
+   "line": 38,
+   "t": 583.09,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "五幺大地震",
+   "new": "5·12大地震",
+   "level": "H",
+   "evidence": "10:24 指汶川地震",
+   "line": 41,
+   "t": 624.67,
+   "valid": true
+  }
+ ]
+}

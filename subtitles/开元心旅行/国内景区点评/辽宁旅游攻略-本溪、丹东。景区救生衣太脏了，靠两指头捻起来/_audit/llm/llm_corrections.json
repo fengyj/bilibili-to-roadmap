@@ -1,0 +1,194 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "枫叶季去",
+   "new": "枫叶季",
+   "level": "L",
+   "evidence": "00:15 疑为语气词误识别，非专名，暂不硬改",
+   "line": 2,
+   "t": 15.93,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "把风分成",
+   "new": "把枫红分成",
+   "level": "H",
+   "evidence": "00:31 上下文为枫红指数分级",
+   "line": 3,
+   "t": 31.61,
+   "valid": false,
+   "reject_reason": "old 不在字幕里"
+  },
+  {
+   "op": "replace",
+   "old": "一个歌，谷一类",
+   "new": "一个沟谷一类",
+   "level": "H",
+   "evidence": "01:38 上下文为沟谷地貌",
+   "line": 8,
+   "t": 98.77,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "观山湖",
+   "new": "关山湖",
+   "level": "H",
+   "evidence": "01:53 烧录字幕作关山湖，与关门山同音近形",
+   "line": 9,
+   "t": 113.39,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "半挂招站",
+   "new": "半砬子",
+   "level": "L",
+   "evidence": "03:02 疑为地名误听，拿不准",
+   "line": 14,
+   "t": 182.83,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "特景也不足",
+   "new": "特景",
+   "level": "L",
+   "evidence": "03:17 疑为特色景致，非专名",
+   "line": 15,
+   "t": 197.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "中华枫叶大道",
+   "new": "中华枫叶之路",
+   "level": "M",
+   "evidence": "03:34 标准写法为中华枫叶之路",
+   "line": 16,
+   "t": 214.29,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "打包平的",
+   "new": "打包评的",
+   "level": "M",
+   "evidence": "04:03 上下文为世界遗产打包申报评定",
+   "line": 18,
+   "t": 243.72,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "桓龙湖",
+   "new": "桓龙湖",
+   "level": "H",
+   "evidence": "04:34 专名保留，无误",
+   "line": 20,
+   "t": 274.7,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "虎谷峡",
+   "new": "虎谷峡",
+   "level": "H",
+   "evidence": "04:47 专名保留，无误",
+   "line": 21,
+   "t": 287.24,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "百鸟岩",
+   "new": "百鸟岩",
+   "level": "H",
+   "evidence": "05:00 专名保留，无误",
+   "line": 22,
+   "t": 300.8,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "赶开景区",
+   "new": "敢开景区",
+   "level": "M",
+   "evidence": "06:01 上下文为敢开景区的都有两把刷子",
+   "line": 26,
+   "t": 361.73,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "铁刹山",
+   "new": "铁刹山",
+   "level": "H",
+   "evidence": "06:14 专名保留，无误",
+   "line": 27,
+   "t": 374.15,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "种林",
+   "new": "总林",
+   "level": "L",
+   "evidence": "06:30 疑为总林/祖庭，拿不准",
+   "line": 28,
+   "t": 390.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "鸭绿江断桥",
+   "new": "鸭绿江断桥",
+   "level": "H",
+   "evidence": "06:45 专名保留，无误",
+   "line": 29,
+   "t": 405.94,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "南约",
+   "new": "南约",
+   "level": "L",
+   "evidence": "07:55 疑为南韩/南边，拿不准",
+   "line": 33,
+   "t": 475.75,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "行朴石河",
+   "new": "行朴石河",
+   "level": "L",
+   "evidence": "09:21 疑为地名误听，拿不准",
+   "line": 40,
+   "t": 561.4,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "三大珠江地",
+   "new": "三大支前地",
+   "level": "L",
+   "evidence": "09:45 疑为支前/渡江地，拿不准",
+   "line": 42,
+   "t": 585.13,
+   "valid": true
+  }
+ ]
+}

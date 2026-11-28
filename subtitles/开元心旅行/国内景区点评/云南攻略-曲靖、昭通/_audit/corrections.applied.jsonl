@@ -1,0 +1,9 @@
+{"op": "replace-row-span", "line": 8, "t": 95.03, "old": "明暗龙淡相间", "new": "明暗浓淡相间", "level": "H", "valid": true, "evidence": "A｜hardsub@95s「上一点薄薄的雾气就更加上分了金鸡峰丛的评价是很不错螺丝田」", "applied_at": 8, "occurrences": 1}
+{"op": "replace-row-span", "line": 8, "t": 95.03, "old": "更加上风了", "new": "更加上分了", "level": "H", "valid": true, "evidence": "A｜hardsub@95s「上一点薄薄的雾气就更加上分了金鸡峰丛的评价是很不错螺丝田」", "applied_at": 8, "occurrences": 1}
+{"op": "replace-row-span", "line": 14, "t": 193.99, "old": "拉呱", "new": "拉胯", "level": "M", "valid": true, "evidence": "A｜语义不通（A，conf 0.90）", "applied_at": 14, "occurrences": 1}
+{"op": "replace-row-span", "line": 17, "t": 242.48, "old": "通定思痛", "new": "痛定思痛", "level": "M", "valid": true, "evidence": "A｜语义不通（A，conf 0.95）", "applied_at": 17, "occurrences": 1}
+{"op": "replace-row-span", "line": 23, "t": 335.12, "old": "搞升殖崇拜", "new": "搞生殖崇拜", "level": "H", "valid": true, "evidence": "A｜hardsub@335s「又不敢放开搞宣传也没有立足点不知道是谁想到的一脑子不健康」", "applied_at": 23, "occurrences": 1}
+{"op": "replace-row-span", "line": 28, "t": 401.12, "old": "标村什么最美商痕", "new": "标称什么最美伤痕", "level": "H", "valid": true, "evidence": "A｜hardsub@401s「币现在大街上有一些马路隔断下水道的盖子都是做成铜钱式样的」", "applied_at": 28, "occurrences": 1}
+{"op": "replace-row-span", "line": 29, "t": 416.78, "old": "打包平了全国文保单位", "new": "打包评了全国文保单位", "level": "H", "valid": true, "evidence": "A｜hardsub@416s「这里存放着号称世界上最大的铜币据说是嘉请年间的开炉纪念币」", "applied_at": 29, "occurrences": 1}
+{"op": "replace-row-span", "line": 30, "t": 432.4, "old": "开颅纪念币", "new": "开炉纪念币", "level": "H", "valid": true, "evidence": "A｜hardsub@432s「保护起来寿这个地方有一个羊八碗比较有名曲清的羊肉是真不错」", "applied_at": 30, "occurrences": 1}
+{"op": "replace-row-span", "line": 28, "t": 401.12, "old": "管理拉瓜", "new": "管理拉胯", "level": "M", "valid": true, "evidence": "A｜语义不通（A，conf 0.90）", "applied_at": 28, "occurrences": 1}

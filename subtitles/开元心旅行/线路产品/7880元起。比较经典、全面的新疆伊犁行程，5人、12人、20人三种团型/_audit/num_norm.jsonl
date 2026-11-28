@@ -1,0 +1,12 @@
+{"rule": "big", "from": "七千七百八", "to": "7780"}
+{"rule": "year2", "from": "二三年", "to": "23年"}
+{"rule": "hundred", "from": "六百", "to": "600"}
+{"rule": "year2", "from": "二三年", "to": "23年"}
+{"rule": "big", "from": "一千八百", "to": "1800"}
+{"rule": "hundred", "from": "五百", "to": "500"}
+{"rule": "road", "from": "二幺七", "to": "217"}
+{"rule": "approx2", "from": "四五", "to": "4-5"}
+{"rule": "hundred", "from": "五百六十一", "to": "561"}
+{"rule": "big", "from": "七千七百八十", "to": "7780"}
+{"rule": "hundred", "from": "一百", "to": "100"}
+{"rule": "md", "from": "八月三号", "to": "8月3号"}

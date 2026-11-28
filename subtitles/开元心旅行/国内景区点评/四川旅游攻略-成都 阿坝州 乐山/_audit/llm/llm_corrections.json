@@ -1,0 +1,228 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "挣前挣后",
+   "new": "震前震后",
+   "level": "M",
+   "evidence": "00:15 上下文讲九寨沟地震前后",
+   "line": 2,
+   "t": 15.89,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "阿坝州际",
+   "new": "阿坝州",
+   "level": "H",
+   "evidence": "00:15 多字，阿坝州为专名",
+   "line": 2,
+   "t": 15.89,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "寺类景点",
+   "new": "市内景点",
+   "level": "H",
+   "evidence": "01:01 与烧录字幕'市内景点'一致",
+   "line": 4,
+   "t": 61.15,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "市立",
+   "new": "市内",
+   "level": "H",
+   "evidence": "01:01 烧录字幕作'市内景点'",
+   "line": 4,
+   "t": 61.15,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "卷闻屋",
+   "new": "卷我屋",
+   "level": "H",
+   "evidence": "01:01 杜甫诗原句'卷我屋上三重茅'",
+   "line": 4,
+   "t": 61.15,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "网点",
+   "new": "网红点",
+   "level": "H",
+   "evidence": "01:17 烧录字幕作'网红点'",
+   "line": 5,
+   "t": 77.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "给你划",
+   "new": "给你滑",
+   "level": "H",
+   "evidence": "02:07 滑雪，非划",
+   "line": 8,
+   "t": 127.06,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "打包平",
+   "new": "打包评",
+   "level": "H",
+   "evidence": "03:25 烧录字幕作'打包评的5A'",
+   "line": 13,
+   "t": 205.35,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "景天映秀",
+   "new": "映秀",
+   "level": "M",
+   "evidence": "04:15 映秀为地名，前字疑多出",
+   "line": 16,
+   "t": 255.02,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "鞋舌上的形成",
+   "new": "行程",
+   "level": "M",
+   "evidence": "04:50 上下文讲行程，疑听错",
+   "line": 18,
+   "t": 290.36,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "藏民家纺",
+   "new": "藏民家访",
+   "level": "H",
+   "evidence": "04:50 家访非家纺",
+   "line": 18,
+   "t": 290.36,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "景中殿",
+   "new": "景中店",
+   "level": "M",
+   "evidence": "05:05 购物店语境，疑为景中店",
+   "line": 19,
+   "t": 305.29,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "地挣后",
+   "new": "地震后",
+   "level": "H",
+   "evidence": "05:57 与'震前震后'对应",
+   "line": 22,
+   "t": 357.2,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "进钩了",
+   "new": "进沟了",
+   "level": "H",
+   "evidence": "06:20 九寨沟，进沟",
+   "line": 23,
+   "t": 380.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五a",
+   "new": "5A",
+   "level": "H",
+   "evidence": "06:49 景区等级写法",
+   "line": 26,
+   "t": 409.67,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "呛点",
+   "new": "强点",
+   "level": "M",
+   "evidence": "07:17 上下文讲购物店强项，疑听错",
+   "line": 28,
+   "t": 437.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "扎、嘎纳",
+   "new": "扎尕那",
+   "level": "H",
+   "evidence": "07:57 甘南地名扎尕那",
+   "line": 30,
+   "t": 477.82,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "黄河九曲第一湾",
+   "new": "九曲黄河第一湾",
+   "level": "H",
+   "evidence": "07:57 标准名",
+   "line": 30,
+   "t": 477.82,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "啤酒代沟",
+   "new": "毕棚沟",
+   "level": "M",
+   "evidence": "09:14 上下文并列沟名，疑听错",
+   "line": 36,
+   "t": 554.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "达谷冰川",
+   "new": "达古冰川",
+   "level": "H",
+   "evidence": "09:14 标准名达古冰川",
+   "line": 36,
+   "t": 554.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "纪利园",
+   "new": "梨园",
+   "level": "M",
+   "evidence": "10:26 川剧梨园晚会，疑多字",
+   "line": 41,
+   "t": 626.9,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "五幺二",
+   "new": "5·12",
+   "level": "H",
+   "evidence": "10:35 汶川大地震日期写法",
+   "line": 42,
+   "t": 635.78,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  }
+ ]
+}

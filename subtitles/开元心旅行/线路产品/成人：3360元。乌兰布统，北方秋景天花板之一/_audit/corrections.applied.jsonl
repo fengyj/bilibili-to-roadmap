@@ -1,0 +1,3 @@
+{"op": "replace-row-span", "line": 11, "t": 134.14, "old": "得", "new": "的", "level": "H", "valid": true, "evidence": "hardsub@147s「能一口气上的了三楼的弱鸡都能报名」", "applied_at": 11, "occurrences": 1}
+{"op": "replace-row-span", "line": 14, "t": 183.0, "old": "茫茫", "new": "莽莽", "level": "H", "valid": true, "evidence": "hardsub@191s「真把莽莽群山圈进来的也就他们家了」", "applied_at": 14, "occurrences": 1}
+{"op": "replace-row-span", "line": 41, "t": 583.54, "old": "他", "new": "她", "level": "H", "valid": true, "evidence": "hardsub@593s「得夸夸她了」", "applied_at": 41, "occurrences": 1}

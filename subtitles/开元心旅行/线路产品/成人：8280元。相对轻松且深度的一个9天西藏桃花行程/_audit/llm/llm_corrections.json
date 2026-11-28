@@ -1,0 +1,691 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "灵芝",
+   "new": "林芝",
+   "level": "H",
+   "evidence": "00:00 上下文为西藏林芝桃花节",
+   "line": 1,
+   "t": 0.17,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "满烧，民成人疯团",
+   "new": "满十二名成人封团",
+   "level": "H",
+   "evidence": "00:00 烧录字幕为满十二名成人封团",
+   "line": 1,
+   "t": 0.17,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "结合日期",
+   "new": "集合日期",
+   "level": "H",
+   "evidence": "00:00 烧录字幕为集合日期",
+   "line": 1,
+   "t": 0.17,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "一要是",
+   "new": "主要是",
+   "level": "H",
+   "evidence": "00:15 烧录字幕为主要",
+   "line": 2,
+   "t": 15.77,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "拉威万幸",
+   "new": "拉威万信",
+   "level": "H",
+   "evidence": "00:46 烧录字幕为拉威万信国际酒店",
+   "line": 4,
+   "t": 46.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "携程四转",
+   "new": "携程四钻",
+   "level": "H",
+   "evidence": "00:46 酒店星级应为四钻",
+   "line": 4,
+   "t": 46.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "就位",
+   "new": "地位",
+   "level": "H",
+   "evidence": "01:18 烧录字幕为地位",
+   "line": 6,
+   "t": 78.67,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "等圣相",
+   "new": "等身像",
+   "level": "H",
+   "evidence": "01:18 释迦牟尼十二岁等身像",
+   "line": 6,
+   "t": 78.67,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "国宝节",
+   "new": "国宝级",
+   "level": "H",
+   "evidence": "01:52 烧录字幕为国宝级",
+   "line": 8,
+   "t": 112.35,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "约约。好了",
+   "new": "约，约好了",
+   "level": "M",
+   "evidence": "01:52 断句错误，应为约好了以后",
+   "line": 8,
+   "t": 112.35,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "灵芝",
+   "new": "林芝",
+   "level": "H",
+   "evidence": "02:57 上下文为林芝",
+   "line": 12,
+   "t": 177.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "布拉拉宫",
+   "new": "布达拉宫",
+   "level": "H",
+   "evidence": "02:57 上下文为布达拉宫",
+   "line": 12,
+   "t": 177.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "灵林",
+   "new": "林芝",
+   "level": "H",
+   "evidence": "02:57 上下文为林芝过渡几天",
+   "line": 12,
+   "t": 177.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "行四转",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "03:12 酒店星级应为四钻",
+   "line": 13,
+   "t": 192.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "灵芝立蜂蜂酒店",
+   "new": "林芝丽枫酒店",
+   "level": "M",
+   "evidence": "03:12 林芝酒店名，疑为丽枫酒店",
+   "line": 13,
+   "t": 192.28,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "米米拉山口",
+   "new": "米拉山口",
+   "level": "H",
+   "evidence": "03:12 米拉山口为专名",
+   "line": 13,
+   "t": 192.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "拔拔",
+   "new": "海拔",
+   "level": "H",
+   "evidence": "03:12 上下文为海拔5400米",
+   "line": 13,
+   "t": 192.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "嘎旯",
+   "new": "嘎拉",
+   "level": "H",
+   "evidence": "03:43 标准写法为嘎拉村",
+   "line": 15,
+   "t": 223.08,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "光和桃都",
+   "new": "光核桃",
+   "level": "M",
+   "evidence": "03:43 林芝桃花学名为光核桃",
+   "line": 15,
+   "t": 223.08,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "明知",
+   "new": "林芝",
+   "level": "H",
+   "evidence": "03:59 上下文为林芝三大桃花观赏地",
+   "line": 16,
+   "t": 239.92,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "南加巴瓦",
+   "new": "南迦巴瓦",
+   "level": "H",
+   "evidence": "04:22 标准写法为南迦巴瓦峰",
+   "line": 17,
+   "t": 262.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "彼得藏布江",
+   "new": "帕隆藏布江",
+   "level": "H",
+   "evidence": "04:38 波密桃花沟沿帕隆藏布江",
+   "line": 18,
+   "t": 278.83,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "利峰酒店",
+   "new": "丽枫酒店",
+   "level": "M",
+   "evidence": "05:09 波密酒店名，疑为丽枫酒店",
+   "line": 20,
+   "t": 309.11,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三转",
+   "new": "三钻",
+   "level": "H",
+   "evidence": "05:25 酒店星级应为三钻",
+   "line": 21,
+   "t": 325.08,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "801碗",
+   "new": "800元",
+   "level": "M",
+   "evidence": "05:25 价格单位应为元",
+   "line": 21,
+   "t": 325.08,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "港宁山林",
+   "new": "岗云杉林",
+   "level": "M",
+   "evidence": "05:40 波密著名景点岗云杉林",
+   "line": 22,
+   "t": 340.16,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "国家电子杂志",
+   "new": "国家地理杂志",
+   "level": "H",
+   "evidence": "05:40 应为中国国家地理杂志",
+   "line": 22,
+   "t": 340.16,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "青徒步",
+   "new": "轻徒步",
+   "level": "H",
+   "evidence": "05:40 轻徒步为常用词",
+   "line": 22,
+   "t": 340.16,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "橄榄湖",
+   "new": "然乌湖",
+   "level": "H",
+   "evidence": "05:54 上下文为然乌湖",
+   "line": 23,
+   "t": 354.46,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "古香湖",
+   "new": "古乡湖",
+   "level": "H",
+   "evidence": "06:09 318国道旁古乡湖",
+   "line": 24,
+   "t": 369.72,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "盘龙藏布江",
+   "new": "帕隆藏布江",
+   "level": "H",
+   "evidence": "06:09 古乡湖为帕隆藏布江堰塞湖",
+   "line": 24,
+   "t": 369.72,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "马卡农场",
+   "new": "玛卡农场",
+   "level": "M",
+   "evidence": "06:25 疑为玛卡农场",
+   "line": 25,
+   "t": 385.74,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "鲁朗必居酒店",
+   "new": "鲁朗必居酒店",
+   "level": "L",
+   "evidence": "06:40 酒店名待确认",
+   "line": 26,
+   "t": 400.82,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "景郊",
+   "new": "景交",
+   "level": "H",
+   "evidence": "06:55 景区交通车",
+   "line": 27,
+   "t": 415.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "购物暗坑",
+   "new": "购物暗坑",
+   "level": "L",
+   "evidence": "07:10 疑为购物点",
+   "line": 28,
+   "t": 430.34,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "兰加巴瓦",
+   "new": "南迦巴瓦",
+   "level": "H",
+   "evidence": "07:41 标准写法为南迦巴瓦峰",
+   "line": 31,
+   "t": 461.87,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "南加巴瓦",
+   "new": "南迦巴瓦",
+   "level": "H",
+   "evidence": "07:41 标准写法为南迦巴瓦峰",
+   "line": 31,
+   "t": 461.87,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "灵芝地峰",
+   "new": "林芝丽枫",
+   "level": "M",
+   "evidence": "08:01 林芝丽枫酒店",
+   "line": 32,
+   "t": 481.93,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "巴生措",
+   "new": "巴松措",
+   "level": "H",
+   "evidence": "08:01 标准写法为巴松措",
+   "line": 32,
+   "t": 481.93,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "红教树林",
+   "new": "红教圣湖",
+   "level": "M",
+   "evidence": "08:01 巴松措为红教圣湖",
+   "line": 32,
+   "t": 481.93,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "神厝",
+   "new": "神湖",
+   "level": "H",
+   "evidence": "08:19 上下文为西藏神湖",
+   "line": 33,
+   "t": 499.57,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "迈相",
+   "new": "卖相",
+   "level": "H",
+   "evidence": "08:19 卖相为常用词",
+   "line": 33,
+   "t": 499.57,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "八村",
+   "new": "巴村",
+   "level": "M",
+   "evidence": "08:35 巴松措旁错高村或八村待确认",
+   "line": 34,
+   "t": 515.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "新错",
+   "new": "新措",
+   "level": "H",
+   "evidence": "08:35 标准写法为新措",
+   "line": 34,
+   "t": 515.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "感就叫",
+   "new": "干脆叫",
+   "level": "M",
+   "evidence": "08:50 语义应为干脆叫新措",
+   "line": 35,
+   "t": 530.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "例假",
+   "new": "丽枫",
+   "level": "M",
+   "evidence": "09:05 第一晚酒店为丽枫酒店",
+   "line": 36,
+   "t": 545.89,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "展客",
+   "new": "散客",
+   "level": "H",
+   "evidence": "09:36 散客票",
+   "line": 38,
+   "t": 576.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "包光",
+   "new": "布宫",
+   "level": "H",
+   "evidence": "09:52 布达拉宫简称布宫",
+   "line": 39,
+   "t": 592.39,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "结一头汗",
+   "new": "急一头汗",
+   "level": "M",
+   "evidence": "10:09 语义为急一头汗",
+   "line": 40,
+   "t": 609.58,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "出泥巴",
+   "new": "捏泥巴",
+   "level": "H",
+   "evidence": "10:24 制作藏香类似捏泥巴",
+   "line": 41,
+   "t": 624.7,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "天工开物",
+   "new": "天工开物",
+   "level": "L",
+   "evidence": "10:24 疑为巧夺天工",
+   "line": 41,
+   "t": 624.7,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "盛世景点",
+   "new": "胜似景点",
+   "level": "M",
+   "evidence": "10:41 八廓街胜似景点",
+   "line": 42,
+   "t": 641.42,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "日乌",
+   "new": "日乌",
+   "level": "L",
+   "evidence": "10:41 疑为日乌小商品市场",
+   "line": 42,
+   "t": 641.42,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "扎基基",
+   "new": "扎基寺",
+   "level": "H",
+   "evidence": "11:11 扎基寺为财神庙",
+   "line": 44,
+   "t": 671.24,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "庙很但是",
+   "new": "庙很小但是",
+   "level": "M",
+   "evidence": "11:11 漏字，应为庙很小但是",
+   "line": 44,
+   "t": 671.24,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "周山",
+   "new": "周三",
+   "level": "H",
+   "evidence": "11:27 周五和周三",
+   "line": 45,
+   "t": 687.11,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "多庙庙",
+   "new": "多庙",
+   "level": "L",
+   "evidence": "11:27 疑为多庙",
+   "line": 45,
+   "t": 687.11,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "山三圣圣湖",
+   "new": "三大圣湖",
+   "level": "H",
+   "evidence": "11:27 羊卓雍措为西藏三大圣湖之一",
+   "line": 45,
+   "t": 687.11,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "阳湖钢布拉山",
+   "new": "羊湖岗巴拉山",
+   "level": "H",
+   "evidence": "11:43 岗巴拉山为羊湖观景处",
+   "line": 46,
+   "t": 703.95,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "盐松公路",
+   "new": "沿湖公路",
+   "level": "M",
+   "evidence": "11:43 沿湖公路",
+   "line": 46,
+   "t": 703.95,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "观景景台",
+   "new": "观景台",
+   "level": "H",
+   "evidence": "11:43 观景台",
+   "line": 46,
+   "t": 703.95,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "洋湖",
+   "new": "羊湖",
+   "level": "H",
+   "evidence": "12:02 羊卓雍措简称羊湖",
+   "line": 47,
+   "t": 722.67,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "一进账",
+   "new": "一进藏",
+   "level": "H",
+   "evidence": "12:02 进藏",
+   "line": 47,
+   "t": 722.67,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三团日",
+   "new": "散团日",
+   "level": "H",
+   "evidence": "12:02 行程结束为散团日",
+   "line": 47,
+   "t": 722.67,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "八碗酒店",
+   "new": "八晚酒店",
+   "level": "H",
+   "evidence": "12:02 八晚酒店",
+   "line": 47,
+   "t": 722.67,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四段",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "12:18 酒店星级四钻",
+   "line": 48,
+   "t": 738.85,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "第四碗",
+   "new": "第四晚",
+   "level": "H",
+   "evidence": "12:18 第四晚",
+   "line": 48,
+   "t": 738.85,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "第七碗",
+   "new": "第七晚",
+   "level": "H",
+   "evidence": "12:18 第七晚",
+   "line": 48,
+   "t": 738.85,
+   "valid": true
+  }
+ ]
+}

@@ -1,0 +1,675 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "风团",
+   "new": "封团",
+   "level": "H",
+   "evidence": "00:00 烧录字幕为满人封团",
+   "line": 1,
+   "t": 0.07,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "结合日期",
+   "new": "集合日期",
+   "level": "H",
+   "evidence": "00:00 烧录字幕为集合日期",
+   "line": 1,
+   "t": 0.07,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "女山洼地",
+   "new": "旅游洼地",
+   "level": "H",
+   "evidence": "00:14 烧录字幕为旅游洼地",
+   "line": 2,
+   "t": 14.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "粘成大片",
+   "new": "连成大片",
+   "level": "H",
+   "evidence": "00:28 烧录字幕为连成大片",
+   "line": 3,
+   "t": 28.85,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "一三一三",
+   "new": "一山一山",
+   "level": "H",
+   "evidence": "00:28 烧录字幕为一山一山的红叶",
+   "line": 3,
+   "t": 28.85,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "辟一下",
+   "new": "媲一下",
+   "level": "H",
+   "evidence": "00:46 烧录字幕为媲一下",
+   "line": 4,
+   "t": 46.2,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "行城",
+   "new": "行程",
+   "level": "H",
+   "evidence": "00:46 上下文为行程",
+   "line": 4,
+   "t": 46.2,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "北斗南环",
+   "new": "北陡南缓",
+   "level": "M",
+   "evidence": "00:58 地形描述，疑为北陡南缓",
+   "line": 5,
+   "t": 58.58,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "七十号峰",
+   "new": "七十二峰",
+   "level": "H",
+   "evidence": "01:12 烧录字幕为剑门七十二峰",
+   "line": 6,
+   "t": 72.82,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "吱吱叉叉",
+   "new": "枝枝杈杈",
+   "level": "H",
+   "evidence": "01:27 烧录字幕为枝枝权权",
+   "line": 7,
+   "t": 87.4,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "猿道道",
+   "new": "猿猱道",
+   "level": "H",
+   "evidence": "01:47 剑门关景点名猿猱道",
+   "line": 8,
+   "t": 107.02,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "二号所",
+   "new": "二号索道",
+   "level": "H",
+   "evidence": "01:47 上下文为索道",
+   "line": 8,
+   "t": 107.02,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "挂锁",
+   "new": "挂索",
+   "level": "H",
+   "evidence": "02:01 烧录字幕为挂索",
+   "line": 9,
+   "t": 121.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "当即收回",
+   "new": "当地收回",
+   "level": "H",
+   "evidence": "02:01 烧录字幕为当地收回",
+   "line": 9,
+   "t": 121.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "一所道底",
+   "new": "一索到底",
+   "level": "H",
+   "evidence": "02:17 烧录字幕为一索到底",
+   "line": 10,
+   "t": 137.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "肠穿壁冲牙口",
+   "new": "长穿毕冲垭口",
+   "level": "M",
+   "evidence": "02:17 烧录字幕为长穿毕冲口",
+   "line": 10,
+   "t": 137.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "射牛",
+   "new": "社牛",
+   "level": "H",
+   "evidence": "02:17 烧录字幕为社牛",
+   "line": 10,
+   "t": 137.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "元老道",
+   "new": "猿猱道",
+   "level": "M",
+   "evidence": "02:31 上下文为猿猱道",
+   "line": 11,
+   "t": 151.83,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "蜀到难",
+   "new": "蜀道难",
+   "level": "H",
+   "evidence": "02:47 蜀道难难于上青天",
+   "line": 12,
+   "t": 167.37,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "二号锁",
+   "new": "二号索道",
+   "level": "H",
+   "evidence": "03:03 上下文为索道",
+   "line": 13,
+   "t": 183.17,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "一号锁",
+   "new": "一号索道",
+   "level": "H",
+   "evidence": "03:19 上下文为索道",
+   "line": 14,
+   "t": 199.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "有缘饶道",
+   "new": "猿猱道",
+   "level": "M",
+   "evidence": "03:19 上下文为猿猱道",
+   "line": 14,
+   "t": 199.01,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "会背",
+   "new": "会背",
+   "level": "L",
+   "evidence": "03:19 疑为会背/会背的免票，待OCR确认",
+   "line": 14,
+   "t": 199.01,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "西悦酒店",
+   "new": "西悦酒店",
+   "level": "L",
+   "evidence": "03:35 酒店名待确认",
+   "line": 15,
+   "t": 215.4,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "携程三转",
+   "new": "携程三钻",
+   "level": "H",
+   "evidence": "03:35 酒店钻级",
+   "line": 15,
+   "t": 215.4,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "古鼠道",
+   "new": "古蜀道",
+   "level": "H",
+   "evidence": "03:49 上下文为古蜀道",
+   "line": 16,
+   "t": 229.64,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "紫桐",
+   "new": "梓潼",
+   "level": "H",
+   "evidence": "04:20 广元梓潼地名",
+   "line": 18,
+   "t": 260.02,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "彩线",
+   "new": "采线",
+   "level": "H",
+   "evidence": "04:20 上下文为采线",
+   "line": 18,
+   "t": 260.02,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "操守铺",
+   "new": "抄手铺",
+   "level": "M",
+   "evidence": "04:37 金牛道地名抄手铺",
+   "line": 19,
+   "t": 277.74,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "瀑",
+   "new": "铺",
+   "level": "M",
+   "evidence": "04:37 驿站也称铺",
+   "line": 19,
+   "t": 277.74,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "清阳桥",
+   "new": "清凉桥",
+   "level": "H",
+   "evidence": "05:23 后文为清凉桥",
+   "line": 22,
+   "t": 323.07,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "平庸的树林",
+   "new": "比平庸的树林",
+   "level": "L",
+   "evidence": "05:39 疑漏字，待确认",
+   "line": 23,
+   "t": 339.57,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "车折痕",
+   "new": "车辙痕",
+   "level": "H",
+   "evidence": "05:54 车辙",
+   "line": 24,
+   "t": 354.09,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "鼓风感",
+   "new": "古风感",
+   "level": "H",
+   "evidence": "05:54 上下文为古风感",
+   "line": 24,
+   "t": 354.09,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "营马槽",
+   "new": "饮马槽",
+   "level": "M",
+   "evidence": "05:54 拦马墙遗迹饮马槽",
+   "line": 24,
+   "t": 354.09,
+   "valid": false,
+   "reject_reason": "old 不在字幕里"
+  },
+  {
+   "op": "replace",
+   "old": "双马桩",
+   "new": "拴马桩",
+   "level": "M",
+   "evidence": "05:54 拦马墙遗迹拴马桩",
+   "line": 24,
+   "t": 354.09,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "剑门古腐道",
+   "new": "剑门古蜀道",
+   "level": "H",
+   "evidence": "06:09 上下文为古蜀道",
+   "line": 25,
+   "t": 369.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "变成的水泥路",
+   "new": "变成的水泥路",
+   "level": "L",
+   "evidence": "06:09 疑为变成/铺成，待确认",
+   "line": 25,
+   "t": 369.76,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "光伏山名人度假酒店",
+   "new": "光雾山名人度假酒店",
+   "level": "H",
+   "evidence": "06:24 光雾山",
+   "line": 26,
+   "t": 384.32,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "携程四转",
+   "new": "携程四钻",
+   "level": "H",
+   "evidence": "06:24 酒店钻级",
+   "line": 26,
+   "t": 384.32,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三段酒店",
+   "new": "三钻酒店",
+   "level": "H",
+   "evidence": "06:37 酒店钻级",
+   "line": 27,
+   "t": 397.48,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四转",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "06:37 酒店钻级",
+   "line": 27,
+   "t": 397.48,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "光伏山",
+   "new": "光雾山",
+   "level": "H",
+   "evidence": "06:37 光雾山",
+   "line": 27,
+   "t": 397.48,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "同级杯酒店",
+   "new": "同级备酒店",
+   "level": "M",
+   "evidence": "06:51 同级备选酒店",
+   "line": 28,
+   "t": 411.7,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "光山红叶",
+   "new": "光雾山红叶",
+   "level": "H",
+   "evidence": "06:51 光雾山红叶",
+   "line": 28,
+   "t": 411.7,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "光山镇",
+   "new": "光雾山镇",
+   "level": "H",
+   "evidence": "06:51 光雾山镇",
+   "line": 28,
+   "t": 411.7,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五威",
+   "new": "5A",
+   "level": "M",
+   "evidence": "07:06 5A景区",
+   "line": 29,
+   "t": 426.59,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "太山画廊",
+   "new": "天然画廊",
+   "level": "H",
+   "evidence": "07:36 米仓山景点天然画廊",
+   "line": 31,
+   "t": 456.81,
+   "valid": false,
+   "reject_reason": "old 不在字幕里"
+  },
+  {
+   "op": "replace",
+   "old": "大小蓝沟",
+   "new": "大小兰沟",
+   "level": "H",
+   "evidence": "07:36 大小兰沟",
+   "line": 31,
+   "t": 456.81,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "天山画廊",
+   "new": "天然画廊",
+   "level": "H",
+   "evidence": "07:36 天然画廊",
+   "line": 31,
+   "t": 456.81,
+   "valid": false,
+   "reject_reason": "old 不在字幕里"
+  },
+  {
+   "op": "replace",
+   "old": "浩瀚撞击",
+   "new": "浩瀚壮阔",
+   "level": "L",
+   "evidence": "08:05 疑为浩瀚壮阔，待确认",
+   "line": 33,
+   "t": 485.95,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "香龙山",
+   "new": "香炉山",
+   "level": "H",
+   "evidence": "08:21 香炉山",
+   "line": 34,
+   "t": 501.58,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大小蓝沟",
+   "new": "大小兰沟",
+   "level": "H",
+   "evidence": "08:21 大小兰沟",
+   "line": 34,
+   "t": 501.58,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大旺记",
+   "new": "大旺季",
+   "level": "M",
+   "evidence": "08:35 上下文为大旺季",
+   "line": 35,
+   "t": 515.46,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "星城三段",
+   "new": "星程三钻",
+   "level": "M",
+   "evidence": "08:35 酒店名星程，钻级",
+   "line": 35,
+   "t": 515.46,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "南开石窟",
+   "new": "南龛石窟",
+   "level": "H",
+   "evidence": "08:50 巴中南龛石窟",
+   "line": 36,
+   "t": 530.5,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四个库",
+   "new": "四个窟",
+   "level": "H",
+   "evidence": "08:50 石窟",
+   "line": 36,
+   "t": 530.5,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "南勘",
+   "new": "南龛",
+   "level": "H",
+   "evidence": "08:50 南龛石窟",
+   "line": 36,
+   "t": 530.5,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三体这些佛照像",
+   "new": "三体这些佛像",
+   "level": "M",
+   "evidence": "08:50 佛像",
+   "line": 36,
+   "t": 530.5,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "青铜神速",
+   "new": "青铜神树",
+   "level": "H",
+   "evidence": "09:05 三星堆青铜神树",
+   "line": 37,
+   "t": 545.93,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大力人",
+   "new": "大立人",
+   "level": "H",
+   "evidence": "09:05 青铜大立人",
+   "line": 37,
+   "t": 545.93,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "晋江老师",
+   "new": "讲解老师",
+   "level": "M",
+   "evidence": "09:19 疑为讲解老师",
+   "line": 38,
+   "t": 559.23,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "超过三星字",
+   "new": "超过三星堆",
+   "level": "M",
+   "evidence": "09:19 上下文为三星堆",
+   "line": 38,
+   "t": 559.23,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四转",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "09:34 酒店钻级",
+   "line": 39,
+   "t": 574.36,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四碗",
+   "new": "四晚",
+   "level": "H",
+   "evidence": "09:34 四晚",
+   "line": 39,
+   "t": 574.36,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三转",
+   "new": "三钻",
+   "level": "H",
+   "evidence": "09:34 酒店钻级",
+   "line": 39,
+   "t": 574.36,
+   "valid": true
+  }
+ ]
+}

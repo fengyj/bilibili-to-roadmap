@@ -1,0 +1,12 @@
+{"rule": "md", "from": "八月五号", "to": "8月5号"}
+{"rule": "big", "from": "五千三百八", "to": "5380"}
+{"rule": "md", "from": "六月十六号", "to": "6月16号"}
+{"rule": "md", "from": "八月三十一号", "to": "8月31号"}
+{"rule": "hundred", "from": "八百", "to": "800"}
+{"rule": "hundred", "from": "七八百", "to": "800"}
+{"rule": "hundred", "from": "五百", "to": "500"}
+{"rule": "time", "from": "八点四十", "to": "8点40"}
+{"rule": "approx_duo", "from": "三百来", "to": "300来"}
+{"rule": "year2", "from": "一八年", "to": "18年"}
+{"rule": "approx_duo", "from": "两千多", "to": "2000多"}
+{"rule": "big", "from": "五千三百八", "to": "5380"}

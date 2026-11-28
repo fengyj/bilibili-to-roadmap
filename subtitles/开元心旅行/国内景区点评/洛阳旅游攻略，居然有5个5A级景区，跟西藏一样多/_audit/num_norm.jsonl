@@ -1,0 +1,7 @@
+{"rule": "approx_duo", "from": "一千四百多", "to": "1400多"}
+{"rule": "approx_duo", "from": "一千九百多", "to": "1900多"}
+{"rule": "hundred", "from": "四百", "to": "400"}
+{"rule": "year2", "from": "八七年", "to": "87年"}
+{"rule": "approx2", "from": "一两", "to": "1-2"}
+{"rule": "time", "from": "一点", "to": "1点"}
+{"rule": "time", "from": "一点", "to": "1点"}

@@ -1,0 +1,465 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "李小璐",
+   "new": "理小路",
+   "level": "H",
+   "evidence": "00:15 上下文为川西公路，烧录字幕作理小路",
+   "line": 2,
+   "t": 15.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "彩铃",
+   "new": "彩林",
+   "level": "H",
+   "evidence": "00:30 秋景语境，烧录字幕作彩林",
+   "line": 3,
+   "t": 30.81,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "疯团",
+   "new": "封团",
+   "level": "H",
+   "evidence": "00:45 烧录字幕作满12名封团",
+   "line": 4,
+   "t": 45.68,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大郊通",
+   "new": "大交通",
+   "level": "H",
+   "evidence": "00:45 旅游术语，往返大交通",
+   "line": 4,
+   "t": 45.68,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "幻花景城",
+   "new": "浣花锦城",
+   "level": "M",
+   "evidence": "00:59 烧录字幕作皖花锦城酒店，疑为浣花锦城",
+   "line": 5,
+   "t": 59.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "星程自转",
+   "new": "星程四钻",
+   "level": "M",
+   "evidence": "00:59 携程四钻，烧录字幕作携程四钻",
+   "line": 5,
+   "t": 59.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "同级杯",
+   "new": "同级别",
+   "level": "H",
+   "evidence": "00:59 烧录字幕作同级别酒店",
+   "line": 5,
+   "t": 59.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "妖妹峰",
+   "new": "幺妹峰",
+   "level": "H",
+   "evidence": "01:29 烧录字幕作幺妹峰",
+   "line": 7,
+   "t": 89.97,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "长平沟",
+   "new": "长坪沟",
+   "level": "H",
+   "evidence": "01:44 标准写法长坪沟",
+   "line": 8,
+   "t": 104.81,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三桥沟",
+   "new": "双桥沟",
+   "level": "H",
+   "evidence": "01:44 上下文双桥沟各自卖门票",
+   "line": 8,
+   "t": 104.81,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "携程四转",
+   "new": "携程四钻",
+   "level": "H",
+   "evidence": "02:17 酒店钻级，烧录字幕作携程四钻",
+   "line": 10,
+   "t": 137.43,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "金华",
+   "new": "精华",
+   "level": "H",
+   "evidence": "02:17 烧录字幕作精华的小点",
+   "line": 10,
+   "t": 137.43,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "李小路",
+   "new": "理小路",
+   "level": "H",
+   "evidence": "02:17 标准写法理小路",
+   "line": 10,
+   "t": 137.43,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "澧县",
+   "new": "理县",
+   "level": "H",
+   "evidence": "02:17 理小路连接理县和小金县",
+   "line": 10,
+   "t": 137.43,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "李小路",
+   "new": "理小路",
+   "level": "H",
+   "evidence": "02:33 标准写法理小路",
+   "line": 11,
+   "t": 153.11,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "成路人",
+   "new": "成都人",
+   "level": "H",
+   "evidence": "02:33 烧录字幕作成都人",
+   "line": 11,
+   "t": 153.11,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "乌泱乌鸦",
+   "new": "乌央乌央",
+   "level": "M",
+   "evidence": "02:33 烧录字幕作乌央乌央",
+   "line": 11,
+   "t": 153.11,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "结石沟",
+   "new": "结斯沟",
+   "level": "H",
+   "evidence": "02:47 烧录字幕作结斯沟",
+   "line": 12,
+   "t": 167.21,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大奥普",
+   "new": "大二普",
+   "level": "H",
+   "evidence": "03:03 烧录字幕作大二普观景台",
+   "line": 13,
+   "t": 183.97,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "吉斯沟",
+   "new": "结斯沟",
+   "level": "H",
+   "evidence": "03:03 烧录字幕作结斯沟",
+   "line": 13,
+   "t": 183.97,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "海之",
+   "new": "海子",
+   "level": "H",
+   "evidence": "03:03 森林海子草甸",
+   "line": 13,
+   "t": 183.97,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "李小璐",
+   "new": "理小路",
+   "level": "H",
+   "evidence": "03:03 标准写法理小路",
+   "line": 13,
+   "t": 183.97,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "彩铃",
+   "new": "彩林",
+   "level": "H",
+   "evidence": "03:18 秋景语境彩林",
+   "line": 14,
+   "t": 198.77,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "八十米画廊",
+   "new": "八十里画廊",
+   "level": "H",
+   "evidence": "03:36 奶子沟彩林号称八十里画廊",
+   "line": 15,
+   "t": 216.38,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "洛里措",
+   "new": "洛哩措",
+   "level": "M",
+   "evidence": "03:52 黑水奶子沟洛哩措，音近",
+   "line": 16,
+   "t": 232.96,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小厝",
+   "new": "小湖",
+   "level": "M",
+   "evidence": "03:52 下文这个小湖不大",
+   "line": 16,
+   "t": 232.96,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "黑水谷乳村",
+   "new": "黑水县",
+   "level": "M",
+   "evidence": "04:23 黑水县芦花镇一带，疑为黑水县某村",
+   "line": 18,
+   "t": 263.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三圈的民宿",
+   "new": "三钻的民宿",
+   "level": "M",
+   "evidence": "04:23 与携程四钻对应，疑为三钻",
+   "line": 18,
+   "t": 263.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "定的池的",
+   "new": "定得迟的",
+   "level": "M",
+   "evidence": "04:23 疑为定得迟的会切换",
+   "line": 18,
+   "t": 263.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "通济兵民宿",
+   "new": "同级别民宿",
+   "level": "M",
+   "evidence": "04:23 与上文同级别酒店对应",
+   "line": 18,
+   "t": 263.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "加隆藏族",
+   "new": "嘉绒藏族",
+   "level": "H",
+   "evidence": "04:39 川西嘉绒藏族",
+   "line": 19,
+   "t": 279.36,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "洋绒卡德",
+   "new": "羊茸哈德",
+   "level": "H",
+   "evidence": "04:39 黑水著名藏寨羊茸哈德",
+   "line": 19,
+   "t": 279.36,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "达谷冰川",
+   "new": "达古冰川",
+   "level": "H",
+   "evidence": "04:39 标准写法达古冰川",
+   "line": 19,
+   "t": 279.36,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "达谷冰川",
+   "new": "达古冰川",
+   "level": "H",
+   "evidence": "04:54 标准写法达古冰川",
+   "line": 20,
+   "t": 294.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四八六零",
+   "new": "4860",
+   "level": "M",
+   "evidence": "05:10 达古冰川索道上站海拔4860米",
+   "line": 21,
+   "t": 310.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "杀虫剂",
+   "new": "氧气罐",
+   "level": "M",
+   "evidence": "05:37 下文小氧气罐，疑为听错",
+   "line": 23,
+   "t": 337.85,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "迪西海之",
+   "new": "叠溪海子",
+   "level": "H",
+   "evidence": "05:55 烧录字幕作叠溪海子",
+   "line": 24,
+   "t": 355.87,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "有约名字",
+   "new": "有约酒店",
+   "level": "M",
+   "evidence": "05:55 酒店名，疑为有约",
+   "line": 24,
+   "t": 355.87,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "松潘米景酒店",
+   "new": "松潘岷江源酒店",
+   "level": "L",
+   "evidence": "06:25 川主寺酒店名，拿不准",
+   "line": 26,
+   "t": 385.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "川楚寺",
+   "new": "川主寺",
+   "level": "H",
+   "evidence": "06:40 标准写法川主寺",
+   "line": 27,
+   "t": 400.71,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小高返",
+   "new": "小高反",
+   "level": "H",
+   "evidence": "07:27 高原反应简称高反",
+   "line": 30,
+   "t": 447.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "幻花锦城",
+   "new": "浣花锦城",
+   "level": "M",
+   "evidence": "07:57 同前，疑为浣花锦城",
+   "line": 32,
+   "t": 477.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "洋隆哈德",
+   "new": "羊茸哈德",
+   "level": "H",
+   "evidence": "08:12 标准写法羊茸哈德",
+   "line": 33,
+   "t": 492.49,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三段民宿",
+   "new": "三钻民宿",
+   "level": "M",
+   "evidence": "08:12 与四钻对应，疑为三钻",
+   "line": 33,
+   "t": 492.49,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四转",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "08:12 携程四钻",
+   "line": 33,
+   "t": 492.49,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "优人价格",
+   "new": "成人价格",
+   "level": "H",
+   "evidence": "08:28 标题成人5980",
+   "line": 34,
+   "t": 508.89,
+   "valid": true
+  }
+ ]
+}

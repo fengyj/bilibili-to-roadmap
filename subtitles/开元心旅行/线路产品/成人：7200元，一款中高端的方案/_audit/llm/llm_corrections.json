@@ -1,0 +1,356 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "清干大环线",
+   "new": "青甘大环线",
+   "level": "H",
+   "evidence": "00:00 标题与烧录字幕均为青甘大环线",
+   "line": 1,
+   "t": 0.67,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "个个高端端",
+   "new": "个中高端",
+   "level": "H",
+   "evidence": "00:00 烧录字幕为“一个中高端的青甘大环线的方案”",
+   "line": 1,
+   "t": 0.67,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "南点奥",
+   "new": "难点二",
+   "level": "H",
+   "evidence": "01:38 上下文为难点一、难点三",
+   "line": 7,
+   "t": 98.74,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "清单",
+   "new": "青甘",
+   "level": "H",
+   "evidence": "01:59 指青甘大环线",
+   "line": 8,
+   "t": 119.69,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "多月二十八号",
+   "new": "6月28号",
+   "level": "H",
+   "evidence": "02:17 烧录字幕为6月28号的价格",
+   "line": 10,
+   "t": 137.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "非兰州",
+   "new": "飞兰州",
+   "level": "H",
+   "evidence": "02:33 指机票，飞兰州便宜",
+   "line": 11,
+   "t": 153.07,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "新干大环线",
+   "new": "青甘大环线",
+   "level": "H",
+   "evidence": "02:49 同音误写",
+   "line": 12,
+   "t": 169.85,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "博利雅布",
+   "new": "博丽雅布",
+   "level": "M",
+   "evidence": "03:08 酒店名，疑为博丽雅布",
+   "line": 13,
+   "t": 188.53,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "门园",
+   "new": "门源",
+   "level": "H",
+   "evidence": "03:49 门源油菜花",
+   "line": 15,
+   "t": 229.09,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "查卡",
+   "new": "茶卡",
+   "level": "H",
+   "evidence": "04:16 茶卡盐湖",
+   "line": 17,
+   "t": 256.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "打查蛋",
+   "new": "大柴旦",
+   "level": "H",
+   "evidence": "04:16 大柴旦，青海地名",
+   "line": 17,
+   "t": 256.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "青干",
+   "new": "青甘",
+   "level": "H",
+   "evidence": "05:08 青甘大环线",
+   "line": 21,
+   "t": 308.56,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "森源八音盒",
+   "new": "森源八音盒",
+   "level": "L",
+   "evidence": "05:24 酒店名拿不准，疑为森源或八音盒",
+   "line": 22,
+   "t": 324.2,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "四庆",
+   "new": "四星",
+   "level": "H",
+   "evidence": "05:27 挂牌四星酒店",
+   "line": 23,
+   "t": 327.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大彩蛋",
+   "new": "大柴旦",
+   "level": "H",
+   "evidence": "05:44 大柴旦翡翠湖",
+   "line": 25,
+   "t": 344.44,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "延迟",
+   "new": "盐池",
+   "level": "M",
+   "evidence": "05:44 采矿矿区盐池，疑为盐池",
+   "line": 25,
+   "t": 344.44,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "乌苏特雅丹",
+   "new": "乌素特雅丹",
+   "level": "H",
+   "evidence": "06:04 标准名为乌素特（水上）雅丹",
+   "line": 26,
+   "t": 364.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "光月",
+   "new": "光岳",
+   "level": "M",
+   "evidence": "06:04 酒店名疑为光岳大酒店",
+   "line": 26,
+   "t": 364.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四转",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "06:20 携程四钻酒店",
+   "line": 27,
+   "t": 380.23,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "鸣沙滩",
+   "new": "鸣沙山",
+   "level": "H",
+   "evidence": "07:10 鸣沙山月牙泉",
+   "line": 31,
+   "t": 430.38,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "华沙越野车",
+   "new": "滑沙越野车",
+   "level": "M",
+   "evidence": "07:10 沙漠项目滑沙",
+   "line": 31,
+   "t": 430.38,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五转",
+   "new": "五钻",
+   "level": "H",
+   "evidence": "07:33 携程五钻酒店",
+   "line": 33,
+   "t": 453.96,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "网牛票",
+   "new": "黄牛票",
+   "level": "H",
+   "evidence": "08:32 黄牛票",
+   "line": 36,
+   "t": 512.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "木瓜窟",
+   "new": "莫高窟",
+   "level": "H",
+   "evidence": "08:32 莫高窟",
+   "line": 36,
+   "t": 512.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "嘉具关",
+   "new": "嘉峪关",
+   "level": "H",
+   "evidence": "08:32 嘉峪关",
+   "line": 36,
+   "t": 512.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "董树斌",
+   "new": "董书兵",
+   "level": "H",
+   "evidence": "08:44 清华美院董书兵教授，雕塑《无界》作者",
+   "line": 37,
+   "t": 524.93,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "开通大厦",
+   "new": "开通大厦",
+   "level": "L",
+   "evidence": "09:00 酒店名拿不准",
+   "line": 38,
+   "t": 540.57,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "十际",
+   "new": "石艺",
+   "level": "M",
+   "evidence": "09:33 疑为石艺/石画，拿不准",
+   "line": 41,
+   "t": 573.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "实句化",
+   "new": "石艺画",
+   "level": "M",
+   "evidence": "09:33 疑为大漠风雨雕石艺画",
+   "line": 41,
+   "t": 573.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大AP",
+   "new": "大IP",
+   "level": "H",
+   "evidence": "09:56 大IP七彩丹霞",
+   "line": 42,
+   "t": 596.38,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "张毅",
+   "new": "张掖",
+   "level": "H",
+   "evidence": "10:21 张掖上景酒店",
+   "line": 44,
+   "t": 621.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "朱老山",
+   "new": "卓尔山",
+   "level": "H",
+   "evidence": "10:38 祁连卓尔山",
+   "line": 45,
+   "t": 638.42,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "一碗五转",
+   "new": "一晚五钻",
+   "level": "H",
+   "evidence": "11:17 一晚五钻其余四钻",
+   "line": 48,
+   "t": 677.2,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四段",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "11:17 四钻酒店",
+   "line": 48,
+   "t": 677.2,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "交通半岛",
+   "new": "胶东半岛",
+   "level": "H",
+   "evidence": "11:31 胶东半岛",
+   "line": 49,
+   "t": 691.58,
+   "valid": true
+  }
+ ]
+}

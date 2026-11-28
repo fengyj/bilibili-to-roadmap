@@ -1,0 +1,24 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 33,
+   "t": 462.33,
+   "old": "坐",
+   "new": "做",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@464s「我们先做雪地摩托」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 38,
+   "t": 537.71,
+   "old": "他",
+   "new": "它",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@542s「我不建议大家再有其它的自费项目」"
+  }
+ ]
+}

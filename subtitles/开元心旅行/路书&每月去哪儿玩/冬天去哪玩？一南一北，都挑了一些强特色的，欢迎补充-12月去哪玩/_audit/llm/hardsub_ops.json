@@ -1,0 +1,24 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 16,
+   "t": 202.93,
+   "old": "得",
+   "new": "的",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@205s「人都是冻的透透的」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 63,
+   "t": 884.9,
+   "old": "他",
+   "new": "她",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@892s「我跟她加在一起100多岁了」"
+  }
+ ]
+}

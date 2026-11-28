@@ -1,0 +1,250 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "电动栏",
+   "new": "滇东南",
+   "level": "H",
+   "evidence": "00:00 标题与烧录字幕均为滇东南",
+   "line": 1,
+   "t": 0.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "风度酒店",
+   "new": "枫渡酒店",
+   "level": "H",
+   "evidence": "00:52 烧录字幕为昆明枫渡酒店",
+   "line": 5,
+   "t": 52.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "钻新农贸市场",
+   "new": "篆新农贸市场",
+   "level": "H",
+   "evidence": "00:52 烧录字幕为篆新农贸市场",
+   "line": 5,
+   "t": 52.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "转星",
+   "new": "篆新",
+   "level": "H",
+   "evidence": "01:06 同上，指篆新农贸市场",
+   "line": 6,
+   "t": 66.84,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "钻心",
+   "new": "篆新",
+   "level": "H",
+   "evidence": "01:21 同上",
+   "line": 7,
+   "t": 81.4,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "丽江大人",
+   "new": "丽江大理",
+   "level": "H",
+   "evidence": "01:37 与丽江大理并列",
+   "line": 8,
+   "t": 97.0,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "洗渊餐厅",
+   "new": "禧院餐厅",
+   "level": "H",
+   "evidence": "01:51 烧录字幕为禧院餐厅",
+   "line": 9,
+   "t": 111.88,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "番豆腐",
+   "new": "烧豆腐",
+   "level": "M",
+   "evidence": "02:37 上下文讲建水烤豆腐，疑为烧豆腐",
+   "line": 12,
+   "t": 157.08,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "供销旅社",
+   "new": "供销旅社",
+   "level": "L",
+   "evidence": "03:21 酒店名拿不准，暂标疑",
+   "line": 15,
+   "t": 201.78,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "碧塞寨",
+   "new": "碧色寨",
+   "level": "H",
+   "evidence": "04:22 标准写法碧色寨",
+   "line": 19,
+   "t": 262.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "碧社寨",
+   "new": "碧色寨",
+   "level": "H",
+   "evidence": "04:50 同上",
+   "line": 21,
+   "t": 290.91,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "碧塞寨",
+   "new": "碧色寨",
+   "level": "H",
+   "evidence": "04:50 同上",
+   "line": 21,
+   "t": 290.91,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "开心园",
+   "new": "开元心",
+   "level": "M",
+   "evidence": "05:07 指UP主开元心旅行",
+   "line": 22,
+   "t": 307.09,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "开园星",
+   "new": "开元心",
+   "level": "M",
+   "evidence": "05:07 同上",
+   "line": 22,
+   "t": 307.09,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "湾枫林",
+   "new": "万峰林",
+   "level": "H",
+   "evidence": "05:21 贵州万峰林",
+   "line": 23,
+   "t": 321.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "仙城四转",
+   "new": "携程四钻",
+   "level": "H",
+   "evidence": "06:19 烧录字幕为携程四钻",
+   "line": 27,
+   "t": 379.92,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "汇景农庄",
+   "new": "汇景农庄",
+   "level": "L",
+   "evidence": "06:44 餐厅名拿不准",
+   "line": 29,
+   "t": 404.23,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "澄江划石地自然博物馆",
+   "new": "澄江化石地自然博物馆",
+   "level": "H",
+   "evidence": "07:54 标准写法化石地",
+   "line": 34,
+   "t": 474.16,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "茂天山",
+   "new": "帽天山",
+   "level": "H",
+   "evidence": "07:54 澄江帽天山世界遗产区",
+   "line": 34,
+   "t": 474.16,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "牧城鱼庄",
+   "new": "牧城鱼庄",
+   "level": "L",
+   "evidence": "08:37 餐厅名拿不准",
+   "line": 37,
+   "t": 517.58,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "福海湾湿地公园",
+   "new": "抚海湾湿地公园",
+   "level": "M",
+   "evidence": "08:46 抚仙湖边湿地，疑为抚海湾",
+   "line": 38,
+   "t": 526.27,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "滇军印象餐厅",
+   "new": "滇军印象餐厅",
+   "level": "L",
+   "evidence": "09:42 餐厅名拿不准",
+   "line": 42,
+   "t": 582.19,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "三团日",
+   "new": "散团日",
+   "level": "H",
+   "evidence": "10:00 第六天为散团日",
+   "line": 44,
+   "t": 600.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四转",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "10:00 携程四钻",
+   "line": 44,
+   "t": 600.26,
+   "valid": true
+  }
+ ]
+}

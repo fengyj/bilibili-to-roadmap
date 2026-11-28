@@ -1,0 +1,131 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "索菲亚教堂",
+   "new": "圣索菲亚教堂",
+   "level": "H",
+   "evidence": "01:14 标准写法为圣索菲亚教堂，烧录字幕亦作圣索菲亚教堂",
+   "line": 6,
+   "t": 74.69,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "兆麟公园",
+   "new": "兆麟公园",
+   "level": "H",
+   "evidence": "03:04 专名一致，无需改动",
+   "line": 14,
+   "t": 184.29,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "七三幺部队罪阵遗址",
+   "new": "七三一部队罪证遗址",
+   "level": "H",
+   "evidence": "03:34 应为七三一部队罪证遗址，阵为证之误",
+   "line": 16,
+   "t": 214.29,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "大锅盔",
+   "new": "大锅盔",
+   "level": "H",
+   "evidence": "04:49 亚布力三座锅盔山，写法一致",
+   "line": 22,
+   "t": 289.53,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "新濠阳光",
+   "new": "新濠阳光",
+   "level": "M",
+   "evidence": "04:56 亚布力雪场名，疑为新濠阳光，保留原样待核",
+   "line": 23,
+   "t": 296.11,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "金龙山东化",
+   "new": "金龙山",
+   "level": "M",
+   "evidence": "06:57 东化为衍字，金龙山为景点名",
+   "line": 32,
+   "t": 417.45,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "中关大街",
+   "new": "中央大街",
+   "level": "H",
+   "evidence": "07:10 上下文指中央大街，中关为音误",
+   "line": 33,
+   "t": 430.73,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "羊草山",
+   "new": "羊草山",
+   "level": "H",
+   "evidence": "07:39 雪谷雪乡之间山名，写法一致",
+   "line": 35,
+   "t": 459.7,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "冰凌谷",
+   "new": "冰凌谷",
+   "level": "M",
+   "evidence": "08:23 景点名，疑为冰凌谷，保留待核",
+   "line": 38,
+   "t": 503.07,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "亚雪高速",
+   "new": "亚雪公路",
+   "level": "H",
+   "evidence": "09:07 标准写法为亚雪公路",
+   "line": 41,
+   "t": 547.07,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "雅雪公路",
+   "new": "亚雪公路",
+   "level": "H",
+   "evidence": "09:21 雅雪为亚雪之音误",
+   "line": 42,
+   "t": 561.93,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "鸡冠山",
+   "new": "鸡冠山",
+   "level": "H",
+   "evidence": "09:38 景点名写法一致",
+   "line": 43,
+   "t": 578.39,
+   "valid": false,
+   "reject_reason": "空或未变"
+  }
+ ]
+}

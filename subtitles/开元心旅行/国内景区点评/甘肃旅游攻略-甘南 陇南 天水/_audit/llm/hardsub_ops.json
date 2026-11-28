@@ -1,0 +1,44 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 18,
+   "t": 231.38,
+   "old": "清图布",
+   "new": "轻徒步",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@243s「其实这个地方比较适合轻徒步」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 20,
+   "t": 252.39,
+   "old": "朗姆",
+   "new": "郎木",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@258s「但是游玩郎木寺呢」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 23,
+   "t": 297.72,
+   "old": "澄清",
+   "new": "成亲",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@313s「这个黄教是不能成亲的」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 30,
+   "t": 396.6,
+   "old": "它",
+   "new": "他",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@408s「那么他就是个购物店」"
+  }
+ ]
+}

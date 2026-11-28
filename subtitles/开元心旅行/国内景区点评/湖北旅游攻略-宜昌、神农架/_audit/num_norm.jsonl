@@ -1,0 +1,5 @@
+{"rule": "time", "from": "八点", "to": "8点"}
+{"rule": "approx_duo", "from": "八千多", "to": "8000多"}
+{"rule": "big", "from": "六十万", "to": "600000"}
+{"rule": "approx2", "from": "七八", "to": "7-8"}
+{"rule": "big", "from": "三千一百零六", "to": "3160"}

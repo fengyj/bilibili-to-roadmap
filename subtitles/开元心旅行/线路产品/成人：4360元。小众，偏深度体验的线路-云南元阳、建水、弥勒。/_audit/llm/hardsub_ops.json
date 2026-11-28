@@ -1,0 +1,14 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 35,
+   "t": 529.31,
+   "old": "新磊",
+   "new": "鑫勒",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@536s「参考酒店是鑫勒温泉酒店」"
+  }
+ ]
+}

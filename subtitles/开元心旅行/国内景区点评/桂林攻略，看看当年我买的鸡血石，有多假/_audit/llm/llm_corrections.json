@@ -1,0 +1,469 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "长尾及",
+   "new": "常委级",
+   "level": "H",
+   "evidence": "00:00 烧录字幕作\"五大常委级景区\"，指核心景区",
+   "line": 1,
+   "t": 0.47,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "硬河",
+   "new": "硬核",
+   "level": "H",
+   "evidence": "00:00 烧录字幕作\"硬核\"，指必打卡",
+   "line": 1,
+   "t": 0.47,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大泥江江",
+   "new": "大漓江",
+   "level": "H",
+   "evidence": "00:00 上下文为漓江游船线路",
+   "line": 1,
+   "t": 0.47,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "木盘",
+   "new": "磨盘",
+   "level": "H",
+   "evidence": "00:00 烧录字幕作\"磨盘山码头\"",
+   "line": 1,
+   "t": 0.47,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小泥江",
+   "new": "小漓江",
+   "level": "H",
+   "evidence": "00:20 与\"大漓江\"对应",
+   "line": 2,
+   "t": 20.89,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "清华",
+   "new": "精华",
+   "level": "H",
+   "evidence": "00:20 烧录字幕作\"精华的那一段\"",
+   "line": 2,
+   "t": 20.89,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大尼江江",
+   "new": "大漓江",
+   "level": "H",
+   "evidence": "00:20 同音误写",
+   "line": 2,
+   "t": 20.89,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "下仓",
+   "new": "下舱",
+   "level": "H",
+   "evidence": "00:36 船舱用字",
+   "line": 3,
+   "t": 36.15,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "上仓",
+   "new": "上舱",
+   "level": "H",
+   "evidence": "00:36 船舱用字",
+   "line": 3,
+   "t": 36.15,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "地标机",
+   "new": "地标",
+   "level": "M",
+   "evidence": "00:53 \"机\"为衍字，指桂林地标",
+   "line": 4,
+   "t": 53.04,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "打包平",
+   "new": "打包评",
+   "level": "H",
+   "evidence": "00:53 烧录字幕作\"打包评的5A\"",
+   "line": 4,
+   "t": 53.04,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三湖",
+   "new": "杉湖",
+   "level": "H",
+   "evidence": "01:03 烧录字幕作\"杉湖榕湖桂湖木龙湖\"",
+   "line": 5,
+   "t": 63.78,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "龙湖",
+   "new": "榕湖",
+   "level": "H",
+   "evidence": "01:03 同上",
+   "line": 5,
+   "t": 63.78,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "慕龙湖",
+   "new": "木龙湖",
+   "level": "H",
+   "evidence": "01:03 同上",
+   "line": 5,
+   "t": 63.78,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "打点",
+   "new": "打脸",
+   "level": "M",
+   "evidence": "01:19 烧录字幕作\"最打脸的\"",
+   "line": 6,
+   "t": 79.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "磨牙时刻",
+   "new": "摩崖石刻",
+   "level": "H",
+   "evidence": "01:19 独秀峰摩崖石刻为固定景点名",
+   "line": 6,
+   "t": 79.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "龙潭湖",
+   "new": "榕杉湖",
+   "level": "H",
+   "evidence": "02:04 烧录字幕作\"榕杉湖景区\"",
+   "line": 9,
+   "t": 124.69,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "日月月，塔塔",
+   "new": "日月双塔",
+   "level": "H",
+   "evidence": "02:19 烧录字幕作\"日月双塔\"",
+   "line": 10,
+   "t": 139.63,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "景东店",
+   "new": "景中店",
+   "level": "H",
+   "evidence": "02:19 烧录字幕作\"景中店暗店\"",
+   "line": 10,
+   "t": 139.63,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "莱文斯基",
+   "new": "莱温斯基",
+   "level": "H",
+   "evidence": "02:43 烧录字幕作\"莱温斯基\"",
+   "line": 11,
+   "t": 163.99,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "瑶山",
+   "new": "尧山",
+   "level": "H",
+   "evidence": "03:16 桂林市区最高峰为尧山",
+   "line": 13,
+   "t": 196.81,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "芦定岩",
+   "new": "芦笛岩",
+   "level": "H",
+   "evidence": "03:32 标准景点名芦笛岩",
+   "line": 14,
+   "t": 212.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "灌岩",
+   "new": "冠岩",
+   "level": "H",
+   "evidence": "03:32 桂林溶洞名冠岩",
+   "line": 14,
+   "t": 212.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "怪岩",
+   "new": "冠岩",
+   "level": "H",
+   "evidence": "03:48 同上，上下文并列芦笛岩/银子岩",
+   "line": 15,
+   "t": 228.8,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "刘三姐祖籍",
+   "new": "刘三姐主题",
+   "level": "M",
+   "evidence": "04:11 疑为\"主题购物店\"，与后文购物店呼应",
+   "line": 17,
+   "t": 251.25,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "卖淫器",
+   "new": "卖银器",
+   "level": "H",
+   "evidence": "04:26 上下文为银器与结婚表演",
+   "line": 18,
+   "t": 266.21,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "贾松茸",
+   "new": "假松茸",
+   "level": "H",
+   "evidence": "05:00 上下文为买到假货",
+   "line": 21,
+   "t": 300.84,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "九马花山",
+   "new": "九马画山",
+   "level": "H",
+   "evidence": "05:00 标准景点名九马画山",
+   "line": 21,
+   "t": 300.84,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "并面",
+   "new": "人民币",
+   "level": "H",
+   "evidence": "05:00 二十元人民币背景",
+   "line": 21,
+   "t": 300.84,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "桃源明",
+   "new": "陶渊明",
+   "level": "H",
+   "evidence": "05:22 世外桃源出自陶渊明",
+   "line": 22,
+   "t": 322.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "独虚",
+   "new": "读墟",
+   "level": "M",
+   "evidence": "07:01 大圩古镇的\"圩\"读墟",
+   "line": 28,
+   "t": 421.3,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "东县",
+   "new": "东线",
+   "level": "H",
+   "evidence": "07:01 桂林东线旅游",
+   "line": 28,
+   "t": 421.3,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "东里",
+   "new": "东漓",
+   "level": "M",
+   "evidence": "07:33 疑为东漓古村",
+   "line": 30,
+   "t": 453.12,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "泥水",
+   "new": "漓水",
+   "level": "M",
+   "evidence": "07:33 疑为漓水人家",
+   "line": 30,
+   "t": 453.12,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "逍遥湖",
+   "new": "逍遥湖",
+   "level": "L",
+   "evidence": "07:51 名称存疑，暂不硬改",
+   "line": 31,
+   "t": 471.16,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "常尾及",
+   "new": "常委级",
+   "level": "H",
+   "evidence": "08:12 烧录字幕作\"常委级景区\"",
+   "line": 33,
+   "t": 492.95,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "古龙瀑布",
+   "new": "古东瀑布",
+   "level": "H",
+   "evidence": "08:12 桂林景点为古东瀑布",
+   "line": 33,
+   "t": 492.95,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "可以爬玉龙",
+   "new": "可以爬，古东",
+   "level": "M",
+   "evidence": "08:12 疑为\"可以爬，古东景区\"",
+   "line": 33,
+   "t": 492.95,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "蓟马",
+   "new": "骥马",
+   "level": "H",
+   "evidence": "08:56 遇龙河漂流点为骥马",
+   "line": 35,
+   "t": 536.82,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "硬河3000里",
+   "new": "遇龙河",
+   "level": "M",
+   "evidence": "09:04 疑为\"遇龙河\"相关表述",
+   "line": 36,
+   "t": 544.62,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "最机",
+   "new": "坠机",
+   "level": "H",
+   "evidence": "09:19 飞虎队坠机遗址",
+   "line": 37,
+   "t": 559.74,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "绿悠",
+   "new": "绿油油",
+   "level": "M",
+   "evidence": "09:34 形容夏季梯田绿色",
+   "line": 38,
+   "t": 574.97,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "正确",
+   "new": "国庆",
+   "level": "M",
+   "evidence": "09:34 与前后五一、国庆对应",
+   "line": 38,
+   "t": 574.97,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "八角寨",
+   "new": "八角寨",
+   "level": "L",
+   "evidence": "09:59 名称存疑，暂不硬改",
+   "line": 40,
+   "t": 599.58,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "地贸",
+   "new": "地貌",
+   "level": "H",
+   "evidence": "10:14 丹霞地貌",
+   "line": 41,
+   "t": 614.8,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "梦幻之家",
+   "new": "梦幻漓江",
+   "level": "M",
+   "evidence": "10:28 桂林室内演出名梦幻漓江",
+   "line": 42,
+   "t": 628.85,
+   "valid": true
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 4,
+   "t": 56.41,
+   "old": "它",
+   "new": "他",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@59s「但是他商业运作的好」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 4,
+   "t": 56.41,
+   "old": "的",
+   "new": "得",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@68s「疼得要死」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 37,
+   "t": 518.54,
+   "old": "做",
+   "new": "坐",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@520s「人体漂流就是不坐竹筏」"
+  }
+ ]
+}

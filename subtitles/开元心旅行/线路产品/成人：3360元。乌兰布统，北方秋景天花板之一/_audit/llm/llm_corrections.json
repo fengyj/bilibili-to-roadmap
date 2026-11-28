@@ -1,0 +1,829 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "乌兰不统",
+   "new": "乌兰布统",
+   "level": "H",
+   "evidence": "00:00 标题与烧录字幕均为乌兰布统",
+   "line": 1,
+   "t": 0.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "克克克腾旗",
+   "new": "克什克腾旗",
+   "level": "H",
+   "evidence": "00:00 英文与烧录字幕为Keshiketeng Banner",
+   "line": 1,
+   "t": 0.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "风团",
+   "new": "封团",
+   "level": "M",
+   "evidence": "00:00 满二十人封团，上下文为人数上限",
+   "line": 1,
+   "t": 0.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "喝两期",
+   "new": "后两期",
+   "level": "H",
+   "evidence": "00:13 前两期/后两期并列",
+   "line": 2,
+   "t": 13.69,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "年上的中秋",
+   "new": "连上了中秋",
+   "level": "H",
+   "evidence": "00:13 烧录字幕为连上了中秋",
+   "line": 2,
+   "t": 13.69,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "十二人",
+   "new": "2人",
+   "level": "M",
+   "evidence": "00:13 烧录字幕为2人标准团",
+   "line": 2,
+   "t": 13.69,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "形成",
+   "new": "行程",
+   "level": "H",
+   "evidence": "00:13 标准团和青年团行程差别不大",
+   "line": 2,
+   "t": 13.69,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "乌伦贝尔",
+   "new": "呼伦贝尔",
+   "level": "H",
+   "evidence": "00:34 标准写法呼伦贝尔",
+   "line": 4,
+   "t": 34.48,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "新干蒙",
+   "new": "兴安盟",
+   "level": "H",
+   "evidence": "00:34 烧录字幕为兴安盟",
+   "line": 4,
+   "t": 34.48,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "卡尔山",
+   "new": "阿尔山",
+   "level": "H",
+   "evidence": "00:34 兴安盟阿尔山",
+   "line": 4,
+   "t": 34.48,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "俄济纳",
+   "new": "额济纳",
+   "level": "H",
+   "evidence": "00:34 标准写法额济纳",
+   "line": 4,
+   "t": 34.48,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "酒店丰富",
+   "new": "酒店太贵",
+   "level": "H",
+   "evidence": "00:34 烧录字幕为酒店太贵",
+   "line": 4,
+   "t": 34.48,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "伊能",
+   "new": "可能",
+   "level": "M",
+   "evidence": "00:49 可以从三个方面来看",
+   "line": 5,
+   "t": 49.12,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "地形经贸",
+   "new": "地形地貌",
+   "level": "H",
+   "evidence": "00:49 烧录字幕为地形地貌",
+   "line": 5,
+   "t": 49.12,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "地形经贸",
+   "new": "地形地貌",
+   "level": "H",
+   "evidence": "01:03 同上，地貌形态丰富",
+   "line": 6,
+   "t": 63.58,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小型安岭",
+   "new": "小兴安岭",
+   "level": "H",
+   "evidence": "01:20 伊春所在小兴安岭",
+   "line": 7,
+   "t": 80.24,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四转",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "01:35 携程四钻酒店",
+   "line": 8,
+   "t": 95.3,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三转",
+   "new": "三钻",
+   "level": "H",
+   "evidence": "01:35 携程三钻酒店",
+   "line": 8,
+   "t": 95.3,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "转站",
+   "new": "早餐",
+   "level": "H",
+   "evidence": "01:35 第二天早餐以后",
+   "line": 8,
+   "t": 95.3,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "乌兰维场",
+   "new": "木兰围场",
+   "level": "H",
+   "evidence": "01:50 烧录字幕为木兰围场",
+   "line": 9,
+   "t": 110.48,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "木村",
+   "new": "牧村",
+   "level": "H",
+   "evidence": "02:14 牧村草甸",
+   "line": 11,
+   "t": 134.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "菱星",
+   "new": "零星",
+   "level": "H",
+   "evidence": "02:14 零星偶遇的牛羊",
+   "line": 11,
+   "t": 134.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三轮",
+   "new": "三楼",
+   "level": "H",
+   "evidence": "02:14 一口气上得了三楼",
+   "line": 11,
+   "t": 134.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "路基",
+   "new": "弱鸡",
+   "level": "H",
+   "evidence": "02:14 弱鸡都能报名",
+   "line": 11,
+   "t": 134.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "成了避暑山庄",
+   "new": "承德避暑山庄",
+   "level": "H",
+   "evidence": "02:47 承德避暑山庄",
+   "line": 13,
+   "t": 167.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "起一嘴",
+   "new": "提一嘴",
+   "level": "H",
+   "evidence": "02:47 提一嘴这个世界现存最大",
+   "line": 13,
+   "t": 167.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "玉暑山庄",
+   "new": "避暑山庄",
+   "level": "H",
+   "evidence": "03:03 避暑山庄碑刻",
+   "line": 14,
+   "t": 183.0,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三段",
+   "new": "三钻",
+   "level": "H",
+   "evidence": "03:29 携程三钻酒店",
+   "line": 16,
+   "t": 209.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "原野s酒店",
+   "new": "原野酒店",
+   "level": "M",
+   "evidence": "03:29 酒店名疑多出s",
+   "line": 16,
+   "t": 209.27,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "三碗年住",
+   "new": "三晚连住",
+   "level": "H",
+   "evidence": "03:29 三晚连住不用收拾行李",
+   "line": 16,
+   "t": 209.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "关星",
+   "new": "观星",
+   "level": "H",
+   "evidence": "03:43 观星地、观星",
+   "line": 17,
+   "t": 223.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三碗年住",
+   "new": "三晚连住",
+   "level": "H",
+   "evidence": "03:43 同上",
+   "line": 17,
+   "t": 223.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "关心",
+   "new": "观星",
+   "level": "H",
+   "evidence": "03:43 观星是因为导游带大家去",
+   "line": 17,
+   "t": 223.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "关心机构",
+   "new": "观星机构",
+   "level": "H",
+   "evidence": "03:57 专业观星机构",
+   "line": 18,
+   "t": 237.84,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "关星",
+   "new": "观星",
+   "level": "H",
+   "evidence": "03:57 除了观星比较专业",
+   "line": 18,
+   "t": 237.84,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "坐树",
+   "new": "柞树",
+   "level": "M",
+   "evidence": "04:36 柞树、榛子树并列",
+   "line": 21,
+   "t": 276.39,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "坐树",
+   "new": "柞树",
+   "level": "M",
+   "evidence": "04:54 柞树霜一打",
+   "line": 22,
+   "t": 294.15,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三丁子树",
+   "new": "山丁子树",
+   "level": "M",
+   "evidence": "05:09 山丁子果实红色",
+   "line": 23,
+   "t": 309.23,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三、丁子",
+   "new": "山丁子",
+   "level": "M",
+   "evidence": "05:09 同上",
+   "line": 23,
+   "t": 309.23,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "横北方",
+   "new": "难怪北方",
+   "level": "M",
+   "evidence": "05:25 难怪北方摄影大军",
+   "line": 24,
+   "t": 325.74,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "额尔藤带",
+   "new": "额尔腾带",
+   "level": "M",
+   "evidence": "05:56 营地名，下文俄尔腾",
+   "line": 26,
+   "t": 356.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "俄尔腾",
+   "new": "额尔腾",
+   "level": "M",
+   "evidence": "05:56 同一营地名称不一致",
+   "line": 26,
+   "t": 356.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "营迹",
+   "new": "营地",
+   "level": "H",
+   "evidence": "06:12 这个营地",
+   "line": 27,
+   "t": 372.53,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "喀拉郡",
+   "new": "喀拉峻",
+   "level": "H",
+   "evidence": "06:41 新疆喀拉峻",
+   "line": 29,
+   "t": 401.31,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "马头行",
+   "new": "马头琴",
+   "level": "H",
+   "evidence": "06:51 马头琴演奏",
+   "line": 30,
+   "t": 411.25,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "现场场演奏",
+   "new": "现场演奏",
+   "level": "M",
+   "evidence": "06:51 多一个场字",
+   "line": 30,
+   "t": 411.25,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "那日书",
+   "new": "那日苏",
+   "level": "M",
+   "evidence": "06:51 蒙古名常见写法那日苏",
+   "line": 30,
+   "t": 411.25,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "赛亚亚军",
+   "new": "赛马亚军",
+   "level": "M",
+   "evidence": "07:06 长调老师，疑为赛马亚军",
+   "line": 31,
+   "t": 426.83,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "曹鲁巴特",
+   "new": "朝鲁巴特",
+   "level": "M",
+   "evidence": "07:06 蒙古名常见写法朝鲁巴特",
+   "line": 31,
+   "t": 426.83,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "山体",
+   "new": "山脊",
+   "level": "M",
+   "evidence": "07:06 赶马出现在山脊",
+   "line": 31,
+   "t": 426.83,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "秋花木沟",
+   "new": "秋桦木沟",
+   "level": "M",
+   "evidence": "07:38 桦木沟",
+   "line": 33,
+   "t": 458.95,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "花木沟",
+   "new": "桦木沟",
+   "level": "H",
+   "evidence": "07:55 桦木沟与乌兰布统对比",
+   "line": 34,
+   "t": 475.43,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "桦坡沟",
+   "new": "桦木沟",
+   "level": "H",
+   "evidence": "08:10 同上",
+   "line": 35,
+   "t": 490.73,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "收藏刮肚",
+   "new": "搜肠刮肚",
+   "level": "H",
+   "evidence": "08:10 成语搜肠刮肚",
+   "line": 35,
+   "t": 490.73,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "北汽勇气",
+   "new": "北汽勇士",
+   "level": "H",
+   "evidence": "08:27 越野车型北汽勇士",
+   "line": 36,
+   "t": 507.2,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大横车",
+   "new": "大横车",
+   "level": "L",
+   "evidence": "08:27 疑为越野车车型描述",
+   "line": 36,
+   "t": 507.2,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "秋蚓",
+   "new": "秋景",
+   "level": "H",
+   "evidence": "08:27 乌兰布统秋景最美",
+   "line": 36,
+   "t": 507.2,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大红车",
+   "new": "大横车",
+   "level": "L",
+   "evidence": "08:44 与上文大横车对应",
+   "line": 37,
+   "t": 524.0,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "不用追",
+   "new": "不用坐",
+   "level": "M",
+   "evidence": "08:44 最后一排不用坐",
+   "line": 37,
+   "t": 524.0,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "黑排",
+   "new": "后排",
+   "level": "H",
+   "evidence": "08:44 后排比较颠",
+   "line": 37,
+   "t": 524.0,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "索罗部",
+   "new": "索伦部",
+   "level": "M",
+   "evidence": "09:43 下文索伦布驯鹿部落",
+   "line": 41,
+   "t": 583.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "鄂伦，克族",
+   "new": "鄂伦春族",
+   "level": "M",
+   "evidence": "10:00 驯养驯鹿民族",
+   "line": 42,
+   "t": 600.71,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "鄂文克族",
+   "new": "鄂温克族",
+   "level": "H",
+   "evidence": "10:00 使鹿鄂温克",
+   "line": 42,
+   "t": 600.71,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "未驯鹿",
+   "new": "喂驯鹿",
+   "level": "H",
+   "evidence": "10:00 喂驯鹿的苔藓",
+   "line": 42,
+   "t": 600.71,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "打瓦驯鹿部落",
+   "new": "大兴安岭驯鹿部落",
+   "level": "L",
+   "evidence": "10:00 疑为部落名",
+   "line": 42,
+   "t": 600.71,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "索伦布",
+   "new": "索伦部",
+   "level": "M",
+   "evidence": "10:00 索伦部驯鹿部落",
+   "line": 42,
+   "t": 600.71,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "科技课城",
+   "new": "克什克腾",
+   "level": "H",
+   "evidence": "10:15 克什克腾世界地质公园",
+   "line": 43,
+   "t": 615.39,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "青山冰就群",
+   "new": "青山冰臼群",
+   "level": "H",
+   "evidence": "10:15 冰臼群",
+   "line": 43,
+   "t": 615.39,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "冰就群",
+   "new": "冰臼群",
+   "level": "H",
+   "evidence": "10:35 同上",
+   "line": 44,
+   "t": 635.7,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "冰，就",
+   "new": "冰臼",
+   "level": "H",
+   "evidence": "10:35 大大小小的冰臼",
+   "line": 44,
+   "t": 635.7,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "酒缸",
+   "new": "九缸",
+   "level": "M",
+   "evidence": "10:35 九缸十八锅为冰臼群地名",
+   "line": 44,
+   "t": 635.7,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "十八、锅",
+   "new": "十八锅",
+   "level": "M",
+   "evidence": "10:35 九缸十八锅",
+   "line": 44,
+   "t": 635.7,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "深丘",
+   "new": "深秋",
+   "level": "H",
+   "evidence": "10:35 深秋的大青山",
+   "line": 44,
+   "t": 635.7,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "珍破叶",
+   "new": "针阔叶",
+   "level": "H",
+   "evidence": "10:51 针阔叶混交林",
+   "line": 45,
+   "t": 651.9,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三段",
+   "new": "三钻",
+   "level": "H",
+   "evidence": "11:07 携程三钻酒店",
+   "line": 46,
+   "t": 667.49,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "紧急酒店",
+   "new": "锦江酒店",
+   "level": "L",
+   "evidence": "11:07 疑为锦江酒店",
+   "line": 46,
+   "t": 667.49,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "站团日",
+   "new": "散团日",
+   "level": "H",
+   "evidence": "11:07 第六天散团日",
+   "line": 46,
+   "t": 667.49,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四转",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "11:33 四钻酒店",
+   "line": 49,
+   "t": 693.07,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三转",
+   "new": "三钻",
+   "level": "H",
+   "evidence": "11:33 三钻酒店",
+   "line": 49,
+   "t": 693.07,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四段",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "11:46 标准团酒店全程四钻",
+   "line": 50,
+   "t": 706.97,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "入餐",
+   "new": "路餐",
+   "level": "M",
+   "evidence": "11:46 徒步路餐",
+   "line": 50,
+   "t": 706.97,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "结束日期",
+   "new": "结束日期",
+   "level": "L",
+   "evidence": "11:46 疑为集合日期",
+   "line": 50,
+   "t": 706.97,
+   "valid": false,
+   "reject_reason": "空或未变"
+  }
+ ]
+}

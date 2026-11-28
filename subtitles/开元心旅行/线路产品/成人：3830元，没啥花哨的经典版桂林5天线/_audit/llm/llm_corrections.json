@@ -1,0 +1,419 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "桂桂林天四四",
+   "new": "桂林五天四晚",
+   "level": "M",
+   "evidence": "00:00 标题为桂林5天线，四四疑为四晚",
+   "line": 1,
+   "t": 0.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "满十烧名",
+   "new": "满十人发团",
+   "level": "L",
+   "evidence": "00:00 疑为人数成团说明",
+   "line": 1,
+   "t": 0.13,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "成人团团",
+   "new": "成人团",
+   "level": "M",
+   "evidence": "00:00 重复字",
+   "line": 1,
+   "t": 0.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "结合日期",
+   "new": "集合日期",
+   "level": "H",
+   "evidence": "00:00 烧录字幕作集合日期",
+   "line": 1,
+   "t": 0.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大泥江",
+   "new": "大漓江",
+   "level": "H",
+   "evidence": "01:27 漓江，后文同",
+   "line": 7,
+   "t": 87.77,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "泥江",
+   "new": "漓江",
+   "level": "H",
+   "evidence": "01:27 漓江",
+   "line": 7,
+   "t": 87.77,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "阳堤烟雨",
+   "new": "杨堤烟雨",
+   "level": "H",
+   "evidence": "01:42 标准写法杨堤",
+   "line": 8,
+   "t": 102.45,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "浪池仙境",
+   "new": "浪石仙境",
+   "level": "H",
+   "evidence": "01:42 烧录字幕作浪石仙境",
+   "line": 8,
+   "t": 102.45,
+   "valid": false,
+   "reject_reason": "old 不在字幕里"
+  },
+  {
+   "op": "replace",
+   "old": "新平嘉境",
+   "new": "兴坪佳境",
+   "level": "H",
+   "evidence": "01:42 兴坪佳境",
+   "line": 8,
+   "t": 102.45,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小泥江",
+   "new": "小漓江",
+   "level": "H",
+   "evidence": "01:42 漓江",
+   "line": 8,
+   "t": 102.45,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "进华站",
+   "new": "精华段",
+   "level": "H",
+   "evidence": "02:01 精华段",
+   "line": 9,
+   "t": 121.45,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "莫盘山码头",
+   "new": "磨盘山码头",
+   "level": "H",
+   "evidence": "02:01 标准写法磨盘山",
+   "line": 9,
+   "t": 121.45,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "玉龙河",
+   "new": "遇龙河",
+   "level": "H",
+   "evidence": "03:29 标准写法遇龙河",
+   "line": 15,
+   "t": 209.58,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "携城四段",
+   "new": "携程四钻",
+   "level": "M",
+   "evidence": "03:29 携程四钻酒店",
+   "line": 15,
+   "t": 209.58,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "通级杯酒店",
+   "new": "同级别酒店",
+   "level": "M",
+   "evidence": "03:29 同级备选酒店",
+   "line": 15,
+   "t": 209.58,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "荔浦",
+   "new": "荔浦",
+   "level": "L",
+   "evidence": "04:16 疑为荔浦或另地，存疑",
+   "line": 18,
+   "t": 256.46,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "玉龙河",
+   "new": "遇龙河",
+   "level": "H",
+   "evidence": "04:16 遇龙河",
+   "line": 18,
+   "t": 256.46,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "金融桥",
+   "new": "金龙桥",
+   "level": "M",
+   "evidence": "04:45 遇龙河漂流段名金龙桥",
+   "line": 20,
+   "t": 285.94,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "旧线段",
+   "new": "旧县段",
+   "level": "H",
+   "evidence": "04:45 遇龙河旧县段",
+   "line": 20,
+   "t": 285.94,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "蓟马综合段",
+   "new": "骥马综合段",
+   "level": "H",
+   "evidence": "04:45 遇龙河骥马段",
+   "line": 20,
+   "t": 285.94,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "双人房",
+   "new": "双人筏",
+   "level": "M",
+   "evidence": "05:02 竹筏漂流",
+   "line": 21,
+   "t": 302.34,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "泸堤岩",
+   "new": "芦笛岩",
+   "level": "H",
+   "evidence": "05:16 标准写法芦笛岩",
+   "line": 22,
+   "t": 316.96,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "灌岩",
+   "new": "冠岩",
+   "level": "H",
+   "evidence": "05:16 标准写法冠岩",
+   "line": 22,
+   "t": 316.96,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "芦堤岩",
+   "new": "芦笛岩",
+   "level": "H",
+   "evidence": "05:33 芦笛岩",
+   "line": 23,
+   "t": 333.68,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "灌岩",
+   "new": "冠岩",
+   "level": "H",
+   "evidence": "05:33 冠岩",
+   "line": 23,
+   "t": 333.68,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "龙集梯田",
+   "new": "龙脊梯田",
+   "level": "H",
+   "evidence": "06:20 标准写法龙脊梯田",
+   "line": 26,
+   "t": 380.83,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "龙集",
+   "new": "龙脊",
+   "level": "H",
+   "evidence": "06:20 龙脊",
+   "line": 26,
+   "t": 380.83,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "半入住",
+   "new": "办入住",
+   "level": "M",
+   "evidence": "06:36 办理入住",
+   "line": 27,
+   "t": 396.57,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "云上三宿",
+   "new": "云上三舍",
+   "level": "L",
+   "evidence": "06:51 民宿名存疑",
+   "line": 28,
+   "t": 411.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "九龙五湖",
+   "new": "九龙五虎",
+   "level": "H",
+   "evidence": "06:51 后文作九龙五虎",
+   "line": 28,
+   "t": 411.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "形成山缺",
+   "new": "行程删缺",
+   "level": "L",
+   "evidence": "06:51 疑为行程说明，存疑",
+   "line": 28,
+   "t": 411.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "鼓状寨",
+   "new": "古壮寨",
+   "level": "H",
+   "evidence": "07:37 龙脊古壮寨",
+   "line": 31,
+   "t": 457.39,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "黄楼瑶寨",
+   "new": "黄洛瑶寨",
+   "level": "H",
+   "evidence": "07:37 龙脊黄洛瑶寨",
+   "line": 31,
+   "t": 457.39,
+   "valid": false,
+   "reject_reason": "old 不在字幕里"
+  },
+  {
+   "op": "replace",
+   "old": "龙节主脉",
+   "new": "龙脊主脉",
+   "level": "H",
+   "evidence": "08:07 龙脊主脉",
+   "line": 33,
+   "t": 487.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小三娘",
+   "new": "小山梁",
+   "level": "M",
+   "evidence": "08:07 九条小山梁",
+   "line": 33,
+   "t": 487.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "七星半月",
+   "new": "七星伴月",
+   "level": "H",
+   "evidence": "08:07 烧录字幕作七星伴月",
+   "line": 33,
+   "t": 487.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "石灰",
+   "new": "市徽",
+   "level": "M",
+   "evidence": "08:24 象鼻山为桂林市徽",
+   "line": 34,
+   "t": 504.44,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "行辰",
+   "new": "行程",
+   "level": "H",
+   "evidence": "08:39 行程",
+   "line": 35,
+   "t": 519.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三圈",
+   "new": "三星",
+   "level": "M",
+   "evidence": "08:51 三星民宿",
+   "line": 36,
+   "t": 531.82,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四段",
+   "new": "四钻",
+   "level": "M",
+   "evidence": "08:51 四钻酒店",
+   "line": 36,
+   "t": 531.82,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "喽啰自助",
+   "new": "low low自助",
+   "level": "L",
+   "evidence": "08:51 疑为low low自助，存疑",
+   "line": 36,
+   "t": 531.82,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  }
+ ]
+}

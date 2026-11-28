@@ -1,0 +1,3 @@
+{"op": "replace-row-span", "line": 24, "t": 360.52, "old": "坐", "new": "做", "level": "H", "valid": true, "evidence": "hardsub@367s「先做雪地摩托」", "applied_at": 24, "occurrences": 1}
+{"op": "replace-row-span", "line": 25, "t": 375.54, "old": "他", "new": "它", "level": "H", "valid": true, "evidence": "hardsub@387s「方面它真是秃的」", "applied_at": 25, "occurrences": 1}
+{"op": "replace-row-span", "line": 30, "t": 456.04, "old": "在", "new": "再", "level": "H", "valid": true, "evidence": "hardsub@467s「我不建议你们再玩什么自费的」", "applied_at": 30, "occurrences": 1}

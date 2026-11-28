@@ -1,0 +1,272 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "扎古录镇",
+   "new": "扎古录镇",
+   "level": "H",
+   "evidence": "00:15 烧录字幕作扎古录，标准写法扎古录",
+   "line": 2,
+   "t": 15.41,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "非铺道路",
+   "new": "非铺装道路",
+   "level": "H",
+   "evidence": "00:29 烧录字幕作非铺装路面",
+   "line": 3,
+   "t": 29.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "堂堂一路",
+   "new": "趟趟一路",
+   "level": "L",
+   "evidence": "00:29 疑为趟趟一路，语义不通",
+   "line": 3,
+   "t": 29.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "一吐到底",
+   "new": "一吐到底",
+   "level": "L",
+   "evidence": "00:59 与一嗨到底对举，疑为原声",
+   "line": 5,
+   "t": 59.24,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "腊子口",
+   "new": "腊子口",
+   "level": "H",
+   "evidence": "02:31 标准写法腊子口",
+   "line": 11,
+   "t": 151.7,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "北峰",
+   "new": "北峰",
+   "level": "L",
+   "evidence": "02:46 疑为光盖山或措美峰，拿不准",
+   "line": 12,
+   "t": 166.72,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "夫老荷尔蒙",
+   "new": "荷尔蒙",
+   "level": "L",
+   "evidence": "03:33 疑为多字，语义断裂",
+   "line": 15,
+   "t": 213.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大喇妈小喇叭",
+   "new": "大喇嘛小喇嘛",
+   "level": "H",
+   "evidence": "03:48 喇嘛误作喇叭",
+   "line": 16,
+   "t": 228.99,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "赛赤寺",
+   "new": "赛赤寺",
+   "level": "H",
+   "evidence": "03:48 郎木寺甘肃侧寺院标准写法",
+   "line": 16,
+   "t": 228.99,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "格尔底寺",
+   "new": "格尔底寺",
+   "level": "H",
+   "evidence": "04:10 郎木寺四川侧寺院标准写法",
+   "line": 18,
+   "t": 250.99,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "纳摩大峡谷",
+   "new": "纳摩大峡谷",
+   "level": "H",
+   "evidence": "04:10 标准写法纳摩大峡谷",
+   "line": 18,
+   "t": 250.99,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "麻曲",
+   "new": "玛曲",
+   "level": "H",
+   "evidence": "04:40 地名玛曲误作麻曲",
+   "line": 20,
+   "t": 280.73,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "黄教",
+   "new": "黄教",
+   "level": "L",
+   "evidence": "04:55 疑为草场，上下文牧场",
+   "line": 21,
+   "t": 295.87,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "娘玛寺",
+   "new": "娘玛寺",
+   "level": "H",
+   "evidence": "05:10 红教寺院标准写法",
+   "line": 22,
+   "t": 310.51,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "白石崖",
+   "new": "白石崖",
+   "level": "H",
+   "evidence": "05:27 标准写法白石崖",
+   "line": 23,
+   "t": 327.57,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "八角城",
+   "new": "八角城",
+   "level": "H",
+   "evidence": "05:42 标准写法八角古城",
+   "line": 24,
+   "t": 342.75,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "达尔宗湖",
+   "new": "达尔宗湖",
+   "level": "H",
+   "evidence": "06:27 标准写法达宗湖",
+   "line": 27,
+   "t": 387.9,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "格鲁佩恩大师",
+   "new": "格鲁派",
+   "level": "L",
+   "evidence": "06:43 疑为格鲁派六大寺之一，语义断裂",
+   "line": 28,
+   "t": 403.44,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "阿米贡洪",
+   "new": "阿米贡洪",
+   "level": "L",
+   "evidence": "07:56 疑为阿米贡洪牧场，拿不准",
+   "line": 33,
+   "t": 476.41,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "美人草原",
+   "new": "美仁草原",
+   "level": "M",
+   "evidence": "08:11 合作市草原名美仁草原",
+   "line": 34,
+   "t": 491.11,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "冶力关",
+   "new": "冶力关",
+   "level": "H",
+   "evidence": "08:42 标准写法冶力关",
+   "line": 37,
+   "t": 522.43,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "米拉日巴佛阁",
+   "new": "米拉日巴佛阁",
+   "level": "H",
+   "evidence": "08:58 标准写法米拉日巴佛阁",
+   "line": 38,
+   "t": 538.35,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "大峪沟",
+   "new": "大峪沟",
+   "level": "H",
+   "evidence": "09:37 标准写法大峪沟",
+   "line": 41,
+   "t": 577.04,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "尕海湖",
+   "new": "尕海湖",
+   "level": "H",
+   "evidence": "09:53 标准写法尕海湖",
+   "line": 42,
+   "t": 593.34,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "河曲马场",
+   "new": "河曲马场",
+   "level": "H",
+   "evidence": "09:53 标准写法河曲马场",
+   "line": 42,
+   "t": 593.34,
+   "valid": false,
+   "reject_reason": "空或未变"
+  }
+ ]
+}

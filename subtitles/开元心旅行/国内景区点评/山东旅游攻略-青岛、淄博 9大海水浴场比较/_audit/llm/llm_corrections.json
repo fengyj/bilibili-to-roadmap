@@ -1,0 +1,267 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "碧海浴天",
+   "new": "碧海蓝天",
+   "level": "H",
+   "evidence": "00:17 与烧录字幕及常识一致",
+   "line": 2,
+   "t": 17.16,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "殖名",
+   "new": "殖民",
+   "level": "H",
+   "evidence": "00:33 上下文为德国日本殖民",
+   "line": 3,
+   "t": 33.15,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "在领",
+   "new": "占领",
+   "level": "H",
+   "evidence": "00:33 日本占领青岛",
+   "line": 3,
+   "t": 33.15,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "八大湾",
+   "new": "八大关",
+   "level": "H",
+   "evidence": "01:14 上下文为八大关",
+   "line": 6,
+   "t": 74.18,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "不方面",
+   "new": "不方便",
+   "level": "H",
+   "evidence": "01:28 交通不方便",
+   "line": 7,
+   "t": 88.5,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "八大湾",
+   "new": "八大关",
+   "level": "H",
+   "evidence": "01:28 上下文为八大关",
+   "line": 7,
+   "t": 88.5,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "湛桥",
+   "new": "栈桥",
+   "level": "H",
+   "evidence": "01:28 青岛地标栈桥",
+   "line": 7,
+   "t": 88.5,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "可须要",
+   "new": "可以给",
+   "level": "M",
+   "evidence": "01:42 疑为可以给我们普及",
+   "line": 8,
+   "t": 102.34,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "洋口",
+   "new": "仰口",
+   "level": "H",
+   "evidence": "02:08 崂山仰口景区",
+   "line": 11,
+   "t": 128.64,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "酒宴",
+   "new": "酒店",
+   "level": "H",
+   "evidence": "02:42 酒店比市区便宜",
+   "line": 13,
+   "t": 162.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "知名",
+   "new": "占领",
+   "level": "M",
+   "evidence": "04:06 德国占领青岛",
+   "line": 18,
+   "t": 246.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五爱",
+   "new": "5A",
+   "level": "H",
+   "evidence": "04:31 崂山为5A景区",
+   "line": 20,
+   "t": 271.0,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "原山态",
+   "new": "原生态",
+   "level": "H",
+   "evidence": "05:01 原生态",
+   "line": 22,
+   "t": 301.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "捡陋",
+   "new": "简陋",
+   "level": "H",
+   "evidence": "05:01 简陋",
+   "line": 22,
+   "t": 301.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "外海景区",
+   "new": "外海景区",
+   "level": "L",
+   "evidence": "05:24 疑为某具体公园名，待画面确认",
+   "line": 24,
+   "t": 324.87,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "海沧极地",
+   "new": "海昌极地",
+   "level": "H",
+   "evidence": "05:45 青岛海昌极地海洋世界",
+   "line": 26,
+   "t": 345.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "二、选鱼",
+   "new": "二选一",
+   "level": "M",
+   "evidence": "06:07 二选一推荐",
+   "line": 27,
+   "t": 367.24,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "陆年",
+   "new": "陆连",
+   "level": "M",
+   "evidence": "06:42 陆连岛类型",
+   "line": 29,
+   "t": 402.32,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "利布",
+   "new": "利勃",
+   "level": "M",
+   "evidence": "06:42 海尔广告青岛利勃海尔",
+   "line": 29,
+   "t": 402.32,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "上马山",
+   "new": "上马山",
+   "level": "L",
+   "evidence": "07:52 疑为某露营地/山名，待确认",
+   "line": 34,
+   "t": 472.18,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "文具项目",
+   "new": "文旅项目",
+   "level": "M",
+   "evidence": "07:52 融创文旅项目",
+   "line": 34,
+   "t": 472.18,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "红马",
+   "new": "红瓦",
+   "level": "H",
+   "evidence": "08:27 红瓦绿树",
+   "line": 36,
+   "t": 507.7,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "花式楼",
+   "new": "花石楼",
+   "level": "H",
+   "evidence": "08:47 八大关花石楼",
+   "line": 38,
+   "t": 527.57,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "红马",
+   "new": "红瓦",
+   "level": "H",
+   "evidence": "08:47 红瓦绿树",
+   "line": 38,
+   "t": 527.57,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "红黄绿树",
+   "new": "红瓦绿树",
+   "level": "H",
+   "evidence": "09:21 红瓦绿树碧海蓝天",
+   "line": 41,
+   "t": 561.23,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "源泉开源溶洞",
+   "new": "源泉开元溶洞",
+   "level": "M",
+   "evidence": "10:54 淄博开元溶洞",
+   "line": 47,
+   "t": 654.36,
+   "valid": true
+  }
+ ]
+}

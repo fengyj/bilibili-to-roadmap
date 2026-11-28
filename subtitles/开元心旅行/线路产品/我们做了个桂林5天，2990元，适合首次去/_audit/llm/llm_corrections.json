@@ -1,0 +1,194 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "开源",
+   "new": "开元",
+   "level": "H",
+   "evidence": "01:05 品牌名，烧录字幕为开元心旅行",
+   "line": 5,
+   "t": 65.07,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "万峰岭",
+   "new": "万峰林",
+   "level": "H",
+   "evidence": "01:16 贵州兴义景点标准写法",
+   "line": 7,
+   "t": 76.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四转",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "01:58 酒店星级术语，烧录字幕为四钻",
+   "line": 10,
+   "t": 118.21,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大泥江",
+   "new": "大漓江",
+   "level": "H",
+   "evidence": "02:13 桂林漓江，烧录字幕为大漓江",
+   "line": 11,
+   "t": 133.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小泥江",
+   "new": "小漓江",
+   "level": "H",
+   "evidence": "02:13 同上",
+   "line": 11,
+   "t": 133.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "阳树",
+   "new": "阳朔",
+   "level": "H",
+   "evidence": "02:33 地名阳朔",
+   "line": 12,
+   "t": 153.7,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "松舍酒店",
+   "new": "崧舍酒店",
+   "level": "H",
+   "evidence": "03:28 烧录字幕为崧舍酒店",
+   "line": 16,
+   "t": 208.0,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四转",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "03:28 酒店星级术语",
+   "line": 16,
+   "t": 208.0,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "灌岩",
+   "new": "冠岩",
+   "level": "H",
+   "evidence": "03:53 桂林溶洞冠岩",
+   "line": 19,
+   "t": 233.0,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "炉底岩",
+   "new": "芦笛岩",
+   "level": "H",
+   "evidence": "03:53 桂林芦笛岩",
+   "line": 19,
+   "t": 233.0,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "芦底岩",
+   "new": "芦笛岩",
+   "level": "H",
+   "evidence": "04:18 同上",
+   "line": 20,
+   "t": 258.82,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "龙集",
+   "new": "龙脊",
+   "level": "H",
+   "evidence": "04:37 龙脊梯田",
+   "line": 22,
+   "t": 277.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "龙吟酒店",
+   "new": "龙颖酒店",
+   "level": "L",
+   "evidence": "04:37 龙脊酒店名，拿不准",
+   "line": 22,
+   "t": 277.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三转",
+   "new": "三钻",
+   "level": "H",
+   "evidence": "04:37 酒店星级术语",
+   "line": 22,
+   "t": 277.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三大寨",
+   "new": "大寨",
+   "level": "M",
+   "evidence": "05:06 龙脊梯田大寨，疑多字",
+   "line": 24,
+   "t": 306.21,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "西尔顿欢鹏",
+   "new": "希尔顿欢朋",
+   "level": "H",
+   "evidence": "05:43 酒店品牌希尔顿欢朋",
+   "line": 27,
+   "t": 343.48,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大泥江",
+   "new": "大漓江",
+   "level": "H",
+   "evidence": "06:21 漓江",
+   "line": 31,
+   "t": 381.45,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "玉龙河",
+   "new": "遇龙河",
+   "level": "H",
+   "evidence": "06:21 阳朔遇龙河",
+   "line": 31,
+   "t": 381.45,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "龙吉",
+   "new": "龙脊",
+   "level": "H",
+   "evidence": "06:21 龙脊梯田",
+   "line": 31,
+   "t": 381.45,
+   "valid": true
+  }
+ ]
+}

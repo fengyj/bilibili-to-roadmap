@@ -1,0 +1,409 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "大米泥江",
+   "new": "大理丽江",
+   "level": "H",
+   "evidence": "00:00 标题与合集均为大理丽江线",
+   "line": 1,
+   "t": 0.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "六厅五晚",
+   "new": "六天五晚",
+   "level": "H",
+   "evidence": "00:14 烧录字幕为6天5晚",
+   "line": 2,
+   "t": 14.93,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "风团",
+   "new": "封团",
+   "level": "M",
+   "evidence": "00:14 满12名成人封团",
+   "line": 2,
+   "t": 14.93,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "结合日",
+   "new": "集合日",
+   "level": "H",
+   "evidence": "01:00 第一天是集合日",
+   "line": 5,
+   "t": 60.12,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "街机基站",
+   "new": "接机接站",
+   "level": "H",
+   "evidence": "01:00 烧录字幕为接机接站",
+   "line": 5,
+   "t": 60.12,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "藏园雪山",
+   "new": "藏元雪山",
+   "level": "H",
+   "evidence": "01:00 烧录字幕为藏元雪山揽景酒店",
+   "line": 5,
+   "t": 60.12,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "蓝景酒店",
+   "new": "揽景酒店",
+   "level": "H",
+   "evidence": "01:00 烧录字幕为雪山揽景酒店",
+   "line": 5,
+   "t": 60.12,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四转",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "01:14 酒店钻级",
+   "line": 6,
+   "t": 74.4,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "云山平",
+   "new": "云杉坪",
+   "level": "H",
+   "evidence": "01:41 标准写法云杉坪",
+   "line": 8,
+   "t": 101.25,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "蓝娃洼",
+   "new": "蓝哇哇",
+   "level": "M",
+   "evidence": "01:55 烧录字幕为蓝哇哇的蓝月谷",
+   "line": 9,
+   "t": 115.41,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "出偏",
+   "new": "出片",
+   "level": "H",
+   "evidence": "01:55 很出片",
+   "line": 9,
+   "t": 115.41,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "雪山蓝景",
+   "new": "雪山揽景",
+   "level": "H",
+   "evidence": "02:26 酒店名揽景",
+   "line": 11,
+   "t": 146.08,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大连丽江",
+   "new": "大理丽江",
+   "level": "H",
+   "evidence": "02:40 上下文为大理丽江黄金线",
+   "line": 12,
+   "t": 160.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四灯街",
+   "new": "寺登街",
+   "level": "H",
+   "evidence": "03:25 沙溪核心寺登街",
+   "line": 15,
+   "t": 205.89,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "新教寺",
+   "new": "兴教寺",
+   "level": "H",
+   "evidence": "03:25 寺登街灵魂是兴教寺",
+   "line": 15,
+   "t": 205.89,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "CT work",
+   "new": "city walk",
+   "level": "M",
+   "evidence": "03:41 英文误判，应为city walk",
+   "line": 16,
+   "t": 221.36,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "马四爷",
+   "new": "马四爷",
+   "level": "L",
+   "evidence": "03:41 人名待画面确认",
+   "line": 16,
+   "t": 221.36,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "声意",
+   "new": "生意",
+   "level": "H",
+   "evidence": "04:03 马帮的生意",
+   "line": 18,
+   "t": 243.88,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "国家电理",
+   "new": "国家地理",
+   "level": "H",
+   "evidence": "05:00 美国国家地理评选",
+   "line": 22,
+   "t": 300.34,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "考研",
+   "new": "烤烟",
+   "level": "M",
+   "evidence": "05:30 农村烤烟房，疑为烤烟",
+   "line": 24,
+   "t": 330.56,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "仙城四段",
+   "new": "沙溪四钻",
+   "level": "M",
+   "evidence": "05:44 沙溪四钻的兰陵阁花园酒店",
+   "line": 25,
+   "t": 344.84,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "兰陵阁",
+   "new": "兰林阁",
+   "level": "M",
+   "evidence": "05:44 沙溪兰林阁花园酒店",
+   "line": 25,
+   "t": 344.84,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "采君子",
+   "new": "采菌子",
+   "level": "H",
+   "evidence": "05:58 全文为捡菌子",
+   "line": 26,
+   "t": 358.74,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "采君子",
+   "new": "采菌子",
+   "level": "H",
+   "evidence": "06:18 同上",
+   "line": 27,
+   "t": 378.4,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "捡到到菌",
+   "new": "捡到菌",
+   "level": "M",
+   "evidence": "06:18 多字",
+   "line": 27,
+   "t": 378.4,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "估君子",
+   "new": "菌子",
+   "level": "M",
+   "evidence": "06:32 去年菌子就不够分",
+   "line": 28,
+   "t": 392.32,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "军人",
+   "new": "菌人",
+   "level": "L",
+   "evidence": "06:32 疑为带采菌的人",
+   "line": 28,
+   "t": 392.32,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "能吃年",
+   "new": "能吃的",
+   "level": "M",
+   "evidence": "06:47 能吃的我们中午就干掉",
+   "line": 29,
+   "t": 407.0,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "减的快乐",
+   "new": "捡的快乐",
+   "level": "H",
+   "evidence": "06:47 捡菌子的快乐",
+   "line": 29,
+   "t": 407.0,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "白曲",
+   "new": "白剧",
+   "level": "L",
+   "evidence": "07:15 白族非遗，待确认",
+   "line": 31,
+   "t": 435.95,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "脐城寺段",
+   "new": "古城四钻",
+   "level": "M",
+   "evidence": "07:44 大理古城四钻的古曼酒店",
+   "line": 33,
+   "t": 464.25,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "崇庆寺",
+   "new": "崇圣寺",
+   "level": "H",
+   "evidence": "07:44 崇圣寺三塔",
+   "line": 33,
+   "t": 464.25,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "居居",
+   "new": "聚居",
+   "level": "M",
+   "evidence": "08:15 白族聚居的古镇",
+   "line": 35,
+   "t": 495.08,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "喜州",
+   "new": "喜洲",
+   "level": "H",
+   "evidence": "08:15 标准写法喜洲",
+   "line": 35,
+   "t": 495.08,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "商邦",
+   "new": "商帮",
+   "level": "H",
+   "evidence": "08:31 近代商帮",
+   "line": 36,
+   "t": 511.12,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "夕洋",
+   "new": "西洋",
+   "level": "H",
+   "evidence": "08:31 西洋风格",
+   "line": 36,
+   "t": 511.12,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四段中餐",
+   "new": "四钻",
+   "level": "L",
+   "evidence": "09:01 疑为四钻酒店，待确认",
+   "line": 38,
+   "t": 541.16,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "八十米位",
+   "new": "八十每位",
+   "level": "H",
+   "evidence": "09:15 餐标八十每位",
+   "line": 39,
+   "t": 555.42,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "烧人",
+   "new": "十二人",
+   "level": "H",
+   "evidence": "09:15 十二人精品团",
+   "line": 39,
+   "t": 555.42,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "买烧命车人风团",
+   "new": "满十二人封团",
+   "level": "M",
+   "evidence": "09:15 满12人封团",
+   "line": 39,
+   "t": 555.42,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  }
+ ]
+}

@@ -1,0 +1,2 @@
+{"op": "replace-row-span", "line": 1, "t": 0.05, "old": "北个", "new": "那个", "level": "H", "valid": true, "evidence": "D｜全片用法：那个×6 / 北个×1", "applied_at": 1, "occurrences": 1}
+{"op": "replace-row-span", "line": 23, "t": 157.33, "old": "时份", "new": "时候", "level": "H", "valid": true, "evidence": "D｜全片用法：时候×5 / 时份×1", "applied_at": 23, "occurrences": 1}

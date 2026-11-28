@@ -1,0 +1,18 @@
+{"op": "replace-row-span", "line": 2, "t": 16.14, "old": "自然风光力", "new": "自然风光类", "level": "H", "valid": true, "evidence": "A｜hardsub@16s「博尔克拉志州哈密咯什伊犁吐鲁香巴音郭榜阿克苏吉塔拉玛依田」", "applied_at": 2, "occurrences": 1}
+{"op": "replace-row-span", "line": 8, "t": 99.4, "old": "拜业博格达峰", "new": "拜谒博格达峰", "level": "H", "valid": true, "evidence": "A｜hardsub@99s「多博尔克拉屯州哈密伊犁巴音郭楞喀什吐鲁香阿克苏吉塔拉玛依」", "applied_at": 8, "occurrences": 1}
+{"op": "replace-row-span", "line": 9, "t": 114.55, "old": "做边贸齐家", "new": "做边贸起家", "level": "H", "valid": true, "evidence": "A｜hardsub@114s「马还生小马博尔克拉伊梨巴音郭楞古吐鲁香阿克苏州玛依塔拉密」", "applied_at": 9, "occurrences": 1}
+{"op": "replace-row-span", "line": 18, "t": 239.73, "old": "景郊", "new": "景交", "level": "H", "valid": true, "evidence": "A｜hardsub@239s「博尔克拉城哈密屯州伊犁喀什巴音郭楞吉吐鲁香阿克苏塔拉玛依」", "applied_at": 18, "occurrences": 2}
+{"op": "replace-row-span", "line": 29, "t": 389.94, "old": "耐旱耐减", "new": "耐旱耐碱", "level": "H", "valid": true, "evidence": "A｜hardsub@389s「本上没人管博尔克拉塔哈凉屯州巴音郭楞阿克苏吉吐鲁香玛依城」", "applied_at": 29, "occurrences": 1}
+{"op": "replace-row-span", "line": 29, "t": 389.94, "old": "汉湖杨", "new": "旱胡杨", "level": "H", "valid": true, "evidence": "C｜hardsub@389s「本上没人管博尔克拉塔哈凉屯州巴音郭楞阿克苏吉吐鲁香玛依城」", "applied_at": 29, "occurrences": 3}
+{"op": "replace-row-span", "line": 38, "t": 528.31, "old": "康佳西门子岩化", "new": "康家石门子岩画", "level": "H", "valid": true, "evidence": "C｜hardsub@528s「忆不出来是怎么走的博尔克拉吐鲁香巴音郭楞阿克苏塔拉玛依密」", "applied_at": 38, "occurrences": 1}
+{"op": "replace-row-span", "line": 40, "t": 557.47, "old": "宗加马门", "new": "中加马门", "level": "H", "valid": true, "evidence": "C｜hardsub@557s「克苏巴音郭楞吐鲁香塔摄玛依州密博尔克拉客件阿克苏巴音郭楞」", "applied_at": 40, "occurrences": 1}
+{"op": "replace-row-span", "line": 46, "t": 642.31, "old": "印尼的赛里木湖", "new": "伊犁的赛里木湖", "level": "H", "valid": true, "evidence": "C｜hardsub@642s「也没找到客件十降尔免接第一天我们花了几个小时也没找到客件」", "applied_at": 46, "occurrences": 1}
+{"op": "replace-row-span", "line": 52, "t": 726.57, "old": "风时性雅丹", "new": "风蚀性雅丹", "level": "H", "valid": true, "evidence": "A｜hardsub@726s「状的土堆子件大博尔免然后被一帮懂抽象的人赋子了像什么客什」", "applied_at": 52, "occurrences": 1}
+{"op": "replace-row-span", "line": 56, "t": 779.82, "old": "恰期", "new": "恰西", "level": "H", "valid": true, "evidence": "C｜hardsub@779s「还有两点关于鸟尔禾的说明克拉博尔吐鲁香阿克苏巴音郭楞通密」；全片用法：恰西×5 / 恰期×1", "applied_at": 56, "occurrences": 1}
+{"op": "replace-row-span", "line": 89, "t": 1251.96, "old": "吐槽番", "new": "吐鲁番", "level": "H", "valid": true, "evidence": "C｜全片用法：吐鲁番×18 / 吐槽番×1", "applied_at": 89, "occurrences": 1}
+{"op": "replace-row-span", "line": 101, "t": 1415.62, "old": "巨王府", "new": "郡王府", "level": "H", "valid": true, "evidence": "C｜全片用法：郡王府×3 / 巨王府×1", "applied_at": 101, "occurrences": 1}
+{"op": "replace-row-span", "line": 13, "t": 172.99, "old": "思路重镇", "new": "丝路重镇", "level": "H", "valid": true, "evidence": "A｜hardsub@172s「城密田特点是风大博尔克拉克巴音郭榜阿克苏吐鲁香塔址州玛依」", "applied_at": 13, "occurrences": 1}
+{"op": "replace-row-span", "line": 162, "t": 2341.69, "old": "独湖", "new": "独库", "level": "H", "valid": true, "evidence": "C｜全片用法：独库×13 / 独湖×1", "applied_at": 162, "occurrences": 1}
+{"op": "replace-row-span", "line": 168, "t": 2437.98, "old": "科尔古吉", "new": "克尔古提", "level": "H", "valid": true, "evidence": "C｜ai-en「Hoxud County, and the road is rough.」拼音锚", "applied_at": 168, "occurrences": 2}
+{"op": "replace-row-span", "line": 176, "t": 2566.96, "old": "胡阳", "new": "胡杨", "level": "H", "valid": true, "evidence": "C｜全片用法：胡杨×40 / 胡阳×1", "applied_at": 176, "occurrences": 1}
+{"op": "replace-row-span", "line": 228, "t": 3299.63, "old": "景典", "new": "景点", "level": "H", "valid": true, "evidence": "C｜全片用法：景点×22 / 景典×1", "applied_at": 228, "occurrences": 1}

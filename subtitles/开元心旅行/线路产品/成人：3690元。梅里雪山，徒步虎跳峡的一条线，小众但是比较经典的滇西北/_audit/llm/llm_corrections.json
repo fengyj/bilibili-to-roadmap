@@ -1,0 +1,551 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "洞极博士",
+   "new": "冻梨博士",
+   "level": "H",
+   "evidence": "00:00 烧录字幕作冻梨博士",
+   "line": 1,
+   "t": 0.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "昆大内",
+   "new": "昆大丽",
+   "level": "H",
+   "evidence": "00:14 烧录字幕作昆大丽",
+   "line": 2,
+   "t": 14.73,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "陈九皇",
+   "new": "成九黄",
+   "level": "H",
+   "evidence": "00:14 烧录字幕作成九黄",
+   "line": 2,
+   "t": 14.73,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "倪天三尺",
+   "new": "离天三尺",
+   "level": "H",
+   "evidence": "00:14 烧录字幕作离天三尺三",
+   "line": 2,
+   "t": 14.73,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "山石",
+   "new": "食南",
+   "level": "M",
+   "evidence": "00:14 烧录字幕作食南之徒",
+   "line": 2,
+   "t": 14.73,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "盖华祠",
+   "new": "钙华池",
+   "level": "H",
+   "evidence": "00:44 烧录字幕作钙华池",
+   "line": 4,
+   "t": 44.37,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "虎调峡",
+   "new": "虎跳峡",
+   "level": "H",
+   "evidence": "00:44 标准写法虎跳峡",
+   "line": 4,
+   "t": 44.37,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "携程三段",
+   "new": "携程三钻",
+   "level": "H",
+   "evidence": "00:59 下文三钻/四钻酒店",
+   "line": 5,
+   "t": 59.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "全眉山",
+   "new": "全被山",
+   "level": "M",
+   "evidence": "01:14 疑为全被山围着",
+   "line": 6,
+   "t": 74.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "看乘雾",
+   "new": "看晨雾",
+   "level": "H",
+   "evidence": "01:44 上下文晨雾",
+   "line": 8,
+   "t": 104.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "龙湖",
+   "new": "泸沽湖",
+   "level": "H",
+   "evidence": "02:00 上下文泸沽湖",
+   "line": 9,
+   "t": 120.12,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "筑巢",
+   "new": "猪槽",
+   "level": "H",
+   "evidence": "02:13 猪槽船",
+   "line": 10,
+   "t": 133.72,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "武支洛",
+   "new": "五支洛",
+   "level": "H",
+   "evidence": "02:13 烧录字幕作五支洛",
+   "line": 10,
+   "t": 133.72,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "普罗码头",
+   "new": "普洛码头",
+   "level": "H",
+   "evidence": "02:13 烧录字幕作普洛码头",
+   "line": 10,
+   "t": 133.72,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "针藏性",
+   "new": "针对性",
+   "level": "H",
+   "evidence": "02:43 针对性安排",
+   "line": 12,
+   "t": 163.82,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "包个寨职过苗年",
+   "new": "包个寨子过苗年",
+   "level": "M",
+   "evidence": "03:30 疑为寨子",
+   "line": 15,
+   "t": 210.21,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "清城假日庄园",
+   "new": "清城假日庄园",
+   "level": "L",
+   "evidence": "04:11 酒店名拿不准",
+   "line": 18,
+   "t": 251.55,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "新城四转",
+   "new": "新城四钻",
+   "level": "M",
+   "evidence": "04:11 四钻酒店",
+   "line": 18,
+   "t": 251.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三转",
+   "new": "三钻",
+   "level": "H",
+   "evidence": "04:11 三钻酒店",
+   "line": 18,
+   "t": 251.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "看乘务",
+   "new": "看晨雾",
+   "level": "H",
+   "evidence": "04:27 上下文晨雾",
+   "line": 19,
+   "t": 267.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "乘务结束",
+   "new": "晨雾结束",
+   "level": "M",
+   "evidence": "04:27 上下文晨雾",
+   "line": 19,
+   "t": 267.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "卧克几下",
+   "new": "卧克几夏",
+   "level": "L",
+   "evidence": "04:50 疑为纳西语地名，拿不准",
+   "line": 21,
+   "t": 290.72,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "私人街",
+   "new": "四方街",
+   "level": "H",
+   "evidence": "04:50 沙溪四方街",
+   "line": 21,
+   "t": 290.72,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "郁金桥",
+   "new": "玉津桥",
+   "level": "H",
+   "evidence": "04:50 沙溪玉津桥",
+   "line": 21,
+   "t": 290.72,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "丽江树和",
+   "new": "丽江束河",
+   "level": "H",
+   "evidence": "05:05 束河古镇",
+   "line": 22,
+   "t": 305.48,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "龙湖",
+   "new": "泸沽湖",
+   "level": "H",
+   "evidence": "05:20 上下文泸沽湖",
+   "line": 23,
+   "t": 320.64,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "兰陵格花园酒店",
+   "new": "兰陵格花园酒店",
+   "level": "L",
+   "evidence": "05:35 酒店名拿不准",
+   "line": 24,
+   "t": 335.62,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "玉金桥",
+   "new": "玉津桥",
+   "level": "H",
+   "evidence": "05:51 沙溪玉津桥",
+   "line": 25,
+   "t": 351.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "欧米伽大拐弯",
+   "new": "欧米伽大拐弯",
+   "level": "L",
+   "evidence": "06:06 金沙江大拐弯，写法拿不准",
+   "line": 26,
+   "t": 366.3,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "仙城三转",
+   "new": "现成三钻",
+   "level": "M",
+   "evidence": "06:20 疑为现成三钻",
+   "line": 27,
+   "t": 380.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "美女",
+   "new": "梅里",
+   "level": "H",
+   "evidence": "07:46 上下文梅里雪山",
+   "line": 33,
+   "t": 466.63,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "美里十山峰",
+   "new": "梅里十三峰",
+   "level": "H",
+   "evidence": "07:46 梅里十三峰",
+   "line": 33,
+   "t": 466.63,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "低缕晨光",
+   "new": "第一缕晨光",
+   "level": "H",
+   "evidence": "08:01 第一缕晨光",
+   "line": 34,
+   "t": 481.49,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "次激点亮",
+   "new": "次第点亮",
+   "level": "H",
+   "evidence": "08:17 次第点亮",
+   "line": 35,
+   "t": 497.11,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "介议",
+   "new": "建议",
+   "level": "H",
+   "evidence": "08:36 建议去楼顶",
+   "line": 36,
+   "t": 516.36,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "挤明弄眼",
+   "new": "挤眉弄眼",
+   "level": "H",
+   "evidence": "08:52 挤眉弄眼",
+   "line": 37,
+   "t": 532.52,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "被造成金山",
+   "new": "被照成金山",
+   "level": "M",
+   "evidence": "09:00 日照金山",
+   "line": 38,
+   "t": 540.7,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "精光",
+   "new": "金光",
+   "level": "H",
+   "evidence": "09:15 金光会刻进记忆",
+   "line": 39,
+   "t": 555.29,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "专颠五脏六腑",
+   "new": "颠五脏六腑",
+   "level": "M",
+   "evidence": "09:30 多字",
+   "line": 40,
+   "t": 570.99,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "崖口",
+   "new": "垭口",
+   "level": "H",
+   "evidence": "09:50 标准写法垭口",
+   "line": 41,
+   "t": 590.99,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "拉姆央簇",
+   "new": "拉姆央措",
+   "level": "H",
+   "evidence": "09:59 松赞林寺拉姆央措湖",
+   "line": 42,
+   "t": 599.15,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "女拍",
+   "new": "旅拍",
+   "level": "H",
+   "evidence": "10:14 旅拍",
+   "line": 43,
+   "t": 614.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "融炉社会",
+   "new": "原始社会",
+   "level": "M",
+   "evidence": "10:14 疑为原始社会",
+   "line": 43,
+   "t": 614.27,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "用提子投票",
+   "new": "用蹄子投票",
+   "level": "H",
+   "evidence": "10:29 马帮用蹄子投票",
+   "line": 44,
+   "t": 629.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "嘉悦世纪行成四段",
+   "new": "嘉悦世纪行程四钻",
+   "level": "M",
+   "evidence": "10:29 行程四钻",
+   "line": 44,
+   "t": 629.98,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "起码",
+   "new": "骑马",
+   "level": "H",
+   "evidence": "11:00 推销骑马",
+   "line": 46,
+   "t": 660.58,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "哈佛卫",
+   "new": "哈巴卫",
+   "level": "L",
+   "evidence": "11:31 疑为哈巴雪山一侧地名，拿不准",
+   "line": 48,
+   "t": 691.85,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "天纳寺",
+   "new": "天纳寺",
+   "level": "L",
+   "evidence": "11:31 虎跳峡高路地名，拿不准",
+   "line": 48,
+   "t": 691.85,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "登山站",
+   "new": "登山杖",
+   "level": "H",
+   "evidence": "11:53 登山杖",
+   "line": 50,
+   "t": 713.91,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "宣城六晚",
+   "new": "全程六晚",
+   "level": "H",
+   "evidence": "12:08 全程六晚",
+   "line": 51,
+   "t": 728.45,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "费来寺",
+   "new": "飞来寺",
+   "level": "H",
+   "evidence": "12:08 飞来寺",
+   "line": 51,
+   "t": 728.45,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三段酒店",
+   "new": "三钻酒店",
+   "level": "H",
+   "evidence": "12:08 三钻酒店",
+   "line": 51,
+   "t": 728.45,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四段",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "12:08 四钻酒店",
+   "line": 51,
+   "t": 728.45,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四转",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "12:23 四钻酒店",
+   "line": 52,
+   "t": 743.07,
+   "valid": true
+  }
+ ]
+}

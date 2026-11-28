@@ -1,0 +1,14 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 9,
+   "t": 122.32,
+   "old": "的",
+   "new": "得",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@129s「第一天在初级雪道摔得哇哇叫」"
+  }
+ ]
+}

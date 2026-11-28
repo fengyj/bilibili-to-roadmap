@@ -1,0 +1,44 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 15,
+   "t": 220.65,
+   "old": "形成",
+   "new": "行程",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@224s「长坪沟算是这个行程的开胃菜」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 25,
+   "t": 376.85,
+   "old": "他",
+   "new": "它",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@382s「全去给它下个定义」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 27,
+   "t": 408.51,
+   "old": "做",
+   "new": "坐",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@414s「我们到了以后要先把这段车坐了」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 31,
+   "t": 471.27,
+   "old": "推角",
+   "new": "腿脚",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@474s「下来活动腿脚当服务区吧」"
+  }
+ ]
+}

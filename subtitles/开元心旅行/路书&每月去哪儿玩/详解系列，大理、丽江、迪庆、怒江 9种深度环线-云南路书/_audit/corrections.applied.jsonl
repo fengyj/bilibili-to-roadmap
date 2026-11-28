@@ -1,0 +1,8 @@
+{"op": "replace-row-span", "line": 3, "t": 30.3, "old": "明笛雪山", "new": "梅里雪山", "level": "H", "valid": true, "evidence": "C｜hardsub@30s「山全在这一片路书板块主要是为自由行自驾的朋友做一些参考的」；全片用法：梅里雪山×3 / 明笛雪山×1", "applied_at": 3, "occurrences": 1}
+{"op": "replace-row-span", "line": 8, "t": 106.64, "old": "采卸路", "new": "踩线路", "level": "H", "valid": true, "evidence": "A｜hardsub@106s「下来了然后千辛万苦的到了自水台巨量的村民就围上来追着骑马」", "applied_at": 8, "occurrences": 1}
+{"op": "replace-row-span", "line": 10, "t": 138.27, "old": "普达硕", "new": "普达措", "level": "H", "valid": true, "evidence": "C｜hardsub@138s「林高山湿地湖泊如果时间宽裕可以转到普达措背面的那个尼汝去」；全片用法：普达措×2 / 普达硕×1", "applied_at": 10, "occurrences": 1}
+{"op": "replace-row-span", "line": 12, "t": 168.6, "old": "阿布奇措", "new": "阿布吉措", "level": "H", "valid": true, "evidence": "C｜hardsub@168s「小自有点够呛我们令年同事去踩线感觉阿布吉措也快要景区化了」", "applied_at": 12, "occurrences": 1}
+{"op": "replace-row-span", "line": 13, "t": 183.7, "old": "过渡商业化", "new": "过度商业化", "level": "H", "valid": true, "evidence": "A｜hardsub@183s「去看看的丽江古城分为广义和狭义广义的世界文化遗产丽江古城」", "applied_at": 13, "occurrences": 1}
+{"op": "replace-row-span", "line": 14, "t": 197.84, "old": "广义的丽江古城", "new": "狭义的丽江古城", "level": "H", "valid": true, "evidence": "B｜hardsub@197s「是初次去丽江绕不开的那个玉龙山玉龙雪山有三个索道玉龙雪山」", "applied_at": 14, "occurrences": 1}
+{"op": "replace-row-span", "line": 9, "t": 122.72, "old": "那了白水台", "new": "到了白水台", "level": "M", "valid": true, "evidence": "A｜语义不通（A，conf 0.90）", "applied_at": 9, "occurrences": 1}
+{"op": "replace-row-span", "line": 12, "t": 168.6, "old": "交通还算方面", "new": "交通还算方便", "level": "H", "valid": true, "evidence": "A｜hardsub@168s「小自有点够呛我们令年同事去踩线感觉阿布吉措也快要景区化了」", "applied_at": 12, "occurrences": 1}

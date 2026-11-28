@@ -1,0 +1,366 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "和睦",
+   "new": "禾木",
+   "level": "H",
+   "evidence": "00:00 上下文为喀纳斯禾木白哈巴并列",
+   "line": 1,
+   "t": 0.5,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "加勒塞尼木湖",
+   "new": "赛里木湖",
+   "level": "H",
+   "evidence": "00:00 标准写法赛里木湖",
+   "line": 1,
+   "t": 0.5,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "日宁",
+   "new": "伊宁",
+   "level": "H",
+   "evidence": "00:13 上下文为伊宁集散",
+   "line": 2,
+   "t": 13.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "七天板",
+   "new": "七天版",
+   "level": "H",
+   "evidence": "00:13 版本之误",
+   "line": 2,
+   "t": 13.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "死丁的",
+   "new": "死盯的",
+   "level": "M",
+   "evidence": "00:26 烧录字幕作死盯着",
+   "line": 3,
+   "t": 26.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "北疆级北",
+   "new": "北疆以北",
+   "level": "H",
+   "evidence": "00:26 烧录字幕作北疆以北",
+   "line": 3,
+   "t": 26.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "景郊",
+   "new": "景交",
+   "level": "H",
+   "evidence": "01:25 景交车之误",
+   "line": 7,
+   "t": 85.73,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "集河日",
+   "new": "集合日",
+   "level": "H",
+   "evidence": "01:38 集合日之误",
+   "line": 8,
+   "t": 98.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "橘子水晶",
+   "new": "桔子水晶",
+   "level": "H",
+   "evidence": "01:38 华住桔子水晶酒店",
+   "line": 8,
+   "t": 98.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "安吉海",
+   "new": "安集海",
+   "level": "H",
+   "evidence": "01:51 标准写法安集海大峡谷",
+   "line": 9,
+   "t": 111.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "乌宝河",
+   "new": "乌尔禾",
+   "level": "H",
+   "evidence": "02:05 克拉玛依乌尔禾魔鬼城",
+   "line": 10,
+   "t": 125.99,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五爱景区",
+   "new": "5A景区",
+   "level": "H",
+   "evidence": "02:19 5A景区之误",
+   "line": 11,
+   "t": 139.87,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "沃尔和海棠",
+   "new": "乌尔禾海棠",
+   "level": "H",
+   "evidence": "03:15 乌尔禾海棠酒店",
+   "line": 15,
+   "t": 195.7,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "定的池的",
+   "new": "订得迟的",
+   "level": "M",
+   "evidence": "03:15 订得迟之误",
+   "line": 15,
+   "t": 195.7,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "贾德峪",
+   "new": "贾登峪",
+   "level": "H",
+   "evidence": "03:29 标准写法贾登峪",
+   "line": 16,
+   "t": 209.06,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "景郊",
+   "new": "景交",
+   "level": "H",
+   "evidence": "03:29 景交车之误",
+   "line": 16,
+   "t": 209.06,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "警郊",
+   "new": "景交",
+   "level": "H",
+   "evidence": "04:12 景交车之误",
+   "line": 20,
+   "t": 252.25,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "托瓦人",
+   "new": "图瓦人",
+   "level": "H",
+   "evidence": "04:40 图瓦人之误",
+   "line": 22,
+   "t": 280.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "野耕的草原",
+   "new": "也买盖特草原",
+   "level": "M",
+   "evidence": "06:20 标准写法也买盖特",
+   "line": 29,
+   "t": 380.15,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "关鱼亭",
+   "new": "观鱼台",
+   "level": "H",
+   "evidence": "07:04 标准写法观鱼台",
+   "line": 32,
+   "t": 424.34,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "观鱼亭",
+   "new": "观鱼台",
+   "level": "H",
+   "evidence": "07:20 标准写法观鱼台",
+   "line": 33,
+   "t": 440.0,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "县留八仙人",
+   "new": "现留八仙人",
+   "level": "L",
+   "evidence": "07:20 疑为现留八仙人之误",
+   "line": 33,
+   "t": 440.0,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "山湾",
+   "new": "三湾",
+   "level": "H",
+   "evidence": "07:46 神仙湾月亮湾卧龙湾三湾",
+   "line": 35,
+   "t": 466.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "神星湾",
+   "new": "神仙湾",
+   "level": "H",
+   "evidence": "08:18 标准写法神仙湾",
+   "line": 37,
+   "t": 498.04,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "城雾",
+   "new": "晨雾",
+   "level": "H",
+   "evidence": "08:18 晨雾之误",
+   "line": 37,
+   "t": 498.04,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "乘雾观光车",
+   "new": "晨雾观光车",
+   "level": "H",
+   "evidence": "08:18 晨雾观光车",
+   "line": 37,
+   "t": 498.04,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "行警车",
+   "new": "行李车",
+   "level": "M",
+   "evidence": "08:53 行李车之误",
+   "line": 40,
+   "t": 533.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "禾睦",
+   "new": "禾木",
+   "level": "H",
+   "evidence": "09:04 标准写法禾木",
+   "line": 41,
+   "t": 544.36,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "哈登观景台",
+   "new": "哈登观景台",
+   "level": "L",
+   "evidence": "09:34 疑为哈登平台",
+   "line": 43,
+   "t": 574.64,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "云雪国际",
+   "new": "云雪国际",
+   "level": "L",
+   "evidence": "10:15 酒店名待核",
+   "line": 46,
+   "t": 615.45,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "古宝班",
+   "new": "古尔班",
+   "level": "H",
+   "evidence": "10:30 古尔班通古特沙漠",
+   "line": 47,
+   "t": 630.43,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "海上魔瑰城",
+   "new": "海上魔鬼城",
+   "level": "H",
+   "evidence": "10:30 标准写法海上魔鬼城",
+   "line": 47,
+   "t": 630.43,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "宁水",
+   "new": "临水",
+   "level": "M",
+   "evidence": "10:30 临水雅丹之误",
+   "line": 47,
+   "t": 630.43,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "吉利湖",
+   "new": "吉力湖",
+   "level": "M",
+   "evidence": "10:30 吉力湖之误",
+   "line": 47,
+   "t": 630.43,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "核算及格",
+   "new": "还算及格",
+   "level": "M",
+   "evidence": "10:44 还算及格之误",
+   "line": 48,
+   "t": 644.96,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四转民店",
+   "new": "四钻酒店",
+   "level": "M",
+   "evidence": "10:58 四钻酒店之误",
+   "line": 49,
+   "t": 658.38,
+   "valid": true
+  }
+ ]
+}

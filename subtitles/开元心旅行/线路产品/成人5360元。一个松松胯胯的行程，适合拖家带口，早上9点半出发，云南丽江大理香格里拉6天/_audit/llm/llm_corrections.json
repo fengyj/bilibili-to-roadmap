@@ -1,0 +1,480 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "大型积家",
+   "new": "大理丽江",
+   "level": "H",
+   "evidence": "00:51 上下文为大理丽江香格里拉线路",
+   "line": 5,
+   "t": 51.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "这产线",
+   "new": "这条线",
+   "level": "H",
+   "evidence": "00:51 上下文指线路",
+   "line": 5,
+   "t": 51.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "介绍绍个",
+   "new": "介绍这个",
+   "level": "H",
+   "evidence": "00:51 叠字误识",
+   "line": 5,
+   "t": 51.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "精精团",
+   "new": "精品团",
+   "level": "H",
+   "evidence": "01:06 烧录字幕为精品团",
+   "line": 6,
+   "t": 66.08,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "风团",
+   "new": "封团",
+   "level": "H",
+   "evidence": "01:06 烧录字幕为封团",
+   "line": 6,
+   "t": 66.08,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "潘溪村",
+   "new": "磻溪村",
+   "level": "H",
+   "evidence": "01:34 洱海S湾所在村标准写法",
+   "line": 8,
+   "t": 94.8,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "灵湖",
+   "new": "临湖",
+   "level": "H",
+   "evidence": "01:34 临湖小村落",
+   "line": 8,
+   "t": 94.8,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "携城",
+   "new": "携程",
+   "level": "H",
+   "evidence": "01:34 携程平台",
+   "line": 8,
+   "t": 94.8,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "汶海海景客栈",
+   "new": "洱海海景客栈",
+   "level": "M",
+   "evidence": "01:49 烧录字幕为洱海海景客栈",
+   "line": 9,
+   "t": 109.72,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "推窗建海",
+   "new": "推窗见海",
+   "level": "H",
+   "evidence": "01:49 烧录字幕为推窗见海",
+   "line": 9,
+   "t": 109.72,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "盘溪村",
+   "new": "磻溪村",
+   "level": "H",
+   "evidence": "01:49 同前磻溪村",
+   "line": 9,
+   "t": 109.72,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "苍山不没千秋",
+   "new": "苍山不墨千秋",
+   "level": "H",
+   "evidence": "02:06 烧录字幕为苍山不墨千秋画",
+   "line": 10,
+   "t": 126.3,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "洱海无前万古情",
+   "new": "洱海无弦万古琴",
+   "level": "H",
+   "evidence": "02:06 烧录字幕为洱海无弦万古琴",
+   "line": 10,
+   "t": 126.3,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "树木滩青",
+   "new": "素墨丹青",
+   "level": "M",
+   "evidence": "02:35 烧录字幕为素墨丹青的白族民居",
+   "line": 12,
+   "t": 155.5,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "白沙树河",
+   "new": "白沙束河",
+   "level": "H",
+   "evidence": "03:04 束河古镇",
+   "line": 14,
+   "t": 184.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四人街",
+   "new": "寺登街",
+   "level": "H",
+   "evidence": "03:38 沙溪核心街区为寺登街",
+   "line": 16,
+   "t": 218.18,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "新教寺",
+   "new": "兴教寺",
+   "level": "H",
+   "evidence": "03:38 沙溪兴教寺",
+   "line": 16,
+   "t": 218.18,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "南宁阁花园酒店",
+   "new": "兰林阁花园酒店",
+   "level": "M",
+   "evidence": "04:35 沙溪兰林阁花园酒店",
+   "line": 21,
+   "t": 275.98,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "七城四转",
+   "new": "携程四钻",
+   "level": "H",
+   "evidence": "04:35 携程四钻",
+   "line": 21,
+   "t": 275.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "先锋苏局",
+   "new": "先锋书局",
+   "level": "H",
+   "evidence": "04:51 沙溪先锋书局",
+   "line": 22,
+   "t": 291.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "玉金桥",
+   "new": "玉津桥",
+   "level": "H",
+   "evidence": "05:04 沙溪玉津桥",
+   "line": 23,
+   "t": 304.89,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "石石宝山",
+   "new": "石宝山",
+   "level": "H",
+   "evidence": "05:27 叠字误识",
+   "line": 25,
+   "t": 327.84,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "石中山石窟",
+   "new": "石钟山石窟",
+   "level": "H",
+   "evidence": "05:27 石宝山石钟山石窟",
+   "line": 25,
+   "t": 327.84,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "希罗罗",
+   "new": "细奴逻",
+   "level": "M",
+   "evidence": "05:57 南诏第一代王细奴逻",
+   "line": 27,
+   "t": 357.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "罗胜",
+   "new": "逻盛",
+   "level": "M",
+   "evidence": "05:57 南诏第二代王逻盛",
+   "line": 27,
+   "t": 357.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "色罗皮",
+   "new": "盛逻皮",
+   "level": "M",
+   "evidence": "05:57 南诏第三代王盛逻皮",
+   "line": 27,
+   "t": 357.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "皮罗格",
+   "new": "皮逻阁",
+   "level": "M",
+   "evidence": "05:57 南诏第四代王皮逻阁",
+   "line": 27,
+   "t": 357.62,
+   "valid": false,
+   "reject_reason": "old 不在字幕里"
+  },
+  {
+   "op": "replace",
+   "old": "格罗凤",
+   "new": "阁罗凤",
+   "level": "M",
+   "evidence": "05:57 南诏第五代王阁罗凤",
+   "line": 27,
+   "t": 357.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "霸王边",
+   "new": "霸王鞭",
+   "level": "H",
+   "evidence": "06:28 白族非遗霸王鞭",
+   "line": 29,
+   "t": 388.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "全景艺术酒店",
+   "new": "全景艺术酒店",
+   "level": "L",
+   "evidence": "07:00 酒店名待核",
+   "line": 31,
+   "t": 420.13,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "碧拿卡点",
+   "new": "必打卡点",
+   "level": "H",
+   "evidence": "07:00 必打卡点",
+   "line": 31,
+   "t": 420.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "云山品",
+   "new": "云杉坪",
+   "level": "H",
+   "evidence": "07:00 玉龙雪山云杉坪索道",
+   "line": 31,
+   "t": 420.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "茅牛游品",
+   "new": "牦牛坪",
+   "level": "H",
+   "evidence": "07:00 玉龙雪山牦牛坪索道",
+   "line": 31,
+   "t": 420.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "玉龙狮头山",
+   "new": "玉龙雪山",
+   "level": "M",
+   "evidence": "07:15 上下文指玉龙雪山",
+   "line": 32,
+   "t": 435.42,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "云山平",
+   "new": "云杉坪",
+   "level": "H",
+   "evidence": "07:15 云杉坪",
+   "line": 32,
+   "t": 435.42,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "蓝娃洼",
+   "new": "蓝月谷",
+   "level": "H",
+   "evidence": "07:29 蓝月谷",
+   "line": 33,
+   "t": 449.34,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "云三坪",
+   "new": "云杉坪",
+   "level": "H",
+   "evidence": "07:29 云杉坪",
+   "line": 33,
+   "t": 449.34,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "第五颗陨石",
+   "new": "第五颗陨石",
+   "level": "L",
+   "evidence": "07:44 酒店名待核",
+   "line": 34,
+   "t": 464.06,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "星辰寺转酒店",
+   "new": "星辰四钻酒店",
+   "level": "M",
+   "evidence": "07:44 携程四钻",
+   "line": 34,
+   "t": 464.06,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "首都湖",
+   "new": "属都湖",
+   "level": "H",
+   "evidence": "08:44 普达措属都湖",
+   "line": 38,
+   "t": 524.83,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五彩山",
+   "new": "五彩池",
+   "level": "M",
+   "evidence": "09:00 英文Five Color Pond对应五彩池",
+   "line": 39,
+   "t": 540.49,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "含盐量高",
+   "new": "含氧量高",
+   "level": "M",
+   "evidence": "09:14 高原含氧量",
+   "line": 40,
+   "t": 554.75,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "中店方面",
+   "new": "中餐方面",
+   "level": "H",
+   "evidence": "09:28 上下文为中餐",
+   "line": 41,
+   "t": 568.47,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "全程四转",
+   "new": "全程四钻",
+   "level": "H",
+   "evidence": "09:28 携程四钻",
+   "line": 41,
+   "t": 568.47,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "玉龙雪山店",
+   "new": "玉龙雪山",
+   "level": "M",
+   "evidence": "09:28 多字",
+   "line": 41,
+   "t": 568.47,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "丽江饭团",
+   "new": "丽江返程",
+   "level": "H",
+   "evidence": "09:42 返程",
+   "line": 42,
+   "t": 582.83,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "5000，306娃",
+   "new": "5360元",
+   "level": "M",
+   "evidence": "09:42 价格5360，儿童费用另述",
+   "line": 42,
+   "t": 582.83,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  }
+ ]
+}

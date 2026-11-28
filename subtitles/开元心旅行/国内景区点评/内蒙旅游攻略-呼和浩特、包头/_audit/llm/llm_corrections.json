@@ -1,0 +1,320 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "大召寺和拉萨利格恩同寺不同",
+   "new": "大召寺和拉萨那个音同字不同",
+   "level": "M",
+   "evidence": "00:16 烧录字幕作'和拉萨那个音同字不同'，语音识别把'那个音'听成'利格恩'",
+   "line": 2,
+   "t": 16.49,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "奇里图招",
+   "new": "席力图召",
+   "level": "H",
+   "evidence": "00:48 烧录字幕作'席力图召'，标准写法亦为席力图召",
+   "line": 4,
+   "t": 48.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "各条街",
+   "new": "隔条街",
+   "level": "H",
+   "evidence": "01:05 烧录字幕作'隔条街'，上下文指与大召隔一条街",
+   "line": 5,
+   "t": 65.5,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大昭",
+   "new": "大召",
+   "level": "H",
+   "evidence": "01:05 全片标准写法为大召寺，此处误作昭",
+   "line": 5,
+   "t": 65.5,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "见这个博物院",
+   "new": "建这个博物院",
+   "level": "H",
+   "evidence": "01:22 烧录字幕作'建这个博物院的基础'，见/建同音误写",
+   "line": 6,
+   "t": 82.99,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "早能说",
+   "new": "早年说",
+   "level": "M",
+   "evidence": "01:22 烧录字幕作'早年说是有王昭君穿过的一只鞋'",
+   "line": 6,
+   "t": 82.99,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "敕勒川阴山下",
+   "new": "敕勒川阴山下",
+   "level": "L",
+   "evidence": "01:39 烧录字幕作'勒阴山下'，疑为'敕勒川阴山下'，但字幕原文已含敕勒川，存疑",
+   "line": 7,
+   "t": 99.33,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "赤肉穿着",
+   "new": "敕勒川",
+   "level": "M",
+   "evidence": "02:26 烧录字幕作'这个演出也在救勒川这'，赤肉穿着为'敕勒川'的误识",
+   "line": 10,
+   "t": 146.2,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "恼包村",
+   "new": "恼包村",
+   "level": "L",
+   "evidence": "02:42 标准写法为恼包村，字幕已作恼包村，无需改，仅标记存疑",
+   "line": 11,
+   "t": 162.72,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "用个餐弊端",
+   "new": "用个餐",
+   "level": "M",
+   "evidence": "02:51 烧录字幕作'可以在这个地方用个餐'，'弊端'为多出的误识",
+   "line": 12,
+   "t": 171.52,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "某文化",
+   "new": "蒙文化",
+   "level": "H",
+   "evidence": "02:51 烧录字幕作'了解蒙文化'，某/蒙同音误写",
+   "line": 12,
+   "t": 171.52,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "库布其沙漠",
+   "new": "库布其沙漠",
+   "level": "L",
+   "evidence": "03:22 标准写法库布其，字幕已作库布其，仅标记",
+   "line": 14,
+   "t": 202.98,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "哈素海",
+   "new": "哈素海",
+   "level": "L",
+   "evidence": "03:56 标准写法哈素海，字幕已作哈素海，仅标记",
+   "line": 16,
+   "t": 236.09,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "蒙亮、民族风情园",
+   "new": "蒙亮民族风情园",
+   "level": "M",
+   "evidence": "04:27 烧录字幕作'蒙亮、民族风情园'，顿号为误加",
+   "line": 18,
+   "t": 267.07,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "蒙草草博园",
+   "new": "蒙草草博园",
+   "level": "L",
+   "evidence": "04:49 标准写法蒙草草博园，字幕已作，仅标记",
+   "line": 19,
+   "t": 289.35,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "莫尼山非遗小镇",
+   "new": "莫尼山非遗小镇",
+   "level": "L",
+   "evidence": "05:30 标准写法莫尼山非遗小镇，字幕已作，仅标记",
+   "line": 22,
+   "t": 330.39,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "弄的天花板",
+   "new": "算还不错的天花板",
+   "level": "M",
+   "evidence": "05:45 烧录字幕作'算还不错的天花板'，'弄的'为误识",
+   "line": 23,
+   "t": 345.31,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "水远将军",
+   "new": "绥远将军",
+   "level": "H",
+   "evidence": "06:02 烧录字幕作'水远将军的衙署'，实为绥远将军，水/绥近音误写",
+   "line": 24,
+   "t": 362.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "恪靖公主府",
+   "new": "恪靖公主府",
+   "level": "L",
+   "evidence": "06:17 标准写法恪靖公主府，字幕已作，仅标记",
+   "line": 25,
+   "t": 377.73,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "叽里咕噜寒",
+   "new": "叽里咕噜汗",
+   "level": "M",
+   "evidence": "06:17 烧录字幕作'叽里咕噜寒'，指蒙古汗，寒/汗同音误写",
+   "line": 25,
+   "t": 377.73,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五当召",
+   "new": "五当召",
+   "level": "L",
+   "evidence": "06:36 标准写法五当召，字幕已作，仅标记",
+   "line": 26,
+   "t": 396.85,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "小酒寨小黄山",
+   "new": "小九寨小黄山",
+   "level": "H",
+   "evidence": "06:58 烧录字幕作'小酒寨小黄山'，实为小九寨，酒/九同音误写",
+   "line": 27,
+   "t": 418.18,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "南海湿地",
+   "new": "南海湿地",
+   "level": "L",
+   "evidence": "07:13 标准写法南海湿地，字幕已作，仅标记",
+   "line": 28,
+   "t": 433.34,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "哈苏海",
+   "new": "哈素海",
+   "level": "H",
+   "evidence": "07:29 烧录字幕作'哈苏海'，标准写法哈素海，苏/素近音误写",
+   "line": 29,
+   "t": 449.47,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "美岱召",
+   "new": "美岱召",
+   "level": "L",
+   "evidence": "07:29 标准写法美岱召，字幕已作，仅标记",
+   "line": 29,
+   "t": 449.47,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "希拉穆仁草原",
+   "new": "希拉穆仁草原",
+   "level": "L",
+   "evidence": "08:05 标准写法希拉穆仁，字幕已作，仅标记",
+   "line": 31,
+   "t": 485.96,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "炸西级梅里根",
+   "new": "春坤山",
+   "level": "L",
+   "evidence": "09:27 烧录字幕作'炸西级梅里根'，疑为'春坤山'，但不确定，标L",
+   "line": 36,
+   "t": 567.09,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "景交外地",
+   "new": "景交",
+   "level": "M",
+   "evidence": "09:27 烧录字幕作'还得搞景交'，'外地'为多出的误识",
+   "line": 36,
+   "t": 567.09,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "客户晚会",
+   "new": "篝火晚会",
+   "level": "H",
+   "evidence": "09:53 烧录字幕作'晚上有客户晚会'，实为篝火晚会，客户/篝火近音误写",
+   "line": 38,
+   "t": 593.27,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "赛汗塔拉",
+   "new": "赛汗塔拉",
+   "level": "L",
+   "evidence": "09:53 标准写法赛汗塔拉，字幕已作，仅标记",
+   "line": 38,
+   "t": 593.27,
+   "valid": false,
+   "reject_reason": "空或未变"
+  }
+ ]
+}

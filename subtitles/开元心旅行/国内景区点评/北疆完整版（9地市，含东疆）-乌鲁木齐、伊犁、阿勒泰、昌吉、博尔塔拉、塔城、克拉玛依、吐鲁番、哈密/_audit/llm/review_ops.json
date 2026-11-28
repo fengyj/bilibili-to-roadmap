@@ -1,0 +1,336 @@
+{
+ "issues": [
+  {
+   "line": 4,
+   "span": "印尼",
+   "guess": "伊犁",
+   "kind": "C",
+   "why": "上下文讲伊犁杏花，印尼是国家名，应为伊犁",
+   "conf": 0.95
+  },
+  {
+   "line": 14,
+   "span": "印尼",
+   "guess": "伊犁",
+   "kind": "C",
+   "why": "讲惠远古城在伊犁，误作印尼",
+   "conf": 0.95
+  },
+  {
+   "line": 15,
+   "span": "印尼",
+   "guess": "伊犁",
+   "kind": "C",
+   "why": "印尼将军府应为伊犁将军府",
+   "conf": 0.95
+  },
+  {
+   "line": 16,
+   "span": "印尼",
+   "guess": "伊犁",
+   "kind": "C",
+   "why": "伊犁薰衣草种植面积全国第一，误作印尼",
+   "conf": 0.95
+  },
+  {
+   "line": 23,
+   "span": "印尼",
+   "guess": "伊犁",
+   "kind": "C",
+   "why": "果子沟号称伊犁第一景，误作印尼",
+   "conf": 0.95
+  },
+  {
+   "line": 104,
+   "span": "印尼",
+   "guess": "伊犁",
+   "kind": "C",
+   "why": "赛里木湖属伊犁，误作印尼",
+   "conf": 0.95
+  },
+  {
+   "line": 6,
+   "span": "要刺激级",
+   "guess": "要刺激点",
+   "kind": "A",
+   "why": "搭配不通，应为要刺激点",
+   "conf": 0.7
+  },
+  {
+   "line": 6,
+   "span": "还不唐",
+   "guess": "还不算",
+   "kind": "D",
+   "why": "半句被腰斩，语义不通",
+   "conf": 0.6
+  },
+  {
+   "line": 7,
+   "span": "唐拉拉白女画廊",
+   "guess": "唐布拉百里画廊",
+   "kind": "C",
+   "why": "景区名应为唐布拉百里画廊，字形错乱",
+   "conf": 0.9
+  },
+  {
+   "line": 9,
+   "span": "世纪古杨",
+   "guess": "世纪古杨",
+   "kind": "C",
+   "why": "疑为景区名误写，但不确定正确写法",
+   "conf": 0.3
+  },
+  {
+   "line": 111,
+   "span": "库尔德宁夏塔",
+   "guess": "库尔德宁、夏塔",
+   "kind": "D",
+   "why": "两个景区名连写缺顿号，读起来像单个地名",
+   "conf": 0.85
+  },
+  {
+   "line": 113,
+   "span": "一剪一麻袋",
+   "guess": "一捡一麻袋",
+   "kind": "C",
+   "why": "捡石头的捡误作剪",
+   "conf": 0.9
+  },
+  {
+   "line": 116,
+   "span": "就是是油的意思",
+   "guess": "就是油的意思",
+   "kind": "D",
+   "why": "重复吐字",
+   "conf": 0.9
+  },
+  {
+   "line": 120,
+   "span": "湘菜是带过罐子去装过的",
+   "guess": "香菜",
+   "kind": "C",
+   "why": "人名/昵称误作湘菜，语义不通",
+   "conf": 0.6
+  },
+  {
+   "line": 121,
+   "span": "拓山",
+   "guess": "土山",
+   "kind": "C",
+   "why": "字形错，指土山",
+   "conf": 0.7
+  },
+  {
+   "line": 126,
+   "span": "不到玉明",
+   "guess": "不到裕民",
+   "kind": "C",
+   "why": "裕民县误作玉明",
+   "conf": 0.9
+  },
+  {
+   "line": 128,
+   "span": "印尼",
+   "guess": "伊犁",
+   "kind": "C",
+   "why": "上下文讲伊犁草原，印尼为误写",
+   "conf": 0.85
+  },
+  {
+   "line": 128,
+   "span": "跟你面唱的那个",
+   "guess": "你面前唱的那个",
+   "kind": "D",
+   "why": "漏字/串行，读不通",
+   "conf": 0.7
+  },
+  {
+   "line": 129,
+   "span": "那颗白羊还在",
+   "guess": "那棵白杨还在",
+   "kind": "C",
+   "why": "小白杨误作白羊",
+   "conf": 0.85
+  },
+  {
+   "line": 130,
+   "span": "该番唯一",
+   "guess": "吐鲁番唯一",
+   "kind": "C",
+   "why": "吐鲁番误作该番",
+   "conf": 0.8
+  },
+  {
+   "line": 79,
+   "span": "印尼",
+   "guess": "伊犁",
+   "kind": "C",
+   "why": "介绍伊犁时提到，非印尼",
+   "conf": 0.98
+  },
+  {
+   "line": 5,
+   "span": "玄雪",
+   "guess": "玄学",
+   "kind": "A",
+   "why": "花期不确定，应为玄学",
+   "conf": 0.9
+  },
+  {
+   "line": 8,
+   "span": "白里画廊",
+   "guess": "百里画廊",
+   "kind": "C",
+   "why": "景区名应为百里画廊",
+   "conf": 0.9
+  },
+  {
+   "line": 128,
+   "span": "跟你面唱的",
+   "guess": "跟你面唱的",
+   "kind": "D",
+   "why": "疑为“跟你面唱”串字，语义不通",
+   "conf": 0.5
+  },
+  {
+   "line": 132,
+   "span": "冬线设计",
+   "guess": "动线设计",
+   "kind": "C",
+   "why": "动线误作冬线",
+   "conf": 0.85
+  }
+ ],
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 4,
+   "t": 48.42,
+   "old": "印尼",
+   "new": "伊犁",
+   "level": "H",
+   "valid": true,
+   "evidence": "C｜hardsub@48s「比较集中的地方正昌吉乌鲁木齐伊犁真遇上就是漫山遍野叶片带」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 14,
+   "t": 213.99,
+   "old": "印尼",
+   "new": "伊犁",
+   "level": "H",
+   "valid": true,
+   "evidence": "C｜hardsub@213s「疆的政治军事中心博尔赠拉光拉鸭胀塔城伊犁乌鲁木齐昌喆生鲁」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 15,
+   "t": 231.47,
+   "old": "印尼",
+   "new": "伊犁",
+   "level": "H",
+   "valid": true,
+   "evidence": "C｜hardsub@231s「看蓝哇哇的天乌鲁木齐伊犁阿物东尊尔塔拉克拉玛依塔城吐鲁番」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 16,
+   "t": 248.13,
+   "old": "印尼",
+   "new": "伊犁",
+   "level": "H",
+   "valid": true,
+   "evidence": "C｜hardsub@248s「就不好看了乌鲁木齐克拉玛依塔城阿物泰伊犁昌吉吐鲁番博尔场」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 23,
+   "t": 355.16,
+   "old": "印尼",
+   "new": "伊犁",
+   "level": "H",
+   "valid": true,
+   "evidence": "C｜hardsub@355s「塔现在应该挺火的啊伊犁乌鲁木齐博尔塔拉光拉玛依塔城吐鲁番」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 104,
+   "t": 1605.46,
+   "old": "印尼",
+   "new": "伊犁",
+   "level": "H",
+   "valid": true,
+   "evidence": "C｜hardsub@1605s「塔城吐鲁番昌博尔业这个不能算是一个成熟景区博尔塔拉阿勒泰」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 7,
+   "t": 101.17,
+   "old": "唐拉拉白女画廊",
+   "new": "唐布拉百里画廊",
+   "level": "H",
+   "valid": true,
+   "evidence": "C｜hardsub@101s「廊是指这段型昌喆乌鲁木齐博尔塔拉克拉玛依塔城吐鲁番阿勒泰」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 126,
+   "t": 1881.6,
+   "old": "不到玉明",
+   "new": "不到裕民",
+   "level": "H",
+   "valid": true,
+   "evidence": "C｜hardsub@1881s「鲁番野芍药红花什么的尊尔境拉克拉玛依鲁木齐阿勒泰伊犁昌吉」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 128,
+   "t": 1906.05,
+   "old": "印尼",
+   "new": "伊犁",
+   "level": "H",
+   "valid": true,
+   "evidence": "C｜hardsub@1906s「太有名了伊犁乌鲁木齐昌吉阿勒泰博尔塔拉克拉玛依塔城吐鲁番」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 79,
+   "t": 1222.23,
+   "old": "印尼",
+   "new": "伊犁",
+   "level": "H",
+   "valid": true,
+   "evidence": "C｜hardsub@1222s「死后刻石为像的传统伊犁乌鲁木齐博尔塔拉克拉玛依塔城吐鲁番」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 5,
+   "t": 67.0,
+   "old": "玄雪",
+   "new": "玄学",
+   "level": "M",
+   "valid": true,
+   "evidence": "A｜语义不通（A，conf 0.90）"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 8,
+   "t": 114.65,
+   "old": "白里画廊",
+   "new": "百里画廊",
+   "level": "H",
+   "valid": true,
+   "evidence": "C｜hardsub@114s「没有那么喧嚣昌乌鲁木齐阿物车伊犁你塔拉克拉玛依塔城吐鲁番」；全片用法：百里画廊×2 / 白里画廊×1"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 132,
+   "t": 1964.3,
+   "old": "冬线设计",
+   "new": "动线设计",
+   "level": "H",
+   "valid": true,
+   "evidence": "C｜hardsub@1964s「昌吉阿勒泰非葡萄季阿勒泰吐鲁番伊犁乌鲁木齐塔城昌吉尊尔塔」"
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+{"rule": "md", "from": "五月一号", "to": "5月1号"}
+{"rule": "big", "from": "三千七百八", "to": "3780"}
+{"rule": "big", "from": "一千万", "to": "10000000"}
+{"rule": "big", "from": "四百万", "to": "4000000"}
+{"rule": "time", "from": "四点", "to": "4点"}
+{"rule": "hundred", "from": "两三百", "to": "300"}
+{"rule": "time", "from": "一点", "to": "1点"}
+{"rule": "md", "from": "五月一号", "to": "5月1号"}
+{"rule": "big", "from": "三千七百八", "to": "3780"}
+{"rule": "hundred", "from": "一百", "to": "100"}

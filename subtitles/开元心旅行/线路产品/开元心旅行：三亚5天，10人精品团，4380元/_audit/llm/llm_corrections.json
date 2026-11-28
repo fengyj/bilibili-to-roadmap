@@ -1,0 +1,256 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "旅由",
+   "new": "理由",
+   "level": "H",
+   "evidence": "00:01 上下文列举三个理由",
+   "line": 1,
+   "t": 1.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "椰风海运",
+   "new": "椰风海韵",
+   "level": "H",
+   "evidence": "00:14 固定搭配",
+   "line": 2,
+   "t": 14.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五转酒店",
+   "new": "五钻酒店",
+   "level": "H",
+   "evidence": "00:30 烧录字幕为五钻酒店",
+   "line": 3,
+   "t": 30.89,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "结合日",
+   "new": "集合日",
+   "level": "H",
+   "evidence": "00:40 上下文为集合日",
+   "line": 4,
+   "t": 40.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五幢酒店",
+   "new": "五钻酒店",
+   "level": "H",
+   "evidence": "00:40 烧录字幕为五钻酒店",
+   "line": 4,
+   "t": 40.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "胜义海景",
+   "new": "胜意海景",
+   "level": "H",
+   "evidence": "00:40 烧录字幕为胜意海景",
+   "line": 4,
+   "t": 40.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "克双版纳",
+   "new": "西双版纳",
+   "level": "H",
+   "evidence": "00:55 地名固定写法",
+   "line": 5,
+   "t": 55.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "飞飘",
+   "new": "飞漂",
+   "level": "M",
+   "evidence": "01:10 景区项目名，疑为飞漂",
+   "line": 6,
+   "t": 70.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "硬河",
+   "new": "硬核",
+   "level": "H",
+   "evidence": "01:25 烧录字幕为硬核",
+   "line": 7,
+   "t": 85.38,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "个人品质",
+   "new": "个人体质",
+   "level": "H",
+   "evidence": "01:25 烧录字幕为个人体质",
+   "line": 7,
+   "t": 85.38,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "无支洲岛",
+   "new": "蜈支洲岛",
+   "level": "H",
+   "evidence": "02:29 景点名固定写法",
+   "line": 12,
+   "t": 149.93,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "废钱",
+   "new": "费钱",
+   "level": "H",
+   "evidence": "02:29 烧录字幕为费钱",
+   "line": 12,
+   "t": 149.93,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "浅水岸浅",
+   "new": "潜水岸潜",
+   "level": "H",
+   "evidence": "02:29 上下文为潜水项目",
+   "line": 12,
+   "t": 149.93,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "深海浅",
+   "new": "深海潜",
+   "level": "H",
+   "evidence": "02:29 潜水项目名",
+   "line": 12,
+   "t": 149.93,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "礁浅",
+   "new": "礁潜",
+   "level": "H",
+   "evidence": "02:29 潜水项目名",
+   "line": 12,
+   "t": 149.93,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "化的掉",
+   "new": "花得掉",
+   "level": "H",
+   "evidence": "02:55 烧录字幕为花得掉",
+   "line": 13,
+   "t": 175.71,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "心疼肝疼",
+   "new": "心疼肝疼",
+   "level": "L",
+   "evidence": "03:15 疑为心疼肝疼的口语表达，暂不修改",
+   "line": 14,
+   "t": 195.27,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "杀气",
+   "new": "撒气",
+   "level": "H",
+   "evidence": "03:31 烧录字幕为撒气",
+   "line": 15,
+   "t": 211.17,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "无支洲岛",
+   "new": "蜈支洲岛",
+   "level": "H",
+   "evidence": "03:42 景点名固定写法",
+   "line": 16,
+   "t": 222.53,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "南山佛教文化院",
+   "new": "南山佛教文化苑",
+   "level": "M",
+   "evidence": "03:59 景区标准名称为南山佛教文化苑",
+   "line": 17,
+   "t": 239.79,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "打石头",
+   "new": "大石头",
+   "level": "M",
+   "evidence": "04:24 天涯海角以巨石闻名",
+   "line": 19,
+   "t": 264.91,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "吴支州",
+   "new": "蜈支洲",
+   "level": "H",
+   "evidence": "04:47 景点名固定写法",
+   "line": 21,
+   "t": 287.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "疯团",
+   "new": "封团",
+   "level": "M",
+   "evidence": "05:39 上下文为团队名额已满",
+   "line": 25,
+   "t": 339.63,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "许多福亲",
+   "new": "许多附近",
+   "level": "L",
+   "evidence": "05:39 疑为附近，拿不准",
+   "line": 25,
+   "t": 339.63,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "贵阳八",
+   "new": "贵阳吧",
+   "level": "M",
+   "evidence": "05:59 语气词，疑为吧",
+   "line": 26,
+   "t": 359.63,
+   "valid": true
+  }
+ ]
+}

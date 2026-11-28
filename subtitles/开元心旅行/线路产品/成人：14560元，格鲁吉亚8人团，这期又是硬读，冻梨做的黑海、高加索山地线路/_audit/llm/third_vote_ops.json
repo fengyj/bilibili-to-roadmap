@@ -1,0 +1,16 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "俯瞰蒂比利",
+   "new": "俯瞰第比利",
+   "level": "H",
+   "evidence": "第三票：烧录「俯瞰第比利」全片 3 次 / ASR「俯瞰蒂比利」1 次",
+   "line": 49,
+   "t": 734.57,
+   "valid": true
+  }
+ ],
+ "pairs": 9,
+ "asr_confirmed": 1
+}

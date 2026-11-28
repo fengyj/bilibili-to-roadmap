@@ -1,0 +1,7 @@
+{"rule": "year2", "from": "两三年", "to": "23年"}
+{"rule": "year2", "from": "一五年", "to": "15年"}
+{"rule": "time", "from": "一点", "to": "1点"}
+{"rule": "big", "from": "一千零八十七", "to": "1087"}
+{"rule": "hundred", "from": "六百", "to": "600"}
+{"rule": "big", "from": "一千", "to": "1000"}
+{"rule": "year2", "from": "八五年", "to": "85年"}

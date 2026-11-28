@@ -1,0 +1,349 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "五天四转酒店",
+   "new": "五天四钻酒店",
+   "level": "H",
+   "evidence": "00:14 与烧录字幕一致，钻级酒店",
+   "line": 2,
+   "t": 14.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五转的酒店",
+   "new": "五钻的酒店",
+   "level": "H",
+   "evidence": "00:14 钻级酒店",
+   "line": 2,
+   "t": 14.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四转小几",
+   "new": "四钻小几",
+   "level": "M",
+   "evidence": "00:14 钻级酒店",
+   "line": 2,
+   "t": 14.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "半度驾式",
+   "new": "半度假式",
+   "level": "H",
+   "evidence": "00:46 烧录字幕为半度假式",
+   "line": 5,
+   "t": 46.3,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "浆板",
+   "new": "桨板",
+   "level": "H",
+   "evidence": "01:15 水上项目桨板",
+   "line": 7,
+   "t": 75.99,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "明光盛意酒店",
+   "new": "明光胜意酒店",
+   "level": "H",
+   "evidence": "01:25 烧录字幕为明光胜意酒店",
+   "line": 8,
+   "t": 85.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "携城五段",
+   "new": "携程五钻",
+   "level": "M",
+   "evidence": "01:25 携程平台五钻酒店",
+   "line": 8,
+   "t": 85.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "家浪河",
+   "new": "嘉浪河",
+   "level": "H",
+   "evidence": "01:41 烧录字幕为嘉浪河",
+   "line": 9,
+   "t": 101.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "江板",
+   "new": "桨板",
+   "level": "H",
+   "evidence": "01:41 水上项目桨板",
+   "line": 9,
+   "t": 101.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "闹钟",
+   "new": "闹中",
+   "level": "H",
+   "evidence": "01:58 闹中取静",
+   "line": 10,
+   "t": 118.72,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "水上山污",
+   "new": "水上项目",
+   "level": "M",
+   "evidence": "01:58 上下文为水上项目乐趣",
+   "line": 10,
+   "t": 118.72,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "亲自体验",
+   "new": "亲子体验",
+   "level": "H",
+   "evidence": "02:13 上下文为亲子体验",
+   "line": 11,
+   "t": 133.34,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "黄警局",
+   "new": "黄景瑜",
+   "level": "H",
+   "evidence": "02:44 演员名，烧录字幕为黄景瑜",
+   "line": 13,
+   "t": 164.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "都是五段",
+   "new": "都是五钻",
+   "level": "H",
+   "evidence": "03:14 钻级酒店",
+   "line": 15,
+   "t": 194.9,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三转的",
+   "new": "三钻的",
+   "level": "H",
+   "evidence": "03:14 钻级酒店",
+   "line": 15,
+   "t": 194.9,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "比基尼张汴",
+   "new": "比基尼沙滩",
+   "level": "L",
+   "evidence": "03:35 疑为沙滩，拿不准",
+   "line": 16,
+   "t": 215.09,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "买个月酒",
+   "new": "买个啤酒",
+   "level": "L",
+   "evidence": "03:51 疑为啤酒，拿不准",
+   "line": 17,
+   "t": 231.48,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "龙苑咖啡庄园",
+   "new": "隆苑咖啡庄园",
+   "level": "M",
+   "evidence": "04:11 兴隆隆苑咖啡庄园",
+   "line": 18,
+   "t": 251.71,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "取景记",
+   "new": "取景地",
+   "level": "H",
+   "evidence": "04:11 取景地",
+   "line": 18,
+   "t": 251.71,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "做两者糕",
+   "new": "做娘惹糕",
+   "level": "M",
+   "evidence": "04:27 南洋娘惹糕",
+   "line": 19,
+   "t": 267.81,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "圣尼海景酒店",
+   "new": "圣妮海景酒店",
+   "level": "L",
+   "evidence": "04:27 酒店名拿不准",
+   "line": 19,
+   "t": 267.81,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "一个终端的五段",
+   "new": "一个中端的五钻",
+   "level": "M",
+   "evidence": "04:27 中端五钻酒店",
+   "line": 19,
+   "t": 267.81,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "疍家鱼排",
+   "new": "疍家鱼排",
+   "level": "L",
+   "evidence": "04:47 原文如此，仅标记",
+   "line": 20,
+   "t": 287.9,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "黄河湾",
+   "new": "后海湾",
+   "level": "M",
+   "evidence": "05:20 陵水后海湾冲浪点",
+   "line": 22,
+   "t": 320.32,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "亚诺达",
+   "new": "呀诺达",
+   "level": "H",
+   "evidence": "06:31 标准写法呀诺达",
+   "line": 26,
+   "t": 391.12,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "飞漂布尼站道",
+   "new": "飞漂布尼栈道",
+   "level": "L",
+   "evidence": "06:31 疑为栈道，拿不准",
+   "line": 26,
+   "t": 391.12,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "江板",
+   "new": "桨板",
+   "level": "H",
+   "evidence": "07:03 水上项目桨板",
+   "line": 29,
+   "t": 423.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "邓家鱼排",
+   "new": "疍家鱼排",
+   "level": "H",
+   "evidence": "07:03 疍家鱼排",
+   "line": 29,
+   "t": 423.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "羊乳糕",
+   "new": "椰乳糕",
+   "level": "L",
+   "evidence": "07:03 疑为椰乳糕，拿不准",
+   "line": 29,
+   "t": 423.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "养路达",
+   "new": "呀诺达",
+   "level": "H",
+   "evidence": "07:03 标准写法呀诺达",
+   "line": 29,
+   "t": 423.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五段酒店",
+   "new": "五钻酒店",
+   "level": "H",
+   "evidence": "07:22 钻级酒店",
+   "line": 30,
+   "t": 442.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "烧明成人风团",
+   "new": "说明成人拼团",
+   "level": "L",
+   "evidence": "07:22 疑为拼团，拿不准",
+   "line": 30,
+   "t": 442.79,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "单价预排",
+   "new": "疍家鱼排",
+   "level": "M",
+   "evidence": "07:22 上下文为疍家鱼排中餐",
+   "line": 30,
+   "t": 442.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "庆庆",
+   "new": "国庆",
+   "level": "H",
+   "evidence": "07:38 烧录字幕为国庆",
+   "line": 31,
+   "t": 458.45,
+   "valid": true
+  }
+ ]
+}

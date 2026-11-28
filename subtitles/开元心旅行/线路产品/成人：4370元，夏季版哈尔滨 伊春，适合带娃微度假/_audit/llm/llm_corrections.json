@@ -1,0 +1,339 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "尔尔。滨",
+   "new": "哈尔滨",
+   "level": "H",
+   "evidence": "00:00 上下文与英文均指哈尔滨",
+   "line": 1,
+   "t": 0.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "风团",
+   "new": "封团",
+   "level": "H",
+   "evidence": "00:00 满12名成人封团",
+   "line": 1,
+   "t": 0.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "发生日期",
+   "new": "发团日期",
+   "level": "H",
+   "evidence": "00:00 英文departure dates",
+   "line": 1,
+   "t": 0.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "周处",
+   "new": "周二",
+   "level": "H",
+   "evidence": "00:00 英文Tuesdays",
+   "line": 1,
+   "t": 0.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "兴安安岭",
+   "new": "小兴安岭",
+   "level": "H",
+   "evidence": "00:13 标准写法小兴安岭",
+   "line": 2,
+   "t": 13.91,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "伊春村",
+   "new": "伊春",
+   "level": "M",
+   "evidence": "00:13 多字村",
+   "line": 2,
+   "t": 13.91,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "伊村",
+   "new": "伊春",
+   "level": "H",
+   "evidence": "00:28 同音误写",
+   "line": 3,
+   "t": 28.67,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "中国的林都",
+   "new": "中国的林都",
+   "level": "L",
+   "evidence": "00:28 林都指伊春，此处疑漏字",
+   "line": 3,
+   "t": 28.67,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "立百酒店",
+   "new": "丽柏酒店",
+   "level": "H",
+   "evidence": "00:57 烧录字幕为丽柏酒店",
+   "line": 5,
+   "t": 57.16,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "c九",
+   "new": "C9",
+   "level": "H",
+   "evidence": "01:11 C9高校联盟",
+   "line": 6,
+   "t": 71.74,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "繁御基地",
+   "new": "繁育基地",
+   "level": "H",
+   "evidence": "01:58 东北虎繁育基地",
+   "line": 9,
+   "t": 118.39,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "氢气遍天下",
+   "new": "亲戚遍天下",
+   "level": "H",
+   "evidence": "01:58 烧录字幕为亲戚遍天下",
+   "line": 9,
+   "t": 118.39,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "傲埋汰",
+   "new": "二埋汰",
+   "level": "H",
+   "evidence": "02:29 烧录字幕为二埋汰",
+   "line": 11,
+   "t": 149.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "虎灵园",
+   "new": "虎林园",
+   "level": "H",
+   "evidence": "02:45 东北虎林园",
+   "line": 12,
+   "t": 165.42,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "虎陵园",
+   "new": "虎林园",
+   "level": "H",
+   "evidence": "03:16 东北虎林园",
+   "line": 14,
+   "t": 196.08,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "玉生区",
+   "new": "伊春市区",
+   "level": "M",
+   "evidence": "03:45 疑为伊春市区",
+   "line": 16,
+   "t": 225.31,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "越南山度假酒店",
+   "new": "越橘山度假酒店",
+   "level": "L",
+   "evidence": "03:45 疑为越橘山",
+   "line": 16,
+   "t": 225.31,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "北城乡",
+   "new": "北沉香",
+   "level": "H",
+   "evidence": "03:59 下文均作北沉香",
+   "line": 17,
+   "t": 239.45,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五爱森林",
+   "new": "五A森林",
+   "level": "M",
+   "evidence": "05:00 疑为5A级森林景区",
+   "line": 21,
+   "t": 300.23,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "植物院",
+   "new": "植物园",
+   "level": "H",
+   "evidence": "05:16 景区板块名",
+   "line": 22,
+   "t": 316.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "养巴长螂",
+   "new": "氧吧长廊",
+   "level": "H",
+   "evidence": "05:33 下文氧吧长廊",
+   "line": 23,
+   "t": 333.21,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "长螂",
+   "new": "长廊",
+   "level": "H",
+   "evidence": "05:33 氧吧长廊",
+   "line": 23,
+   "t": 333.21,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "临海其石",
+   "new": "林海奇石",
+   "level": "H",
+   "evidence": "06:36 汤旺河林海奇石景区",
+   "line": 27,
+   "t": 396.9,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "宁海",
+   "new": "林海",
+   "level": "H",
+   "evidence": "06:36 林海",
+   "line": 27,
+   "t": 396.9,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "汤望九星山真月宾馆",
+   "new": "汤旺河九鑫山珍酒店",
+   "level": "L",
+   "evidence": "06:36 疑为汤旺河九鑫山珍酒店",
+   "line": 27,
+   "t": 396.9,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "枫林自在乡里",
+   "new": "枫林自在乡里",
+   "level": "L",
+   "evidence": "07:53 民宿名待核",
+   "line": 32,
+   "t": 473.24,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "路西牧场",
+   "new": "鹿溪牧场",
+   "level": "M",
+   "evidence": "09:03 下文露西/鹿溪",
+   "line": 37,
+   "t": 543.23,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "怪鹿",
+   "new": "梅花鹿",
+   "level": "M",
+   "evidence": "09:18 疑为梅花鹿",
+   "line": 38,
+   "t": 558.45,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "一级密合",
+   "new": "依吉密河",
+   "level": "H",
+   "evidence": "09:34 依吉密河漂流",
+   "line": 39,
+   "t": 574.15,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "铁力线",
+   "new": "铁力市",
+   "level": "H",
+   "evidence": "09:34 铁力市",
+   "line": 39,
+   "t": 574.15,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "一兴安岭",
+   "new": "小兴安岭",
+   "level": "H",
+   "evidence": "09:49 小兴安岭第一漂",
+   "line": 40,
+   "t": 589.85,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "失胜率",
+   "new": "湿身率",
+   "level": "H",
+   "evidence": "10:05 漂流打水仗湿身",
+   "line": 41,
+   "t": 605.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四转",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "10:20 酒店四钻",
+   "line": 42,
+   "t": 620.23,
+   "valid": true
+  }
+ ]
+}

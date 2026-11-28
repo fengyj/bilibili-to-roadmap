@@ -1,0 +1,12 @@
+{"rule": "big", "from": "七千七百八", "to": "7780"}
+{"rule": "hundred", "from": "六百", "to": "600"}
+{"rule": "hundred", "from": "五百七十", "to": "570"}
+{"rule": "time", "from": "九点半", "to": "9点半"}
+{"rule": "approx2", "from": "一两", "to": "1-2"}
+{"rule": "big", "from": "四十万", "to": "400000"}
+{"rule": "hundred", "from": "一百", "to": "100"}
+{"rule": "approx2", "from": "七八", "to": "7-8"}
+{"rule": "road", "from": "七六五", "to": "765"}
+{"rule": "big", "from": "一千八百", "to": "1800"}
+{"rule": "md", "from": "六月一号", "to": "6月1号"}
+{"rule": "approx2", "from": "四五", "to": "4-5"}

@@ -1,0 +1,297 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "交通半岛",
+   "new": "胶东半岛",
+   "level": "H",
+   "evidence": "00:00 山东半岛旧称胶东半岛，与青岛威海烟台并列",
+   "line": 1,
+   "t": 0.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小保藏地",
+   "new": "小宝藏地",
+   "level": "H",
+   "evidence": "00:16 保藏为宝藏同音误写",
+   "line": 2,
+   "t": 16.75,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "海水渔场",
+   "new": "海水浴场",
+   "level": "H",
+   "evidence": "00:16 浴场与渔场同音，上下文为沙滩浴场",
+   "line": 2,
+   "t": 16.75,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "海水渔场",
+   "new": "海水浴场",
+   "level": "H",
+   "evidence": "00:31 同上，浴场误作渔场",
+   "line": 3,
+   "t": 31.25,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "充洗",
+   "new": "冲洗",
+   "level": "H",
+   "evidence": "01:05 冲洗淋浴为固定搭配",
+   "line": 5,
+   "t": 65.68,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "拉布海",
+   "new": "LOVE海",
+   "level": "M",
+   "evidence": "01:05 烧录字幕作LOVE海，音译误写",
+   "line": 5,
+   "t": 65.68,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "亲紫",
+   "new": "亲子",
+   "level": "H",
+   "evidence": "01:21 亲子游语境，紫为子同音误写",
+   "line": 6,
+   "t": 81.74,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "干海园",
+   "new": "赶海园",
+   "level": "H",
+   "evidence": "01:56 赶海园为固定景点类型",
+   "line": 8,
+   "t": 116.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "抗倭前线版",
+   "new": "抗倭前线",
+   "level": "M",
+   "evidence": "01:56 版为衍字，疑听误",
+   "line": 8,
+   "t": 116.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "津鄂",
+   "new": "惊愕",
+   "level": "M",
+   "evidence": "02:29 惊愕的饭店老板，津鄂为同音误写",
+   "line": 10,
+   "t": 149.66,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "这个药吃",
+   "new": "这个要吃",
+   "level": "H",
+   "evidence": "02:29 要吃为应该吃，药为要同音误写",
+   "line": 10,
+   "t": 149.66,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "清煮",
+   "new": "亲子",
+   "level": "H",
+   "evidence": "03:03 适合亲子，清煮为亲子同音误写",
+   "line": 12,
+   "t": 183.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "人家台",
+   "new": "任家台",
+   "level": "H",
+   "evidence": "03:03 标准写法任家台，与李家台并列",
+   "line": 12,
+   "t": 183.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "南山",
+   "new": "岚山",
+   "level": "M",
+   "evidence": "03:03 岚山为日照辖区，南山为同音误写",
+   "line": 12,
+   "t": 183.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "赶海员",
+   "new": "赶海园",
+   "level": "H",
+   "evidence": "03:37 赶海园为景点名，员为园同音误写",
+   "line": 14,
+   "t": 217.71,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "万宝万宝赶海员",
+   "new": "万宝赶海园",
+   "level": "M",
+   "evidence": "03:56 赶海员应为赶海园，重复为口语",
+   "line": 15,
+   "t": 236.32,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "世帆赛基地",
+   "new": "世帆赛基地",
+   "level": "L",
+   "evidence": "04:52 标准写法为世帆赛基地，此处疑漏字",
+   "line": 20,
+   "t": 292.6,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "蓝底的船",
+   "new": "蓝底的船",
+   "level": "L",
+   "evidence": "05:28 疑为缆底/蓝底，拿不准",
+   "line": 23,
+   "t": 328.67,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "日种海洋生物",
+   "new": "各种海洋生物",
+   "level": "M",
+   "evidence": "06:00 日为各同音误写",
+   "line": 26,
+   "t": 360.92,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "就夏天而演",
+   "new": "就夏天而言",
+   "level": "H",
+   "evidence": "06:16 而言误作而演",
+   "line": 27,
+   "t": 376.78,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "东怡",
+   "new": "东夷",
+   "level": "H",
+   "evidence": "06:33 东夷小镇，怡为夷同音误写",
+   "line": 28,
+   "t": 393.46,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "人家台",
+   "new": "任家台",
+   "level": "H",
+   "evidence": "06:33 任家台标准写法",
+   "line": 28,
+   "t": 393.46,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五连",
+   "new": "五莲",
+   "level": "H",
+   "evidence": "06:48 五莲县标准写法",
+   "line": 29,
+   "t": 408.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五连山",
+   "new": "五莲山",
+   "level": "H",
+   "evidence": "06:48 五莲山标准写法",
+   "line": 29,
+   "t": 408.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五连山",
+   "new": "五莲山",
+   "level": "H",
+   "evidence": "07:09 五莲山标准写法",
+   "line": 30,
+   "t": 429.48,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "举国",
+   "new": "莒国",
+   "level": "H",
+   "evidence": "07:59 莒国都城，举为莒同音误写",
+   "line": 33,
+   "t": 479.21,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "西鲁大地",
+   "new": "齐鲁大地",
+   "level": "M",
+   "evidence": "07:59 齐鲁大地为固定说法",
+   "line": 33,
+   "t": 479.21,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "温馨雕龙",
+   "new": "文心雕龙",
+   "level": "H",
+   "evidence": "07:59 刘勰著《文心雕龙》，温馨为文心同音误写",
+   "line": 33,
+   "t": 479.21,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "刘协",
+   "new": "刘勰",
+   "level": "H",
+   "evidence": "07:59 《文心雕龙》作者刘勰，协为勰同音误写",
+   "line": 33,
+   "t": 479.21,
+   "valid": true
+  }
+ ]
+}

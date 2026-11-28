@@ -1,0 +1,6 @@
+{"op": "replace-row-span", "line": 4, "t": 45.69, "old": "独护", "new": "独库", "level": "H", "valid": true, "evidence": "C｜hardsub@45s「别介绍不同的玩法根据独库公路是否开通分成了4月下旬到5月」", "applied_at": 4, "occurrences": 1}
+{"op": "replace-row-span", "line": 5, "t": 63.53, "old": "独护公路", "new": "独库公路", "level": "H", "valid": true, "evidence": "C｜hardsub@63s「又根据草原绿的先后顺序分成了5月15号前和5月15号以后」", "applied_at": 5, "occurrences": 1}
+{"op": "replace-row-span", "line": 8, "t": 115.34, "old": "老黄瓜双地切", "new": "老黄瓜刷绿漆", "level": "H", "valid": true, "evidence": "A｜hardsub@115s「过多的可以去还有那个那拉提湿地公园离这个地方一百多公里吧」", "applied_at": 8, "occurrences": 1}
+{"op": "replace-row-span", "line": 14, "t": 206.65, "old": "会远", "new": "惠远", "level": "H", "valid": true, "evidence": "C｜hardsub@206s「可能更愿意去看蓝哇哇的天绿油油的草刚才介绍的这个小环线上」；全片用法：惠远×3 / 会远×1", "applied_at": 14, "occurrences": 1}
+{"op": "replace-row-span", "line": 16, "t": 234.71, "old": "赛尼木湖", "new": "赛里木湖", "level": "H", "valid": true, "evidence": "C｜hardsub@234s「犁的中每年都会有客户问我说我要去新疆伊犁的那个什么什么湖」", "applied_at": 16, "occurrences": 1}
+{"op": "replace-row-span", "line": 33, "t": 464.34, "old": "赛尼木湖", "new": "赛里木湖", "level": "H", "valid": true, "evidence": "同形扩散（赛尼木湖×2 → 赛里木湖×11，源自行 16）", "applied_at": 33, "occurrences": 1}

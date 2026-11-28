@@ -1,0 +1,206 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "探望和宁海奇石",
+   "new": "汤旺河林海奇石",
+   "level": "H",
+   "evidence": "00:00 烧录字幕与英文均作汤旺河林海奇石景区",
+   "line": 1,
+   "t": 0.05,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "瓦兰沟",
+   "new": "茅兰沟",
+   "level": "H",
+   "evidence": "00:58 烧录字幕作茅兰沟森林公园",
+   "line": 5,
+   "t": 58.75,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "溪牛",
+   "new": "溪流",
+   "level": "H",
+   "evidence": "00:58 沟谷型景观有溪流有森林",
+   "line": 5,
+   "t": 58.75,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五陵国家森林公园",
+   "new": "五营国家森林公园",
+   "level": "H",
+   "evidence": "01:43 烧录字幕与英文均作五营",
+   "line": 8,
+   "t": 103.43,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "枫林自然保护区",
+   "new": "丰林自然保护区",
+   "level": "M",
+   "evidence": "01:43 五营毗邻丰林保护区，音近误写",
+   "line": 8,
+   "t": 103.43,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "九峰山养心谷",
+   "new": "九峰山养溪谷",
+   "level": "M",
+   "evidence": "02:44 标准名作养溪谷",
+   "line": 12,
+   "t": 164.47,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "新兴国家湿地公园",
+   "new": "新青国家湿地公园",
+   "level": "H",
+   "evidence": "04:01 下文新青白头鹤，烧录字幕作新青",
+   "line": 17,
+   "t": 241.38,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "回龙观国家森林公园",
+   "new": "回龙湾国家森林公园",
+   "level": "M",
+   "evidence": "05:02 伊春景点为回龙湾，音近误写",
+   "line": 21,
+   "t": 302.68,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "骁龙山",
+   "new": "小兴安岭",
+   "level": "L",
+   "evidence": "05:02 疑为小兴安岭某景区，拿不准",
+   "line": 21,
+   "t": 302.68,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "路西牧场",
+   "new": "鹿溪牧场",
+   "level": "H",
+   "evidence": "06:13 上文作鹿溪牧场",
+   "line": 27,
+   "t": 373.45,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "峰岩山寨",
+   "new": "峰岩山寨",
+   "level": "L",
+   "evidence": "06:44 疑似寨名有误，拿不准",
+   "line": 29,
+   "t": 404.49,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "依吉密河",
+   "new": "依吉密河",
+   "level": "L",
+   "evidence": "08:16 漂流名疑似有误，拿不准",
+   "line": 35,
+   "t": 496.01,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "环兰公路",
+   "new": "环兰公路",
+   "level": "L",
+   "evidence": "08:30 疑为环库公路或环兰公路，拿不准",
+   "line": 36,
+   "t": 510.96,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "环览公路",
+   "new": "环兰公路",
+   "level": "M",
+   "evidence": "08:30 同上一条，前后写法不一致",
+   "line": 36,
+   "t": 510.96,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "铜山公路",
+   "new": "同三公路",
+   "level": "M",
+   "evidence": "09:17 同江至三亚公路，音近误写",
+   "line": 39,
+   "t": 557.32,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "街津口菏泽旅游区",
+   "new": "街津口赫哲旅游区",
+   "level": "H",
+   "evidence": "09:17 赫哲族，音近误写",
+   "line": 39,
+   "t": 557.32,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "菏泽是渔利民族",
+   "new": "赫哲是渔猎民族",
+   "level": "H",
+   "evidence": "09:36 赫哲族渔猎民族",
+   "line": 40,
+   "t": 576.98,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "富河打最北端",
+   "new": "漠河是最北端",
+   "level": "M",
+   "evidence": "09:51 上文漠河，音近误写",
+   "line": 41,
+   "t": 591.91,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "黑瞎子岛",
+   "new": "黑瞎子岛",
+   "level": "L",
+   "evidence": "10:07 岛名疑似有误，拿不准",
+   "line": 42,
+   "t": 607.39,
+   "valid": false,
+   "reject_reason": "空或未变"
+  }
+ ]
+}

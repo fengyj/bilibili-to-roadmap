@@ -1,0 +1,14 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 25,
+   "t": 389.79,
+   "old": "迢迢",
+   "new": "超超",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@403s「值得千里超超跑一趟」"
+  }
+ ]
+}

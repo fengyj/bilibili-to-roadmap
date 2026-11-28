@@ -1,0 +1,287 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "三黄寨",
+   "new": "三皇寨",
+   "level": "H",
+   "evidence": "00:27 嵩山景点标准名，烧录字幕亦作三皇寨",
+   "line": 3,
+   "t": 27.95,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "苏色牙",
+   "new": "书册崖",
+   "level": "M",
+   "evidence": "00:27 三皇寨标志性景观，后文作苏侧崖/苏舍崖",
+   "line": 3,
+   "t": 27.95,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "博建酒店",
+   "new": "铂见酒店",
+   "level": "H",
+   "evidence": "00:42 烧录字幕作铂见酒店",
+   "line": 4,
+   "t": 42.32,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "北芒山",
+   "new": "北邙山",
+   "level": "H",
+   "evidence": "01:11 洛阳邙山标准写法",
+   "line": 6,
+   "t": 71.18,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "毒蛇，那大佛",
+   "new": "卢舍那大佛",
+   "level": "H",
+   "evidence": "02:11 龙门石窟卢舍那大佛",
+   "line": 10,
+   "t": 131.12,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "俯瞰，你们",
+   "new": "佛龛里面",
+   "level": "M",
+   "evidence": "02:41 上下文指佛龛灯光",
+   "line": 12,
+   "t": 161.44,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "万看石壁",
+   "new": "万龛石壁",
+   "level": "M",
+   "evidence": "02:54 烧录字幕作万石壁车，疑为万龛石壁",
+   "line": 13,
+   "t": 174.96,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "死柜",
+   "new": "四钻",
+   "level": "M",
+   "evidence": "03:23 与三段/三钻并列，指酒店钻级",
+   "line": 15,
+   "t": 203.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "少师山",
+   "new": "少室山",
+   "level": "H",
+   "evidence": "03:38 少林寺所在少室山",
+   "line": 16,
+   "t": 218.02,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三黄寨",
+   "new": "三皇寨",
+   "level": "H",
+   "evidence": "04:58 同上",
+   "line": 22,
+   "t": 298.82,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "少始山",
+   "new": "少室山",
+   "level": "H",
+   "evidence": "04:58 同上",
+   "line": 22,
+   "t": 298.82,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "苏侧崖",
+   "new": "书册崖",
+   "level": "M",
+   "evidence": "05:14 同苏色牙",
+   "line": 23,
+   "t": 314.04,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "灶山运动",
+   "new": "造山运动",
+   "level": "H",
+   "evidence": "05:14 地质术语造山运动",
+   "line": 23,
+   "t": 314.04,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "苏舍崖",
+   "new": "书册崖",
+   "level": "M",
+   "evidence": "05:29 同上",
+   "line": 24,
+   "t": 329.77,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "邵始山",
+   "new": "少室山",
+   "level": "H",
+   "evidence": "05:29 同上",
+   "line": 24,
+   "t": 329.77,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "双城索道",
+   "new": "双程索道",
+   "level": "M",
+   "evidence": "05:29 往返双程索道",
+   "line": 24,
+   "t": 329.77,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "登峰的浇盖烧饼",
+   "new": "登封的焦盖烧饼",
+   "level": "M",
+   "evidence": "05:44 登封焦盖烧饼",
+   "line": 25,
+   "t": 344.63,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "仙城三段",
+   "new": "许昌三钻",
+   "level": "M",
+   "evidence": "06:30 许昌三钻酒店",
+   "line": 28,
+   "t": 390.25,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "宇州西提酒店",
+   "new": "禹州希提酒店",
+   "level": "L",
+   "evidence": "06:30 禹州酒店名，拿不准",
+   "line": 28,
+   "t": 390.25,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "万岁山五峡城",
+   "new": "万岁山武侠城",
+   "level": "H",
+   "evidence": "06:45 开封万岁山武侠城",
+   "line": 29,
+   "t": 405.29,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "万泉山",
+   "new": "万岁山",
+   "level": "H",
+   "evidence": "06:45 同上",
+   "line": 29,
+   "t": 405.29,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "圈坑",
+   "new": "权衡",
+   "level": "M",
+   "evidence": "06:45 再三权衡",
+   "line": 29,
+   "t": 405.29,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "漳泽端",
+   "new": "张择端",
+   "level": "H",
+   "evidence": "06:45 清明上河图作者张择端",
+   "line": 29,
+   "t": 405.29,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "岳飞枪巧小梁王",
+   "new": "岳飞枪挑小梁王",
+   "level": "H",
+   "evidence": "07:00 清明上河园演出名",
+   "line": 30,
+   "t": 420.13,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "演城大捷",
+   "new": "郾城大捷",
+   "level": "H",
+   "evidence": "07:00 岳飞郾城大捷",
+   "line": 30,
+   "t": 420.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三转",
+   "new": "三钻",
+   "level": "M",
+   "evidence": "08:14 酒店三钻",
+   "line": 35,
+   "t": 494.2,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "拌水席",
+   "new": "洛阳水席",
+   "level": "M",
+   "evidence": "08:14 洛阳水席",
+   "line": 35,
+   "t": 494.2,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "清源",
+   "new": "清园",
+   "level": "M",
+   "evidence": "08:28 清明上河园简称清园",
+   "line": 36,
+   "t": 508.8,
+   "valid": true
+  }
+ ]
+}

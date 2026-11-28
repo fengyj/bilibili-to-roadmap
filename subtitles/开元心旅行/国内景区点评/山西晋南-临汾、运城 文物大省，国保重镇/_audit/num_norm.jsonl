@@ -1,0 +1,5 @@
+{"rule": "hundred", "from": "三五百", "to": "500"}
+{"rule": "big", "from": "一千", "to": "1000"}
+{"rule": "big", "from": "三千", "to": "3000"}
+{"rule": "big", "from": "五千", "to": "5000"}
+{"rule": "year2", "from": "九七年", "to": "97年"}

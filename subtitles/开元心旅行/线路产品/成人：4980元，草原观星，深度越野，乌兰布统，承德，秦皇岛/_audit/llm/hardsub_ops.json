@@ -1,0 +1,14 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 13,
+   "t": 172.94,
+   "old": "向",
+   "new": "像",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@189s「整个地貌像中国版图的缩影」"
+  }
+ ]
+}

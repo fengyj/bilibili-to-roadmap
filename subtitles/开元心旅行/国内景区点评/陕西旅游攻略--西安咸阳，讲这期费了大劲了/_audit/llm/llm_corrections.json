@@ -1,0 +1,128 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "表表面",
+   "new": "biangbiang面",
+   "level": "M",
+   "evidence": "00:26 上下文列举西安小吃，疑为biangbiang面",
+   "line": 3,
+   "t": 26.01,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "赵康明",
+   "new": "赵康民",
+   "level": "M",
+   "evidence": "00:55 临潼区博物馆原馆长名为赵康民",
+   "line": 5,
+   "t": 55.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "年票遗址公园",
+   "new": "原票遗址公园",
+   "level": "L",
+   "evidence": "01:12 疑为'原'字误识，语义待画面确认",
+   "line": 6,
+   "t": 72.94,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "种在元明清",
+   "new": "重在元明清",
+   "level": "H",
+   "evidence": "01:44 与烧录字幕'重在元明清'一致",
+   "line": 8,
+   "t": 104.0,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "种在秦汉唐",
+   "new": "重在秦汉唐",
+   "level": "H",
+   "evidence": "01:44 与烧录字幕'重在秦汉唐'一致",
+   "line": 8,
+   "t": 104.0,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "钟南山",
+   "new": "终南山",
+   "level": "H",
+   "evidence": "07:14 标准写法为终南山，前文已出现",
+   "line": 29,
+   "t": 434.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "钟南山",
+   "new": "终南山",
+   "level": "H",
+   "evidence": "07:35 同上，隐士文化指终南山",
+   "line": 30,
+   "t": 455.37,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "这里结构",
+   "new": "地质结构",
+   "level": "M",
+   "evidence": "09:48 上下文讲翠华山山崩地貌，疑为地质结构",
+   "line": 39,
+   "t": 588.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "有卫星的霍去病",
+   "new": "有卫青的霍去病",
+   "level": "M",
+   "evidence": "11:37 茂陵陪葬墓为卫青、霍去病，疑听错",
+   "line": 46,
+   "t": 697.5,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "被武则天葬杀",
+   "new": "被武则天杖杀",
+   "level": "M",
+   "evidence": "12:08 懿德太子李重润被武则天杖杀",
+   "line": 48,
+   "t": 728.45,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "以显复位",
+   "new": "中宗复位",
+   "level": "M",
+   "evidence": "12:08 唐中宗复位后追封，疑听错",
+   "line": 48,
+   "t": 728.45,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "到啾啾",
+   "new": "到渠首",
+   "level": "L",
+   "evidence": "12:44 疑为郑国渠渠首，语义待确认",
+   "line": 51,
+   "t": 764.82,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  }
+ ]
+}

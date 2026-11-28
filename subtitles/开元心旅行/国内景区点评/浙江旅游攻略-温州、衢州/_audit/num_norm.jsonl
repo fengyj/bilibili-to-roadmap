@@ -1,0 +1,14 @@
+{"rule": "approx2", "from": "四五", "to": "4-5"}
+{"rule": "year2", "from": "三五年", "to": "35年"}
+{"rule": "hundred", "from": "两百七十二", "to": "272"}
+{"rule": "approx2", "from": "四五", "to": "4-5"}
+{"rule": "approx_duo", "from": "一百多", "to": "100多"}
+{"rule": "approx_duo", "from": "八百多", "to": "800多"}
+{"rule": "hundred", "from": "五百", "to": "500"}
+{"rule": "hundred", "from": "三百", "to": "300"}
+{"rule": "md", "from": "四月一号", "to": "4月1号"}
+{"rule": "approx_duo", "from": "七百多", "to": "700多"}
+{"rule": "hundred", "from": "一百六十八", "to": "168"}
+{"rule": "year2", "from": "八三年", "to": "83年"}
+{"rule": "hundred", "from": "一百四十二", "to": "142"}
+{"rule": "hundred", "from": "五百", "to": "500"}

@@ -1,0 +1,234 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "极度贫级",
+   "new": "极度贫瘠",
+   "level": "H",
+   "evidence": "00:16 与烧录字幕",
+   "line": 2,
+   "t": 16.58,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "湖上申明月",
+   "new": "湖上升明月",
+   "level": "H",
+   "evidence": "00:53 烧录字幕作湖上升明月",
+   "line": 4,
+   "t": 53.39,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "湖上申明月",
+   "new": "湖上升明月",
+   "level": "H",
+   "evidence": "00:53 同上",
+   "line": 4,
+   "t": 53.39,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "和泉农庄",
+   "new": "禾泉农庄",
+   "level": "H",
+   "evidence": "00:53 烧录字幕作未泉农庄，实为禾泉农庄",
+   "line": 4,
+   "t": 53.39,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "九华山硬河",
+   "new": "九华山",
+   "level": "H",
+   "evidence": "02:06 硬河为衍字误识",
+   "line": 8,
+   "t": 126.7,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "得道高深",
+   "new": "得道高僧",
+   "level": "H",
+   "evidence": "02:46 高深应为高僧",
+   "line": 11,
+   "t": 166.74,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "中药方面",
+   "new": "宗教方面",
+   "level": "H",
+   "evidence": "02:46 中药为宗教误识",
+   "line": 11,
+   "t": 166.74,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "双溪市",
+   "new": "双溪寺",
+   "level": "H",
+   "evidence": "03:05 烧录字幕作双溪寺",
+   "line": 12,
+   "t": 185.64,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "物牛降",
+   "new": "牯牛降",
+   "level": "H",
+   "evidence": "03:56 标准写法牯牛降",
+   "line": 17,
+   "t": 236.69,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "公牛匠",
+   "new": "牯牛降",
+   "level": "H",
+   "evidence": "04:10 同上",
+   "line": 18,
+   "t": 250.84,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "公牛匠",
+   "new": "牯牛降",
+   "level": "H",
+   "evidence": "04:10 同上",
+   "line": 18,
+   "t": 250.84,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "公牛匠",
+   "new": "牯牛降",
+   "level": "H",
+   "evidence": "04:10 同上",
+   "line": 18,
+   "t": 250.84,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "食材",
+   "new": "石台",
+   "level": "H",
+   "evidence": "04:33 石台县",
+   "line": 20,
+   "t": 273.43,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "不入牛",
+   "new": "不入流",
+   "level": "H",
+   "evidence": "05:12 不入流",
+   "line": 23,
+   "t": 312.85,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "联峰",
+   "new": "莲峰",
+   "level": "M",
+   "evidence": "05:33 青阳莲峰云海",
+   "line": 24,
+   "t": 333.59,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大运文化园",
+   "new": "大愿文化园",
+   "level": "H",
+   "evidence": "05:56 烧录字幕作大愿文化园",
+   "line": 26,
+   "t": 356.07,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "仙域山",
+   "new": "仙寓山",
+   "level": "H",
+   "evidence": "06:11 石台仙寓山",
+   "line": 27,
+   "t": 371.57,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "骨灰道",
+   "new": "古道",
+   "level": "M",
+   "evidence": "06:29 骨灰道疑为古道误识",
+   "line": 28,
+   "t": 389.07,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "公牛匠",
+   "new": "牯牛降",
+   "level": "H",
+   "evidence": "06:47 同上",
+   "line": 30,
+   "t": 407.07,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "公牛酱",
+   "new": "牯牛降",
+   "level": "H",
+   "evidence": "06:47 同上",
+   "line": 30,
+   "t": 407.07,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "福山景区",
+   "new": "浮山景区",
+   "level": "H",
+   "evidence": "07:08 烧录字幕作浮山",
+   "line": 31,
+   "t": 428.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "晚景",
+   "new": "皖景",
+   "level": "M",
+   "evidence": "07:29 与皖南对应",
+   "line": 32,
+   "t": 449.87,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "新境",
+   "new": "心境",
+   "level": "M",
+   "evidence": "07:47 心境",
+   "line": 33,
+   "t": 467.72,
+   "valid": true
+  }
+ ]
+}

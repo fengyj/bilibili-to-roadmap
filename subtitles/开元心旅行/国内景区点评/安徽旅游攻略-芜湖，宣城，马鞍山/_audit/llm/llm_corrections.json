@@ -1,0 +1,277 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "丫山花海森林",
+   "new": "丫山花海石林",
+   "level": "H",
+   "evidence": "00:00 烧录字幕作花海石林，且下文称喀斯特石林",
+   "line": 1,
+   "t": 0.78,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "桃心水韵",
+   "new": "陶辛水韵",
+   "level": "H",
+   "evidence": "00:32 烧录字幕及标准名作陶辛水韵",
+   "line": 3,
+   "t": 32.74,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "马鞍琪峰",
+   "new": "马仁奇峰",
+   "level": "H",
+   "evidence": "01:03 烧录字幕作马仁奇峰",
+   "line": 5,
+   "t": 63.22,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "马奇峰",
+   "new": "马仁奇峰",
+   "level": "H",
+   "evidence": "01:03 同上，漏字",
+   "line": 5,
+   "t": 63.22,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "浙山",
+   "new": "赭山",
+   "level": "H",
+   "evidence": "01:20 烧录字幕作赭山",
+   "line": 6,
+   "t": 80.74,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "红色山水店",
+   "new": "红色山水涧",
+   "level": "H",
+   "evidence": "01:38 烧录字幕作红色山水涧",
+   "line": 7,
+   "t": 98.2,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "房房基地",
+   "new": "房车基地",
+   "level": "H",
+   "evidence": "01:38 烧录字幕作房车基地",
+   "line": 7,
+   "t": 98.2,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "乏散可陈",
+   "new": "乏善可陈",
+   "level": "H",
+   "evidence": "01:38 成语固定写法",
+   "line": 7,
+   "t": 98.2,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "鸡西龙川",
+   "new": "绩溪龙川",
+   "level": "H",
+   "evidence": "02:07 烧录字幕及标准名作绩溪",
+   "line": 9,
+   "t": 127.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "古建祠塘",
+   "new": "古建祠堂",
+   "level": "H",
+   "evidence": "02:30 上下文祠堂",
+   "line": 10,
+   "t": 150.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "湖杏",
+   "new": "胡姓",
+   "level": "H",
+   "evidence": "02:30 烧录字幕作胡姓",
+   "line": 10,
+   "t": 150.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "胡宗县",
+   "new": "胡宗宪",
+   "level": "H",
+   "evidence": "02:30 烧录字幕作胡宗宪",
+   "line": 10,
+   "t": 150.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "鸡西人",
+   "new": "绩溪人",
+   "level": "H",
+   "evidence": "02:46 同上",
+   "line": 11,
+   "t": 166.78,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "鸡西",
+   "new": "绩溪",
+   "level": "H",
+   "evidence": "02:46 同上",
+   "line": 11,
+   "t": 166.78,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "翻译点小三",
+   "new": "翻一点小山",
+   "level": "M",
+   "evidence": "02:46 烧录字幕作翻一点小山",
+   "line": 11,
+   "t": 166.78,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "天气洞",
+   "new": "太极洞",
+   "level": "H",
+   "evidence": "03:54 本段主题为太极洞",
+   "line": 15,
+   "t": 234.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "夏令九天",
+   "new": "灵鹫山？",
+   "level": "L",
+   "evidence": "05:34 疑为景点名，拿不准",
+   "line": 21,
+   "t": 334.09,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "一瀑山水瀑布",
+   "new": "一瀑山水？",
+   "level": "L",
+   "evidence": "05:34 疑为景点名，拿不准",
+   "line": 21,
+   "t": 334.09,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "张山大峡谷",
+   "new": "鄣山大峡谷",
+   "level": "M",
+   "evidence": "05:47 皖南绩溪有鄣山大峡谷",
+   "line": 22,
+   "t": 347.43,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "水墨清溪",
+   "new": "水墨汀溪",
+   "level": "M",
+   "evidence": "06:10 宣城泾县有水墨汀溪景区",
+   "line": 24,
+   "t": 370.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "恩龙世界末屋度假村",
+   "new": "恩龙世界木屋度假村",
+   "level": "H",
+   "evidence": "06:10 前文作木屋村",
+   "line": 24,
+   "t": 370.55,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "水不天息",
+   "new": "水墨汀溪",
+   "level": "M",
+   "evidence": "06:33 上下文并列小川藏线一带",
+   "line": 26,
+   "t": 393.94,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "祠堂排放",
+   "new": "祠堂牌坊",
+   "level": "H",
+   "evidence": "07:20 前文作牌坊",
+   "line": 29,
+   "t": 440.58,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "燕子鸡",
+   "new": "燕子矶",
+   "level": "H",
+   "evidence": "08:25 长江三矶之一",
+   "line": 34,
+   "t": 505.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "陈陵鸡",
+   "new": "城陵矶",
+   "level": "H",
+   "evidence": "08:25 长江三矶之一",
+   "line": 34,
+   "t": 505.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "李白家持",
+   "new": "李白加持",
+   "level": "H",
+   "evidence": "08:42 上下文为加持",
+   "line": 35,
+   "t": 522.69,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "蒲塘",
+   "new": "濮塘",
+   "level": "H",
+   "evidence": "08:55 标准名及烧录字幕作濮塘",
+   "line": 36,
+   "t": 535.96,
+   "valid": true
+  }
+ ]
+}

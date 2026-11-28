@@ -1,0 +1,4 @@
+{"op": "replace-row-span", "line": 19, "t": 289.87, "old": "一分钟划了2-3米", "new": "一分钟滑了2-3米", "level": "H", "valid": true, "evidence": "A｜hardsub@289s「2-3米吧叫的比滑的好我都不好意思了么长白山聚龙火山温泉」", "applied_at": 19, "occurrences": 1}
+{"op": "replace-row-span", "line": 38, "t": 610.52, "old": "文化的镜头是脏话", "new": "文化的尽头是脏话", "level": "H", "valid": true, "evidence": "A｜hardsub@610s「个地方就是在逃公主最多的地方冬天去找不到看不到公主的角落」", "applied_at": 38, "occurrences": 1}
+{"op": "replace-row-span", "line": 33, "t": 520.16, "old": "得野生大人参", "new": "的野生大人参", "level": "H", "valid": true, "evidence": "A｜hardsub@520s「就是扯几根须子的事情能不多扯就不要多扯会流鼻血等等等等会」", "applied_at": 33, "occurrences": 1}
+{"op": "replace-row-span", "line": 33, "t": 520.16, "old": "当年听介绍得时候", "new": "当年听介绍的时候", "level": "H", "valid": true, "evidence": "A｜hardsub@520s「就是扯几根须子的事情能不多扯就不要多扯会流鼻血等等等等会」", "applied_at": 33, "occurrences": 1}

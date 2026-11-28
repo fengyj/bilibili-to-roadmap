@@ -1,0 +1,34 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 2,
+   "t": 15.75,
+   "old": "他",
+   "new": "它",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@18s「和其它城市的公园也差不多」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 13,
+   "t": 175.85,
+   "old": "在",
+   "new": "再",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@186s「好事情年轻一代素养再提高」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 17,
+   "t": 243.38,
+   "old": "的",
+   "new": "得",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@247s「看得我都不想买药了」"
+  }
+ ]
+}

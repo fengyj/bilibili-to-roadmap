@@ -1,0 +1,3 @@
+{"rule": "hundred", "from": "两百", "to": "200"}
+{"rule": "hundred", "from": "三百", "to": "300"}
+{"rule": "approx_duo", "from": "一千三百多", "to": "1300多"}

@@ -1,0 +1,7 @@
+{"rule": "big", "from": "四千六百六十", "to": "4660"}
+{"rule": "big", "from": "一千七百", "to": "1700"}
+{"rule": "hundred", "from": "九百", "to": "900"}
+{"rule": "big", "from": "三千", "to": "3000"}
+{"rule": "big", "from": "四千", "to": "4000"}
+{"rule": "time", "from": "三点", "to": "3点"}
+{"rule": "big", "from": "四千六百六十", "to": "4660"}

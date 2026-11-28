@@ -1,0 +1,34 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 7,
+   "t": 84.11,
+   "old": "他",
+   "new": "它",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@85s「其它的都还好」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 21,
+   "t": 261.08,
+   "old": "象的",
+   "new": "像得",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@268s「这些都能想像得出来」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 28,
+   "t": 366.01,
+   "old": "他",
+   "new": "她",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@382s「还发了一个她自己拍的视频给我」"
+  }
+ ]
+}

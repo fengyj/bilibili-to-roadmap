@@ -1,0 +1,11 @@
+{"rule": "md", "from": "十月二日", "to": "10月2日"}
+{"rule": "year", "from": "二零一九年", "to": "2019年"}
+{"rule": "big", "from": "三千两百四十", "to": "3240"}
+{"rule": "big", "from": "三千七百", "to": "3700"}
+{"rule": "big", "from": "四千六百八十", "to": "4680"}
+{"rule": "year", "from": "二零二零年", "to": "2020年"}
+{"rule": "year", "from": "二零一四年", "to": "2014年"}
+{"rule": "year", "from": "二零一八年", "to": "2018年"}
+{"rule": "big", "from": "三千五百", "to": "3500"}
+{"rule": "big", "from": "四千一百", "to": "4100"}
+{"rule": "time", "from": "一点", "to": "1点"}

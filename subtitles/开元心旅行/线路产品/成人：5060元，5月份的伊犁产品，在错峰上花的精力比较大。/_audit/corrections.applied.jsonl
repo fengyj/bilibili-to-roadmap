@@ -1,0 +1,4 @@
+{"op": "replace-row-span", "line": 23, "t": 332.98, "old": "他", "new": "她", "level": "H", "valid": true, "evidence": "hardsub@337s「是她俩觉得自己过去过的日子」", "applied_at": 23, "occurrences": 2}
+{"op": "replace-row-span", "line": 27, "t": 394.37, "old": "皇宫", "new": "黄公", "level": "H", "valid": true, "evidence": "hardsub@401s「第一站是黄公巴扎」", "applied_at": 27, "occurrences": 3}
+{"op": "replace-row-span", "line": 31, "t": 451.59, "old": "杨门", "new": "羊们", "level": "H", "valid": true, "evidence": "hardsub@456s「我估计羊们看到一次性手套就嫌烦」", "applied_at": 31, "occurrences": 1}
+{"op": "replace-row-span", "line": 41, "t": 592.81, "old": "召集", "new": "着急", "level": "H", "valid": true, "evidence": "hardsub@609s「最后你们俩一起在那着急」", "applied_at": 41, "occurrences": 1}

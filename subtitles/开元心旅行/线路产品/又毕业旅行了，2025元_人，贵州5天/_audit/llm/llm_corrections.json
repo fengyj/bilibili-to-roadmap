@@ -1,0 +1,245 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "卫松",
+   "new": "魏松",
+   "level": "H",
+   "evidence": "00:00 结尾自报姓名与烧录字幕一致",
+   "line": 1,
+   "t": 0.36,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "埃及景区",
+   "new": "A级景区",
+   "level": "H",
+   "evidence": "00:27 烧录字幕为A级景区",
+   "line": 3,
+   "t": 27.48,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "新程",
+   "new": "行程",
+   "level": "H",
+   "evidence": "00:41 上下文为行程天数",
+   "line": 4,
+   "t": 41.67,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三转",
+   "new": "三钻",
+   "level": "H",
+   "evidence": "00:41 烧录字幕为三钻酒店",
+   "line": 4,
+   "t": 41.67,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三圈",
+   "new": "三钻",
+   "level": "M",
+   "evidence": "00:41 与三钻并列，疑为三钻",
+   "line": 4,
+   "t": 41.67,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "奉凰",
+   "new": "封团",
+   "level": "M",
+   "evidence": "00:41 烧录字幕为封团人数",
+   "line": 4,
+   "t": 41.67,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "元神",
+   "new": "原神",
+   "level": "H",
+   "evidence": "00:57 游戏名原神",
+   "line": 5,
+   "t": 57.39,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "住裕轻居",
+   "new": "筑悦轻居",
+   "level": "H",
+   "evidence": "01:17 烧录字幕为筑悦轻居酒店",
+   "line": 6,
+   "t": 77.24,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三漠河",
+   "new": "杉木河",
+   "level": "H",
+   "evidence": "02:04 烧录字幕为杉木河漂流",
+   "line": 9,
+   "t": 124.8,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "柿饼县",
+   "new": "施秉县",
+   "level": "H",
+   "evidence": "02:19 杉木河所在县为施秉县",
+   "line": 10,
+   "t": 139.52,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "脆烧",
+   "new": "脆哨",
+   "level": "H",
+   "evidence": "02:19 贵州小吃脆哨",
+   "line": 10,
+   "t": 139.52,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "找耳根",
+   "new": "折耳根",
+   "level": "H",
+   "evidence": "02:19 标准写法折耳根",
+   "line": 10,
+   "t": 139.52,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三木河",
+   "new": "杉木河",
+   "level": "H",
+   "evidence": "02:50 同前杉木河漂流",
+   "line": 12,
+   "t": 170.04,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "沙漠河",
+   "new": "杉木河",
+   "level": "H",
+   "evidence": "03:04 同前杉木河漂流",
+   "line": 13,
+   "t": 184.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "乌龙苗寨",
+   "new": "乌东苗寨",
+   "level": "H",
+   "evidence": "04:21 烧录字幕为乌东苗寨",
+   "line": 18,
+   "t": 261.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "乌桐",
+   "new": "乌东",
+   "level": "M",
+   "evidence": "04:21 苗语音译对应乌东",
+   "line": 18,
+   "t": 261.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "南门酒",
+   "new": "拦门酒",
+   "level": "H",
+   "evidence": "04:38 烧录字幕为拦门酒",
+   "line": 19,
+   "t": 278.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "搬理",
+   "new": "办理",
+   "level": "H",
+   "evidence": "04:38 办理入住",
+   "line": 19,
+   "t": 278.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "常州宴",
+   "new": "长桌宴",
+   "level": "H",
+   "evidence": "04:53 烧录字幕为长桌宴",
+   "line": 20,
+   "t": 293.56,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "理公山",
+   "new": "雷公山",
+   "level": "H",
+   "evidence": "05:57 烧录字幕为雷公山",
+   "line": 24,
+   "t": 357.52,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "响水园",
+   "new": "响水岩",
+   "level": "H",
+   "evidence": "07:21 前文为响水岩",
+   "line": 29,
+   "t": 441.95,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小气孔",
+   "new": "小七孔",
+   "level": "H",
+   "evidence": "08:02 标准写法小七孔",
+   "line": 32,
+   "t": 482.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "贵州星球",
+   "new": "国家地理",
+   "level": "L",
+   "evidence": "08:17 疑为杂志名，拿不准",
+   "line": 33,
+   "t": 497.71,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "小气孔",
+   "new": "小七孔",
+   "level": "H",
+   "evidence": "09:07 标准写法小七孔",
+   "line": 36,
+   "t": 547.58,
+   "valid": true
+  }
+ ]
+}

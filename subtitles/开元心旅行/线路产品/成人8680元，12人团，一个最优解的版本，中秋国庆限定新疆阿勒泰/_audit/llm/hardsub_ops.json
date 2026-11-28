@@ -1,0 +1,34 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 18,
+   "t": 230.77,
+   "old": "他",
+   "new": "它",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@231s「行话叫除了人是真的其它都假的」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 27,
+   "t": 365.72,
+   "old": "奇石",
+   "new": "骑士",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@373s「酒店的参考标准就是骑士山庄广」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 34,
+   "t": 455.8,
+   "old": "的",
+   "new": "得",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@466s「山景湖光树木都美得超凡脱俗」"
+  }
+ ]
+}

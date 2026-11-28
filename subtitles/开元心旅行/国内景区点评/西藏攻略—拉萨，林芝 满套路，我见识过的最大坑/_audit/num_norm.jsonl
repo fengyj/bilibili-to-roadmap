@@ -1,0 +1,14 @@
+{"rule": "big", "from": "四千", "to": "4000"}
+{"rule": "big", "from": "一千", "to": "1000"}
+{"rule": "big", "from": "五千", "to": "5000"}
+{"rule": "md", "from": "七月十号", "to": "7月10号"}
+{"rule": "big", "from": "四千七百一十八", "to": "4718"}
+{"rule": "big", "from": "五千一百九十", "to": "5190"}
+{"rule": "hundred", "from": "三百四", "to": "304"}
+{"rule": "hundred", "from": "三百", "to": "300"}
+{"rule": "time", "from": "三点", "to": "3点"}
+{"rule": "big", "from": "六千零九", "to": "6900"}
+{"rule": "hundred", "from": "两百九", "to": "209"}
+{"rule": "hundred", "from": "三百一", "to": "301"}
+{"rule": "approx_duo", "from": "千几", "to": "1000几"}
+{"rule": "big", "from": "三千", "to": "3000"}

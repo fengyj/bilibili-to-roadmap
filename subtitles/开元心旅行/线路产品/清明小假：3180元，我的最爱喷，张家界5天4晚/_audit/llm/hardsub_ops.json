@@ -1,0 +1,34 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 31,
+   "t": 437.27,
+   "old": "田世",
+   "new": "填时",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@439s「就是一个过渡性填时间的景区」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 34,
+   "t": 482.09,
+   "old": "做",
+   "new": "坐",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@499s「第二个就是坐不了那个全球最长」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 35,
+   "t": 500.34,
+   "old": "得",
+   "new": "的",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@504s「般都是能够约的上」"
+  }
+ ]
+}

@@ -1,0 +1,255 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "峰潭",
+   "new": "封团",
+   "level": "H",
+   "evidence": "00:16 烧录字幕作“封团”，指满12人封团",
+   "line": 2,
+   "t": 16.73,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "恩施县",
+   "new": "恩施线",
+   "level": "H",
+   "evidence": "00:37 上下文指旅游线路，非行政区县",
+   "line": 3,
+   "t": 37.07,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四段",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "01:07 携程酒店钻级，烧录字幕作“四钻”",
+   "line": 5,
+   "t": 67.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "报性民",
+   "new": "报姓名",
+   "level": "M",
+   "evidence": "01:07 入住需报姓名",
+   "line": 5,
+   "t": 67.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "车城",
+   "new": "车程",
+   "level": "H",
+   "evidence": "01:21 指行车时间",
+   "line": 6,
+   "t": 81.67,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "龙弄岛",
+   "new": "溶洞",
+   "level": "H",
+   "evidence": "01:38 上下文讲溶洞，非地名",
+   "line": 7,
+   "t": 98.47,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "喝礼一口茶",
+   "new": "喝你一口茶",
+   "level": "H",
+   "evidence": "01:38 烧录字幕作“喝你一口茶”",
+   "line": 7,
+   "t": 98.47,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "以水逆川",
+   "new": "夷水丽川",
+   "level": "H",
+   "evidence": "02:24 腾龙洞演出名，烧录字幕作“夷水丽川”",
+   "line": 10,
+   "t": 144.34,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "井密",
+   "new": "景美",
+   "level": "H",
+   "evidence": "03:09 人少景美，烧录字幕作“景美”",
+   "line": 13,
+   "t": 189.77,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "没心没钻",
+   "new": "没星没钻",
+   "level": "M",
+   "evidence": "03:58 指民宿无星级无钻级",
+   "line": 16,
+   "t": 238.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "流年民宿",
+   "new": "榴莲民宿",
+   "level": "M",
+   "evidence": "03:58 后文作“榴莲民宿”，疑为店名",
+   "line": 16,
+   "t": 238.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "客户晚会",
+   "new": "篝火晚会",
+   "level": "H",
+   "evidence": "04:21 山村民宿晚间活动，疑为篝火",
+   "line": 17,
+   "t": 261.17,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "误拍误拍",
+   "new": "勿拍勿拍",
+   "level": "M",
+   "evidence": "04:53 建议慎重，疑为“勿拍”",
+   "line": 19,
+   "t": 293.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "陆艳坪",
+   "new": "鹿院坪",
+   "level": "H",
+   "evidence": "05:43 同一景点名，前文作鹿院坪",
+   "line": 22,
+   "t": 343.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "悬露地缝",
+   "new": "悬瀑地缝",
+   "level": "L",
+   "evidence": "05:43 疑为悬瀑，拿不准",
+   "line": 22,
+   "t": 343.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "白酱油",
+   "new": "白酱油",
+   "level": "L",
+   "evidence": "06:31 疑为凑数景点俗称，拿不准",
+   "line": 25,
+   "t": 391.98,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "宣辕",
+   "new": "宣恩",
+   "level": "H",
+   "evidence": "07:01 前文宣恩县",
+   "line": 27,
+   "t": 421.52,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "平山大峡谷",
+   "new": "屏山峡谷",
+   "level": "H",
+   "evidence": "07:17 标准写法屏山峡谷",
+   "line": 28,
+   "t": 437.47,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "养在生龟",
+   "new": "养在深闺",
+   "level": "H",
+   "evidence": "07:17 成语养在深闺人未识",
+   "line": 28,
+   "t": 437.47,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "境费用",
+   "new": "进费用",
+   "level": "L",
+   "evidence": "07:47 疑为“进费用”即门票内费用",
+   "line": 30,
+   "t": 467.91,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四转",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "08:04 携程四钻",
+   "line": 31,
+   "t": 484.4,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "陆院坪",
+   "new": "鹿院坪",
+   "level": "H",
+   "evidence": "08:04 同一景点名",
+   "line": 31,
+   "t": 484.4,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "吐司城",
+   "new": "土司城",
+   "level": "H",
+   "evidence": "08:04 标准写法土司城",
+   "line": 31,
+   "t": 484.4,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "平山大峡谷",
+   "new": "屏山峡谷",
+   "level": "H",
+   "evidence": "08:04 标准写法屏山峡谷",
+   "line": 31,
+   "t": 484.4,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "满烧民",
+   "new": "满12人",
+   "level": "M",
+   "evidence": "08:20 烧录字幕作“满2名成人封团”，疑为满12人",
+   "line": 32,
+   "t": 500.78,
+   "valid": true
+  }
+ ]
+}

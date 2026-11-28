@@ -1,0 +1,629 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "14566人团",
+   "new": "14560，16人团",
+   "level": "H",
+   "evidence": "00:00 烧录字幕为14560，且后文有16人团",
+   "line": 1,
+   "t": 0.8,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "结合日期",
+   "new": "集合日期",
+   "level": "H",
+   "evidence": "00:00 烧录字幕为集合日期",
+   "line": 1,
+   "t": 0.8,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "富台游",
+   "new": "赴台游",
+   "level": "H",
+   "evidence": "00:15 烧录字幕为赴台游资质",
+   "line": 2,
+   "t": 15.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "嘴记",
+   "new": "嘴替",
+   "level": "H",
+   "evidence": "01:06 烧录字幕为嘴替",
+   "line": 5,
+   "t": 66.8,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "千万平方公里",
+   "new": "万平方公里",
+   "level": "H",
+   "evidence": "01:21 格鲁吉亚实际约7万平方公里，烧录字幕为接近万平方公里",
+   "line": 6,
+   "t": 81.56,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "滞留一天",
+   "new": "滞留",
+   "level": "M",
+   "evidence": "01:21 疑为滞留罚款，多字",
+   "line": 6,
+   "t": 81.56,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "结散地点",
+   "new": "集散地点",
+   "level": "H",
+   "evidence": "02:19 烧录字幕为集散地点",
+   "line": 11,
+   "t": 139.72,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "造地集合",
+   "new": "照例集合",
+   "level": "H",
+   "evidence": "02:19 烧录字幕为照例集合日",
+   "line": 11,
+   "t": 139.72,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "寄送机",
+   "new": "接送机",
+   "level": "H",
+   "evidence": "02:33 烧录字幕为接送机",
+   "line": 12,
+   "t": 153.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "携程四转",
+   "new": "携程四钻",
+   "level": "H",
+   "evidence": "02:47 烧录字幕为携程四钻",
+   "line": 13,
+   "t": 167.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "冻梨导",
+   "new": "冻梨倒",
+   "level": "M",
+   "evidence": "02:47 烧录字幕为冻梨倒是写了",
+   "line": 13,
+   "t": 167.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "八统",
+   "new": "巴统",
+   "level": "H",
+   "evidence": "03:02 上下文为黑海东岸巴统",
+   "line": 14,
+   "t": 182.25,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "结庆",
+   "new": "节庆",
+   "level": "H",
+   "evidence": "03:19 传统节庆场景",
+   "line": 15,
+   "t": 199.91,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "d比利斯",
+   "new": "第比利斯",
+   "level": "H",
+   "evidence": "03:35 英文误判，应为第比利斯",
+   "line": 16,
+   "t": 215.07,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "记事",
+   "new": "地势",
+   "level": "M",
+   "evidence": "03:35 疑为地势比较高",
+   "line": 16,
+   "t": 215.07,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "来生命之柱",
+   "new": "生命之柱",
+   "level": "M",
+   "evidence": "03:51 多字，教堂名",
+   "line": 17,
+   "t": 231.02,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "一六零",
+   "new": "E60",
+   "level": "M",
+   "evidence": "04:07 国际高速编号",
+   "line": 18,
+   "t": 247.72,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "科尔喀斯",
+   "new": "科尔基斯",
+   "level": "M",
+   "evidence": "04:33 希腊神话金羊毛产地科尔基斯",
+   "line": 21,
+   "t": 273.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "东尼老师",
+   "new": "冻梨老师",
+   "level": "M",
+   "evidence": "04:56 上下文为冻梨",
+   "line": 22,
+   "t": 296.75,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "八桶",
+   "new": "巴统",
+   "level": "H",
+   "evidence": "05:10 上下文为巴统",
+   "line": 23,
+   "t": 310.99,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "度假圣女",
+   "new": "度假胜地",
+   "level": "H",
+   "evidence": "05:10 巴统是度假胜地",
+   "line": 23,
+   "t": 310.99,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "阿塞拜加",
+   "new": "阿塞拜疆",
+   "level": "H",
+   "evidence": "05:35 高加索三国之一",
+   "line": 24,
+   "t": 335.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "到达基斯坦",
+   "new": "到巴基斯坦",
+   "level": "M",
+   "evidence": "05:35 疑为巴基斯坦",
+   "line": 24,
+   "t": 335.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "格鲁加菜",
+   "new": "格鲁吉亚菜",
+   "level": "H",
+   "evidence": "06:21 上下文为格鲁吉亚",
+   "line": 27,
+   "t": 381.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "桑斯瓦尼",
+   "new": "萨斯瓦尼",
+   "level": "M",
+   "evidence": "06:21 后文出现萨斯瓦尼",
+   "line": 27,
+   "t": 381.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "纽约兴起",
+   "new": "旅游兴起",
+   "level": "M",
+   "evidence": "06:35 疑为旅游兴起",
+   "line": 28,
+   "t": 395.54,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "撒哈拉冰川",
+   "new": "萨哈拉冰川",
+   "level": "M",
+   "evidence": "06:58 梅斯蒂亚附近冰川名",
+   "line": 30,
+   "t": 418.71,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "歌具架",
+   "new": "高加索",
+   "level": "M",
+   "evidence": "06:58 疑为高加索最高峰",
+   "line": 30,
+   "t": 418.71,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "哈拉山",
+   "new": "厄尔布鲁士",
+   "level": "L",
+   "evidence": "06:58 5193米疑为厄尔布鲁士，但不确定",
+   "line": 30,
+   "t": 418.71,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "萨斯瓦尼基",
+   "new": "萨斯瓦尼",
+   "level": "M",
+   "evidence": "07:20 多字",
+   "line": 31,
+   "t": 440.19,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "冻尼",
+   "new": "冻梨",
+   "level": "H",
+   "evidence": "07:36 上下文为冻梨",
+   "line": 32,
+   "t": 456.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "徒夫体验",
+   "new": "徒步体验",
+   "level": "H",
+   "evidence": "07:51 上下文为徒步",
+   "line": 33,
+   "t": 471.29,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "仿御",
+   "new": "防御",
+   "level": "H",
+   "evidence": "08:11 防御建筑",
+   "line": 34,
+   "t": 491.48,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "雕楼",
+   "new": "碉楼",
+   "level": "H",
+   "evidence": "08:11 川西碉楼",
+   "line": 34,
+   "t": 491.48,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "仪式独立",
+   "new": "遗世独立",
+   "level": "H",
+   "evidence": "08:27 遗世独立",
+   "line": 35,
+   "t": 507.06,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "乌苏故里",
+   "new": "乌树故里",
+   "level": "H",
+   "evidence": "08:43 标准写法乌树故里",
+   "line": 36,
+   "t": 523.73,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "建行绕行",
+   "new": "建议绕行",
+   "level": "H",
+   "evidence": "08:43 建议绕行",
+   "line": 36,
+   "t": 523.73,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "格鲁加",
+   "new": "格鲁吉亚",
+   "level": "H",
+   "evidence": "08:58 上下文为格鲁吉亚",
+   "line": 37,
+   "t": 538.35,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "鉴于",
+   "new": "建于",
+   "level": "H",
+   "evidence": "09:13 建于十一世纪初",
+   "line": 38,
+   "t": 553.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "全面性",
+   "new": "全面性修复",
+   "level": "M",
+   "evidence": "09:28 疑漏字",
+   "line": 39,
+   "t": 568.64,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "戈里要塞",
+   "new": "哥里要塞",
+   "level": "H",
+   "evidence": "09:43 标准写法哥里",
+   "line": 40,
+   "t": 583.9,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "戈里",
+   "new": "哥里",
+   "level": "H",
+   "evidence": "10:00 标准写法哥里",
+   "line": 41,
+   "t": 600.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "承坐",
+   "new": "乘坐",
+   "level": "H",
+   "evidence": "10:00 乘坐专列",
+   "line": 41,
+   "t": 600.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "展俩",
+   "new": "展列",
+   "level": "M",
+   "evidence": "10:00 陈列展示",
+   "line": 41,
+   "t": 600.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "各地要塞",
+   "new": "哥里要塞",
+   "level": "M",
+   "evidence": "10:15 上下文为哥里要塞",
+   "line": 42,
+   "t": 615.41,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "金瓦林水库",
+   "new": "金瓦里水库",
+   "level": "M",
+   "evidence": "10:31 卡兹别克附近水库名",
+   "line": 43,
+   "t": 631.17,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "歇角",
+   "new": "歇脚",
+   "level": "H",
+   "evidence": "10:46 歇脚的地方",
+   "line": 44,
+   "t": 646.96,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "撕破了年",
+   "new": "撕破了脸",
+   "level": "H",
+   "evidence": "10:46 撕破了脸",
+   "line": 44,
+   "t": 646.96,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "格鲁加",
+   "new": "格鲁吉亚",
+   "level": "H",
+   "evidence": "11:01 上下文为格鲁吉亚",
+   "line": 45,
+   "t": 661.92,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "乌兹别克",
+   "new": "卡兹别克",
+   "level": "H",
+   "evidence": "11:17 上下文为卡兹别克日照金山",
+   "line": 46,
+   "t": 677.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "圣山一教堂",
+   "new": "圣三一教堂",
+   "level": "H",
+   "evidence": "11:17 卡兹别克圣三一教堂",
+   "line": 46,
+   "t": 677.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "阿拉努里",
+   "new": "阿纳努里",
+   "level": "M",
+   "evidence": "11:52 标准写法阿纳努里城堡",
+   "line": 48,
+   "t": 712.83,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "CD work",
+   "new": "City Walk",
+   "level": "M",
+   "evidence": "12:08 英文误判，应为City Walk",
+   "line": 49,
+   "t": 728.87,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "左餐",
+   "new": "佐餐",
+   "level": "M",
+   "evidence": "12:08 左手托碗佐餐",
+   "line": 49,
+   "t": 728.87,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "木尔钟楼",
+   "new": "木偶钟楼",
+   "level": "H",
+   "evidence": "12:08 后文蹦出木偶",
+   "line": 49,
+   "t": 728.87,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "迪比利斯",
+   "new": "第比利斯",
+   "level": "H",
+   "evidence": "12:42 标准写法第比利斯",
+   "line": 51,
+   "t": 762.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "叽里咕噜",
+   "new": "",
+   "level": "L",
+   "evidence": "12:56 酒庄名不确定，疑为音译",
+   "line": 52,
+   "t": 776.64,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "西格大吉",
+   "new": "西格纳吉",
+   "level": "H",
+   "evidence": "13:12 标准写法西格纳吉",
+   "line": 53,
+   "t": 792.58,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "还赏",
+   "new": "欣赏",
+   "level": "M",
+   "evidence": "13:12 欣赏田园风光",
+   "line": 53,
+   "t": 792.58,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "六碗",
+   "new": "六晚",
+   "level": "H",
+   "evidence": "13:35 六晚住宿",
+   "line": 54,
+   "t": 815.3,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "两碗",
+   "new": "两晚",
+   "level": "H",
+   "evidence": "13:35 两晚住宿",
+   "line": 54,
+   "t": 815.3,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "团行",
+   "new": "团型",
+   "level": "M",
+   "evidence": "13:35 团型分八人和十六人",
+   "line": 54,
+   "t": 815.3,
+   "valid": true
+  }
+ ]
+}

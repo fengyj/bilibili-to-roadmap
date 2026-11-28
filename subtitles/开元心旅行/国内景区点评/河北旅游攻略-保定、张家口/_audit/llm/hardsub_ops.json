@@ -1,0 +1,34 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 26,
+   "t": 411.36,
+   "old": "终止",
+   "new": "中指",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@412s「也必须用中指的第二个指节」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 28,
+   "t": 431.39,
+   "old": "带",
+   "new": "戴",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@432s「每天质检物都要戴着白手套」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 49,
+   "t": 707.09,
+   "old": "泰晤",
+   "new": "太舞",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@718s「比太舞规模小一点还不错」"
+  }
+ ]
+}

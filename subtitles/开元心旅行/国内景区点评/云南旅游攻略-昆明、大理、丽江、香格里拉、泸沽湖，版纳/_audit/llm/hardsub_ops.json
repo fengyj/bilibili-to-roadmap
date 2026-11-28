@@ -1,0 +1,34 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 18,
+   "t": 274.05,
+   "old": "再",
+   "new": "在",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@294s「早上在爬回自己家」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 24,
+   "t": 383.09,
+   "old": "形成",
+   "new": "行程",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@383s「最后一种常规行程西双版纳一地」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 25,
+   "t": 402.81,
+   "old": "它",
+   "new": "他",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@411s「因为他是个地标」"
+  }
+ ]
+}

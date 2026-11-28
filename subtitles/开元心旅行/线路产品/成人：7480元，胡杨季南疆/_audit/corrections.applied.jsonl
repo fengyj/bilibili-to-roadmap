@@ -1,0 +1,4 @@
+{"op": "replace-row-span", "line": 16, "t": 206.52, "old": "味精", "new": "未经", "level": "H", "valid": true, "evidence": "hardsub@223s「有一种未经雕琢的美」", "applied_at": 16, "occurrences": 1}
+{"op": "replace-row-span", "line": 20, "t": 267.01, "old": "他", "new": "她", "level": "H", "valid": true, "evidence": "hardsub@273s「她要是在家可以找她合影」", "applied_at": 20, "occurrences": 2}
+{"op": "replace-row-span", "line": 22, "t": 304.46, "old": "做", "new": "坐", "level": "H", "valid": true, "evidence": "hardsub@305s「然后我们再坐区间车依次的去其它谷」", "applied_at": 22, "occurrences": 1}
+{"op": "replace-row-span", "line": 22, "t": 304.46, "old": "他", "new": "它", "level": "H", "valid": true, "evidence": "hardsub@305s「然后我们再坐区间车依次的去其它谷」", "applied_at": 22, "occurrences": 1}

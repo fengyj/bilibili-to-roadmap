@@ -1,0 +1,19 @@
+{"op": "replace-row-span", "line": 2, "t": 15.37, "old": "大纲", "new": "大理", "level": "H", "valid": true, "evidence": "C｜全片用法：大理×9 / 大纲×1", "applied_at": 2, "occurrences": 1}
+{"op": "replace-row-span", "line": 3, "t": 30.03, "old": "金喜山", "new": "金喜善", "level": "H", "valid": true, "evidence": "C｜hardsub@30s「临文山迪庆保山德宏沧红河楚雄昭通丽江曲靖大理怒江玉溪普洱」", "applied_at": 3, "occurrences": 1}
+{"op": "replace-row-span", "line": 8, "t": 115.98, "old": "海根大坝", "new": "海埂大坝", "level": "H", "valid": true, "evidence": "C｜hardsub@115s「大理玉溪山怒江普洱有的去了俄罗斯德宏沧红河楚雄玉溪山怒江」", "applied_at": 8, "occurrences": 1}
+{"op": "replace-row-span", "line": 13, "t": 191.52, "old": "500锂电池", "new": "500里滇池", "level": "H", "valid": true, "evidence": "A｜hardsub@191s「沧楚大理怒江玉溪山应该是清代的虽然不能和洛阳那个比昭通靖」", "applied_at": 13, "occurrences": 1}
+{"op": "replace-row-span", "line": 14, "t": 207.58, "old": "本田", "new": "本钱", "level": "H", "valid": true, "evidence": "A｜hardsub@207s「园文临迪庆保山德宏沧红河楚雄昭通曲靖大理丽江玉溪怒江普洱」", "applied_at": 14, "occurrences": 1}
+{"op": "replace-row-span", "line": 15, "t": 223.34, "old": "天下第一长眠", "new": "天下第一长联", "level": "H", "valid": true, "evidence": "C｜hardsub@223s「址文临迪庆保山德宏沧楚雄红河曲靖昭通大理丽江玉溪怒江普洱」", "applied_at": 15, "occurrences": 1}
+{"op": "replace-row-span", "line": 22, "t": 304.21, "old": "筑贝器", "new": "贮贝器", "level": "H", "valid": true, "evidence": "C｜hardsub@304s「国牛虎铜案迪庆保山德宏沧红河昭通丽江曲靖大理甘温玉溪怒江」", "applied_at": 22, "occurrences": 2}
+{"op": "replace-row-span", "line": 66, "t": 986.53, "old": "怒演", "new": "怒江", "level": "H", "valid": true, "evidence": "C｜全片用法：怒江×27 / 怒演×1", "applied_at": 66, "occurrences": 1}
+{"op": "replace-row-span", "line": 5, "t": 66.61, "old": "车肥路霸", "new": "车匪路霸", "level": "H", "valid": true, "evidence": "A｜hardsub@66s「县临迪庆保山德宏沧红河曲靖昭通大理丽江楚雄怒江普洱玉溪山」", "applied_at": 5, "occurrences": 1}
+{"op": "replace-row-span", "line": 235, "t": 3524.18, "old": "套中在茶山", "new": "套种在茶山", "level": "H", "valid": true, "evidence": "A｜hardsub@3524s「通普洱而且国内赏樱花的地方太多了大理古城里面就可以看樱花」", "applied_at": 235, "occurrences": 1}
+{"op": "replace-row-span", "line": 247, "t": 3689.58, "old": "满弦灵千十三", "new": "满贤林千狮山", "level": "H", "valid": true, "evidence": "C｜hardsub@3689s「怒江楚雄玉溪山保山德宏江楚雄玉溪红河曲靖昭通普洱大理丽江」", "applied_at": 247, "occurrences": 1}
+{"op": "replace-row-span", "line": 259, "t": 3857.35, "old": "珠巢船", "new": "猪槽船", "level": "H", "valid": true, "evidence": "C｜hardsub@3857s「通大理丽江这是一个户外大型较分散的游乐场迪丽酒楚雄庆玉溪」", "applied_at": 259, "occurrences": 1}
+{"op": "replace-row-span", "line": 283, "t": 4203.8, "old": "漫天公园", "new": "曼听公园", "level": "H", "valid": true, "evidence": "C｜hardsub@4203s「江普洱丽江基本上算是个景区了而这个呢是当地人去拜佛的迪庆」", "applied_at": 283, "occurrences": 2}
+{"op": "replace-row-span", "line": 290, "t": 4319.02, "old": "蒙井莱", "new": "勐景来", "level": "H", "valid": true, "evidence": "C｜hardsub@4319s「通普洱怒江保山德宏怒江楚雄玉溪峦红河曲靖昭通普洱大理丽江」", "applied_at": 290, "occurrences": 1}
+{"op": "replace-row-span", "line": 294, "t": 4374.73, "old": "本纳", "new": "版纳", "level": "H", "valid": true, "evidence": "C｜hardsub@4374s「来说没有什么过多的惊喜临迪庆保山德宏沧红河昭通怒江大理雄」", "applied_at": 294, "occurrences": 1}
+{"op": "replace-row-span", "line": 304, "t": 4521.86, "old": "告状", "new": "告庄", "level": "H", "valid": true, "evidence": "C｜hardsub@4521s「溪山庆告庄是版纳的城中城迪庆保山德宏红河丽江曲靖昭通普洱」", "applied_at": 304, "occurrences": 2}
+{"op": "replace-row-span", "line": 305, "t": 4539.8, "old": "南昌江", "new": "澜沧江", "level": "H", "valid": true, "evidence": "C｜hardsub@4539s「通普洱大里保山德宏怒江楚雄玉溪峦红河曲靖昭通普洱大理丽江」；全片用法：澜沧江×2 / 南昌江×1", "applied_at": 305, "occurrences": 1}
+{"op": "replace-row-span", "line": 56, "t": 822.36, "old": "本纳", "new": "版纳", "level": "H", "valid": true, "evidence": "同形扩散（本纳×3 → 版纳×16，源自行 294）", "applied_at": 56, "occurrences": 1}
+{"op": "replace-row-span", "line": 295, "t": 4391.93, "old": "本纳", "new": "版纳", "level": "H", "valid": true, "evidence": "同形扩散（本纳×3 → 版纳×16，源自行 294）", "applied_at": 295, "occurrences": 1}

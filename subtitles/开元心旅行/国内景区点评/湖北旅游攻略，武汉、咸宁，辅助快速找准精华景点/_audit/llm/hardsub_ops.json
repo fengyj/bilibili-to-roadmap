@@ -1,0 +1,24 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 36,
+   "t": 513.12,
+   "old": "它",
+   "new": "他",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@518s「其实他还是有内容的」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 41,
+   "t": 579.37,
+   "old": "的",
+   "new": "得",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@587s「這你能够想象得出来是个什么样子」"
+  }
+ ]
+}

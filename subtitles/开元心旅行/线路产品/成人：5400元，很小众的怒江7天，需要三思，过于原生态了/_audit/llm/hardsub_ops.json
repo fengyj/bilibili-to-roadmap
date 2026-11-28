@@ -1,0 +1,34 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 4,
+   "t": 43.39,
+   "old": "演员",
+   "new": "眼缘",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@53s「得要特别对眼缘才行多」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 7,
+   "t": 87.39,
+   "old": "分",
+   "new": "份",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@95s「我看家实在是太过份了么」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 24,
+   "t": 354.41,
+   "old": "他",
+   "new": "她",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@361s「有两天就是她觉得餐厅还是不行」"
+  }
+ ]
+}

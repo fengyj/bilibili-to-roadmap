@@ -1,0 +1,34 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 1,
+   "t": 0.05,
+   "old": "他",
+   "new": "她",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@9s「然后她自己又跑去新疆了」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 18,
+   "t": 253.77,
+   "old": "疏荫",
+   "new": "树阴",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@259s「新疆树阴底下很凉」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 32,
+   "t": 478.34,
+   "old": "一招",
+   "new": "伊昭",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@479s「他们的经验就是反穿伊昭不太堵」"
+  }
+ ]
+}

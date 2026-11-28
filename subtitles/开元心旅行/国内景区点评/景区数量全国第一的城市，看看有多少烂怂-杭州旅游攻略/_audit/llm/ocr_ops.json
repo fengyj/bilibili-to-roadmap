@@ -1,0 +1,14 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "西灵",
+   "new": "西泠",
+   "level": "H",
+   "line": 10,
+   "t": 128.65,
+   "evidence": "OCR@132.7s 画面写着「西泠印社」",
+   "valid": true
+  }
+ ]
+}

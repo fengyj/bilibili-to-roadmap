@@ -1,0 +1,397 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "二十十二个",
+   "new": "二十二个",
+   "level": "H",
+   "evidence": "00:00 烧录字幕为22个景区",
+   "line": 1,
+   "t": 0.11,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "乌兰哈达",
+   "new": "乌兰哈达",
+   "level": "H",
+   "evidence": "00:00 烧录字幕确认",
+   "line": 1,
+   "t": 0.11,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "大头罩",
+   "new": "大头照",
+   "level": "H",
+   "evidence": "00:28 烧录字幕为大头照",
+   "line": 3,
+   "t": 28.31,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "售厅",
+   "new": "售票厅",
+   "level": "H",
+   "evidence": "00:41 烧录字幕为售票厅",
+   "line": 4,
+   "t": 41.64,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "旅行社演一下",
+   "new": "旅行社预演一下",
+   "level": "H",
+   "evidence": "00:41 烧录字幕为预演",
+   "line": 4,
+   "t": 41.64,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "辉腾系",
+   "new": "辉腾锡勒",
+   "level": "H",
+   "evidence": "00:57 上下文为辉腾锡勒草原",
+   "line": 5,
+   "t": 57.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "浏览车",
+   "new": "摆渡车",
+   "level": "M",
+   "evidence": "01:28 烧录字幕为浏览车小火车畜力车，疑为观光车",
+   "line": 7,
+   "t": 88.17,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "格根塔拉",
+   "new": "格根塔拉",
+   "level": "H",
+   "evidence": "02:25 标准写法",
+   "line": 11,
+   "t": 145.05,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "牛湖古塞",
+   "new": "",
+   "level": "L",
+   "evidence": "02:40 疑为地名，无法确定",
+   "line": 12,
+   "t": 160.11,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "花草",
+   "new": "滑草",
+   "level": "H",
+   "evidence": "03:11 上下文为滑草玻璃桥",
+   "line": 14,
+   "t": 191.88,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "华沙",
+   "new": "滑沙",
+   "level": "H",
+   "evidence": "03:28 滑沙时沙粒发声",
+   "line": 15,
+   "t": 208.21,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "福沙",
+   "new": "福沙",
+   "level": "H",
+   "evidence": "03:43 酒店名",
+   "line": 16,
+   "t": 223.39,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "全自行车",
+   "new": "",
+   "level": "L",
+   "evidence": "03:59 疑为项目名，无法确定",
+   "line": 17,
+   "t": 239.83,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "小沙湾",
+   "new": "响沙湾",
+   "level": "H",
+   "evidence": "04:28 上下文为响沙湾特产",
+   "line": 19,
+   "t": 268.88,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "陈林",
+   "new": "成陵",
+   "level": "H",
+   "evidence": "04:43 成吉思汗陵简称",
+   "line": 20,
+   "t": 283.24,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "陈琳",
+   "new": "成陵",
+   "level": "H",
+   "evidence": "04:57 成吉思汗陵简称",
+   "line": 21,
+   "t": 297.56,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "午爱银肯",
+   "new": "",
+   "level": "L",
+   "evidence": "05:12 疑为银肯塔拉相关，无法确定",
+   "line": 22,
+   "t": 312.4,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "鸡沙漠",
+   "new": "",
+   "level": "L",
+   "evidence": "05:12 疑为沙漠名，无法确定",
+   "line": 22,
+   "t": 312.4,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "恩格贝",
+   "new": "恩格贝",
+   "level": "H",
+   "evidence": "05:28 标准写法",
+   "line": 23,
+   "t": 328.07,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "远山正瑛",
+   "new": "远山正瑛",
+   "level": "H",
+   "evidence": "05:44 日本治沙老人名",
+   "line": 24,
+   "t": 344.25,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "银肯塔拉",
+   "new": "银肯塔拉",
+   "level": "H",
+   "evidence": "05:44 标准写法",
+   "line": 24,
+   "t": 344.25,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "库布齐",
+   "new": "库布其",
+   "level": "H",
+   "evidence": "06:44 标准写法为库布其",
+   "line": 28,
+   "t": 404.45,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "一条年线",
+   "new": "一条线",
+   "level": "H",
+   "evidence": "06:44 漏字",
+   "line": 28,
+   "t": 404.45,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "库布齐",
+   "new": "库布其",
+   "level": "H",
+   "evidence": "07:15 标准写法为库布其",
+   "line": 30,
+   "t": 435.49,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "骆驼老的",
+   "new": "骆驼",
+   "level": "M",
+   "evidence": "07:30 多字",
+   "line": 31,
+   "t": 450.74,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "神光响沙",
+   "new": "",
+   "level": "L",
+   "evidence": "07:47 疑为景区名，无法确定",
+   "line": 32,
+   "t": 467.28,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "苏泊罕",
+   "new": "苏泊罕",
+   "level": "H",
+   "evidence": "08:18 标准写法",
+   "line": 34,
+   "t": 498.19,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "扎马叶",
+   "new": "",
+   "level": "L",
+   "evidence": "08:47 疑为项目名，无法确定",
+   "line": 36,
+   "t": 527.71,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "颐和生态文化博览园",
+   "new": "颐和生态文化博览园",
+   "level": "H",
+   "evidence": "09:25 标准写法",
+   "line": 39,
+   "t": 565.02,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "乌兰活佛",
+   "new": "乌兰活佛",
+   "level": "H",
+   "evidence": "09:25 标准写法",
+   "line": 39,
+   "t": 565.02,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "大昭",
+   "new": "大召",
+   "level": "H",
+   "evidence": "09:42 标准写法为大召寺",
+   "line": 40,
+   "t": 582.12,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "塔尔寺",
+   "new": "塔尔寺",
+   "level": "H",
+   "evidence": "09:42 标准写法",
+   "line": 40,
+   "t": 582.12,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "总告招",
+   "new": "",
+   "level": "L",
+   "evidence": "09:56 疑为地名，无法确定",
+   "line": 41,
+   "t": 596.31,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "准格尔",
+   "new": "准格尔",
+   "level": "H",
+   "evidence": "10:12 标准写法",
+   "line": 42,
+   "t": 612.91,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "老牛湾",
+   "new": "老牛湾",
+   "level": "H",
+   "evidence": "10:12 标准写法",
+   "line": 42,
+   "t": 612.91,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "马兰花草原",
+   "new": "马兰花草原",
+   "level": "H",
+   "evidence": "10:30 标准写法",
+   "line": 43,
+   "t": 630.05,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "萨拉乌苏",
+   "new": "萨拉乌苏",
+   "level": "H",
+   "evidence": "10:45 标准写法",
+   "line": 44,
+   "t": 645.85,
+   "valid": false,
+   "reject_reason": "空或未变"
+  }
+ ]
+}

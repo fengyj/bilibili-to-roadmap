@@ -1,0 +1,226 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "亚布利",
+   "new": "亚布力",
+   "level": "H",
+   "evidence": "00:15 标准写法为亚布力",
+   "line": 2,
+   "t": 15.91,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "黑海",
+   "new": "嗨嗨",
+   "level": "M",
+   "evidence": "00:15 烧录字幕作嗨嗨，疑为嗨嗨",
+   "line": 2,
+   "t": 15.91,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "亚运会",
+   "new": "亚冬会",
+   "level": "H",
+   "evidence": "00:15 烧录字幕作亚冬会，哈尔滨为亚冬会",
+   "line": 2,
+   "t": 15.91,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "平借",
+   "new": "平替",
+   "level": "H",
+   "evidence": "00:47 烧录字幕作平替",
+   "line": 4,
+   "t": 47.81,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "对岛发班",
+   "new": "对倒发班",
+   "level": "H",
+   "evidence": "01:04 烧录字幕作对倒发班",
+   "line": 5,
+   "t": 64.09,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "立白酒店",
+   "new": "丽柏酒店",
+   "level": "H",
+   "evidence": "01:19 烧录字幕作丽柏酒店",
+   "line": 6,
+   "t": 79.83,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "携程自转",
+   "new": "携程四钻",
+   "level": "M",
+   "evidence": "01:19 下文作携程四转，应为四钻",
+   "line": 6,
+   "t": 79.83,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "松化湖",
+   "new": "松花湖",
+   "level": "H",
+   "evidence": "01:34 标准写法松花湖",
+   "line": 7,
+   "t": 94.73,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "守爱",
+   "new": "室外",
+   "level": "M",
+   "evidence": "01:50 烧录字幕作室外滑滑梯",
+   "line": 8,
+   "t": 110.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "八字印",
+   "new": "八字硬",
+   "level": "H",
+   "evidence": "02:06 烧录字幕作拼八字硬",
+   "line": 9,
+   "t": 126.41,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "雾淞岛",
+   "new": "雾凇岛",
+   "level": "H",
+   "evidence": "04:01 标准写法雾凇岛",
+   "line": 17,
+   "t": 241.53,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "雾淞之都",
+   "new": "雾凇之都",
+   "level": "H",
+   "evidence": "04:17 标准写法雾凇",
+   "line": 18,
+   "t": 257.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "雾淞岛",
+   "new": "雾凇岛",
+   "level": "H",
+   "evidence": "04:33 标准写法雾凇岛",
+   "line": 19,
+   "t": 273.15,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "雾淞观赏点",
+   "new": "雾凇观赏点",
+   "level": "H",
+   "evidence": "04:33 标准写法雾凇",
+   "line": 19,
+   "t": 273.15,
+   "valid": false,
+   "reject_reason": "old 不在字幕里"
+  },
+  {
+   "op": "replace",
+   "old": "雾淞",
+   "new": "雾凇",
+   "level": "H",
+   "evidence": "04:48 标准写法雾凇",
+   "line": 20,
+   "t": 288.25,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "马拉爬尼",
+   "new": "马拉爬犁",
+   "level": "H",
+   "evidence": "06:14 标准写法马拉爬犁",
+   "line": 26,
+   "t": 374.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大头顶子山",
+   "new": "大秃顶子山",
+   "level": "H",
+   "evidence": "08:04 下文作大秃顶子",
+   "line": 33,
+   "t": 484.21,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大头顶子",
+   "new": "大秃顶子",
+   "level": "H",
+   "evidence": "08:04 标准写法大秃顶子",
+   "line": 33,
+   "t": 484.21,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "城东谷",
+   "new": "城东谷",
+   "level": "L",
+   "evidence": "09:22 酒店名拿不准，疑为城东谷",
+   "line": 38,
+   "t": 562.79,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "和一至上",
+   "new": "和颐至上",
+   "level": "M",
+   "evidence": "09:22 疑为和颐至上酒店",
+   "line": 38,
+   "t": 562.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "携程四转",
+   "new": "携程四钻",
+   "level": "M",
+   "evidence": "09:22 应为四钻",
+   "line": 38,
+   "t": 562.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四转",
+   "new": "四钻",
+   "level": "M",
+   "evidence": "09:44 应为四钻",
+   "line": 40,
+   "t": 584.34,
+   "valid": true
+  }
+ ]
+}

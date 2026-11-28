@@ -1,0 +1,24 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 10,
+   "t": 138.38,
+   "old": "它",
+   "new": "他",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@145s「还得要去结合他的历史人文价值」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 18,
+   "t": 253.45,
+   "old": "的",
+   "new": "得",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@256s「基本上很难预约得上」"
+  }
+ ]
+}

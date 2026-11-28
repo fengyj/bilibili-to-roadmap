@@ -1,0 +1,15 @@
+{"op": "replace", "old": "九，麦山", "new": "景迈山", "level": "H", "evidence": "00:22 上下文与标题均为景迈山", "line": 3, "t": 22.25, "valid": true, "applied_at": 3, "occurrences": 1}
+{"op": "replace", "old": "双包文化园", "new": "双胞文化园", "level": "H", "evidence": "01:17 前文为墨江双胞文化园", "line": 7, "t": 77.86, "valid": true, "applied_at": 7, "occurrences": 1}
+{"op": "replace", "old": "大重酒", "new": "大重九", "level": "H", "evidence": "02:11 香烟品牌大重九", "line": 11, "t": 131.96, "valid": true, "applied_at": 11, "occurrences": 1}
+{"op": "replace", "old": "重酒名字", "new": "重九名字", "level": "H", "evidence": "02:11 同上，大重九", "line": 11, "t": 131.96, "valid": true, "applied_at": 11, "occurrences": 1}
+{"op": "replace", "old": "蔡娥将军", "new": "蔡锷将军", "level": "H", "evidence": "02:28 重九起义领导者蔡锷", "line": 12, "t": 148.08, "valid": true, "applied_at": 12, "occurrences": 1}
+{"op": "replace", "old": "重酒起义", "new": "重九起义", "level": "H", "evidence": "02:28 历史事件重九起义", "line": 12, "t": 148.08, "valid": true, "applied_at": 12, "occurrences": 1}
+{"op": "replace", "old": "大重酒包装", "new": "大重九包装", "level": "H", "evidence": "02:28 香烟品牌大重九", "line": 12, "t": 148.08, "valid": true, "applied_at": 12, "occurrences": 1}
+{"op": "replace", "old": "和百纳", "new": "和版纳", "level": "H", "evidence": "06:03 上下文为西双版纳", "line": 25, "t": 363.06, "valid": true, "applied_at": 25, "occurrences": 1}
+{"op": "replace", "old": "景迈山泥", "new": "景迈山离", "level": "M", "evidence": "06:19 疑为离版纳和普洱", "line": 26, "t": 379.28, "valid": true, "applied_at": 26, "occurrences": 1}
+{"op": "replace", "old": "族井。白山", "new": "族。景迈山", "level": "M", "evidence": "06:49 疑为景迈山", "line": 28, "t": 409.89, "valid": true, "applied_at": 28, "occurrences": 1}
+{"op": "replace", "old": "木朗族", "new": "布朗族", "level": "H", "evidence": "07:24 上下文为布朗族", "line": 31, "t": 444.51, "valid": true, "applied_at": 31, "occurrences": 1}
+{"op": "replace", "old": "州季酒店", "new": "洲际酒店", "level": "H", "evidence": "07:40 酒店品牌洲际", "line": 32, "t": 460.57, "valid": true, "applied_at": 32, "occurrences": 1}
+{"op": "replace", "old": "丽江话", "new": "丽江化", "level": "H", "evidence": "08:21 上下文为商业化同化", "line": 35, "t": 501.23, "valid": true, "applied_at": 35, "occurrences": 1}
+{"op": "replace", "old": "学吉她", "new": "学吉他", "level": "H", "evidence": "08:36 乐器吉他", "line": 36, "t": 516.03, "valid": true, "applied_at": 36, "occurrences": 1}
+{"op": "replace", "old": "勐梭，龙潭", "new": "勐梭龙潭", "level": "H", "evidence": "08:36 景区名勐梭龙潭", "line": 36, "t": 516.03, "valid": true, "applied_at": 36, "occurrences": 1}

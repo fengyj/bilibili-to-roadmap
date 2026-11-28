@@ -1,0 +1,14 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "档口",
+   "new": "荡口",
+   "level": "H",
+   "line": 10,
+   "t": 142.54,
+   "evidence": "OCR@141.5s 画面写着「荡口古镇」",
+   "valid": true
+  }
+ ]
+}

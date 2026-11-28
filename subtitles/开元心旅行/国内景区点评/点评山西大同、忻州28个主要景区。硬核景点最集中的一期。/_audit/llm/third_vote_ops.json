@@ -1,0 +1,16 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "批国宝单位",
+   "new": "批国保单位",
+   "level": "H",
+   "evidence": "第三票：烧录「批国保单位」全片 3 次 / ASR「批国宝单位」1 次",
+   "line": 15,
+   "t": 210.13,
+   "valid": true
+  }
+ ],
+ "pairs": 16,
+ "asr_confirmed": 0
+}

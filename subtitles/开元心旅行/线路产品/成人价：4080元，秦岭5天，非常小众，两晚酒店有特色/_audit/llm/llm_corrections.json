@@ -1,0 +1,255 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "散丘线路",
+   "new": "赏秋线路",
+   "level": "H",
+   "evidence": "00:00 标题与烧录字幕均为赏秋线路",
+   "line": 1,
+   "t": 0.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "光复山",
+   "new": "光雾山",
+   "level": "H",
+   "evidence": "00:00 烧录字幕为光雾山",
+   "line": 1,
+   "t": 0.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "牛坝",
+   "new": "留坝",
+   "level": "H",
+   "evidence": "00:00 烧录字幕为留坝",
+   "line": 1,
+   "t": 0.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "蒲影酒店",
+   "new": "璞隐酒店",
+   "level": "H",
+   "evidence": "00:48 烧录字幕为璞隐酒店",
+   "line": 4,
+   "t": 48.67,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "牛坝县",
+   "new": "留坝县",
+   "level": "H",
+   "evidence": "01:23 烧录字幕为留坝县",
+   "line": 6,
+   "t": 83.92,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "永归川",
+   "new": "咏归川",
+   "level": "H",
+   "evidence": "02:00 烧录字幕为咏归川",
+   "line": 9,
+   "t": 120.43,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "携程四转",
+   "new": "携程四钻",
+   "level": "H",
+   "evidence": "02:00 酒店钻级应为四钻",
+   "line": 9,
+   "t": 120.43,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "慈白山",
+   "new": "紫柏山",
+   "level": "H",
+   "evidence": "02:49 上下文与烧录字幕为紫柏山",
+   "line": 12,
+   "t": 169.59,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "牛坝",
+   "new": "留坝",
+   "level": "H",
+   "evidence": "02:49 烧录字幕为留坝",
+   "line": 12,
+   "t": 169.59,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "牛侯",
+   "new": "留侯",
+   "level": "H",
+   "evidence": "03:25 张良封留侯",
+   "line": 14,
+   "t": 205.73,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "紫归山",
+   "new": "紫柏山",
+   "level": "H",
+   "evidence": "03:25 张良隐居紫柏山",
+   "line": 14,
+   "t": 205.73,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "高江路",
+   "new": "高江路",
+   "level": "L",
+   "evidence": "03:40 疑似高江路，但拿不准",
+   "line": 16,
+   "t": 220.37,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "山树",
+   "new": "杉树",
+   "level": "M",
+   "evidence": "04:06 路边种杉树银杏更合理",
+   "line": 18,
+   "t": 246.78,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "自柏山",
+   "new": "紫柏山",
+   "level": "H",
+   "evidence": "04:24 烧录字幕为紫柏山",
+   "line": 19,
+   "t": 264.74,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "永归川",
+   "new": "咏归川",
+   "level": "H",
+   "evidence": "05:15 烧录字幕为咏归川",
+   "line": 22,
+   "t": 315.0,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "金鼎",
+   "new": "金顶",
+   "level": "M",
+   "evidence": "06:24 景区最高处常称金顶",
+   "line": 27,
+   "t": 384.29,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "自柏山",
+   "new": "紫柏山",
+   "level": "H",
+   "evidence": "06:24 烧录字幕为紫柏山",
+   "line": 27,
+   "t": 384.29,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "自柏山",
+   "new": "紫柏山",
+   "level": "H",
+   "evidence": "06:40 烧录字幕为紫柏山",
+   "line": 29,
+   "t": 400.49,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "蒲影",
+   "new": "璞隐",
+   "level": "H",
+   "evidence": "06:40 烧录字幕为璞隐酒店",
+   "line": 29,
+   "t": 400.49,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "油坝",
+   "new": "留坝",
+   "level": "H",
+   "evidence": "07:12 烧录字幕为留坝",
+   "line": 31,
+   "t": 432.84,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "金山",
+   "new": "进山",
+   "level": "M",
+   "evidence": "07:12 上下文为进山采摘",
+   "line": 31,
+   "t": 432.84,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四转",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "07:28 酒店钻级",
+   "line": 32,
+   "t": 448.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "野色民宿",
+   "new": "野奢民宿",
+   "level": "H",
+   "evidence": "07:28 烧录字幕为野奢民宿",
+   "line": 32,
+   "t": 448.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "永归川",
+   "new": "咏归川",
+   "level": "H",
+   "evidence": "07:28 烧录字幕为咏归川",
+   "line": 32,
+   "t": 448.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "烧人",
+   "new": "小团",
+   "level": "L",
+   "evidence": "07:49 疑为小团，拿不准",
+   "line": 33,
+   "t": 469.8,
+   "valid": true
+  }
+ ]
+}

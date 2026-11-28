@@ -1,0 +1,572 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "标团团",
+   "new": "标准团",
+   "level": "H",
+   "evidence": "00:00 英文与烧录字幕均为标准团",
+   "line": 1,
+   "t": 0.11,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "风团",
+   "new": "封团",
+   "level": "H",
+   "evidence": "00:00 满12名成人封团",
+   "line": 1,
+   "t": 0.11,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "以这么高",
+   "new": "有这么高",
+   "level": "M",
+   "evidence": "00:00 烧录字幕为有这么高",
+   "line": 1,
+   "t": 0.11,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "出跳",
+   "new": "出挑",
+   "level": "H",
+   "evidence": "00:13 烧录字幕为出挑",
+   "line": 2,
+   "t": 13.11,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "非常不可",
+   "new": "特别不可",
+   "level": "M",
+   "evidence": "00:13 烧录字幕为特别不可",
+   "line": 2,
+   "t": 13.11,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "乍季",
+   "new": "蔗季",
+   "level": "H",
+   "evidence": "00:26 上下文甘蔗产糖",
+   "line": 3,
+   "t": 26.67,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "瞎跳拔跳",
+   "new": "瞎跳八跳",
+   "level": "L",
+   "evidence": "00:40 疑为心跳乱跳的口语",
+   "line": 4,
+   "t": 40.85,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "边坡",
+   "new": "逼迫",
+   "level": "H",
+   "evidence": "00:40 烧录字幕为逼迫",
+   "line": 4,
+   "t": 40.85,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "冻尼",
+   "new": "冻梨",
+   "level": "H",
+   "evidence": "00:40 下文为冻泥/冻梨",
+   "line": 4,
+   "t": 40.85,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "嘴涕",
+   "new": "嘴替",
+   "level": "H",
+   "evidence": "00:40 烧录字幕为嘴替",
+   "line": 4,
+   "t": 40.85,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "行成",
+   "new": "行程",
+   "level": "H",
+   "evidence": "00:55 上下文行程安排",
+   "line": 5,
+   "t": 55.39,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "德天化国瀑布",
+   "new": "德天跨国瀑布",
+   "level": "H",
+   "evidence": "00:55 标准写法德天跨国瀑布",
+   "line": 5,
+   "t": 55.39,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "东大鱼湾",
+   "new": "东大云湾",
+   "level": "M",
+   "evidence": "00:55 下文作东大云湾",
+   "line": 5,
+   "t": 55.39,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "喀斯的",
+   "new": "喀斯特",
+   "level": "H",
+   "evidence": "00:55 喀斯特地貌",
+   "line": 5,
+   "t": 55.39,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "岩化",
+   "new": "岩画",
+   "level": "H",
+   "evidence": "01:11 花山岩画",
+   "line": 6,
+   "t": 71.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "白头叶喉",
+   "new": "白头叶猴",
+   "level": "H",
+   "evidence": "01:11 白头叶猴保护区",
+   "line": 6,
+   "t": 71.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "灵长力",
+   "new": "灵长类",
+   "level": "H",
+   "evidence": "01:11 灵长类动物",
+   "line": 6,
+   "t": 71.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "携程四转",
+   "new": "携程四钻",
+   "level": "H",
+   "evidence": "01:27 酒店钻级",
+   "line": 7,
+   "t": 87.87,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "宽鹏",
+   "new": "欢朋",
+   "level": "H",
+   "evidence": "01:27 希尔顿欢朋酒店",
+   "line": 7,
+   "t": 87.87,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "同市",
+   "new": "同事",
+   "level": "H",
+   "evidence": "01:42 上下文同事",
+   "line": 8,
+   "t": 102.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "体验集下",
+   "new": "体验一下",
+   "level": "H",
+   "evidence": "01:57 体验一下",
+   "line": 9,
+   "t": 117.97,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "国家电子坪",
+   "new": "国家地理评",
+   "level": "M",
+   "evidence": "02:08 中国国家地理评的最美高速",
+   "line": 10,
+   "t": 128.16,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "河纳高速",
+   "new": "合那高速",
+   "level": "H",
+   "evidence": "02:08 广西合那高速",
+   "line": 10,
+   "t": 128.16,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "拔着角起",
+   "new": "拔地而起",
+   "level": "H",
+   "evidence": "02:08 峰林拔地而起",
+   "line": 10,
+   "t": 128.16,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "枫林",
+   "new": "峰林",
+   "level": "H",
+   "evidence": "02:08 喀斯特峰林",
+   "line": 10,
+   "t": 128.16,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "梭罗",
+   "new": "桫椤",
+   "level": "H",
+   "evidence": "02:31 蕨类植物桫椤",
+   "line": 12,
+   "t": 151.32,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "光廊树",
+   "new": "桄榔树",
+   "level": "H",
+   "evidence": "02:46 烧录字幕为桄榔树",
+   "line": 13,
+   "t": 166.46,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "咬人术",
+   "new": "咬人树",
+   "level": "H",
+   "evidence": "02:46 咬人树",
+   "line": 13,
+   "t": 166.46,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "镜头",
+   "new": "尽头",
+   "level": "H",
+   "evidence": "03:01 峡谷尽头",
+   "line": 14,
+   "t": 181.29,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "身在高",
+   "new": "身在沟",
+   "level": "L",
+   "evidence": "03:01 疑为身在沟中",
+   "line": 14,
+   "t": 181.29,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "百设",
+   "new": "百色",
+   "level": "H",
+   "evidence": "03:15 靖西属百色",
+   "line": 15,
+   "t": 195.71,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "长丰国际大酒店",
+   "new": "长丰国际大酒店",
+   "level": "L",
+   "evidence": "03:15 酒店名待核",
+   "line": 15,
+   "t": 195.71,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "锦绣古镇",
+   "new": "锦绣古镇",
+   "level": "L",
+   "evidence": "03:30 古镇名待核",
+   "line": 16,
+   "t": 210.78,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "风水期",
+   "new": "丰水期",
+   "level": "H",
+   "evidence": "03:46 丰水期水量大",
+   "line": 17,
+   "t": 226.38,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "迟1点",
+   "new": "推迟1点",
+   "level": "M",
+   "evidence": "04:33 推迟到1点出发",
+   "line": 20,
+   "t": 273.06,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "跌堵",
+   "new": "挨堵",
+   "level": "M",
+   "evidence": "04:33 不会挨堵",
+   "line": 20,
+   "t": 273.06,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "东兰鱼湾",
+   "new": "东大云湾",
+   "level": "M",
+   "evidence": "05:20 下文作东大云湾",
+   "line": 23,
+   "t": 320.85,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "保卫萝卜",
+   "new": "保卫萝卜",
+   "level": "L",
+   "evidence": "05:20 疑为游戏名梗待核",
+   "line": 23,
+   "t": 320.85,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "巴陵码头",
+   "new": "巴陵码头",
+   "level": "L",
+   "evidence": "06:06 码头名待核",
+   "line": 26,
+   "t": 366.7,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "吊手NPC",
+   "new": "吊桥NPC",
+   "level": "L",
+   "evidence": "06:20 疑为吊桥",
+   "line": 27,
+   "t": 380.94,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小金验",
+   "new": "小惊艳",
+   "level": "M",
+   "evidence": "06:20 有点小惊艳",
+   "line": 27,
+   "t": 380.94,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小家宾域行",
+   "new": "小家碧玉型",
+   "level": "M",
+   "evidence": "06:38 小家碧玉型景区",
+   "line": 28,
+   "t": 398.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "碳、钾、锌、锰、钙",
+   "new": "碳、钾、锌、锰、钙",
+   "level": "L",
+   "evidence": "06:38 矿物质表述待核",
+   "line": 28,
+   "t": 398.98,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "岛游",
+   "new": "导游",
+   "level": "H",
+   "evidence": "06:57 导游介绍",
+   "line": 29,
+   "t": 417.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "新城四段",
+   "new": "携程四钻",
+   "level": "M",
+   "evidence": "06:57 携程四钻酒店",
+   "line": 29,
+   "t": 417.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "天龙湾漫月",
+   "new": "天龙湾曼悦",
+   "level": "M",
+   "evidence": "06:57 酒店名待核",
+   "line": 29,
+   "t": 417.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "完天气灵气",
+   "new": "玩天气灵气",
+   "level": "L",
+   "evidence": "07:14 语义待核",
+   "line": 30,
+   "t": 434.17,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "文华",
+   "new": "文化",
+   "level": "H",
+   "evidence": "07:14 人文文化",
+   "line": 30,
+   "t": 434.17,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "华山岩岩化",
+   "new": "花山岩画",
+   "level": "H",
+   "evidence": "07:14 花山岩画",
+   "line": 30,
+   "t": 434.17,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "落月人",
+   "new": "骆越人",
+   "level": "H",
+   "evidence": "07:29 骆越人祭祀",
+   "line": 31,
+   "t": 449.43,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "白眼",
+   "new": "白岩",
+   "level": "L",
+   "evidence": "07:44 疑为白岩待核",
+   "line": 32,
+   "t": 464.97,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "莫西干",
+   "new": "莫西干",
+   "level": "L",
+   "evidence": "08:00 发型名待核",
+   "line": 33,
+   "t": 480.05,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "白头一猴",
+   "new": "白头叶猴",
+   "level": "H",
+   "evidence": "08:00 白头叶猴",
+   "line": 33,
+   "t": 480.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "湘菜",
+   "new": "小波",
+   "level": "M",
+   "evidence": "08:36 上下文小波",
+   "line": 36,
+   "t": 516.74,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "欢鹏",
+   "new": "欢朋",
+   "level": "H",
+   "evidence": "09:05 希尔顿欢朋",
+   "line": 38,
+   "t": 545.88,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四转",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "09:05 四钻酒店",
+   "line": 38,
+   "t": 545.88,
+   "valid": true
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 10,
+   "t": 124.7,
+   "old": "闻名",
+   "new": "文明",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@134s「东西文明的爱恨纠葛」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 40,
+   "t": 583.9,
+   "old": "他",
+   "new": "它",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@594s「和它北方大国的恩恩怨怨」"
+  }
+ ]
+}

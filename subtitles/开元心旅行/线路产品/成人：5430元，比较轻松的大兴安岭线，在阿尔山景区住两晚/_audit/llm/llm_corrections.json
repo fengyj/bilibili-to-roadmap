@@ -1,0 +1,428 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "赏丘",
+   "new": "赏秋",
+   "level": "H",
+   "evidence": "00:00 上下文与标题均为赏秋",
+   "line": 1,
+   "t": 0.43,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "德意酒店",
+   "new": "德薏酒店",
+   "level": "M",
+   "evidence": "01:27 烧录字幕作德薏酒店",
+   "line": 8,
+   "t": 87.04,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四转",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "01:27 上下文谈酒店钻级",
+   "line": 8,
+   "t": 87.04,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "报名池",
+   "new": "报名迟",
+   "level": "H",
+   "evidence": "01:27 迟报名会调整酒店",
+   "line": 8,
+   "t": 87.04,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "角道木",
+   "new": "角刀木",
+   "level": "M",
+   "evidence": "02:00 烧录字幕作角刀木",
+   "line": 10,
+   "t": 120.42,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "占道",
+   "new": "栈道",
+   "level": "H",
+   "evidence": "02:00 景区栈道",
+   "line": 10,
+   "t": 120.42,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "卡尔泰昆列民点",
+   "new": "卡尔他昆猎民点",
+   "level": "M",
+   "evidence": "02:16 烧录字幕作卡尔他昆猎民点",
+   "line": 11,
+   "t": 136.56,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "为驯鹿",
+   "new": "喂驯鹿",
+   "level": "H",
+   "evidence": "02:16 下文喂鹿",
+   "line": 11,
+   "t": 136.56,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "林海之洲",
+   "new": "林海之舟",
+   "level": "M",
+   "evidence": "02:36 烧录字幕作林海之舟",
+   "line": 13,
+   "t": 156.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "慈溪",
+   "new": "磁吸",
+   "level": "H",
+   "evidence": "02:36 比喻吸住苔藓",
+   "line": 13,
+   "t": 156.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "卡尔，他昆",
+   "new": "卡尔他昆",
+   "level": "M",
+   "evidence": "02:52 同一地名，标点误断",
+   "line": 15,
+   "t": 172.84,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "阿尔古纳",
+   "new": "额尔古纳",
+   "level": "H",
+   "evidence": "03:22 标准写法额尔古纳",
+   "line": 17,
+   "t": 202.85,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四段",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "03:22 酒店钻级",
+   "line": 17,
+   "t": 202.85,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "木尔格勒河",
+   "new": "莫尔格勒河",
+   "level": "M",
+   "evidence": "04:16 呼伦贝尔莫尔格勒河",
+   "line": 21,
+   "t": 256.72,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "牧们",
+   "new": "我们",
+   "level": "M",
+   "evidence": "04:32 上下文主语",
+   "line": 22,
+   "t": 272.43,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "包布利亚特",
+   "new": "布里亚特",
+   "level": "M",
+   "evidence": "04:48 布里亚特包子",
+   "line": 23,
+   "t": 288.35,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "莫名家",
+   "new": "牧民家",
+   "level": "M",
+   "evidence": "05:54 上下文牧民家宴",
+   "line": 28,
+   "t": 354.11,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "不动河",
+   "new": "不冻河",
+   "level": "H",
+   "evidence": "06:10 标准写法不冻河",
+   "line": 29,
+   "t": 370.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "二段",
+   "new": "二钻",
+   "level": "H",
+   "evidence": "06:10 酒店钻级",
+   "line": 29,
+   "t": 370.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "洪家度假酒店",
+   "new": "洪家度假酒店",
+   "level": "L",
+   "evidence": "06:10 拿不准具体写法",
+   "line": 29,
+   "t": 370.13,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "渔家乐度假酒店",
+   "new": "渔家乐度假酒店",
+   "level": "L",
+   "evidence": "06:10 拿不准具体写法",
+   "line": 29,
+   "t": 370.13,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "布谷，民居房",
+   "new": "布谷民居房",
+   "level": "L",
+   "evidence": "06:10 标点误断，名称待核",
+   "line": 29,
+   "t": 370.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "景郊",
+   "new": "景交",
+   "level": "M",
+   "evidence": "06:52 景区交通车",
+   "line": 33,
+   "t": 412.77,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "西安落叶松",
+   "new": "兴安落叶松",
+   "level": "H",
+   "evidence": "07:54 大兴安岭兴安落叶松",
+   "line": 37,
+   "t": 474.15,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "松鼠湖",
+   "new": "松叶湖",
+   "level": "M",
+   "evidence": "08:09 阿尔山有松叶湖",
+   "line": 38,
+   "t": 489.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "亿万思年",
+   "new": "亿万年",
+   "level": "M",
+   "evidence": "08:56 语义为亿万年",
+   "line": 41,
+   "t": 536.72,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "火山时",
+   "new": "火山石",
+   "level": "H",
+   "evidence": "09:26 上下文火山石",
+   "line": 43,
+   "t": 566.15,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "叶松",
+   "new": "落叶松",
+   "level": "M",
+   "evidence": "09:26 上下文落叶松",
+   "line": 43,
+   "t": 566.15,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "形成",
+   "new": "行程",
+   "level": "H",
+   "evidence": "09:42 今天的行程",
+   "line": 44,
+   "t": 582.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "若干湖",
+   "new": "松叶湖",
+   "level": "L",
+   "evidence": "10:19 疑为松叶湖，待核",
+   "line": 46,
+   "t": 619.18,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "锻一下",
+   "new": "垫一下",
+   "level": "M",
+   "evidence": "10:19 垫车程",
+   "line": 46,
+   "t": 619.18,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "撒巴野",
+   "new": "撒把野",
+   "level": "M",
+   "evidence": "10:19 口语撒把野",
+   "line": 46,
+   "t": 619.18,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "买十二名",
+   "new": "满十二名",
+   "level": "M",
+   "evidence": "11:02 满12人成团",
+   "line": 49,
+   "t": 662.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "风团",
+   "new": "成团",
+   "level": "M",
+   "evidence": "11:02 成团",
+   "line": 49,
+   "t": 662.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "六碗",
+   "new": "六晚",
+   "level": "H",
+   "evidence": "11:02 七天六晚",
+   "line": 49,
+   "t": 662.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "两碗",
+   "new": "两晚",
+   "level": "H",
+   "evidence": "11:02 住两晚",
+   "line": 49,
+   "t": 662.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四转",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "11:02 酒店钻级",
+   "line": 49,
+   "t": 662.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "根中",
+   "new": "其中",
+   "level": "M",
+   "evidence": "11:02 其中四顿",
+   "line": 49,
+   "t": 662.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "六十幕户家宴",
+   "new": "六十牧民家宴",
+   "level": "M",
+   "evidence": "11:02 牧民家宴",
+   "line": 49,
+   "t": 662.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "二段",
+   "new": "二钻",
+   "level": "H",
+   "evidence": "11:18 酒店钻级",
+   "line": 50,
+   "t": 678.8,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "5346钻",
+   "new": "5360四钻",
+   "level": "M",
+   "evidence": "11:18 价格与钻级",
+   "line": 50,
+   "t": 678.8,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "娃的费用",
+   "new": "娃的费用",
+   "level": "L",
+   "evidence": "11:18 儿童费用，写法待核",
+   "line": 50,
+   "t": 678.8,
+   "valid": false,
+   "reject_reason": "空或未变"
+  }
+ ]
+}

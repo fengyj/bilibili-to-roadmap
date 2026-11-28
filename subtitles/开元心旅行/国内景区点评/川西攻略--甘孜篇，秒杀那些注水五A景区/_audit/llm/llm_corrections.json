@@ -1,0 +1,247 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "门开",
+   "new": "能开",
+   "level": "M",
+   "evidence": "00:29 烧录字幕作\"据说今年国庆能开\"，语音近音误写",
+   "line": 3,
+   "t": 29.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "假果子",
+   "new": "夹杂着",
+   "level": "L",
+   "evidence": "00:43 \"泥沙灰尘这些假果子\"语义断裂，疑为夹杂物",
+   "line": 4,
+   "t": 43.84,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "木格措在康定错",
+   "new": "木格措在康定",
+   "level": "M",
+   "evidence": "01:22 \"错\"为衍字，烧录字幕作\"木格措在康定\"；后句\"一错再错各种错\"应为\"一措再措各种措\"",
+   "line": 7,
+   "t": 82.76,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "勉想",
+   "new": "勉强",
+   "level": "M",
+   "evidence": "01:28 \"勉想算是还不错\"不通，疑为勉强",
+   "line": 8,
+   "t": 88.7,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "其于",
+   "new": "基于",
+   "level": "M",
+   "evidence": "01:44 \"其于气候好\"应为基于",
+   "line": 9,
+   "t": 104.12,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "甘孜王者草河",
+   "new": "甘孜王者",
+   "level": "L",
+   "evidence": "02:39 \"草河\"疑为衍字或听错，烧录字幕作\"甘孜王者硬核\"",
+   "line": 12,
+   "t": 159.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "到城",
+   "new": "稻城",
+   "level": "H",
+   "evidence": "03:13 上下文为稻城亚丁机场，烧录字幕作\"现在稻城\"",
+   "line": 14,
+   "t": 193.69,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "经到城",
+   "new": "进稻城",
+   "level": "H",
+   "evidence": "03:31 烧录字幕作\"慢慢进稻城\"",
+   "line": 15,
+   "t": 211.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "看卖玉石",
+   "new": "卖玉石",
+   "level": "L",
+   "evidence": "04:01 \"各种看卖玉石\"多字，疑为\"各种卖玉石\"",
+   "line": 19,
+   "t": 241.68,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "队员",
+   "new": "店员",
+   "level": "M",
+   "evidence": "04:47 厕所边推销牛角梳的是店员",
+   "line": 22,
+   "t": 287.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "苍山家措",
+   "new": "苍山甲措",
+   "level": "L",
+   "evidence": "05:27 地名拿不准，疑为甲措",
+   "line": 25,
+   "t": 327.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "里塘",
+   "new": "理塘",
+   "level": "H",
+   "evidence": "05:27 标准写法理塘",
+   "line": 25,
+   "t": 327.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "嘛呢石",
+   "new": "玛尼石",
+   "level": "M",
+   "evidence": "05:59 术语统一为玛尼石/玛尼堆",
+   "line": 27,
+   "t": 359.12,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "马尼墙",
+   "new": "玛尼墙",
+   "level": "H",
+   "evidence": "06:15 术语统一，前文作玛尼墙",
+   "line": 28,
+   "t": 375.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "应经院",
+   "new": "印经院",
+   "level": "H",
+   "evidence": "06:25 德格印经院标准写法",
+   "line": 29,
+   "t": 385.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "应经医院",
+   "new": "印经院",
+   "level": "H",
+   "evidence": "06:25 衍字，应为印经院",
+   "line": 29,
+   "t": 385.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "亚拉雪山",
+   "new": "雅拉雪山",
+   "level": "H",
+   "evidence": "06:58 标准写法雅拉雪山",
+   "line": 31,
+   "t": 418.81,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "蓝滨",
+   "new": "蓝冰",
+   "level": "H",
+   "evidence": "07:18 湖面结冰拍蓝冰",
+   "line": 32,
+   "t": 438.93,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "格力",
+   "new": "格聂",
+   "level": "M",
+   "evidence": "07:29 上下文为格聂雪山",
+   "line": 34,
+   "t": 449.83,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "标升见亮",
+   "new": "标间",
+   "level": "L",
+   "evidence": "07:45 \"没有标升见亮\"疑为\"没有标间\"类表述，拿不准",
+   "line": 35,
+   "t": 465.07,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "毛亚草原",
+   "new": "毛垭草原",
+   "level": "H",
+   "evidence": "08:24 标准写法毛垭草原",
+   "line": 38,
+   "t": 504.88,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "授穴位",
+   "new": "授学位",
+   "level": "M",
+   "evidence": "08:58 寺庙授学位，非穴位",
+   "line": 41,
+   "t": 538.73,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "登雀儿山",
+   "new": "登雀儿山",
+   "level": "L",
+   "evidence": "08:58 原文可通，仅标记待核",
+   "line": 41,
+   "t": 538.73,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "小动的点",
+   "new": "小坑的点",
+   "level": "L",
+   "evidence": "09:31 上下文谈坑点，疑为小坑",
+   "line": 43,
+   "t": 571.19,
+   "valid": true
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+{"rule": "big", "from": "三千五百五十", "to": "3550"}
+{"rule": "approx_duo", "from": "两亿多", "to": "200000000多"}
+{"rule": "year", "from": "二零二四年", "to": "2024年"}
+{"rule": "year", "from": "二零二五年", "to": "2025年"}
+{"rule": "hundred", "from": "两百", "to": "200"}
+{"rule": "time", "from": "一点", "to": "1点"}
+{"rule": "hundred", "from": "一百", "to": "100"}

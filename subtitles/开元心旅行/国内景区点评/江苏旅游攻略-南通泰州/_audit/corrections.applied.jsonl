@@ -1,0 +1,3 @@
+{"op": "replace-row-span", "line": 12, "t": 135.92, "old": "它", "new": "他", "level": "H", "valid": true, "evidence": "hardsub@140s「桃园就是纪念他的一个以赏桃花为主题的」", "applied_at": 12, "occurrences": 1}
+{"op": "replace-row-span", "line": 14, "t": 181.94, "old": "做", "new": "坐", "level": "H", "valid": true, "evidence": "hardsub@184s「可以在里面坐竹筏」", "applied_at": 14, "occurrences": 1}
+{"op": "replace-row-span", "line": 21, "t": 294.49, "old": "得", "new": "的", "level": "H", "valid": true, "evidence": "hardsub@301s「名字却起的很大」", "applied_at": 21, "occurrences": 1}

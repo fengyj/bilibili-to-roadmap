@@ -1,0 +1,6 @@
+{"op": "replace-row-span", "line": 20, "t": 302.85, "old": "平原", "new": "屏元", "level": "H", "valid": true, "evidence": "hardsub@308s「建水石屏元阳蒙白弥勒」", "applied_at": 20, "occurrences": 1}
+{"op": "replace-row-span", "line": 32, "t": 477.98, "old": "的", "new": "得", "level": "H", "valid": true, "evidence": "hardsub@485s「但是每年的房价黑得很」", "applied_at": 32, "occurrences": 6}
+{"op": "replace-row-span", "line": 64, "t": 957.53, "old": "长尾", "new": "常委", "level": "H", "valid": true, "evidence": "hardsub@961s「这个是桂林五大常委级景区的头牌」", "applied_at": 64, "occurrences": 1}
+{"op": "replace-row-span", "line": 79, "t": 1191.29, "old": "它", "new": "他", "level": "H", "valid": true, "evidence": "hardsub@1204s「但是他的接待的基础设施还是比较扎实的」", "applied_at": 79, "occurrences": 1}
+{"op": "replace-row-span", "line": 81, "t": 1225.08, "old": "茫茫", "new": "莽莽", "level": "H", "valid": true, "evidence": "hardsub@1237s「大到气势磅礴的莽莽雪原」", "applied_at": 81, "occurrences": 1}
+{"op": "replace-row-span", "line": 86, "t": 1308.84, "old": "采鲜", "new": "踩线", "level": "H", "valid": true, "evidence": "hardsub@1323s「所以计划派最喜欢踩线的香菜」", "applied_at": 86, "occurrences": 1}

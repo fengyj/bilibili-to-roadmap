@@ -1,0 +1,54 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 7,
+   "t": 83.63,
+   "old": "言辞",
+   "new": "严词",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@89s「所以严词拒绝」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 33,
+   "t": 451.98,
+   "old": "油温",
+   "new": "有问",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@452s「老板娘会进入那种有问必慰的状态」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 47,
+   "t": 632.89,
+   "old": "文字",
+   "new": "蚊子",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@644s「缺点就是蚊子巨多」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 53,
+   "t": 727.91,
+   "old": "像",
+   "new": "向",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@732s「浩浩荡荡的向沙漠进发」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 61,
+   "t": 848.4,
+   "old": "吧唧",
+   "new": "叭叽",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@851s「科基本上叭叽全到位了」"
+  }
+ ]
+}

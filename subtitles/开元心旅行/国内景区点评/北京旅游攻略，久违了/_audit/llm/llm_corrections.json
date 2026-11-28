@@ -1,0 +1,130 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "最猛的一起",
+   "new": "最猛的一期",
+   "level": "H",
+   "evidence": "00:18 上下文是讲期数",
+   "line": 2,
+   "t": 18.67,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "慕田峪",
+   "new": "慕田峪",
+   "level": "H",
+   "evidence": "01:01 字幕原文即慕田峪，无误",
+   "line": 6,
+   "t": 61.38,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "司马台长城在密云",
+   "new": "司马台长城在密云",
+   "level": "H",
+   "evidence": "01:17 无误",
+   "line": 7,
+   "t": 77.44,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "十六大公园",
+   "new": "十大公园",
+   "level": "M",
+   "evidence": "01:58 后文列公园类，疑为十大公园",
+   "line": 10,
+   "t": 118.39,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "琉璃厂",
+   "new": "琉璃厂",
+   "level": "H",
+   "evidence": "03:15 无误",
+   "line": 15,
+   "t": 195.52,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "红叶记去",
+   "new": "红叶季去",
+   "level": "M",
+   "evidence": "04:37 疑为红叶季",
+   "line": 19,
+   "t": 277.63,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "鸟巢水的地方",
+   "new": "鸟巢水立方",
+   "level": "H",
+   "evidence": "05:52 水立方漏字",
+   "line": 23,
+   "t": 352.49,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "地基社",
+   "new": "地接社",
+   "level": "H",
+   "evidence": "06:51 旅游术语地接社",
+   "line": 27,
+   "t": 411.0,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "展刻进去",
+   "new": "展馆进去",
+   "level": "M",
+   "evidence": "07:53 疑为展馆",
+   "line": 32,
+   "t": 473.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三十几年",
+   "new": "三十几年",
+   "level": "L",
+   "evidence": "08:53 疑为万历三十几年不上朝，表述不清",
+   "line": 37,
+   "t": 533.54,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "到店的话",
+   "new": "到馆的话",
+   "level": "M",
+   "evidence": "09:57 指纪念堂，疑为到馆",
+   "line": 43,
+   "t": 597.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "潭柘寺",
+   "new": "潭柘寺",
+   "level": "H",
+   "evidence": "11:06 无误",
+   "line": 49,
+   "t": 666.57,
+   "valid": false,
+   "reject_reason": "空或未变"
+  }
+ ]
+}

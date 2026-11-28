@@ -1,0 +1,447 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "百纳",
+   "new": "版纳",
+   "level": "H",
+   "evidence": "00:00 上下文指西双版纳",
+   "line": 1,
+   "t": 0.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "结合日期",
+   "new": "集合日期",
+   "level": "H",
+   "evidence": "00:00 烧录字幕为集合日期",
+   "line": 1,
+   "t": 0.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "湘菜",
+   "new": "香菜",
+   "level": "H",
+   "evidence": "00:36 烧录字幕作香菜，指团队成员",
+   "line": 4,
+   "t": 36.99,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "百纳",
+   "new": "版纳",
+   "level": "H",
+   "evidence": "00:36 上下文指西双版纳",
+   "line": 4,
+   "t": 36.99,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "上园国际酒店",
+   "new": "上源国际酒店",
+   "level": "H",
+   "evidence": "01:09 烧录字幕作上源国际酒店",
+   "line": 6,
+   "t": 69.87,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "携程四转",
+   "new": "携程四钻",
+   "level": "M",
+   "evidence": "01:09 酒店星级表述，疑为四钻",
+   "line": 6,
+   "t": 69.87,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "最难蒙腊市",
+   "new": "最南勐腊县",
+   "level": "M",
+   "evidence": "01:17 烧录字幕为勐纳是版纳最南，勐腊为县",
+   "line": 7,
+   "t": 77.49,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "农老乡科",
+   "new": "龙脑香科",
+   "level": "H",
+   "evidence": "01:33 后文龙脑香科植物",
+   "line": 8,
+   "t": 93.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "龙脑乡科",
+   "new": "龙脑香科",
+   "level": "H",
+   "evidence": "01:33 同段术语应一致",
+   "line": 8,
+   "t": 93.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "蔡西桃",
+   "new": "蔡希陶",
+   "level": "H",
+   "evidence": "01:48 烧录字幕作蔡希陶",
+   "line": 9,
+   "t": 108.23,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "裴胜基",
+   "new": "裴盛基",
+   "level": "H",
+   "evidence": "01:48 烧录字幕作裴盛基",
+   "line": 9,
+   "t": 108.23,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "蒙腊",
+   "new": "勐腊",
+   "level": "H",
+   "evidence": "01:48 标准写法勐腊",
+   "line": 9,
+   "t": 108.23,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "农老乡客",
+   "new": "龙脑香科",
+   "level": "H",
+   "evidence": "01:48 上下文为龙脑香科望天树",
+   "line": 9,
+   "t": 108.23,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "飞利浦亲王",
+   "new": "菲利浦亲王",
+   "level": "H",
+   "evidence": "02:05 烧录字幕作菲利浦亲王",
+   "line": 10,
+   "t": 125.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "蔡西桃小道",
+   "new": "蔡希陶小道",
+   "level": "H",
+   "evidence": "02:05 烧录字幕作蔡希陶小道",
+   "line": 10,
+   "t": 125.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "飞利浦小道",
+   "new": "菲利浦小道",
+   "level": "H",
+   "evidence": "02:05 烧录字幕作菲利浦小道",
+   "line": 10,
+   "t": 125.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "南纳河",
+   "new": "南腊河",
+   "level": "H",
+   "evidence": "02:37 烧录字幕作南腊河",
+   "line": 12,
+   "t": 157.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "勐腊河景仙生四传",
+   "new": "勐腊和锦酒店",
+   "level": "M",
+   "evidence": "03:08 烧录字幕为勐腊和锦酒店",
+   "line": 14,
+   "t": 188.22,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "蒙辣",
+   "new": "勐腊",
+   "level": "H",
+   "evidence": "03:08 标准写法勐腊",
+   "line": 14,
+   "t": 188.22,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "戈登以邦",
+   "new": "革登易武",
+   "level": "M",
+   "evidence": "03:08 六大古茶山名，疑为革登、易武",
+   "line": 14,
+   "t": 188.22,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "义乌",
+   "new": "易武",
+   "level": "H",
+   "evidence": "03:08 古茶山名易武",
+   "line": 14,
+   "t": 188.22,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "蔡徐陶",
+   "new": "蔡希陶",
+   "level": "H",
+   "evidence": "03:23 前文作蔡希陶",
+   "line": 15,
+   "t": 203.12,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "滇南",
+   "new": "滇南",
+   "level": "L",
+   "evidence": "03:39 疑为专名片段，暂不硬改",
+   "line": 16,
+   "t": 219.52,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "曼听公园",
+   "new": "曼听公园",
+   "level": "L",
+   "evidence": "03:54 标准写法曼听公园，字幕已近",
+   "line": 17,
+   "t": 234.77,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "漫庭御花园",
+   "new": "曼听御花园",
+   "level": "H",
+   "evidence": "04:20 上下文为曼听公园内御花园",
+   "line": 19,
+   "t": 260.09,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "歹王",
+   "new": "傣王",
+   "level": "H",
+   "evidence": "04:20 傣族王室",
+   "line": 19,
+   "t": 260.09,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "歹王妃",
+   "new": "傣王妃",
+   "level": "H",
+   "evidence": "04:20 傣族王妃",
+   "line": 19,
+   "t": 260.09,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "歹服",
+   "new": "傣服",
+   "level": "H",
+   "evidence": "04:36 傣族服装",
+   "line": 20,
+   "t": 276.36,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "基头山",
+   "new": "基诺山",
+   "level": "H",
+   "evidence": "04:59 标准写法基诺山",
+   "line": 22,
+   "t": 299.43,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "上元国际酒店",
+   "new": "上源国际酒店",
+   "level": "H",
+   "evidence": "04:59 烧录字幕作上源国际酒店",
+   "line": 22,
+   "t": 299.43,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "湘菜",
+   "new": "香菜",
+   "level": "H",
+   "evidence": "05:31 烧录字幕作香菜",
+   "line": 24,
+   "t": 331.21,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "基隆文化",
+   "new": "基诺文化",
+   "level": "H",
+   "evidence": "06:49 上下文为基诺族",
+   "line": 29,
+   "t": 409.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "定足",
+   "new": "定族",
+   "level": "M",
+   "evidence": "06:49 疑为被定族，指民族认定",
+   "line": 29,
+   "t": 409.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "私定汤池",
+   "new": "私汤池",
+   "level": "M",
+   "evidence": "07:20 后文私定小池，疑为私汤",
+   "line": 31,
+   "t": 440.63,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "漫长村",
+   "new": "曼掌村",
+   "level": "M",
+   "evidence": "07:36 傣族村寨名，疑为曼掌村",
+   "line": 32,
+   "t": 456.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "漫空带",
+   "new": "曼空岱",
+   "level": "M",
+   "evidence": "07:51 傣族村寨名，疑为曼空岱",
+   "line": 33,
+   "t": 471.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "刻血",
+   "new": "刻写",
+   "level": "M",
+   "evidence": "08:08 上下文为刻写贝叶经",
+   "line": 34,
+   "t": 488.04,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "南沧江",
+   "new": "澜沧江",
+   "level": "H",
+   "evidence": "08:25 标准写法澜沧江",
+   "line": 35,
+   "t": 505.31,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "告状",
+   "new": "告庄",
+   "level": "H",
+   "evidence": "08:53 标准写法告庄",
+   "line": 37,
+   "t": 533.81,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "南沧江",
+   "new": "澜沧江",
+   "level": "H",
+   "evidence": "09:09 标准写法澜沧江",
+   "line": 38,
+   "t": 549.48,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "漫汀公园",
+   "new": "曼听公园",
+   "level": "H",
+   "evidence": "09:26 标准写法曼听公园",
+   "line": 39,
+   "t": 566.66,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "纪龙山",
+   "new": "基诺山",
+   "level": "H",
+   "evidence": "09:26 标准写法基诺山",
+   "line": 39,
+   "t": 566.66,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "漫空带",
+   "new": "曼空岱",
+   "level": "M",
+   "evidence": "09:26 同前村寨名",
+   "line": 39,
+   "t": 566.66,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "正月初啊",
+   "new": "正月初二",
+   "level": "H",
+   "evidence": "09:26 烧录字幕为1月30号正月初二",
+   "line": 39,
+   "t": 566.66,
+   "valid": true
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{"rule": "year2", "from": "一八年", "to": "18年"}
+{"rule": "md", "from": "六月十三号", "to": "6月13号"}
+{"rule": "big", "from": "一千七百三", "to": "1730"}
+{"rule": "big", "from": "一千七百一", "to": "1710"}
+{"rule": "big", "from": "一千七百六", "to": "1760"}
+{"rule": "hundred", "from": "一百零六", "to": "106"}
+{"rule": "hundred", "from": "一百零六", "to": "106"}
+{"rule": "hundred", "from": "一百四十六", "to": "146"}
+{"rule": "hundred", "from": "一百", "to": "100"}
+{"rule": "hundred", "from": "一百", "to": "100"}
+{"rule": "big", "from": "一千七百一", "to": "1710"}
+{"rule": "big", "from": "一千七百三", "to": "1730"}
+{"rule": "big", "from": "一千七百", "to": "1700"}
+{"rule": "hundred", "from": "一百四十六", "to": "146"}

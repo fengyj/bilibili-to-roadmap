@@ -1,0 +1,24 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 35,
+   "t": 520.0,
+   "old": "地",
+   "new": "的",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@526s「先是皇菊开的比较好」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 39,
+   "t": 585.7,
+   "old": "机感",
+   "new": "秸杆",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@597s「比烧秸杆要更浓更持久」"
+  }
+ ]
+}

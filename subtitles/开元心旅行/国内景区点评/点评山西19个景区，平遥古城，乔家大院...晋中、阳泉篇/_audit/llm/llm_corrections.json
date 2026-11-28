@@ -1,0 +1,106 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "义乌山西分屋",
+   "new": "义乌山西分乌",
+   "level": "L",
+   "evidence": "00:49 疑为义乌小商品市场梗，但写法不确定",
+   "line": 5,
+   "t": 49.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "被百度百科",
+   "new": "背百度百科",
+   "level": "H",
+   "evidence": "01:51 上下文是讲解员背百科词条",
+   "line": 10,
+   "t": 111.73,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "新区观",
+   "new": "县衙署",
+   "level": "L",
+   "evidence": "03:47 疑为平遥县衙相关，写法不确定",
+   "line": 20,
+   "t": 227.85,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "全面干营",
+   "new": "全面经营",
+   "level": "M",
+   "evidence": "03:47 上下文为经营与拆迁对比",
+   "line": 20,
+   "t": 227.85,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "纽德森子",
+   "new": "扭捏作态",
+   "level": "L",
+   "evidence": "05:14 疑为形容韦驮姿态，写法不确定",
+   "line": 26,
+   "t": 314.78,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "娘架",
+   "new": "梁架",
+   "level": "H",
+   "evidence": "05:31 古建筑术语，指梁架结构",
+   "line": 29,
+   "t": 331.73,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "一个省",
+   "new": "一个神",
+   "level": "L",
+   "evidence": "06:41 疑为后土为秦汉重要神祇",
+   "line": 33,
+   "t": 401.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "130年代",
+   "new": "13年代",
+   "level": "L",
+   "evidence": "06:59 疑为上世纪某年代，数字不确定",
+   "line": 34,
+   "t": 419.64,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "彩树",
+   "new": "彩塑",
+   "level": "H",
+   "evidence": "08:37 上下文为庙内彩塑与壁画",
+   "line": 42,
+   "t": 517.11,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "西关城市",
+   "new": "西关城址",
+   "level": "L",
+   "evidence": "09:19 疑为娘子关现存城址，写法不确定",
+   "line": 45,
+   "t": 559.91,
+   "valid": true
+  }
+ ]
+}

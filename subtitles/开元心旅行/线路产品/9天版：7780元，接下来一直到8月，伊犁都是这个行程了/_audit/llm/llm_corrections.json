@@ -1,0 +1,643 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "美年站窗",
+   "new": "美年达",
+   "level": "L",
+   "evidence": "00:00 疑似ASR误识别，上下文不明",
+   "line": 1,
+   "t": 0.47,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "湘菜",
+   "new": "香菜",
+   "level": "H",
+   "evidence": "00:00 烧录字幕作香菜，指产品策划人",
+   "line": 1,
+   "t": 0.47,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "宝科公路",
+   "new": "独库公路",
+   "level": "M",
+   "evidence": "00:30 上下文限高、大车不能走，指独库公路",
+   "line": 3,
+   "t": 30.21,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "孟科特古道",
+   "new": "孟克特古道",
+   "level": "H",
+   "evidence": "00:30 标准写法孟克特古道",
+   "line": 3,
+   "t": 30.21,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "喀赞旗",
+   "new": "喀赞其",
+   "level": "H",
+   "evidence": "01:19 标准写法喀赞其",
+   "line": 6,
+   "t": 79.4,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "新宇金谷酒店",
+   "new": "新旅金谷酒店",
+   "level": "H",
+   "evidence": "01:49 烧录字幕作新旅金谷酒店",
+   "line": 8,
+   "t": 109.18,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "北疆局",
+   "new": "北疆",
+   "level": "M",
+   "evidence": "01:49 疑为北疆旅游旺季，局为衍字",
+   "line": 8,
+   "t": 109.18,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "前档",
+   "new": "前挡",
+   "level": "M",
+   "evidence": "02:19 前挡玻璃",
+   "line": 10,
+   "t": 139.56,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "九十公格",
+   "new": "九宫格",
+   "level": "H",
+   "evidence": "02:35 凹九宫格",
+   "line": 11,
+   "t": 155.88,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "水云山度假酒店",
+   "new": "水云间度假酒店",
+   "level": "L",
+   "evidence": "03:14 疑为水云间，拿不准",
+   "line": 13,
+   "t": 194.71,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "伊林",
+   "new": "伊宁",
+   "level": "H",
+   "evidence": "03:14 上下文伊宁",
+   "line": 13,
+   "t": 194.71,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "国塞",
+   "new": "果子沟",
+   "level": "M",
+   "evidence": "03:29 上下文果子沟景区",
+   "line": 14,
+   "t": 209.85,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "果塞",
+   "new": "果子沟",
+   "level": "M",
+   "evidence": "03:29 同上",
+   "line": 14,
+   "t": 209.85,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "喀赞旗",
+   "new": "喀赞其",
+   "level": "H",
+   "evidence": "04:15 标准写法喀赞其",
+   "line": 17,
+   "t": 255.02,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "印尼蓝",
+   "new": "伊宁蓝",
+   "level": "H",
+   "evidence": "04:15 伊宁蓝",
+   "line": 17,
+   "t": 255.02,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "喀赞旗",
+   "new": "喀赞其",
+   "level": "H",
+   "evidence": "04:30 标准写法喀赞其",
+   "line": 18,
+   "t": 270.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "特克斯上城国际酒店",
+   "new": "特克斯上城国际酒店",
+   "level": "L",
+   "evidence": "04:47 疑为八卦城，拿不准",
+   "line": 19,
+   "t": 287.03,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "喀拉郡",
+   "new": "喀拉峻",
+   "level": "H",
+   "evidence": "05:03 标准写法喀拉峻",
+   "line": 20,
+   "t": 303.94,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "喀拉郡",
+   "new": "喀拉峻",
+   "level": "H",
+   "evidence": "05:19 标准写法喀拉峻",
+   "line": 21,
+   "t": 319.44,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "丽荫台",
+   "new": "猎鹰台",
+   "level": "M",
+   "evidence": "05:19 喀拉峻景点猎鹰台",
+   "line": 21,
+   "t": 319.44,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "丽英台",
+   "new": "猎鹰台",
+   "level": "M",
+   "evidence": "05:34 同上",
+   "line": 22,
+   "t": 334.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "杏花台",
+   "new": "鲜花台",
+   "level": "M",
+   "evidence": "05:34 上下文鲜花台",
+   "line": 22,
+   "t": 334.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "乌村夏都",
+   "new": "乌孙夏都",
+   "level": "M",
+   "evidence": "05:34 喀拉峻景点乌孙夏都",
+   "line": 22,
+   "t": 334.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "林三居民宿",
+   "new": "临山居民宿",
+   "level": "M",
+   "evidence": "06:20 上下文临山居",
+   "line": 25,
+   "t": 380.46,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "临山居",
+   "new": "临山居",
+   "level": "L",
+   "evidence": "06:20 疑为临山居，拿不准",
+   "line": 25,
+   "t": 380.46,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "下塔",
+   "new": "夏塔",
+   "level": "H",
+   "evidence": "06:20 标准写法夏塔",
+   "line": 25,
+   "t": 380.46,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "印尼",
+   "new": "伊宁",
+   "level": "H",
+   "evidence": "06:35 伊宁通往南疆",
+   "line": 26,
+   "t": 395.56,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "下塔",
+   "new": "夏塔",
+   "level": "H",
+   "evidence": "06:52 标准写法夏塔",
+   "line": 27,
+   "t": 412.02,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "杏花台",
+   "new": "鲜花台",
+   "level": "M",
+   "evidence": "07:09 上下文鲜花台",
+   "line": 28,
+   "t": 429.46,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "穆扎尔特冰川",
+   "new": "木扎尔特冰川",
+   "level": "H",
+   "evidence": "07:09 标准写法木扎尔特冰川",
+   "line": 28,
+   "t": 429.46,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "库尔德林",
+   "new": "库尔德宁",
+   "level": "H",
+   "evidence": "07:24 标准写法库尔德宁",
+   "line": 29,
+   "t": 444.91,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "叉765县道",
+   "new": "X765县道",
+   "level": "M",
+   "evidence": "07:24 县道编号X765",
+   "line": 29,
+   "t": 444.91,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "库拉图海",
+   "new": "库尔德宁",
+   "level": "L",
+   "evidence": "07:24 疑为地名，拿不准",
+   "line": 29,
+   "t": 444.91,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "库尔德林",
+   "new": "库尔德宁",
+   "level": "H",
+   "evidence": "07:41 标准写法库尔德宁",
+   "line": 30,
+   "t": 461.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "云山西辰四转",
+   "new": "云杉酒店四钻",
+   "level": "L",
+   "evidence": "07:41 疑为酒店名，拿不准",
+   "line": 30,
+   "t": 461.03,
+   "valid": false,
+   "reject_reason": "old 不在字幕里"
+  },
+  {
+   "op": "replace",
+   "old": "库尔德林",
+   "new": "库尔德宁",
+   "level": "H",
+   "evidence": "07:55 标准写法库尔德宁",
+   "line": 31,
+   "t": 475.89,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "雪岭云山",
+   "new": "雪岭云杉",
+   "level": "H",
+   "evidence": "07:55 雪岭云杉",
+   "line": 31,
+   "t": 475.89,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "库尔德林",
+   "new": "库尔德宁",
+   "level": "H",
+   "evidence": "08:10 标准写法库尔德宁",
+   "line": 32,
+   "t": 490.99,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "木铺环线",
+   "new": "莫乎尔环线",
+   "level": "L",
+   "evidence": "08:10 疑为莫乎尔，拿不准",
+   "line": 32,
+   "t": 490.99,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "启蒙德观景台",
+   "new": "库尔德宁观景台",
+   "level": "L",
+   "evidence": "08:27 疑为观景台名，拿不准",
+   "line": 33,
+   "t": 507.99,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "密经公路",
+   "new": "秘境公路",
+   "level": "M",
+   "evidence": "08:45 秘境公路",
+   "line": 35,
+   "t": 525.96,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "宝科",
+   "new": "独库",
+   "level": "M",
+   "evidence": "09:01 上下文独库公路",
+   "line": 36,
+   "t": 541.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "牛栏参巴径",
+   "new": "那拉提盘龙古道",
+   "level": "L",
+   "evidence": "09:01 疑为盘龙古道入口，拿不准",
+   "line": 36,
+   "t": 541.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "望林苑",
+   "new": "望林苑",
+   "level": "L",
+   "evidence": "09:18 疑为民宿名，拿不准",
+   "line": 37,
+   "t": 558.5,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "塔布萨尼",
+   "new": "塔吾萨尼",
+   "level": "M",
+   "evidence": "09:35 那拉提景点塔吾萨尼",
+   "line": 38,
+   "t": 575.58,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "乌村大营",
+   "new": "乌孙大营",
+   "level": "M",
+   "evidence": "09:35 那拉提景点乌孙大营",
+   "line": 38,
+   "t": 575.58,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "孟科特古道",
+   "new": "孟克特古道",
+   "level": "H",
+   "evidence": "10:12 标准写法孟克特古道",
+   "line": 40,
+   "t": 612.38,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "湘菜",
+   "new": "香菜",
+   "level": "H",
+   "evidence": "10:12 指产品策划人香菜",
+   "line": 40,
+   "t": 612.38,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "孟科特古道",
+   "new": "孟克特古道",
+   "level": "H",
+   "evidence": "10:31 标准写法孟克特古道",
+   "line": 41,
+   "t": 631.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "乔麓湾莲子加民宿",
+   "new": "乔尔玛",
+   "level": "L",
+   "evidence": "10:46 疑为乔尔玛附近民宿，拿不准",
+   "line": 42,
+   "t": 646.24,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "白里画廊",
+   "new": "百里画廊",
+   "level": "H",
+   "evidence": "11:02 标准写法百里画廊",
+   "line": 43,
+   "t": 662.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "独护公路",
+   "new": "独库公路",
+   "level": "H",
+   "evidence": "11:02 标准写法独库公路",
+   "line": 43,
+   "t": 662.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "独护",
+   "new": "独库",
+   "level": "H",
+   "evidence": "11:02 标准写法独库",
+   "line": 43,
+   "t": 662.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "独户",
+   "new": "独库",
+   "level": "H",
+   "evidence": "11:17 标准写法独库",
+   "line": 44,
+   "t": 677.69,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "安吉海大峡谷",
+   "new": "安集海大峡谷",
+   "level": "H",
+   "evidence": "11:25 标准写法安集海大峡谷",
+   "line": 45,
+   "t": 685.25,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "安吉海",
+   "new": "安集海",
+   "level": "H",
+   "evidence": "11:25 标准写法安集海",
+   "line": 45,
+   "t": 685.25,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "印尼",
+   "new": "伊犁",
+   "level": "H",
+   "evidence": "11:39 伊犁草原之旅",
+   "line": 46,
+   "t": 699.49,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "弹询",
+   "new": "团型",
+   "level": "M",
+   "evidence": "11:47 疑为团型",
+   "line": 47,
+   "t": 707.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "八碗",
+   "new": "八晚",
+   "level": "H",
+   "evidence": "11:47 八晚住宿",
+   "line": 47,
+   "t": 707.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三转",
+   "new": "三钻",
+   "level": "H",
+   "evidence": "11:47 酒店钻级",
+   "line": 47,
+   "t": 707.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "两转",
+   "new": "两钻",
+   "level": "H",
+   "evidence": "11:47 酒店钻级",
+   "line": 47,
+   "t": 707.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五碗",
+   "new": "五晚",
+   "level": "H",
+   "evidence": "11:47 五晚住宿",
+   "line": 47,
+   "t": 707.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四转",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "11:47 酒店钻级",
+   "line": 47,
+   "t": 707.61,
+   "valid": true
+  }
+ ]
+}

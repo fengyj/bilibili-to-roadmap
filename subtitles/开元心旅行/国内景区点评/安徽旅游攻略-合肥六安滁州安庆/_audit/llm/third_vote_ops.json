@@ -1,0 +1,16 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "开元新旅行",
+   "new": "开元心旅行",
+   "level": "H",
+   "evidence": "第三票：烧录「开元心旅行」全片 3 次 / ASR「开元新旅行」1 次",
+   "line": 43,
+   "t": 615.42,
+   "valid": true
+  }
+ ],
+ "pairs": 3,
+ "asr_confirmed": 0
+}

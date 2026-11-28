@@ -1,0 +1,34 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 23,
+   "t": 327.32,
+   "old": "城的",
+   "new": "承德",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@341s「可以理解为是隋唐的承德避暑山庄」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 24,
+   "t": 343.3,
+   "old": "荒行",
+   "new": "慌型",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@347s「喉就是钱多烧的慌型吧一」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 36,
+   "t": 523.46,
+   "old": "的",
+   "new": "得",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@536s「这个评级就是气得头昏脑胀级」"
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "布谷民居度",
+   "new": "布谷名居度",
+   "level": "H",
+   "evidence": "第三票：烧录「布谷名居度」全片 2 次 / ASR「布谷民居度」1 次",
+   "line": 15,
+   "t": 208.97,
+   "valid": true
+  }
+ ],
+ "pairs": 8,
+ "asr_confirmed": 0
+}

@@ -1,0 +1,292 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "喀斯的地貌",
+   "new": "喀斯特地貌",
+   "level": "H",
+   "evidence": "01:05 石林为喀斯特地貌，字幕漏字",
+   "line": 5,
+   "t": 65.88,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "这个大纲",
+   "new": "这个大缸",
+   "level": "M",
+   "evidence": "01:21 烧录字幕作“大缸”，指石林大石缸",
+   "line": 6,
+   "t": 81.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "九乡野",
+   "new": "九乡也",
+   "level": "H",
+   "evidence": "01:37 “野”为“也”同音误写",
+   "line": 7,
+   "t": 97.0,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "黑哥",
+   "new": "阿黑哥",
+   "level": "M",
+   "evidence": "01:37 石林撒尼语男性称呼“阿黑哥”，漏字",
+   "line": 7,
+   "t": 97.0,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "乃古石林",
+   "new": "乃古石林",
+   "level": "L",
+   "evidence": "02:10 乃古石林为石林景区名，写法待核",
+   "line": 9,
+   "t": 130.61,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "海根大坝",
+   "new": "海埂大坝",
+   "level": "H",
+   "evidence": "03:12 标准写法海埂大坝，红嘴鸥观赏地",
+   "line": 13,
+   "t": 192.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "冬季区",
+   "new": "冬季去",
+   "level": "H",
+   "evidence": "03:12 “区”为“去”同音误写",
+   "line": 13,
+   "t": 192.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "茶马花街",
+   "new": "茶马花街",
+   "level": "L",
+   "evidence": "03:31 滇池边小吃街名，写法待核",
+   "line": 15,
+   "t": 211.62,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "啸鸟叫",
+   "new": "喂鸟叫",
+   "level": "M",
+   "evidence": "04:04 上下文为喂红嘴鸥，疑“喂”误作“啸”",
+   "line": 17,
+   "t": 244.36,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "廖木",
+   "new": "聂耳墓",
+   "level": "L",
+   "evidence": "04:37 西山有聂耳墓，疑听错，待画面确认",
+   "line": 19,
+   "t": 277.84,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "室内公园",
+   "new": "市内公园",
+   "level": "H",
+   "evidence": "04:37 大观公园在昆明市内，“室”为“市”误写",
+   "line": 19,
+   "t": 277.84,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "恩戴爷爷",
+   "new": "恩泽爷爷",
+   "level": "L",
+   "evidence": "04:53 指沐英与沐剑屏关系，疑听错",
+   "line": 20,
+   "t": 293.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "天气常如傲",
+   "new": "天气常如二三月",
+   "level": "M",
+   "evidence": "05:11 引杨慎诗“天气常如二三月”，漏字",
+   "line": 22,
+   "t": 311.06,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "花都嘛",
+   "new": "花都嘛",
+   "level": "L",
+   "evidence": "05:11 “花都”指昆明，写法待核",
+   "line": 22,
+   "t": 311.06,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "美团必去",
+   "new": "美团必去",
+   "level": "L",
+   "evidence": "05:28 疑为“没团必去”或榜单名，待核",
+   "line": 23,
+   "t": 328.92,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "其他导演",
+   "new": "其他倒也没什么",
+   "level": "L",
+   "evidence": "05:53 “导演”疑为“倒也没什么”听错",
+   "line": 25,
+   "t": 353.78,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "云南古镇",
+   "new": "官渡古镇",
+   "level": "H",
+   "evidence": "06:07 昆明官渡古镇，字幕漏“官渡”",
+   "line": 26,
+   "t": 367.5,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "牛虎同案",
+   "new": "牛虎铜案",
+   "level": "H",
+   "evidence": "06:24 云南省博国宝“牛虎铜案”，同音误写",
+   "line": 27,
+   "t": 384.18,
+   "valid": false,
+   "reject_reason": "old 不在字幕里"
+  },
+  {
+   "op": "replace",
+   "old": "横晚清民国",
+   "new": "横跨晚清民国",
+   "level": "M",
+   "evidence": "07:07 “横”后漏“跨”",
+   "line": 30,
+   "t": 427.25,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "丰觉",
+   "new": "丰碑",
+   "level": "L",
+   "evidence": "07:07 疑为“丰碑”，与后文呼应",
+   "line": 30,
+   "t": 427.25,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "高山仰子",
+   "new": "高山仰止",
+   "level": "M",
+   "evidence": "07:30 成语“高山仰止”，同音误写",
+   "line": 31,
+   "t": 450.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "讲虎堂",
+   "new": "讲武堂",
+   "level": "H",
+   "evidence": "07:30 云南陆军讲武堂，同音误写",
+   "line": 31,
+   "t": 450.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "这里也有眼",
+   "new": "这里也有演",
+   "level": "M",
+   "evidence": "08:20 “眼”为“演”同音误写",
+   "line": 34,
+   "t": 500.89,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "青龙峡",
+   "new": "青龙峡",
+   "level": "L",
+   "evidence": "08:53 昆明近郊峡谷景区名，写法待核",
+   "line": 36,
+   "t": 533.17,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "春季区",
+   "new": "春季去",
+   "level": "H",
+   "evidence": "08:53 “区”为“去”同音误写",
+   "line": 36,
+   "t": 533.17,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "在云云南乘上",
+   "new": "在云南城上",
+   "level": "L",
+   "evidence": "09:08 疑为“云南城”或“旅程”，待核",
+   "line": 37,
+   "t": 548.34,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "尾尾的过程",
+   "new": "扫尾的过程",
+   "level": "M",
+   "evidence": "09:08 上下文为扫尾购物，疑“尾尾”为“扫尾”",
+   "line": 37,
+   "t": 548.34,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "一直上上的人",
+   "new": "一直上当的人",
+   "level": "M",
+   "evidence": "09:08 “上上”疑为“上当”",
+   "line": 37,
+   "t": 548.34,
+   "valid": true
+  }
+ ]
+}

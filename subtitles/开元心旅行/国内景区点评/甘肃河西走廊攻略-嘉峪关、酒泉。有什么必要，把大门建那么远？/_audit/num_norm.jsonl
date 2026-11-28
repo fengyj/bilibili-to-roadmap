@@ -1,0 +1,9 @@
+{"rule": "year", "from": "一九八六年", "to": "1986年"}
+{"rule": "year", "from": "二零一一年", "to": "2011年"}
+{"rule": "year", "from": "一九八八年", "to": "1988年"}
+{"rule": "big", "from": "一万", "to": "10000"}
+{"rule": "big", "from": "六千", "to": "6000"}
+{"rule": "year", "from": "一九八七年", "to": "1987年"}
+{"rule": "big", "from": "一千", "to": "1000"}
+{"rule": "big", "from": "一千", "to": "1000"}
+{"rule": "hundred", "from": "三百", "to": "300"}

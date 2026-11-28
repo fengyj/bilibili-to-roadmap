@@ -1,0 +1,44 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 21,
+   "t": 289.62,
+   "old": "它",
+   "new": "他",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@297s「但是他的地宫呢」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 27,
+   "t": 372.88,
+   "old": "他",
+   "new": "它",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@377s「所以它也是北京唯一向社会开放的意」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 28,
+   "t": 388.33,
+   "old": "敬畏",
+   "new": "京味",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@392s「美感受一下京味文化」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 29,
+   "t": 402.59,
+   "old": "在非典时",
+   "new": "再费点事",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@413s「我们再费点事回酒店吃热的早餐」"
+  }
+ ]
+}

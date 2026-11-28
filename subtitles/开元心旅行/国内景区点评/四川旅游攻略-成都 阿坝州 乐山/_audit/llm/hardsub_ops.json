@@ -1,0 +1,44 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 5,
+   "t": 77.51,
+   "old": "需",
+   "new": "须",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@86s「没时间跳过也无须可惜」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 19,
+   "t": 305.29,
+   "old": "他",
+   "new": "它",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@320s「你想让它没有坑」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 20,
+   "t": 326.75,
+   "old": "档档荡",
+   "new": "当当当",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@328s「说一天一个当当当不一样」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 39,
+   "t": 595.35,
+   "old": "再",
+   "new": "在",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@603s「第二天上午呢你就在玩这个半山腰啊」"
+  }
+ ]
+}

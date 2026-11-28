@@ -1,0 +1,44 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 75,
+   "t": 489.03,
+   "old": "地",
+   "new": "的",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@489s「能够看到很明显的峰墙峡谷」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 98,
+   "t": 665.39,
+   "old": "派",
+   "new": "拍",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@669s「外拍小队在吃饭的时候」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 175,
+   "t": 1223.13,
+   "old": "的",
+   "new": "地",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@1225s「眼巴巴地盯着泡面」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 205,
+   "t": 1371.36,
+   "old": "他",
+   "new": "它",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@1378s「不过不要吃东西给它看」"
+  }
+ ]
+}

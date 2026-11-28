@@ -1,0 +1,44 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 12,
+   "t": 165.42,
+   "old": "做",
+   "new": "坐",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@169s「个就是坐那个惊险车投喂老虎」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 13,
+   "t": 182.12,
+   "old": "井去",
+   "new": "景区",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@189s「带你出景区了」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 27,
+   "t": 396.9,
+   "old": "珍视",
+   "new": "真是",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@407s「就知道这个林海真是海」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 27,
+   "t": 396.9,
+   "old": "真月",
+   "new": "珍悦",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@410s「这晚的酒店叫汤旺九鑫山珍悦宾馆」"
+  }
+ ]
+}

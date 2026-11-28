@@ -1,0 +1,34 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 10,
+   "t": 144.95,
+   "old": "经典",
+   "new": "景点",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@154s「对走后面的景区景点也会有一些帮助」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 13,
+   "t": 193.39,
+   "old": "他",
+   "new": "它",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@201s「很折服于它的古朴雄浑深远的大美」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 28,
+   "t": 414.04,
+   "old": "坐",
+   "new": "做",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@418s「昌然后做一个电瓶车」"
+  }
+ ]
+}

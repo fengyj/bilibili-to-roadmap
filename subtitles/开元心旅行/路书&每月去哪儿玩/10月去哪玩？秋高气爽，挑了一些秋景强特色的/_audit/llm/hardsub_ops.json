@@ -1,0 +1,34 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 2,
+   "t": 14.0,
+   "old": "的",
+   "new": "地",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@22s「再三再四地去核实时间点」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 28,
+   "t": 411.5,
+   "old": "他",
+   "new": "她",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@413s「然后她把踩线的机会放到了长穿毕」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 49,
+   "t": 710.85,
+   "old": "的",
+   "new": "得",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@714s「高昌不大容易拍得回来」"
+  }
+ ]
+}

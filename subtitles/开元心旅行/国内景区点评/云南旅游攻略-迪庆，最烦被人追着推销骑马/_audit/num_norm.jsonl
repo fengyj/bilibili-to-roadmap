@@ -1,0 +1,10 @@
+{"rule": "approx_duo", "from": "三百多", "to": "300多"}
+{"rule": "hundred", "from": "两百", "to": "200"}
+{"rule": "hundred", "from": "两百五十", "to": "250"}
+{"rule": "approx2", "from": "四五", "to": "4-5"}
+{"rule": "approx_duo", "from": "三百来", "to": "300来"}
+{"rule": "hundred", "from": "两百", "to": "200"}
+{"rule": "approx2", "from": "七八", "to": "7-8"}
+{"rule": "approx_duo", "from": "一百多", "to": "100多"}
+{"rule": "year2", "from": "一四年", "to": "14年"}
+{"rule": "year", "from": "二零二二年", "to": "2022年"}

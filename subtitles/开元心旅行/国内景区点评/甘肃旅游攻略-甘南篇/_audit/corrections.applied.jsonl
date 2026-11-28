@@ -1,0 +1,4 @@
+{"op": "replace", "old": "非铺道路", "new": "非铺装道路", "level": "H", "evidence": "00:29 烧录字幕作非铺装路面", "line": 3, "t": 29.13, "valid": true, "applied_at": 3, "occurrences": 1}
+{"op": "replace", "old": "大喇妈小喇叭", "new": "大喇嘛小喇嘛", "level": "H", "evidence": "03:48 喇嘛误作喇叭", "line": 16, "t": 228.99, "valid": true, "applied_at": 16, "occurrences": 1}
+{"op": "replace", "old": "麻曲", "new": "玛曲", "level": "H", "evidence": "04:40 地名玛曲误作麻曲", "line": 20, "t": 280.73, "valid": true, "applied_at": 20, "occurrences": 1}
+{"op": "replace", "old": "美人草原", "new": "美仁草原", "level": "M", "evidence": "08:11 合作市草原名美仁草原", "line": 34, "t": 491.11, "valid": true, "applied_at": 34, "occurrences": 1}

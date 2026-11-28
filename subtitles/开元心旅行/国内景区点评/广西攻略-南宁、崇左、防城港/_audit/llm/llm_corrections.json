@@ -1,0 +1,374 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "绿废之城",
+   "new": "绿肺之城",
+   "level": "H",
+   "evidence": "00:00 烧录字幕作绿肺之城",
+   "line": 1,
+   "t": 0.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "开开介绍绍",
+   "new": "开始介绍",
+   "level": "H",
+   "evidence": "00:16 烧录字幕作开始介绍",
+   "line": 2,
+   "t": 16.41,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "青秀南南",
+   "new": "青秀山",
+   "level": "H",
+   "evidence": "00:16 景点名青秀山",
+   "line": 2,
+   "t": 16.41,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "唯一五为",
+   "new": "唯一5A",
+   "level": "H",
+   "evidence": "00:16 烧录字幕作唯一5A",
+   "line": 2,
+   "t": 16.41,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "差距化",
+   "new": "差异化",
+   "level": "H",
+   "evidence": "00:31 术语差异化",
+   "line": 3,
+   "t": 31.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "森猛",
+   "new": "生猛",
+   "level": "H",
+   "evidence": "00:47 烧录字幕作生猛",
+   "line": 4,
+   "t": 47.52,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "宁水猴岛",
+   "new": "陵水猴岛",
+   "level": "H",
+   "evidence": "00:47 海南陵水猴岛",
+   "line": 4,
+   "t": 47.52,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "惊人洞",
+   "new": "金伦洞",
+   "level": "H",
+   "evidence": "01:37 烧录字幕作金伦洞",
+   "line": 7,
+   "t": 97.73,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "老庄茉莉花",
+   "new": "老桩茉莉花",
+   "level": "H",
+   "evidence": "01:58 烧录字幕作老桩",
+   "line": 9,
+   "t": 118.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "太极花",
+   "new": "差异化",
+   "level": "M",
+   "evidence": "02:13 疑为差异化，烧录字幕作差异化",
+   "line": 10,
+   "t": 133.15,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大兴县",
+   "new": "大新县",
+   "level": "H",
+   "evidence": "02:29 崇左大新县",
+   "line": 12,
+   "t": 149.45,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "离亚加拉",
+   "new": "尼亚加拉",
+   "level": "H",
+   "evidence": "02:45 尼亚加拉瀑布",
+   "line": 13,
+   "t": 165.43,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "风水期",
+   "new": "丰水期",
+   "level": "H",
+   "evidence": "02:45 烧录字幕作丰水期",
+   "line": 13,
+   "t": 165.43,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "稀稀巴拉",
+   "new": "稀稀拉拉",
+   "level": "H",
+   "evidence": "03:01 烧录字幕作稀稀拉拉",
+   "line": 14,
+   "t": 181.83,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "中国也劝我",
+   "new": "同行也劝我",
+   "level": "H",
+   "evidence": "03:01 烧录字幕作同行也劝我",
+   "line": 14,
+   "t": 181.83,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "滥逃一筐",
+   "new": "烂桃一筐",
+   "level": "H",
+   "evidence": "03:01 烧录字幕作烂桃",
+   "line": 14,
+   "t": 181.83,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "杨树",
+   "new": "阳朔",
+   "level": "M",
+   "evidence": "03:31 与桂林阳朔类比",
+   "line": 16,
+   "t": 211.93,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "喀斯的地貌",
+   "new": "喀斯特地貌",
+   "level": "H",
+   "evidence": "03:31 术语喀斯特",
+   "line": 16,
+   "t": 211.93,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四a",
+   "new": "4A",
+   "level": "H",
+   "evidence": "04:02 景区等级4A",
+   "line": 18,
+   "t": 242.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "中叶界碑",
+   "new": "中越界碑",
+   "level": "H",
+   "evidence": "04:18 中越界碑",
+   "line": 19,
+   "t": 258.7,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "温度架",
+   "new": "温度佳",
+   "level": "M",
+   "evidence": "04:18 疑为温度佳",
+   "line": 19,
+   "t": 258.7,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大兴县",
+   "new": "大新县",
+   "level": "H",
+   "evidence": "04:33 崇左大新县",
+   "line": 20,
+   "t": 273.7,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "静意",
+   "new": "静谧",
+   "level": "M",
+   "evidence": "04:47 疑为静谧",
+   "line": 21,
+   "t": 287.94,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小家宾浴",
+   "new": "小家碧玉",
+   "level": "H",
+   "evidence": "04:47 成语小家碧玉",
+   "line": 21,
+   "t": 287.94,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "龟龙斜塔",
+   "new": "归龙斜塔",
+   "level": "H",
+   "evidence": "05:20 烧录字幕作归龙斜塔",
+   "line": 23,
+   "t": 320.4,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "名明奇",
+   "new": "名气",
+   "level": "M",
+   "evidence": "05:20 疑为名气",
+   "line": 23,
+   "t": 320.4,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "友较小",
+   "new": "有点小",
+   "level": "M",
+   "evidence": "05:42 疑为有点小",
+   "line": 24,
+   "t": 342.11,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "根据越南的题",
+   "new": "根据越南的提议",
+   "level": "M",
+   "evidence": "05:58 漏字，疑为提议",
+   "line": 25,
+   "t": 358.71,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "国宝单位",
+   "new": "国保单位",
+   "level": "H",
+   "evidence": "06:13 全国重点文物保护单位简称国保",
+   "line": 26,
+   "t": 373.31,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "鲜明画",
+   "new": "先民画",
+   "level": "H",
+   "evidence": "06:18 先民画的岩画",
+   "line": 27,
+   "t": 378.52,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "不装岩画",
+   "new": "花山岩画",
+   "level": "M",
+   "evidence": "06:18 疑为花山岩画",
+   "line": 27,
+   "t": 378.52,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "十万。万山山",
+   "new": "十万大山",
+   "level": "H",
+   "evidence": "06:51 十万大山",
+   "line": 29,
+   "t": 411.82,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "太原三滩",
+   "new": "太原始",
+   "level": "L",
+   "evidence": "07:06 语义不通，疑为太原始",
+   "line": 30,
+   "t": 426.18,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "就城港",
+   "new": "防城港",
+   "level": "H",
+   "evidence": "07:06 防城港",
+   "line": 30,
+   "t": 426.18,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "泰沙玉",
+   "new": "钛沙浴",
+   "level": "M",
+   "evidence": "07:20 含钛量高，疑为钛沙浴",
+   "line": 31,
+   "t": 440.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "混站",
+   "new": "混浊",
+   "level": "M",
+   "evidence": "07:41 疑为混浊",
+   "line": 32,
+   "t": 461.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "盲街",
+   "new": "芒街",
+   "level": "H",
+   "evidence": "08:08 越南芒街",
+   "line": 34,
+   "t": 488.88,
+   "valid": true
+  }
+ ]
+}

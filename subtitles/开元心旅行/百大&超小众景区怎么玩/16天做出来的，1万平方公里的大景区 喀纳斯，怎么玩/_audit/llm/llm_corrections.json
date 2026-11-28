@@ -1,0 +1,101 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "阿根木通",
+   "new": "阿禾公路",
+   "level": "M",
+   "evidence": "00:14 上下文讲阿勒泰新开通公路，疑为阿禾公路",
+   "line": 3,
+   "t": 14.41,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "铁制科技",
+   "new": "铁热克提",
+   "level": "M",
+   "evidence": "05:33 后文出现铁热克提乡，此处为门票站名",
+   "line": 47,
+   "t": 333.07,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "也根德草原",
+   "new": "也根德草原",
+   "level": "L",
+   "evidence": "07:01 地名存疑，暂保留",
+   "line": 59,
+   "t": 421.42,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "野那那草原",
+   "new": "也根德草原",
+   "level": "M",
+   "evidence": "08:11 前文同一草原名，疑听错",
+   "line": 69,
+   "t": 491.67,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "吉克普林",
+   "new": "吉克普林",
+   "level": "L",
+   "evidence": "14:09 标准写法为吉克普林，字幕一致",
+   "line": 123,
+   "t": 849.96,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "哈登平台",
+   "new": "哈登平台",
+   "level": "L",
+   "evidence": "14:56 观景台名存疑",
+   "line": 130,
+   "t": 896.55,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "阿河",
+   "new": "阿禾",
+   "level": "M",
+   "evidence": "17:33 后文为阿禾公路",
+   "line": 151,
+   "t": 1053.72,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "铁分路段",
+   "new": "部分路段",
+   "level": "M",
+   "evidence": "17:33 疑听错",
+   "line": 151,
+   "t": 1053.72,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "310000公里",
+   "new": "31公里",
+   "level": "H",
+   "evidence": "20:04 贾登峪到禾木约31公里，数字明显错误",
+   "line": 172,
+   "t": 1204.52,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  }
+ ]
+}

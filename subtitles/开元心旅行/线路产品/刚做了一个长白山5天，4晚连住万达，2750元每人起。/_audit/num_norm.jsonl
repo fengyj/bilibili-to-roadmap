@@ -1,0 +1,14 @@
+{"rule": "md", "from": "十二月八号", "to": "12月8号"}
+{"rule": "big", "from": "两千八百九十九", "to": "2899"}
+{"rule": "big", "from": "三千两百九十九", "to": "3299"}
+{"rule": "big", "from": "两千七百五十", "to": "2750"}
+{"rule": "big", "from": "三千一百五十", "to": "3150"}
+{"rule": "hundred", "from": "四百", "to": "400"}
+{"rule": "hundred", "from": "一百", "to": "100"}
+{"rule": "md", "from": "十二月一号", "to": "12月1号"}
+{"rule": "approx2", "from": "二一", "to": "1-2"}
+{"rule": "big", "from": "一千", "to": "1000"}
+{"rule": "big", "from": "一千", "to": "1000"}
+{"rule": "time", "from": "一点", "to": "1点"}
+{"rule": "md", "from": "十二月一号", "to": "12月1号"}
+{"rule": "approx2", "from": "两三", "to": "2-3"}

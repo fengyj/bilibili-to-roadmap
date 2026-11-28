@@ -1,0 +1,638 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "迪信",
+   "new": "迪庆",
+   "level": "H",
+   "evidence": "00:28 上下文香格里拉即迪庆州",
+   "line": 3,
+   "t": 28.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "叠信州",
+   "new": "迪庆州",
+   "level": "H",
+   "evidence": "00:28 同音误写，前文已出现迪庆",
+   "line": 3,
+   "t": 28.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "普拉措公园",
+   "new": "普达措公园",
+   "level": "H",
+   "evidence": "00:43 香格里拉著名景区普达措",
+   "line": 4,
+   "t": 43.48,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "施喀雪山",
+   "new": "石卡雪山",
+   "level": "H",
+   "evidence": "00:43 迪庆石卡雪山",
+   "line": 4,
+   "t": 43.48,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "梅尼雪山",
+   "new": "梅里雪山",
+   "level": "H",
+   "evidence": "00:43 迪庆梅里雪山",
+   "line": 4,
+   "t": 43.48,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "雨崩离乳",
+   "new": "雨崩尼汝",
+   "level": "M",
+   "evidence": "00:58 雨崩、尼汝均为迪庆徒步地",
+   "line": 5,
+   "t": 58.77,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "陆竹",
+   "new": "怒族",
+   "level": "M",
+   "evidence": "02:21 带桶村落多为怒族或傈僳族",
+   "line": 10,
+   "t": 141.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "栗粟族",
+   "new": "傈僳族",
+   "level": "H",
+   "evidence": "02:21 怒江傈僳族标准写法",
+   "line": 10,
+   "t": 141.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "泛净山",
+   "new": "梵净山",
+   "level": "H",
+   "evidence": "02:51 贵州梵净山",
+   "line": 12,
+   "t": 171.2,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "米苍山",
+   "new": "米仓山",
+   "level": "H",
+   "evidence": "03:22 光雾山红叶主景区米仓山",
+   "line": 14,
+   "t": 202.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "霍招巴中",
+   "new": "或者巴中",
+   "level": "M",
+   "evidence": "03:45 疑为或者巴中，与广元串联",
+   "line": 16,
+   "t": 225.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "翠云南",
+   "new": "翠云廊",
+   "level": "H",
+   "evidence": "03:45 古蜀道翠云廊古柏",
+   "line": 16,
+   "t": 225.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "王炸",
+   "new": "王牌",
+   "level": "M",
+   "evidence": "04:15 疑为王牌，语义更通",
+   "line": 18,
+   "t": 255.72,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "亚拉轻绕",
+   "new": "雅拉雪山",
+   "level": "M",
+   "evidence": "04:59 434省道可见雅拉雪山",
+   "line": 21,
+   "t": 299.69,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "够挖",
+   "new": "贡嘎",
+   "level": "H",
+   "evidence": "04:59 贡嘎雪山",
+   "line": 21,
+   "t": 299.69,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "党领",
+   "new": "党岭",
+   "level": "H",
+   "evidence": "05:16 川西党岭徒步",
+   "line": 22,
+   "t": 316.35,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "川崎",
+   "new": "川西",
+   "level": "H",
+   "evidence": "05:16 上下文川西徒步",
+   "line": 22,
+   "t": 316.35,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "秋井",
+   "new": "秋景",
+   "level": "H",
+   "evidence": "05:16 同音误写",
+   "line": 22,
+   "t": 316.35,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "告反",
+   "new": "高反",
+   "level": "H",
+   "evidence": "05:36 高原反应",
+   "line": 23,
+   "t": 336.34,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "格力",
+   "new": "格聂",
+   "level": "M",
+   "evidence": "05:51 川西格聂神山秋景",
+   "line": 24,
+   "t": 351.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "长平沟",
+   "new": "长坪沟",
+   "level": "H",
+   "evidence": "06:21 四姑娘山长坪沟",
+   "line": 26,
+   "t": 381.17,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "壁棚沟",
+   "new": "毕棚沟",
+   "level": "H",
+   "evidence": "06:21 理县毕棚沟",
+   "line": 26,
+   "t": 381.17,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "长川壁",
+   "new": "长穿毕",
+   "level": "H",
+   "evidence": "06:35 长坪沟穿毕棚沟简称",
+   "line": 27,
+   "t": 395.31,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "挡领",
+   "new": "党岭",
+   "level": "H",
+   "evidence": "06:35 党岭徒步强度",
+   "line": 27,
+   "t": 395.31,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "叉子口崖口",
+   "new": "叉子沟垭口",
+   "level": "M",
+   "evidence": "06:51 长穿毕翻越叉子沟垭口",
+   "line": 28,
+   "t": 411.5,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "碧棚沟",
+   "new": "毕棚沟",
+   "level": "H",
+   "evidence": "07:06 毕棚沟",
+   "line": 29,
+   "t": 426.81,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "彩铃",
+   "new": "彩林",
+   "level": "H",
+   "evidence": "07:06 秋季彩林",
+   "line": 29,
+   "t": 426.81,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "李小路",
+   "new": "理小路",
+   "level": "H",
+   "evidence": "07:06 理县至小金公路",
+   "line": 29,
+   "t": 426.81,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "底线",
+   "new": "底县",
+   "level": "L",
+   "evidence": "07:06 疑为阿坝州底县即理县小金一线",
+   "line": 29,
+   "t": 426.81,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "新城",
+   "new": "行程",
+   "level": "M",
+   "evidence": "07:22 疑为行程，语义更通",
+   "line": 30,
+   "t": 442.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "李小璐",
+   "new": "理小路",
+   "level": "H",
+   "evidence": "07:38 理小路",
+   "line": 31,
+   "t": 458.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "七藏沟",
+   "new": "七藏沟",
+   "level": "L",
+   "evidence": "07:54 保留原写法待核",
+   "line": 32,
+   "t": 474.64,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "牛臂山",
+   "new": "牛背山",
+   "level": "H",
+   "evidence": "08:24 雅安牛背山",
+   "line": 34,
+   "t": 504.84,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "京东",
+   "new": "晋东",
+   "level": "M",
+   "evidence": "08:24 山西晋东南",
+   "line": 34,
+   "t": 504.84,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "红雁",
+   "new": "红叶",
+   "level": "H",
+   "evidence": "08:41 八泉峡红叶",
+   "line": 35,
+   "t": 521.48,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "竹装",
+   "new": "浊漳",
+   "level": "M",
+   "evidence": "09:13 长治浊漳河谷古建",
+   "line": 37,
+   "t": 553.51,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "京东南",
+   "new": "晋东南",
+   "level": "H",
+   "evidence": "09:18 山西晋东南",
+   "line": 38,
+   "t": 558.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "湖口瀑布",
+   "new": "壶口瀑布",
+   "level": "H",
+   "evidence": "09:36 黄河壶口瀑布",
+   "line": 40,
+   "t": 576.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "呼口瀑布",
+   "new": "壶口瀑布",
+   "level": "H",
+   "evidence": "09:36 壶口瀑布",
+   "line": 40,
+   "t": 576.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "悬宿",
+   "new": "悬塑",
+   "level": "H",
+   "evidence": "09:52 小西天悬塑",
+   "line": 41,
+   "t": 592.12,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "广盛寺",
+   "new": "广胜寺",
+   "level": "H",
+   "evidence": "09:52 洪洞广胜寺",
+   "line": 41,
+   "t": 592.12,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "牛坝",
+   "new": "留坝",
+   "level": "H",
+   "evidence": "09:52 汉中留坝县",
+   "line": 41,
+   "t": 592.12,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "交合",
+   "new": "交河",
+   "level": "H",
+   "evidence": "10:22 吐鲁番交河故城",
+   "line": 43,
+   "t": 622.85,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大海盗",
+   "new": "大海道",
+   "level": "H",
+   "evidence": "10:22 哈密大海道雅丹",
+   "line": 43,
+   "t": 622.85,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "鹅姑梁",
+   "new": "俄博梁",
+   "level": "H",
+   "evidence": "10:38 青海俄博梁雅丹",
+   "line": 44,
+   "t": 638.49,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小基弟",
+   "new": "小弟弟",
+   "level": "M",
+   "evidence": "10:38 口语小弟弟",
+   "line": 44,
+   "t": 638.49,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "坎桥井",
+   "new": "坎儿井",
+   "level": "H",
+   "evidence": "11:20 吐鲁番坎儿井",
+   "line": 47,
+   "t": 680.68,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "坎窑井",
+   "new": "坎儿井",
+   "level": "H",
+   "evidence": "11:20 坎儿井",
+   "line": 47,
+   "t": 680.68,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "交合固城",
+   "new": "交河故城",
+   "level": "H",
+   "evidence": "11:35 交河故城",
+   "line": 48,
+   "t": 695.24,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "森土建筑",
+   "new": "生土建筑",
+   "level": "H",
+   "evidence": "11:35 生土建筑故城",
+   "line": 48,
+   "t": 695.24,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "蛟河",
+   "new": "交河",
+   "level": "H",
+   "evidence": "11:35 交河故城",
+   "line": 48,
+   "t": 695.24,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "巴音库伦州",
+   "new": "巴音郭楞州",
+   "level": "H",
+   "evidence": "12:05 新疆巴音郭楞州",
+   "line": 50,
+   "t": 725.41,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "民峰县",
+   "new": "民丰县",
+   "level": "H",
+   "evidence": "12:27 和田民丰县",
+   "line": 52,
+   "t": 747.99,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "沙堰洲",
+   "new": "沙雅州",
+   "level": "L",
+   "evidence": "13:26 疑为沙雅，待核",
+   "line": 56,
+   "t": 806.75,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "塔尼漠河",
+   "new": "塔里木河",
+   "level": "H",
+   "evidence": "13:26 塔里木河湿地胡杨",
+   "line": 56,
+   "t": 806.75,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "金湖阳",
+   "new": "金湖杨",
+   "level": "H",
+   "evidence": "13:33 泽普金湖杨景区",
+   "line": 57,
+   "t": 813.07,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "沙叶洲",
+   "new": "沙雅州",
+   "level": "L",
+   "evidence": "13:33 疑为沙雅，待核",
+   "line": 57,
+   "t": 813.07,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "潭浙寺",
+   "new": "潭柘寺",
+   "level": "H",
+   "evidence": "13:48 北京潭柘寺",
+   "line": 58,
+   "t": 828.25,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "神龙架",
+   "new": "神农架",
+   "level": "H",
+   "evidence": "14:05 湖北神农架",
+   "line": 59,
+   "t": 845.37,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "天雁",
+   "new": "天燕",
+   "level": "H",
+   "evidence": "14:05 神农架天燕景区",
+   "line": 59,
+   "t": 845.37,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "神龙顶",
+   "new": "神农顶",
+   "level": "H",
+   "evidence": "14:05 神农架神农顶",
+   "line": 59,
+   "t": 845.37,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "喷张家界",
+   "new": "嗯张家界",
+   "level": "L",
+   "evidence": "14:20 疑为语气词嗯",
+   "line": 60,
+   "t": 860.56,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "塔川",
+   "new": "塔川",
+   "level": "L",
+   "evidence": "14:35 保留原写法待核",
+   "line": 61,
+   "t": 875.92,
+   "valid": false,
+   "reject_reason": "空或未变"
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 20,
+   "t": 255.94,
+   "old": "的",
+   "new": "地",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@266s「可以从低温池开始慢慢地适应羞耻感」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 36,
+   "t": 493.21,
+   "old": "做",
+   "new": "坐",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@497s「能够坐一小段电瓶车」"
+  }
+ ]
+}

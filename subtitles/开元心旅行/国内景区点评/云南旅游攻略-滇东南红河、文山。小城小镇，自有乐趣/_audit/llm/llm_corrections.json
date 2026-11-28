@@ -1,0 +1,436 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "文山河",
+   "new": "文山红河",
+   "level": "H",
+   "evidence": "00:00 标题与上下文均为文山、红河两地",
+   "line": 1,
+   "t": 0.25,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "南旅旅",
+   "new": "滇东南",
+   "level": "M",
+   "evidence": "00:00 标题为滇东南，疑为近音误写",
+   "line": 1,
+   "t": 0.25,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "石、平原、阳",
+   "new": "石屏、元阳",
+   "level": "H",
+   "evidence": "00:15 红河州地名石屏、元阳，断句误",
+   "line": 2,
+   "t": 15.07,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "天林寺",
+   "new": "天生桥",
+   "level": "L",
+   "evidence": "00:30 普者黑景点名，疑近音误写",
+   "line": 3,
+   "t": 30.71,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "枫林",
+   "new": "峰林",
+   "level": "H",
+   "evidence": "00:30 喀斯特峰林，非枫林",
+   "line": 3,
+   "t": 30.71,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "纽叶船",
+   "new": "柳叶船",
+   "level": "M",
+   "evidence": "00:45 普者黑柳叶舟",
+   "line": 4,
+   "t": 45.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "引爆",
+   "new": "应报",
+   "level": "M",
+   "evidence": "00:45 疑为应报，近音误写",
+   "line": 4,
+   "t": 45.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "白点山",
+   "new": "白脸山",
+   "level": "M",
+   "evidence": "00:45 普者黑村寨名白脸山",
+   "line": 4,
+   "t": 45.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "枫林",
+   "new": "峰林",
+   "level": "H",
+   "evidence": "01:00 喀斯特峰林",
+   "line": 5,
+   "t": 60.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "蜜枝山",
+   "new": "密枝山",
+   "level": "M",
+   "evidence": "01:15 普者黑看日出的密枝山",
+   "line": 6,
+   "t": 75.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三三三世",
+   "new": "三生三世",
+   "level": "H",
+   "evidence": "01:32 三生三世取景地",
+   "line": 7,
+   "t": 92.11,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三三三四",
+   "new": "三生三世",
+   "level": "H",
+   "evidence": "01:32 同上，取景地",
+   "line": 7,
+   "t": 92.11,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "菜花幸存",
+   "new": "菜花箐村",
+   "level": "M",
+   "evidence": "01:32 普者黑菜花箐",
+   "line": 7,
+   "t": 92.11,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "流屎花香",
+   "new": "牛屎花香",
+   "level": "M",
+   "evidence": "01:51 疑为牛屎，近音误写",
+   "line": 8,
+   "t": 111.45,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "电动兰",
+   "new": "滇东南",
+   "level": "M",
+   "evidence": "02:08 疑为滇东南线",
+   "line": 9,
+   "t": 128.93,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "锦标声",
+   "new": "景交车",
+   "level": "L",
+   "evidence": "02:25 疑为景区交通车",
+   "line": 10,
+   "t": 145.75,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "遗植",
+   "new": "遗址",
+   "level": "H",
+   "evidence": "03:41 战场遗址",
+   "line": 15,
+   "t": 221.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "视平",
+   "new": "石屏",
+   "level": "H",
+   "evidence": "04:13 状元之乡石屏",
+   "line": 17,
+   "t": 253.59,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "湘会桥",
+   "new": "乡会桥",
+   "level": "H",
+   "evidence": "04:46 建水小火车站点乡会桥",
+   "line": 19,
+   "t": 286.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "滇岳铁路",
+   "new": "滇越铁路",
+   "level": "H",
+   "evidence": "04:46 滇越铁路",
+   "line": 19,
+   "t": 286.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "人形",
+   "new": "宜兴",
+   "level": "M",
+   "evidence": "05:22 宜兴紫砂",
+   "line": 21,
+   "t": 322.31,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "萤火气",
+   "new": "烟火气",
+   "level": "M",
+   "evidence": "05:37 烟火气",
+   "line": 22,
+   "t": 337.77,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "院士",
+   "new": "院试",
+   "level": "M",
+   "evidence": "05:53 学政考棚为院试考场",
+   "line": 23,
+   "t": 353.85,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "有林",
+   "new": "幽灵",
+   "level": "M",
+   "evidence": "06:24 疑为幽灵怪物",
+   "line": 25,
+   "t": 384.97,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "葛兔河",
+   "new": "格凸河",
+   "level": "H",
+   "evidence": "06:39 贵州格凸河",
+   "line": 26,
+   "t": 399.37,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "原阳",
+   "new": "元阳",
+   "level": "H",
+   "evidence": "06:39 元阳哈尼梯田",
+   "line": 26,
+   "t": 399.37,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "哈利人",
+   "new": "哈尼人",
+   "level": "M",
+   "evidence": "06:39 哈尼族",
+   "line": 26,
+   "t": 399.37,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "多伊树",
+   "new": "多依树",
+   "level": "H",
+   "evidence": "07:12 元阳梯田观景台多依树",
+   "line": 28,
+   "t": 432.06,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "巴达",
+   "new": "坝达",
+   "level": "H",
+   "evidence": "07:12 元阳梯田观景台坝达",
+   "line": 28,
+   "t": 432.06,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "老虎嘴巴达",
+   "new": "老虎嘴、坝达",
+   "level": "H",
+   "evidence": "07:12 断句误，两个观景台",
+   "line": 28,
+   "t": 432.06,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "多伊素",
+   "new": "多依树",
+   "level": "H",
+   "evidence": "07:12 多依树",
+   "line": 28,
+   "t": 432.06,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "阿祖科",
+   "new": "阿者科",
+   "level": "H",
+   "evidence": "07:44 哈尼梯田村寨阿者科",
+   "line": 30,
+   "t": 464.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "翰林基田",
+   "new": "哈尼梯田",
+   "level": "H",
+   "evidence": "07:44 哈尼梯田",
+   "line": 30,
+   "t": 464.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "阿主科",
+   "new": "阿者科",
+   "level": "H",
+   "evidence": "07:52 阿者科",
+   "line": 31,
+   "t": 472.34,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "翰林基田",
+   "new": "哈尼梯田",
+   "level": "H",
+   "evidence": "07:52 哈尼梯田",
+   "line": 31,
+   "t": 472.34,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "阿九科",
+   "new": "阿者科",
+   "level": "H",
+   "evidence": "07:52 阿者科",
+   "line": 31,
+   "t": 472.34,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "可依小镇",
+   "new": "可邑小镇",
+   "level": "H",
+   "evidence": "09:05 弥勒可邑小镇",
+   "line": 36,
+   "t": 545.15,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "阿戏",
+   "new": "阿细",
+   "level": "H",
+   "evidence": "09:05 彝族支系阿细",
+   "line": 36,
+   "t": 545.15,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "沙马坝梯田",
+   "new": "撒玛坝梯田",
+   "level": "M",
+   "evidence": "09:26 红河县撒玛坝梯田",
+   "line": 37,
+   "t": 566.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "原阳",
+   "new": "元阳",
+   "level": "H",
+   "evidence": "09:41 元阳梯田",
+   "line": 38,
+   "t": 581.97,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "闭塞站",
+   "new": "碧色寨",
+   "level": "H",
+   "evidence": "09:41 蒙自碧色寨",
+   "line": 38,
+   "t": 581.97,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "视频古城",
+   "new": "石屏古城",
+   "level": "M",
+   "evidence": "10:13 上下文为石屏",
+   "line": 40,
+   "t": 613.38,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "很息",
+   "new": "很近",
+   "level": "H",
+   "evidence": "10:27 离建水很近",
+   "line": 41,
+   "t": 627.72,
+   "valid": true
+  }
+ ]
+}

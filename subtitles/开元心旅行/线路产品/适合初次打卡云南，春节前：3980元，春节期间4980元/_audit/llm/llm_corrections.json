@@ -1,0 +1,398 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "大连",
+   "new": "大理",
+   "level": "H",
+   "evidence": "00:00 上下文为云南大理丽江香格里拉线路",
+   "line": 1,
+   "t": 0.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "烧人",
+   "new": "小团",
+   "level": "M",
+   "evidence": "00:00 烧人与精品团语义不符，疑为小团",
+   "line": 1,
+   "t": 0.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "风团",
+   "new": "封团",
+   "level": "H",
+   "evidence": "00:00 烧录字幕为满12名成人封团",
+   "line": 1,
+   "t": 0.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "结合日期",
+   "new": "集合日期",
+   "level": "H",
+   "evidence": "00:00 烧录字幕为集合日期",
+   "line": 1,
+   "t": 0.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "新城行城级攻略",
+   "new": "行程和行程攻略",
+   "level": "L",
+   "evidence": "00:29 疑为行程及行程攻略，语音识别混乱",
+   "line": 3,
+   "t": 29.21,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "结合日",
+   "new": "集合日",
+   "level": "H",
+   "evidence": "00:29 烧录字幕为集合日",
+   "line": 3,
+   "t": 29.21,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "携程四段",
+   "new": "携程四钻",
+   "level": "H",
+   "evidence": "00:29 烧录字幕为携程四钻",
+   "line": 3,
+   "t": 29.21,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "按魔术",
+   "new": "爱魔兽",
+   "level": "H",
+   "evidence": "00:43 烧录字幕为这个老板得多爱魔兽啊",
+   "line": 4,
+   "t": 43.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "蜀东湖",
+   "new": "属都湖",
+   "level": "H",
+   "evidence": "02:03 普达措核心景区为属都湖",
+   "line": 10,
+   "t": 123.39,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "张家火锅",
+   "new": "藏家火锅",
+   "level": "H",
+   "evidence": "02:24 烧录字幕为藏家火锅",
+   "line": 11,
+   "t": 144.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四转",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "02:38 携程四钻酒店",
+   "line": 12,
+   "t": 158.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "歌户晚会",
+   "new": "篝火晚会",
+   "level": "H",
+   "evidence": "02:38 烧录字幕为篝火晚会",
+   "line": 12,
+   "t": 158.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "订的池",
+   "new": "订的迟",
+   "level": "M",
+   "evidence": "02:53 上下文为订得晚没房，疑为订的迟",
+   "line": 13,
+   "t": 173.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "独克宗",
+   "new": "独克宗",
+   "level": "L",
+   "evidence": "03:04 标准写法为独克宗古城，此处疑似无误，仅标记待核",
+   "line": 14,
+   "t": 184.96,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "钻金",
+   "new": "转经",
+   "level": "M",
+   "evidence": "03:46 上下文为转经筒，疑为转经祈福",
+   "line": 17,
+   "t": 226.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "建鸟室",
+   "new": "见鸟室",
+   "level": "L",
+   "evidence": "04:12 疑为喂海鸥见鸟室，语义待核",
+   "line": 19,
+   "t": 252.99,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "红嘴油",
+   "new": "红嘴鸥",
+   "level": "H",
+   "evidence": "04:27 上下文为喂红嘴鸥",
+   "line": 20,
+   "t": 267.45,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大理古曼",
+   "new": "大理古曼",
+   "level": "L",
+   "evidence": "04:27 疑为酒店名，待画面OCR确认",
+   "line": 20,
+   "t": 267.45,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "s湾",
+   "new": "S湾",
+   "level": "M",
+   "evidence": "04:43 洱海S湾骑行",
+   "line": 21,
+   "t": 283.59,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三房",
+   "new": "三坊",
+   "level": "H",
+   "evidence": "05:10 白族建筑三坊一照壁",
+   "line": 23,
+   "t": 310.67,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "白竹扎染",
+   "new": "白族扎染",
+   "level": "H",
+   "evidence": "05:26 上下文为白族扎染",
+   "line": 24,
+   "t": 326.48,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "青古琴",
+   "new": "千古情",
+   "level": "H",
+   "evidence": "05:42 丽江千古情演出",
+   "line": 25,
+   "t": 342.22,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "云山坪",
+   "new": "云杉坪",
+   "level": "H",
+   "evidence": "05:56 玉龙雪山索道为云杉坪",
+   "line": 26,
+   "t": 356.35,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "云山平",
+   "new": "云杉坪",
+   "level": "H",
+   "evidence": "06:13 玉龙雪山索道为云杉坪",
+   "line": 28,
+   "t": 373.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "蓝洼洼",
+   "new": "蓝汪汪",
+   "level": "M",
+   "evidence": "06:13 形容蓝月谷水色，疑为蓝汪汪",
+   "line": 28,
+   "t": 373.01,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "雪族餐厅",
+   "new": "雪厨餐厅",
+   "level": "M",
+   "evidence": "06:25 玉龙雪山餐厅名，疑为雪厨",
+   "line": 29,
+   "t": 385.81,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四段",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "06:55 不低于四钻酒店",
+   "line": 31,
+   "t": 415.32,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "美味",
+   "new": "每位",
+   "level": "M",
+   "evidence": "06:55 120元每位，疑为每位",
+   "line": 31,
+   "t": 415.32,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "风险诱人",
+   "new": "丰俭由人",
+   "level": "M",
+   "evidence": "06:55 晚餐自理丰俭由人",
+   "line": 31,
+   "t": 415.32,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "普达索公园",
+   "new": "普达措公园",
+   "level": "H",
+   "evidence": "07:10 香格里拉普达措公园",
+   "line": 32,
+   "t": 430.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "独克松古城",
+   "new": "独克宗古城",
+   "level": "H",
+   "evidence": "07:10 标准写法独克宗古城",
+   "line": 32,
+   "t": 430.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "喜竹古镇",
+   "new": "喜洲古镇",
+   "level": "H",
+   "evidence": "07:10 大理喜洲古镇",
+   "line": 32,
+   "t": 430.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "轻五情",
+   "new": "千古情",
+   "level": "H",
+   "evidence": "07:10 丽江千古情表演",
+   "line": 32,
+   "t": 430.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小斧头",
+   "new": "小普陀",
+   "level": "H",
+   "evidence": "07:10 洱海小普陀喂海鸥",
+   "line": 32,
+   "t": 430.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "接疗室",
+   "new": "见鸟室",
+   "level": "L",
+   "evidence": "07:10 疑为喂海鸥见鸟室，待核",
+   "line": 32,
+   "t": 430.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "洗粥",
+   "new": "喜洲",
+   "level": "H",
+   "evidence": "07:10 喜洲做白族扎染",
+   "line": 32,
+   "t": 430.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "蜡染",
+   "new": "扎染",
+   "level": "H",
+   "evidence": "07:10 白族扎染",
+   "line": 32,
+   "t": 430.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "风团",
+   "new": "封团",
+   "level": "H",
+   "evidence": "07:26 满12名成人封团",
+   "line": 33,
+   "t": 446.02,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "结合日期",
+   "new": "集合日期",
+   "level": "H",
+   "evidence": "07:26 烧录字幕为集合日期",
+   "line": 33,
+   "t": 446.02,
+   "valid": true
+  }
+ ]
+}

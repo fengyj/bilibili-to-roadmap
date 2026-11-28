@@ -1,0 +1,14 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 4,
+   "t": 52.48,
+   "old": "成都",
+   "new": "程度",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@63s「廣新旧程度适中」"
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 7,
+   "t": 83.57,
+   "old": "的",
+   "new": "得",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@88s「两个景区也离得很近」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 27,
+   "t": 374.15,
+   "old": "像",
+   "new": "向",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@377s「一个向游乐场一路狂奔的峡谷」"
+  }
+ ]
+}

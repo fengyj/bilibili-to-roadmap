@@ -1,0 +1,44 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 3,
+   "t": 28.31,
+   "old": "在",
+   "new": "再",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@34s「最后再对比介绍一下这三个产品的差异」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 11,
+   "t": 156.22,
+   "old": "做",
+   "new": "坐",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@169s「这个可以坐景交」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 17,
+   "t": 249.6,
+   "old": "波合作",
+   "new": "薄荷做",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@264s「这个产品是小薄荷做的」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 32,
+   "t": 474.65,
+   "old": "壁区",
+   "new": "必去",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@475s「也是西北必去的一个点」"
+  }
+ ]
+}

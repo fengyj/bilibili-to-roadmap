@@ -1,0 +1,3 @@
+{"op": "replace-row-span", "line": 22, "t": 325.4, "old": "做", "new": "坐", "level": "H", "valid": true, "evidence": "hardsub@329s「你坐摩托车徒步100米」", "applied_at": 22, "occurrences": 2}
+{"op": "replace-row-span", "line": 28, "t": 417.23, "old": "搬位", "new": "班味", "level": "H", "valid": true, "evidence": "hardsub@426s「就不去班味了」", "applied_at": 28, "occurrences": 1}
+{"op": "replace-row-span", "line": 30, "t": 452.22, "old": "适合", "new": "是和", "level": "H", "valid": true, "evidence": "hardsub@463s「这一天的强度可以是和昨天差不多的12」", "applied_at": 30, "occurrences": 1}

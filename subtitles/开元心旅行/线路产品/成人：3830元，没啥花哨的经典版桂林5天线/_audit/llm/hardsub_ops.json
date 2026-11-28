@@ -1,0 +1,24 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 11,
+   "t": 153.0,
+   "old": "票票",
+   "new": "飘飘",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@161s「不知道是什么飘飘的感觉」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 20,
+   "t": 285.94,
+   "old": "做",
+   "new": "坐",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@294s「而且是两个人坐一个筱子」"
+  }
+ ]
+}

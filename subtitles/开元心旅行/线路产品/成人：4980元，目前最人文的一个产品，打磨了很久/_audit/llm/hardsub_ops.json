@@ -1,0 +1,34 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 11,
+   "t": 149.85,
+   "old": "他",
+   "new": "它",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@154s「其它呢也没啥就是因为离得近」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 18,
+   "t": 244.23,
+   "old": "再",
+   "new": "在",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@244s「在接下来叉是一个超级P悬空寺」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 32,
+   "t": 469.04,
+   "old": "形成",
+   "new": "行程",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@478s「也是本次山西行程的最后一站双林寺」"
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+{"rule": "pct", "from": "百分之四十三", "to": "43%"}
+{"rule": "big", "from": "四千", "to": "4000"}
+{"rule": "year", "from": "二零一零年", "to": "2010年"}
+{"rule": "year2", "from": "八二年", "to": "82年"}
+{"rule": "hundred", "from": "三百五十", "to": "350"}
+{"rule": "approx_duo", "from": "三百多", "to": "300多"}

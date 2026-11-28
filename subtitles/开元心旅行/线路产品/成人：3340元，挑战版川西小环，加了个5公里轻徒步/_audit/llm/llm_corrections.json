@@ -1,0 +1,583 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "团溪",
+   "new": "团期",
+   "level": "H",
+   "evidence": "00:00 上下文讲发团日期，英文 departures",
+   "line": 1,
+   "t": 0.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "千304",
+   "new": "千340",
+   "level": "H",
+   "evidence": "00:00 烧录字幕为3340",
+   "line": 1,
+   "t": 0.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "洞尼博士",
+   "new": "冻梨博士",
+   "level": "H",
+   "evidence": "00:14 烧录字幕为冻梨博士",
+   "line": 2,
+   "t": 14.83,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "盐巴",
+   "new": "野马",
+   "level": "H",
+   "evidence": "00:30 下文野马海子",
+   "line": 3,
+   "t": 30.59,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "海之青徒步",
+   "new": "海子轻徒步",
+   "level": "H",
+   "evidence": "00:30 烧录字幕为野马海子轻徒步",
+   "line": 3,
+   "t": 30.59,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四姑凉山",
+   "new": "四姑娘山",
+   "level": "H",
+   "evidence": "00:30 标准写法四姑娘山",
+   "line": 3,
+   "t": 30.59,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "青扰",
+   "new": "青绕",
+   "level": "H",
+   "evidence": "00:30 烧录字幕为青绕雅姆雪山",
+   "line": 3,
+   "t": 30.59,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "雅母",
+   "new": "雅姆",
+   "level": "H",
+   "evidence": "00:30 烧录字幕为青绕雅姆雪山",
+   "line": 3,
+   "t": 30.59,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "动尼",
+   "new": "冻梨",
+   "level": "H",
+   "evidence": "00:46 烧录字幕为冻梨",
+   "line": 4,
+   "t": 46.24,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "采湾曲直",
+   "new": "裁弯取直",
+   "level": "H",
+   "evidence": "00:46 烧录字幕为裁弯取直",
+   "line": 4,
+   "t": 46.24,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "博曼酒店",
+   "new": "柏曼酒店",
+   "level": "H",
+   "evidence": "01:02 烧录字幕为柏曼酒店",
+   "line": 5,
+   "t": 62.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "野马海子野马海子",
+   "new": "野马海子",
+   "level": "M",
+   "evidence": "01:16 重复疑为断句，保留原样仅提示",
+   "line": 6,
+   "t": 76.9,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "雅家梗",
+   "new": "雅家埂",
+   "level": "H",
+   "evidence": "01:32 烧录字幕为雅家埂",
+   "line": 7,
+   "t": 92.71,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "开始涂",
+   "new": "开始徒",
+   "level": "H",
+   "evidence": "01:32 徒步",
+   "line": 7,
+   "t": 92.71,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "下野马",
+   "new": "下野马",
+   "level": "L",
+   "evidence": "01:32 疑为下野马海子断句",
+   "line": 7,
+   "t": 92.71,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "若鸡",
+   "new": "弱鸡",
+   "level": "H",
+   "evidence": "02:37 下文弱鸡",
+   "line": 11,
+   "t": 157.11,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "坚人",
+   "new": "J人",
+   "level": "M",
+   "evidence": "02:52 MBTI J人/P人",
+   "line": 12,
+   "t": 172.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "辟人",
+   "new": "P人",
+   "level": "M",
+   "evidence": "02:52 MBTI J人/P人",
+   "line": 12,
+   "t": 172.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "吃蛙烂叫",
+   "new": "哇哇乱叫",
+   "level": "M",
+   "evidence": "02:52 烧录字幕为哇乱叫",
+   "line": 12,
+   "t": 172.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "暑悉",
+   "new": "暑期",
+   "level": "M",
+   "evidence": "03:57 上下文暑假",
+   "line": 17,
+   "t": 237.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "穿稀",
+   "new": "出彩",
+   "level": "L",
+   "evidence": "04:11 疑为出彩/出挑",
+   "line": 18,
+   "t": 251.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "备选剂",
+   "new": "备选地",
+   "level": "M",
+   "evidence": "04:11 备选地点",
+   "line": 18,
+   "t": 251.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "蓝卡之星",
+   "new": "蓝卡之星",
+   "level": "L",
+   "evidence": "04:11 地名拿不准",
+   "line": 18,
+   "t": 251.76,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "莫格措",
+   "new": "木格措",
+   "level": "H",
+   "evidence": "04:27 标准写法木格措",
+   "line": 19,
+   "t": 267.57,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "莫格措",
+   "new": "木格措",
+   "level": "H",
+   "evidence": "04:41 标准写法木格措",
+   "line": 20,
+   "t": 281.83,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "康和日菲康定",
+   "new": "康和日菲康定",
+   "level": "L",
+   "evidence": "04:55 酒店名拿不准",
+   "line": 21,
+   "t": 295.97,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "同级杯酒店",
+   "new": "同级备酒店",
+   "level": "M",
+   "evidence": "05:11 同级备选",
+   "line": 22,
+   "t": 311.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "青岛神山",
+   "new": "青绕神山",
+   "level": "M",
+   "evidence": "05:26 上下文青绕雅姆",
+   "line": 23,
+   "t": 326.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "仰姆雪山",
+   "new": "雅姆雪山",
+   "level": "H",
+   "evidence": "05:26 标准写法雅姆雪山",
+   "line": 23,
+   "t": 326.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大澳峰",
+   "new": "大峰",
+   "level": "M",
+   "evidence": "05:26 四姑娘山大峰",
+   "line": 23,
+   "t": 326.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大奥峰",
+   "new": "大峰",
+   "level": "M",
+   "evidence": "05:26 四姑娘山大峰",
+   "line": 23,
+   "t": 326.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "养母",
+   "new": "雅姆",
+   "level": "H",
+   "evidence": "05:26 雅姆雪山",
+   "line": 23,
+   "t": 326.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "天竺秘境",
+   "new": "天珠秘境",
+   "level": "M",
+   "evidence": "05:50 下文天珠",
+   "line": 25,
+   "t": 350.21,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "塔巴牧场",
+   "new": "塔巴牧场",
+   "level": "L",
+   "evidence": "06:05 营地名拿不准",
+   "line": 26,
+   "t": 365.35,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "彩线",
+   "new": "踩线",
+   "level": "M",
+   "evidence": "06:05 踩线",
+   "line": 26,
+   "t": 365.35,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "于子溪",
+   "new": "鱼子溪",
+   "level": "M",
+   "evidence": "06:19 下文鱼子漆",
+   "line": 27,
+   "t": 379.97,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "格里拉姆",
+   "new": "格里拉姆",
+   "level": "L",
+   "evidence": "06:19 地名拿不准",
+   "line": 27,
+   "t": 379.97,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "天珠",
+   "new": "天珠",
+   "level": "L",
+   "evidence": "06:19 景区名拿不准",
+   "line": 27,
+   "t": 379.97,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "鱼子漆",
+   "new": "鱼子溪",
+   "level": "M",
+   "evidence": "06:19 鱼子西/鱼子溪",
+   "line": 27,
+   "t": 379.97,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "于子柒",
+   "new": "鱼子溪",
+   "level": "M",
+   "evidence": "06:19 鱼子西/鱼子溪",
+   "line": 27,
+   "t": 379.97,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "亚拉青岛",
+   "new": "雅拉青绕",
+   "level": "M",
+   "evidence": "06:34 雅拉雪山/青绕神山",
+   "line": 28,
+   "t": 394.22,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "漠氏公园",
+   "new": "墨石公园",
+   "level": "H",
+   "evidence": "06:49 标准写法墨石公园",
+   "line": 29,
+   "t": 409.8,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "色速点",
+   "new": "打卡点",
+   "level": "M",
+   "evidence": "06:49 网红打卡点",
+   "line": 29,
+   "t": 409.8,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "凤林权杖",
+   "new": "凤林权杖",
+   "level": "L",
+   "evidence": "06:49 人名拿不准",
+   "line": 29,
+   "t": 409.8,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "末世公园",
+   "new": "墨石公园",
+   "level": "H",
+   "evidence": "07:05 标准写法墨石公园",
+   "line": 30,
+   "t": 425.9,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "缩坡",
+   "new": "梭坡",
+   "level": "H",
+   "evidence": "07:20 丹巴梭坡碉楼",
+   "line": 31,
+   "t": 440.25,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "缩坡",
+   "new": "梭坡",
+   "level": "H",
+   "evidence": "07:43 丹巴梭坡碉楼",
+   "line": 33,
+   "t": 463.07,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "中路障寨",
+   "new": "中路藏寨",
+   "level": "H",
+   "evidence": "07:43 标准写法中路藏寨",
+   "line": 33,
+   "t": 463.07,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "雕楼",
+   "new": "碉楼",
+   "level": "H",
+   "evidence": "07:57 标准写法碉楼",
+   "line": 34,
+   "t": 477.66,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "中午寨子",
+   "new": "中路寨子",
+   "level": "H",
+   "evidence": "07:57 中路藏寨",
+   "line": 34,
+   "t": 477.66,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "写成三圈",
+   "new": "携程三钻",
+   "level": "M",
+   "evidence": "08:14 携程三钻",
+   "line": 35,
+   "t": 494.44,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "自我评估",
+   "new": "中路藏寨",
+   "level": "L",
+   "evidence": "08:29 疑为中路藏寨",
+   "line": 36,
+   "t": 509.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四姑梁山",
+   "new": "四姑娘山",
+   "level": "H",
+   "evidence": "08:44 标准写法四姑娘山",
+   "line": 37,
+   "t": 524.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "长平沟",
+   "new": "长坪沟",
+   "level": "H",
+   "evidence": "08:44 标准写法长坪沟",
+   "line": 37,
+   "t": 524.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "梅词介绍",
+   "new": "没得介绍",
+   "level": "L",
+   "evidence": "09:30 疑为没得介绍",
+   "line": 40,
+   "t": 570.69,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三转",
+   "new": "三钻",
+   "level": "M",
+   "evidence": "09:46 携程三钻",
+   "line": 41,
+   "t": 586.41,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "简餐",
+   "new": "简餐",
+   "level": "L",
+   "evidence": "09:46 餐标表述拿不准",
+   "line": 41,
+   "t": 586.41,
+   "valid": false,
+   "reject_reason": "空或未变"
+  }
+ ]
+}

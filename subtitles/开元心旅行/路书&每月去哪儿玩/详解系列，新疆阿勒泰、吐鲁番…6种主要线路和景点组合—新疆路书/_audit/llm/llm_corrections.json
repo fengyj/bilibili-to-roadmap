@@ -1,0 +1,883 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "露书",
+   "new": "路书",
+   "level": "H",
+   "evidence": "00:00 标题与烧录字幕均为路书",
+   "line": 1,
+   "t": 0.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "东江",
+   "new": "东疆",
+   "level": "H",
+   "evidence": "00:13 上下文指吐鲁番哈密，烧录字幕作东疆",
+   "line": 2,
+   "t": 13.71,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "技术环线",
+   "new": "基础环线",
+   "level": "H",
+   "evidence": "00:13 烧录字幕作基础环线",
+   "line": 2,
+   "t": 13.71,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "秋蚓",
+   "new": "秋景",
+   "level": "H",
+   "evidence": "00:28 同音误写，烧录字幕作秋景",
+   "line": 3,
+   "t": 28.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "纯雪期",
+   "new": "存雪期",
+   "level": "H",
+   "evidence": "00:28 烧录字幕作存雪期",
+   "line": 3,
+   "t": 28.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "古瓦班通古特",
+   "new": "古尔班通古特",
+   "level": "H",
+   "evidence": "00:43 标准写法古尔班通古特沙漠",
+   "line": 4,
+   "t": 43.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "湘菜",
+   "new": "香菜",
+   "level": "M",
+   "evidence": "00:43 烧录字幕作香菜，指UP主",
+   "line": 4,
+   "t": 43.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "乌鲁古湖",
+   "new": "乌伦古湖",
+   "level": "H",
+   "evidence": "00:57 标准写法乌伦古湖",
+   "line": 5,
+   "t": 57.84,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "赛里木湖",
+   "new": "赛里木湖",
+   "level": "H",
+   "evidence": "00:57 标准写法赛里木湖",
+   "line": 5,
+   "t": 57.84,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "宁下",
+   "new": "厉害",
+   "level": "M",
+   "evidence": "00:57 疑为厉害，烧录字幕作厉害",
+   "line": 5,
+   "t": 57.84,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "映寸",
+   "new": "映衬",
+   "level": "H",
+   "evidence": "01:11 同音误写",
+   "line": 6,
+   "t": 71.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "亚丹",
+   "new": "雅丹",
+   "level": "H",
+   "evidence": "01:11 标准写法雅丹",
+   "line": 6,
+   "t": 71.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "海纳魔鬼城",
+   "new": "海上魔鬼城",
+   "level": "H",
+   "evidence": "01:11 烧录字幕作海上魔鬼城",
+   "line": 6,
+   "t": 71.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "和睦景区",
+   "new": "禾木景区",
+   "level": "H",
+   "evidence": "01:26 标准写法禾木",
+   "line": 7,
+   "t": 86.07,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "上海城六千山",
+   "new": "",
+   "level": "L",
+   "evidence": "01:26 疑为口语插入，无法确定",
+   "line": 7,
+   "t": 86.07,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "和睦村",
+   "new": "禾木村",
+   "level": "H",
+   "evidence": "01:41 标准写法禾木村",
+   "line": 8,
+   "t": 101.57,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "禾睦",
+   "new": "禾木",
+   "level": "H",
+   "evidence": "01:41 标准写法禾木",
+   "line": 8,
+   "t": 101.57,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "白花林",
+   "new": "白桦林",
+   "level": "H",
+   "evidence": "01:41 同音误写",
+   "line": 8,
+   "t": 101.57,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "和睦",
+   "new": "禾木",
+   "level": "H",
+   "evidence": "02:12 标准写法禾木",
+   "line": 10,
+   "t": 132.9,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "阿和景观公路",
+   "new": "阿禾景观公路",
+   "level": "H",
+   "evidence": "02:12 阿勒泰至禾木公路",
+   "line": 10,
+   "t": 132.9,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "阿河公路",
+   "new": "阿禾公路",
+   "level": "H",
+   "evidence": "02:41 同上，阿禾公路",
+   "line": 12,
+   "t": 161.94,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "贾敦峪",
+   "new": "贾登峪",
+   "level": "H",
+   "evidence": "02:57 标准写法贾登峪",
+   "line": 13,
+   "t": 177.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "换称",
+   "new": "换乘",
+   "level": "H",
+   "evidence": "02:57 同音误写",
+   "line": 13,
+   "t": 177.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "戏软",
+   "new": "细软",
+   "level": "H",
+   "evidence": "03:12 同音误写",
+   "line": 14,
+   "t": 192.46,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "二哈公路",
+   "new": "阿禾公路",
+   "level": "M",
+   "evidence": "03:12 上下文指阿禾公路",
+   "line": 14,
+   "t": 192.46,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "喀境证",
+   "new": "边境证",
+   "level": "H",
+   "evidence": "03:12 同音误写",
+   "line": 14,
+   "t": 192.46,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "铁路克提乡",
+   "new": "铁热克提乡",
+   "level": "H",
+   "evidence": "03:12 标准写法铁热克提乡",
+   "line": 14,
+   "t": 192.46,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "贾南",
+   "new": "贾登峪",
+   "level": "M",
+   "evidence": "03:29 上下文指贾登峪",
+   "line": 15,
+   "t": 209.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "换秤",
+   "new": "换乘",
+   "level": "H",
+   "evidence": "03:29 同音误写",
+   "line": 15,
+   "t": 209.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "乌尔河",
+   "new": "乌尔禾",
+   "level": "H",
+   "evidence": "04:01 标准写法乌尔禾",
+   "line": 17,
+   "t": 241.18,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "乌尔河镇",
+   "new": "乌尔禾镇",
+   "level": "H",
+   "evidence": "04:01 标准写法乌尔禾镇",
+   "line": 17,
+   "t": 241.18,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "二幺六国道",
+   "new": "216国道",
+   "level": "H",
+   "evidence": "04:34 国道编号",
+   "line": 20,
+   "t": 274.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "灵水",
+   "new": "临水",
+   "level": "H",
+   "evidence": "04:47 同音误写",
+   "line": 21,
+   "t": 287.94,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "博格拉峰",
+   "new": "博格达峰",
+   "level": "H",
+   "evidence": "04:47 标准写法博格达峰",
+   "line": 21,
+   "t": 287.94,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "鄂尔齐斯",
+   "new": "额尔齐斯",
+   "level": "H",
+   "evidence": "05:05 标准写法额尔齐斯河",
+   "line": 22,
+   "t": 305.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "鸡烈",
+   "new": "激烈",
+   "level": "M",
+   "evidence": "05:20 疑为激烈",
+   "line": 23,
+   "t": 320.16,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "必债",
+   "new": "逼债",
+   "level": "H",
+   "evidence": "05:33 同音误写",
+   "line": 24,
+   "t": 333.45,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "印尼",
+   "new": "伊犁",
+   "level": "H",
+   "evidence": "06:02 上下文指伊犁",
+   "line": 26,
+   "t": 362.63,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "阿乌川沙",
+   "new": "阿乌穿沙",
+   "level": "M",
+   "evidence": "06:02 穿沙公路",
+   "line": 26,
+   "t": 362.63,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "海上不鬼城",
+   "new": "海上魔鬼城",
+   "level": "H",
+   "evidence": "06:02 烧录字幕作海上魔鬼城",
+   "line": 26,
+   "t": 362.63,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "福海线",
+   "new": "福海县",
+   "level": "H",
+   "evidence": "06:18 标准写法福海县",
+   "line": 27,
+   "t": 378.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "九木莱草原",
+   "new": "库鲁斯台草原",
+   "level": "L",
+   "evidence": "06:18 疑为塔城草原名，拿不准",
+   "line": 27,
+   "t": 378.33,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "石城景区",
+   "new": "",
+   "level": "L",
+   "evidence": "06:18 疑为景区名，拿不准",
+   "line": 27,
+   "t": 378.33,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "九木来口岸",
+   "new": "巴克图口岸",
+   "level": "L",
+   "evidence": "06:32 疑为塔城口岸，拿不准",
+   "line": 28,
+   "t": 392.53,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "萨吾论村",
+   "new": "",
+   "level": "L",
+   "evidence": "06:32 疑为村名，拿不准",
+   "line": 28,
+   "t": 392.53,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "巴尼木扎草原",
+   "new": "",
+   "level": "L",
+   "evidence": "06:32 疑为草原名，拿不准",
+   "line": 28,
+   "t": 392.53,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "玉明县",
+   "new": "裕民县",
+   "level": "H",
+   "evidence": "06:47 标准写法裕民县",
+   "line": 29,
+   "t": 407.99,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "玉名",
+   "new": "裕民",
+   "level": "H",
+   "evidence": "06:47 标准写法裕民",
+   "line": 29,
+   "t": 407.99,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "巴尔鲁克",
+   "new": "巴尔鲁克",
+   "level": "H",
+   "evidence": "06:47 标准写法巴尔鲁克",
+   "line": 29,
+   "t": 407.99,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "玉明",
+   "new": "裕民",
+   "level": "H",
+   "evidence": "07:02 标准写法裕民",
+   "line": 30,
+   "t": 422.95,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "爱琴海大峡谷",
+   "new": "安集海大峡谷",
+   "level": "H",
+   "evidence": "07:16 标准写法安集海大峡谷",
+   "line": 31,
+   "t": 436.91,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "安琴海",
+   "new": "安集海",
+   "level": "H",
+   "evidence": "07:16 标准写法安集海",
+   "line": 31,
+   "t": 436.91,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "固城",
+   "new": "故城",
+   "level": "H",
+   "evidence": "07:46 同音误写",
+   "line": 33,
+   "t": 466.93,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "交合",
+   "new": "交河",
+   "level": "H",
+   "evidence": "07:46 标准写法交河故城",
+   "line": 33,
+   "t": 466.93,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "高仓",
+   "new": "高昌",
+   "level": "H",
+   "evidence": "07:46 标准写法高昌故城",
+   "line": 33,
+   "t": 466.93,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "方面",
+   "new": "方便",
+   "level": "H",
+   "evidence": "07:46 同音误写",
+   "line": 33,
+   "t": 466.93,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "坎壕井",
+   "new": "坎儿井",
+   "level": "H",
+   "evidence": "08:09 标准写法坎儿井",
+   "line": 34,
+   "t": 489.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "七零",
+   "new": "齐名",
+   "level": "H",
+   "evidence": "08:09 同音误写",
+   "line": 34,
+   "t": 489.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "坎豪井",
+   "new": "坎儿井",
+   "level": "H",
+   "evidence": "08:23 标准写法坎儿井",
+   "line": 35,
+   "t": 503.5,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "坎奥井",
+   "new": "坎儿井",
+   "level": "H",
+   "evidence": "08:38 标准写法坎儿井",
+   "line": 36,
+   "t": 518.22,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "交合翼",
+   "new": "交河驿",
+   "level": "H",
+   "evidence": "08:38 标准写法交河驿",
+   "line": 36,
+   "t": 518.22,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "吐番",
+   "new": "吐鲁番",
+   "level": "H",
+   "evidence": "08:38 标准写法吐鲁番",
+   "line": 36,
+   "t": 518.22,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "深土建筑",
+   "new": "生土建筑",
+   "level": "H",
+   "evidence": "08:52 同音误写",
+   "line": 37,
+   "t": 532.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "益智园",
+   "new": "一直有人",
+   "level": "M",
+   "evidence": "08:52 疑为一直有人居住",
+   "line": 37,
+   "t": 532.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "故成",
+   "new": "故城",
+   "level": "H",
+   "evidence": "09:08 同音误写",
+   "line": 38,
+   "t": 548.72,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "适和",
+   "new": "适合",
+   "level": "H",
+   "evidence": "09:08 同音误写",
+   "line": 38,
+   "t": 548.72,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "蛟河",
+   "new": "交河",
+   "level": "H",
+   "evidence": "09:24 标准写法交河",
+   "line": 39,
+   "t": 564.88,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "居士人",
+   "new": "车师人",
+   "level": "H",
+   "evidence": "09:24 上下文车师国",
+   "line": 39,
+   "t": 564.88,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "高仓",
+   "new": "高昌",
+   "level": "H",
+   "evidence": "09:24 标准写法高昌",
+   "line": 39,
+   "t": 564.88,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "保通",
+   "new": "保存",
+   "level": "M",
+   "evidence": "09:24 疑为保存",
+   "line": 39,
+   "t": 564.88,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "硬核节",
+   "new": "硬核级",
+   "level": "M",
+   "evidence": "09:40 疑为硬核级",
+   "line": 40,
+   "t": 580.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三山县",
+   "new": "鄯善县",
+   "level": "H",
+   "evidence": "09:40 库木塔格在鄯善县",
+   "line": 40,
+   "t": 580.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "巫山公路",
+   "new": "",
+   "level": "L",
+   "evidence": "09:55 疑为公路名，拿不准",
+   "line": 41,
+   "t": 595.56,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "木里县",
+   "new": "木垒县",
+   "level": "H",
+   "evidence": "09:55 标准写法木垒县",
+   "line": 41,
+   "t": 595.56,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "半山公路",
+   "new": "伴山公路",
+   "level": "H",
+   "evidence": "10:12 标准写法伴山公路",
+   "line": 42,
+   "t": 612.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "硬河景区",
+   "new": "硬核景区",
+   "level": "M",
+   "evidence": "10:27 疑为硬核",
+   "line": 43,
+   "t": 627.42,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "多层立季景",
+   "new": "多层立体景",
+   "level": "M",
+   "evidence": "10:27 疑为立体景",
+   "line": 43,
+   "t": 627.42,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "奥十万亩",
+   "new": "几十万亩",
+   "level": "M",
+   "evidence": "10:27 疑为几十万亩",
+   "line": 43,
+   "t": 627.42,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三三线",
+   "new": "鄯善县",
+   "level": "M",
+   "evidence": "10:42 上下文指鄯善",
+   "line": 44,
+   "t": 642.96,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "鹅布梁",
+   "new": "俄博梁",
+   "level": "H",
+   "evidence": "10:57 标准写法俄博梁",
+   "line": 45,
+   "t": 657.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "市区进",
+   "new": "四驱进",
+   "level": "H",
+   "evidence": "11:12 同音误写",
+   "line": 46,
+   "t": 672.74,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "火星星站",
+   "new": "火星营地",
+   "level": "M",
+   "evidence": "11:27 疑为火星营地",
+   "line": 47,
+   "t": 687.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大海盗",
+   "new": "大海道",
+   "level": "H",
+   "evidence": "11:27 标准写法大海道",
+   "line": 47,
+   "t": 687.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "巴黎昆",
+   "new": "巴里坤",
+   "level": "H",
+   "evidence": "11:43 标准写法巴里坤",
+   "line": 48,
+   "t": 703.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "巴鲁木齐",
+   "new": "乌鲁木齐",
+   "level": "H",
+   "evidence": "11:43 标准写法乌鲁木齐",
+   "line": 48,
+   "t": 703.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "布尔班",
+   "new": "古尔班",
+   "level": "H",
+   "evidence": "12:16 古尔班通古特沙漠",
+   "line": 50,
+   "t": 736.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "一环客一环",
+   "new": "一环扣一环",
+   "level": "H",
+   "evidence": "12:34 同音误写",
+   "line": 51,
+   "t": 754.02,
+   "valid": true
+  }
+ ]
+}

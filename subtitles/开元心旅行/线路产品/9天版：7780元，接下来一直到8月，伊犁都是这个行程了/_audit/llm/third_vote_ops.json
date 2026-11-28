@@ -1,0 +1,16 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "水云山度假",
+   "new": "水云杉度假",
+   "level": "H",
+   "evidence": "第三票：烧录「水云杉度假」全片 3 次 / ASR「水云山度假」1 次",
+   "line": 13,
+   "t": 203.23,
+   "valid": true
+  }
+ ],
+ "pairs": 7,
+ "asr_confirmed": 0
+}

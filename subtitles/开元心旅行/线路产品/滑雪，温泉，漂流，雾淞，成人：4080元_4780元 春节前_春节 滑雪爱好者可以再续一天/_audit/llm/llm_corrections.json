@@ -1,0 +1,246 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "烧人",
+   "new": "小团",
+   "level": "H",
+   "evidence": "00:00 上下文为精品团，烧人为小团近音误写",
+   "line": 1,
+   "t": 0.46,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "区公略",
+   "new": "区攻略",
+   "level": "H",
+   "evidence": "00:30 标题为行程即攻略，区公略为攻略误写",
+   "line": 4,
+   "t": 30.47,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "民宿园",
+   "new": "民俗园",
+   "level": "H",
+   "evidence": "01:15 朝鲜民俗园，烧录字幕亦为民俗园",
+   "line": 7,
+   "t": 75.16,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "图门",
+   "new": "图们",
+   "level": "H",
+   "evidence": "02:15 边境城市图们，标准写法",
+   "line": 11,
+   "t": 135.89,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "图门口岸",
+   "new": "图们口岸",
+   "level": "H",
+   "evidence": "02:15 图们口岸",
+   "line": 11,
+   "t": 135.89,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "图门大桥",
+   "new": "图们大桥",
+   "level": "H",
+   "evidence": "02:15 图们大桥",
+   "line": 11,
+   "t": 135.89,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "铁路口岸",
+   "new": "公路口岸",
+   "level": "M",
+   "evidence": "02:31 前文公路口岸边上即铁路口岸和界碑，此处疑为公路口岸",
+   "line": 12,
+   "t": 151.45,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "寒牛",
+   "new": "寒流",
+   "level": "H",
+   "evidence": "02:45 寒流与暖流交汇",
+   "line": 13,
+   "t": 165.96,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "暖牛",
+   "new": "暖流",
+   "level": "H",
+   "evidence": "02:45 寒流暖流交汇",
+   "line": 13,
+   "t": 165.96,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "封面",
+   "new": "锋面",
+   "level": "H",
+   "evidence": "02:45 降雪锋面",
+   "line": 13,
+   "t": 165.96,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "最后的地方",
+   "new": "最厚的地方",
+   "level": "H",
+   "evidence": "02:45 雪最厚达三米",
+   "line": 13,
+   "t": 165.96,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "老尼克湖",
+   "new": "老里克湖",
+   "level": "H",
+   "evidence": "03:01 标准写法老里克湖",
+   "line": 14,
+   "t": 181.82,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "麻拉爬犁",
+   "new": "马拉爬犁",
+   "level": "H",
+   "evidence": "03:01 马拉爬犁",
+   "line": 14,
+   "t": 181.82,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "马拉爬尼",
+   "new": "马拉爬犁",
+   "level": "H",
+   "evidence": "03:22 马拉爬犁",
+   "line": 15,
+   "t": 202.47,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四段",
+   "new": "四钻",
+   "level": "M",
+   "evidence": "03:53 县城四钻酒店，与后文四转对应",
+   "line": 17,
+   "t": 233.0,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "第一镇住",
+   "new": "第一镇",
+   "level": "M",
+   "evidence": "03:53 住为衍字，二道白河是长白山北坡第一镇",
+   "line": 17,
+   "t": 233.0,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "玉渊潭",
+   "new": "玉渊潭",
+   "level": "L",
+   "evidence": "05:07 疑为绿渊潭，但拿不准",
+   "line": 23,
+   "t": 307.5,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "导弹车",
+   "new": "倒站车",
+   "level": "M",
+   "evidence": "05:48 景区换乘车，疑为倒站车",
+   "line": 26,
+   "t": 348.02,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四转",
+   "new": "四钻",
+   "level": "M",
+   "evidence": "06:19 携程四钻自选假日",
+   "line": 28,
+   "t": 379.34,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "洛基山",
+   "new": "落基山",
+   "level": "H",
+   "evidence": "06:34 落基山",
+   "line": 29,
+   "t": 394.66,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "挖库",
+   "new": "挖库",
+   "level": "L",
+   "evidence": "07:01 疑为哇酷戏雪乐园，拿不准",
+   "line": 31,
+   "t": 421.59,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "爬离漂移",
+   "new": "爬犁漂移",
+   "level": "M",
+   "evidence": "07:18 雪圈爬犁漂移",
+   "line": 32,
+   "t": 438.97,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "土门口岸",
+   "new": "图们口岸",
+   "level": "H",
+   "evidence": "08:21 图们口岸",
+   "line": 36,
+   "t": 501.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四转",
+   "new": "四钻",
+   "level": "M",
+   "evidence": "08:21 全程入住四钻酒店",
+   "line": 36,
+   "t": 501.79,
+   "valid": true
+  }
+ ]
+}

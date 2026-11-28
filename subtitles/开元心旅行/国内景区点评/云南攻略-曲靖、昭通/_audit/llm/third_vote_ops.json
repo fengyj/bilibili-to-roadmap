@@ -1,0 +1,16 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "可以做竹筏",
+   "new": "可以坐竹筏",
+   "level": "H",
+   "evidence": "第三票：烧录「可以坐竹筏」全片 2 次 / ASR「可以做竹筏」1 次",
+   "line": 18,
+   "t": 264.63,
+   "valid": true
+  }
+ ],
+ "pairs": 13,
+ "asr_confirmed": 0
+}

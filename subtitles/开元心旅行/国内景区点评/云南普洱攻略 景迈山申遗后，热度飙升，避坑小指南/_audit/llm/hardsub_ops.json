@@ -1,0 +1,34 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 23,
+   "t": 336.68,
+   "old": "他",
+   "new": "它",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@338s「其它的基本都是一些新建的」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 32,
+   "t": 460.57,
+   "old": "洲际",
+   "new": "州季",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@478s「请了州季酒店的在开发管理」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 36,
+   "t": 516.03,
+   "old": "他",
+   "new": "她",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@523s「可以付费请她们唱歌」"
+  }
+ ]
+}

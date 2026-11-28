@@ -1,0 +1,277 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "六天五馆",
+   "new": "六天五晚",
+   "level": "H",
+   "evidence": "00:00 烧录字幕为6天5晚",
+   "line": 1,
+   "t": 0.09,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "国有二级景区",
+   "new": "国有A级景区",
+   "level": "H",
+   "evidence": "00:00 烧录字幕为国有A级景区",
+   "line": 1,
+   "t": 0.09,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "黄小溪",
+   "new": "黄小西",
+   "level": "H",
+   "evidence": "00:46 烧录字幕为黄小西，指黄果树小七孔西江",
+   "line": 5,
+   "t": 46.06,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "行程记攻略",
+   "new": "行程即攻略",
+   "level": "H",
+   "evidence": "01:01 烧录字幕为行程即攻略",
+   "line": 6,
+   "t": 61.96,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "风水期",
+   "new": "丰水期",
+   "level": "H",
+   "evidence": "01:49 烧录字幕为丰水期",
+   "line": 9,
+   "t": 109.64,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "地庐山尺平",
+   "new": "地无三尺平",
+   "level": "H",
+   "evidence": "02:23 俗语地无三尺平",
+   "line": 12,
+   "t": 143.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "中山",
+   "new": "中餐",
+   "level": "H",
+   "evidence": "02:23 上下文为把中餐含进去",
+   "line": 12,
+   "t": 143.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "黄小溪",
+   "new": "黄小西",
+   "level": "H",
+   "evidence": "02:39 同前，黄小西",
+   "line": 13,
+   "t": 159.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小气孔",
+   "new": "小七孔",
+   "level": "H",
+   "evidence": "03:30 景区名小七孔",
+   "line": 16,
+   "t": 210.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大气孔",
+   "new": "大七孔",
+   "level": "H",
+   "evidence": "03:30 景区名大七孔",
+   "line": 16,
+   "t": 210.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "立波",
+   "new": "荔波",
+   "level": "H",
+   "evidence": "03:30 地名荔波",
+   "line": 16,
+   "t": 210.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "年票",
+   "new": "联票",
+   "level": "M",
+   "evidence": "03:30 大小七孔为联票，年票疑为近音误写",
+   "line": 16,
+   "t": 210.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小气孔",
+   "new": "小七孔",
+   "level": "H",
+   "evidence": "03:48 景区名小七孔",
+   "line": 17,
+   "t": 228.45,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大气孔",
+   "new": "大七孔",
+   "level": "H",
+   "evidence": "03:48 景区名大七孔",
+   "line": 17,
+   "t": 228.45,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "携程四转",
+   "new": "携程四钻",
+   "level": "H",
+   "evidence": "04:04 酒店评级四钻",
+   "line": 18,
+   "t": 244.23,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "黔东南苗族侗族自治州",
+   "new": "黔东南苗族侗族自治州",
+   "level": "L",
+   "evidence": "04:04 原文基本正确，仅提示核对",
+   "line": 18,
+   "t": 244.23,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "川寨",
+   "new": "苗寨",
+   "level": "M",
+   "evidence": "05:16 上下文为西江千户苗寨万家灯火",
+   "line": 22,
+   "t": 316.89,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "携程四转",
+   "new": "携程四钻",
+   "level": "H",
+   "evidence": "05:33 酒店评级四钻",
+   "line": 23,
+   "t": 333.02,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "西江山榆树",
+   "new": "西江山屿宿",
+   "level": "L",
+   "evidence": "05:33 民宿名疑为山屿宿，拿不准",
+   "line": 23,
+   "t": 333.02,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "藏中宴",
+   "new": "长桌宴",
+   "level": "M",
+   "evidence": "05:33 苗家长桌宴，近音误写",
+   "line": 23,
+   "t": 333.02,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "羊当酒",
+   "new": "拦门酒",
+   "level": "L",
+   "evidence": "05:54 苗家拦门酒，疑听错，拿不准",
+   "line": 24,
+   "t": 354.38,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "city work",
+   "new": "city walk",
+   "level": "H",
+   "evidence": "06:38 城市漫步city walk",
+   "line": 27,
+   "t": 398.78,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "大气孔",
+   "new": "大七孔",
+   "level": "H",
+   "evidence": "06:52 景区名大七孔",
+   "line": 28,
+   "t": 412.08,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四转酒店",
+   "new": "四钻酒店",
+   "level": "H",
+   "evidence": "06:52 酒店评级四钻",
+   "line": 28,
+   "t": 412.08,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四站",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "07:10 酒店评级四钻",
+   "line": 29,
+   "t": 430.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "藏作业",
+   "new": "长桌宴",
+   "level": "M",
+   "evidence": "07:10 晚餐长桌宴，近音误写",
+   "line": 29,
+   "t": 430.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "疯团",
+   "new": "封团",
+   "level": "M",
+   "evidence": "07:10 满十人成团二十名成人封团",
+   "line": 29,
+   "t": 430.54,
+   "valid": true
+  }
+ ]
+}

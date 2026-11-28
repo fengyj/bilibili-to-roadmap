@@ -1,0 +1,14 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 52,
+   "t": 688.73,
+   "old": "坐",
+   "new": "做",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@691s「也可以做那个猪槽船」"
+  }
+ ]
+}

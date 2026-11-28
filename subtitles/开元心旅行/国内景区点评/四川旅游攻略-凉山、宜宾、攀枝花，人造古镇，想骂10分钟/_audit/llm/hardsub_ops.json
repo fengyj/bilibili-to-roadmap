@@ -1,0 +1,14 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 30,
+   "t": 431.16,
+   "old": "限制",
+   "new": "县志",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@432s「你县志里面扒出来的小众历史」"
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+{"rule": "approx2", "from": "八七", "to": "7-8"}
+{"rule": "big", "from": "四千九百", "to": "4900"}
+{"rule": "big", "from": "五千四百", "to": "5400"}
+{"rule": "approx_duo", "from": "一千两百多", "to": "1200多"}
+{"rule": "big", "from": "一千四百四十二", "to": "1442"}
+{"rule": "hundred", "from": "一百", "to": "100"}
+{"rule": "approx_duo", "from": "一百多", "to": "100多"}
+{"rule": "hundred", "from": "一百", "to": "100"}
+{"rule": "approx2", "from": "八七", "to": "7-8"}
+{"rule": "big", "from": "四千九百", "to": "4900"}
+{"rule": "big", "from": "五千四百六", "to": "5460"}

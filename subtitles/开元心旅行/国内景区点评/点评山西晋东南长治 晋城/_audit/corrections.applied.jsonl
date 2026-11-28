@@ -1,0 +1,5 @@
+{"op": "replace", "old": "守灵", "new": "守陵", "level": "H", "evidence": "01:53 上下文为烈士陵园守陵人", "line": 9, "t": 113.91, "valid": true, "applied_at": 9, "occurrences": 1}
+{"op": "replace", "old": "蒙湾汉", "new": "门外汉", "level": "H", "evidence": "02:52 上下文'专家一讲…门外汉也能听得津津有味'", "line": 14, "t": 172.96, "valid": true, "applied_at": 14, "occurrences": 1}
+{"op": "replace", "old": "地觉", "new": "意境", "level": "M", "evidence": "03:55 '深山藏古寺的意境'更通，但非专名", "line": 18, "t": 235.81, "valid": true, "applied_at": 18, "occurrences": 1}
+{"op": "replace", "old": "刀劈复凿", "new": "刀劈斧凿", "level": "H", "evidence": "06:45 成语'刀劈斧凿'，斧误为复", "line": 27, "t": 405.73, "valid": true, "applied_at": 27, "occurrences": 1}
+{"op": "replace", "old": "由精到清", "new": "由金到清", "level": "M", "evidence": "07:44 上下文讲金代至清古建，'精'疑为'金'误识别", "line": 31, "t": 464.44, "valid": true, "applied_at": 31, "occurrences": 1}

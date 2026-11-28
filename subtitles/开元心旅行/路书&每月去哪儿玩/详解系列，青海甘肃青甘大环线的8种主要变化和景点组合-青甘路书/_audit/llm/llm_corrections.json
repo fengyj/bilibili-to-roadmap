@@ -1,0 +1,557 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "中哈巴大师",
+   "new": "宗喀巴大师",
+   "level": "H",
+   "evidence": "02:16 塔尔寺为格鲁派创始人宗喀巴诞生地",
+   "line": 10,
+   "t": 136.29,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "必达卡点",
+   "new": "必打卡点",
+   "level": "H",
+   "evidence": "02:30 与烧录字幕及上下文一致",
+   "line": 11,
+   "t": 150.49,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "西老两个景区",
+   "new": "新老两个景区",
+   "level": "H",
+   "evidence": "02:44 下文新叫天空一号老叫天空之境",
+   "line": 12,
+   "t": 164.39,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "新岛两个景区",
+   "new": "新老两个景区",
+   "level": "H",
+   "evidence": "02:59 同音误写，指天空一号与天空之境",
+   "line": 13,
+   "t": 179.0,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "银湖",
+   "new": "盐湖",
+   "level": "H",
+   "evidence": "02:59 茶卡为盐湖",
+   "line": 13,
+   "t": 179.0,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大彩旦",
+   "new": "大柴旦",
+   "level": "H",
+   "evidence": "03:55 地名标准写法",
+   "line": 17,
+   "t": 235.99,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大彩蛋",
+   "new": "大柴旦",
+   "level": "H",
+   "evidence": "04:11 翡翠湖所在为大柴旦",
+   "line": 18,
+   "t": 251.37,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "塔内德令哈",
+   "new": "大柴旦到德令哈",
+   "level": "M",
+   "evidence": "04:11 疑为到德令哈，距离约200公里",
+   "line": 18,
+   "t": 251.37,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "鸣沙滩",
+   "new": "鸣沙山",
+   "level": "H",
+   "evidence": "04:41 敦煌景点标准名",
+   "line": 20,
+   "t": 281.63,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "木瓜窟",
+   "new": "莫高窟",
+   "level": "H",
+   "evidence": "04:41 敦煌石窟标准名",
+   "line": 20,
+   "t": 281.63,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "金亭",
+   "new": "金塔",
+   "level": "M",
+   "evidence": "04:54 瓜州雕塑大地之子附近为金塔",
+   "line": 21,
+   "t": 294.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "榆鳞窟",
+   "new": "榆林窟",
+   "level": "H",
+   "evidence": "04:54 瓜州石窟标准名",
+   "line": 21,
+   "t": 294.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "卫星观测中心",
+   "new": "卫星发射中心",
+   "level": "H",
+   "evidence": "05:38 酒泉卫星发射中心",
+   "line": 24,
+   "t": 338.82,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三丹军马场",
+   "new": "山丹军马场",
+   "level": "H",
+   "evidence": "05:54 张掖山丹军马场",
+   "line": 25,
+   "t": 354.04,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "竹尔山",
+   "new": "卓尔山",
+   "level": "H",
+   "evidence": "06:07 祁连卓尔山",
+   "line": 26,
+   "t": 367.74,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "青青大环线",
+   "new": "青甘大环线",
+   "level": "H",
+   "evidence": "06:07 标题专名",
+   "line": 26,
+   "t": 367.74,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "察尔汉盐湖",
+   "new": "察尔汗盐湖",
+   "level": "H",
+   "evidence": "06:38 中国最大盐湖标准名",
+   "line": 28,
+   "t": 398.8,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "察瓦汉岩湖",
+   "new": "察尔汗盐湖",
+   "level": "H",
+   "evidence": "06:38 同音误写",
+   "line": 28,
+   "t": 398.8,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "右行公路",
+   "new": "U型公路",
+   "level": "M",
+   "evidence": "06:38 下文多次提U型公路",
+   "line": 28,
+   "t": 398.8,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "平川道",
+   "new": "平川道",
+   "level": "L",
+   "evidence": "06:53 疑为某公路名，拿不准",
+   "line": 29,
+   "t": 413.24,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "东台吉内尔湖",
+   "new": "东台吉乃尔湖",
+   "level": "H",
+   "evidence": "06:53 标准名",
+   "line": 29,
+   "t": 413.24,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "西太吉内尔",
+   "new": "西台吉乃尔湖",
+   "level": "H",
+   "evidence": "06:53 标准名",
+   "line": 29,
+   "t": 413.24,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "乌苏特",
+   "new": "乌素特",
+   "level": "H",
+   "evidence": "07:09 水上雅丹乌素特",
+   "line": 30,
+   "t": 429.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "俄布良",
+   "new": "俄博梁",
+   "level": "H",
+   "evidence": "07:23 雅丹地貌俄博梁",
+   "line": 31,
+   "t": 443.48,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "黑庐山",
+   "new": "黑独山",
+   "level": "H",
+   "evidence": "07:23 冷湖网红点黑独山",
+   "line": 31,
+   "t": 443.48,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "茫崖",
+   "new": "茫崖",
+   "level": "L",
+   "evidence": "07:39 标准为茫崖，字幕多处一致，存疑",
+   "line": 32,
+   "t": 459.72,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "查尔汗",
+   "new": "察尔汗",
+   "level": "H",
+   "evidence": "07:56 盐湖标准名",
+   "line": 33,
+   "t": 476.69,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "茶茶汗盐湖",
+   "new": "察尔汗盐湖",
+   "level": "H",
+   "evidence": "08:26 同音误写",
+   "line": 35,
+   "t": 506.71,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "乌图祁连草原",
+   "new": "乌图美仁",
+   "level": "M",
+   "evidence": "08:42 格尔木附近为乌图美仁，疑混入祁连",
+   "line": 36,
+   "t": 522.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "困仑死亡峡谷",
+   "new": "昆仑死亡峡谷",
+   "level": "H",
+   "evidence": "08:42 昆仑山",
+   "line": 36,
+   "t": 522.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "青干大大环",
+   "new": "青甘大环线",
+   "level": "H",
+   "evidence": "09:43 专名",
+   "line": 40,
+   "t": 583.39,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "张义",
+   "new": "张掖",
+   "level": "H",
+   "evidence": "09:58 地名",
+   "line": 41,
+   "t": 598.64,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "武威武功",
+   "new": "武威",
+   "level": "M",
+   "evidence": "09:58 疑多字",
+   "line": 41,
+   "t": 598.64,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "马达飞燕",
+   "new": "马踏飞燕",
+   "level": "H",
+   "evidence": "09:58 中国旅游标志",
+   "line": 41,
+   "t": 598.64,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "青干超大环",
+   "new": "青甘超大环",
+   "level": "H",
+   "evidence": "10:14 专名",
+   "line": 42,
+   "t": 614.22,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "西林",
+   "new": "西宁",
+   "level": "H",
+   "evidence": "10:46 地名",
+   "line": 44,
+   "t": 646.84,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "二郎店",
+   "new": "二郎剑",
+   "level": "H",
+   "evidence": "10:46 青海湖景点",
+   "line": 44,
+   "t": 646.84,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "共和线",
+   "new": "共和县",
+   "level": "H",
+   "evidence": "10:46 地名",
+   "line": 44,
+   "t": 646.84,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "古罗州",
+   "new": "果洛州",
+   "level": "H",
+   "evidence": "10:46 地名",
+   "line": 44,
+   "t": 646.84,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "马多县",
+   "new": "玛多县",
+   "level": "H",
+   "evidence": "10:46 地名",
+   "line": 44,
+   "t": 646.84,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "扎林湖",
+   "new": "扎陵湖",
+   "level": "H",
+   "evidence": "11:02 鄂陵湖扎陵湖",
+   "line": 45,
+   "t": 662.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "东哥措纳",
+   "new": "冬给措纳",
+   "level": "H",
+   "evidence": "11:02 湖名",
+   "line": 45,
+   "t": 662.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "唐博古道",
+   "new": "唐蕃古道",
+   "level": "H",
+   "evidence": "11:18 文成公主进藏古道",
+   "line": 46,
+   "t": 678.15,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "曲麻莱县",
+   "new": "曲麻莱县",
+   "level": "L",
+   "evidence": "11:18 标准为曲麻莱，存疑",
+   "line": 46,
+   "t": 678.15,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "世界高层礼堂",
+   "new": "世界高城理塘",
+   "level": "M",
+   "evidence": "11:18 理塘别称",
+   "line": 46,
+   "t": 678.15,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "取马来",
+   "new": "曲麻莱",
+   "level": "H",
+   "evidence": "11:34 地名",
+   "line": 47,
+   "t": 694.57,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "看不动权",
+   "new": "看不动泉",
+   "level": "L",
+   "evidence": "11:34 疑为不冻泉，拿不准",
+   "line": 47,
+   "t": 694.57,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三江云",
+   "new": "三江源",
+   "level": "H",
+   "evidence": "11:51 保护区名",
+   "line": 48,
+   "t": 711.3,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "轰刹寺",
+   "new": "宏刹寺",
+   "level": "L",
+   "evidence": "11:51 拿不准",
+   "line": 48,
+   "t": 711.3,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "嘎斗掘沃",
+   "new": "尕朵觉沃",
+   "level": "H",
+   "evidence": "11:51 藏区神山",
+   "line": 48,
+   "t": 711.3,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "阿尼玛青",
+   "new": "阿尼玛卿",
+   "level": "H",
+   "evidence": "11:51 藏区神山",
+   "line": 48,
+   "t": 711.3,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "黑景鹤",
+   "new": "黑颈鹤",
+   "level": "H",
+   "evidence": "12:07 鸟类名",
+   "line": 49,
+   "t": 727.4,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "马多取马来",
+   "new": "玛多曲麻莱",
+   "level": "H",
+   "evidence": "12:21 地名",
+   "line": 50,
+   "t": 741.41,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大彩旦",
+   "new": "大柴旦",
+   "level": "H",
+   "evidence": "13:04 地名",
+   "line": 53,
+   "t": 784.72,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "张毅",
+   "new": "张掖",
+   "level": "H",
+   "evidence": "13:04 地名",
+   "line": 53,
+   "t": 784.72,
+   "valid": true
+  }
+ ]
+}

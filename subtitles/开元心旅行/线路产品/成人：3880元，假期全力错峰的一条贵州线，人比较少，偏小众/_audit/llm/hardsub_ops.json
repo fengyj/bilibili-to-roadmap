@@ -1,0 +1,24 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 14,
+   "t": 173.28,
+   "old": "他",
+   "new": "它",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@181s「但是建议不要在它们面前快速的蹦哒」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 30,
+   "t": 420.82,
+   "old": "风中",
+   "new": "蜂终",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@424s「今年终于可以满足蜂终定律大」"
+  }
+ ]
+}

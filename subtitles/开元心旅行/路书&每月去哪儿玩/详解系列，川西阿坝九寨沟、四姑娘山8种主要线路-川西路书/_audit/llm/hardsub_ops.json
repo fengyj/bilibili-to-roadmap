@@ -1,0 +1,14 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 12,
+   "t": 163.81,
+   "old": "得",
+   "new": "的",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@164s「最常规最没有强度的是双桥沟」"
+  }
+ ]
+}

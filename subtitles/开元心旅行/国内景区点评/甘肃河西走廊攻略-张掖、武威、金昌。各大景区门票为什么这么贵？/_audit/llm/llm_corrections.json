@@ -1,0 +1,345 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "开始论文",
+   "new": "开元心旅行",
+   "level": "M",
+   "evidence": "00:00 烧录字幕为'不是开心元旅行'，此处疑为频道名重复误识",
+   "line": 1,
+   "t": 0.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "沉浮",
+   "new": "臣服",
+   "level": "H",
+   "evidence": "00:13 上下文为让西域臣服",
+   "line": 2,
+   "t": 13.87,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "两个门",
+   "new": "两个关",
+   "level": "H",
+   "evidence": "00:29 玉门关、阳关为关隘，烧录字幕亦作'两个门'但语义应为关",
+   "line": 3,
+   "t": 29.63,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "君威",
+   "new": "军威",
+   "level": "H",
+   "evidence": "00:45 彰显武功军威",
+   "line": 4,
+   "t": 45.83,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "擂台",
+   "new": "雷台",
+   "level": "H",
+   "evidence": "01:30 雷台汉墓",
+   "line": 7,
+   "t": 90.44,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "可调林地",
+   "new": "过目不忘",
+   "level": "L",
+   "evidence": "01:46 疑为形容记忆力的成语误识",
+   "line": 8,
+   "t": 106.78,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "抢威",
+   "new": "抢来抢去",
+   "level": "M",
+   "evidence": "01:46 上下文被抢来抢去",
+   "line": 8,
+   "t": 106.78,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "无物",
+   "new": "无误",
+   "level": "H",
+   "evidence": "02:01 所传佛法无误",
+   "line": 9,
+   "t": 121.74,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "更难难",
+   "new": "更难出圈",
+   "level": "M",
+   "evidence": "02:32 烧录字幕为'更难出圈'，此处多字",
+   "line": 11,
+   "t": 152.29,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "古宝级",
+   "new": "国宝级",
+   "level": "H",
+   "evidence": "02:32 国宝级文物",
+   "line": 11,
+   "t": 152.29,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "西山石窟",
+   "new": "天梯山石窟",
+   "level": "H",
+   "evidence": "03:02 标准名为天梯山石窟",
+   "line": 13,
+   "t": 182.16,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "一甘",
+   "new": "一点",
+   "level": "L",
+   "evidence": "03:16 疑为'有一点'漏字",
+   "line": 14,
+   "t": 196.94,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "冰沟河",
+   "new": "冰沟河",
+   "level": "L",
+   "evidence": "03:16 景区名待核，疑为冰沟河",
+   "line": 14,
+   "t": 196.94,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "门票票",
+   "new": "门票",
+   "level": "H",
+   "evidence": "03:48 多字",
+   "line": 16,
+   "t": 228.56,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "300可十四",
+   "new": "300多",
+   "level": "L",
+   "evidence": "03:48 数字表述混乱",
+   "line": 16,
+   "t": 228.56,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "憋徐侠客",
+   "new": "憋屈",
+   "level": "L",
+   "evidence": "04:03 疑为'憋屈'误识",
+   "line": 17,
+   "t": 243.86,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "黄金林都",
+   "new": "黄帝陵",
+   "level": "M",
+   "evidence": "04:03 陕西黄帝陵，祭祖收费",
+   "line": 17,
+   "t": 243.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "老天散",
+   "new": "老天爷",
+   "level": "L",
+   "evidence": "04:19 疑为老天爷",
+   "line": 18,
+   "t": 259.3,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "玩韵泰越野",
+   "new": "玩越野",
+   "level": "L",
+   "evidence": "04:48 疑为'玩越野'多字",
+   "line": 20,
+   "t": 288.9,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "明情线",
+   "new": "明长城",
+   "level": "M",
+   "evidence": "04:48 穿到明长城",
+   "line": 20,
+   "t": 288.9,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "才列",
+   "new": "镍",
+   "level": "M",
+   "evidence": "05:20 金昌因镍矿设市",
+   "line": 22,
+   "t": 320.16,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "不能不类",
+   "new": "不伦不类",
+   "level": "H",
+   "evidence": "05:51 成语不伦不类",
+   "line": 24,
+   "t": 351.36,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "异想型",
+   "new": "异想型",
+   "level": "L",
+   "evidence": "05:51 疑为异想天开式景区",
+   "line": 24,
+   "t": 351.36,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "中华玉固风情走廊",
+   "new": "中华裕固风情走廊",
+   "level": "H",
+   "evidence": "07:37 裕固族",
+   "line": 31,
+   "t": 457.64,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "这翻个山",
+   "new": "翻个山",
+   "level": "M",
+   "evidence": "07:37 多字",
+   "line": 31,
+   "t": 457.64,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "骏马场",
+   "new": "军马场",
+   "level": "H",
+   "evidence": "08:09 山丹军马场",
+   "line": 33,
+   "t": 489.16,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "焉支山",
+   "new": "焉支山",
+   "level": "L",
+   "evidence": "08:25 标准名焉支山，待核",
+   "line": 34,
+   "t": 505.7,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "高肉雕",
+   "new": "高肉雕",
+   "level": "L",
+   "evidence": "09:05 术语待核",
+   "line": 37,
+   "t": 545.3,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "东皇",
+   "new": "敦煌",
+   "level": "H",
+   "evidence": "09:21 比敦煌早300年",
+   "line": 38,
+   "t": 561.06,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "木高窟",
+   "new": "莫高窟",
+   "level": "H",
+   "evidence": "09:21 莫高窟",
+   "line": 38,
+   "t": 561.06,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "天水镜麦积山",
+   "new": "天水麦积山",
+   "level": "M",
+   "evidence": "09:21 多字",
+   "line": 38,
+   "t": 561.06,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "温旅小镇",
+   "new": "文旅小镇",
+   "level": "H",
+   "evidence": "09:54 丹霞口文旅小镇",
+   "line": 40,
+   "t": 594.95,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "巴尔斯雪山",
+   "new": "巴尔斯雪山",
+   "level": "L",
+   "evidence": "09:54 待核",
+   "line": 40,
+   "t": 594.95,
+   "valid": false,
+   "reject_reason": "空或未变"
+  }
+ ]
+}

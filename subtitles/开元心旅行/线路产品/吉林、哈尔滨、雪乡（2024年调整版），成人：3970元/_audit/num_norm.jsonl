@@ -1,0 +1,14 @@
+{"rule": "big", "from": "三千九百七", "to": "3970"}
+{"rule": "big", "from": "五千两百八", "to": "5280"}
+{"rule": "big", "from": "一千", "to": "1000"}
+{"rule": "hundred", "from": "六百", "to": "600"}
+{"rule": "hundred", "from": "一百", "to": "100"}
+{"rule": "hundred", "from": "五百八一", "to": "501"}
+{"rule": "hundred", "from": "九百", "to": "900"}
+{"rule": "big", "from": "一两千", "to": "2000"}
+{"rule": "big", "from": "两千六百八", "to": "2680"}
+{"rule": "big", "from": "两千五", "to": "2500"}
+{"rule": "big", "from": "两千六百八", "to": "2680"}
+{"rule": "big", "from": "一千六百九", "to": "1690"}
+{"rule": "md", "from": "十二月七号", "to": "12月7号"}
+{"rule": "big", "from": "三千九百七", "to": "3970"}

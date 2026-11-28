@@ -1,0 +1,7 @@
+{"rule": "year2", "from": "二六年", "to": "26年"}
+{"rule": "approx2", "from": "两三", "to": "2-3"}
+{"rule": "approx_duo", "from": "四百多", "to": "400多"}
+{"rule": "hundred", "from": "四百六十", "to": "460"}
+{"rule": "time", "from": "三点", "to": "3点"}
+{"rule": "approx_duo", "from": "两千多", "to": "2000多"}
+{"rule": "approx2", "from": "七八", "to": "7-8"}

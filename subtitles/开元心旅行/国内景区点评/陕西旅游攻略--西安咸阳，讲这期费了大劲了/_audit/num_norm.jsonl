@@ -1,0 +1,16 @@
+{"rule": "year2", "from": "七四年", "to": "74年"}
+{"rule": "approx_duo", "from": "三千多", "to": "3000多"}
+{"rule": "approx_duo", "from": "三千五百多", "to": "3500多"}
+{"rule": "big", "from": "一千", "to": "1000"}
+{"rule": "big", "from": "三千", "to": "3000"}
+{"rule": "big", "from": "一千一百三十五", "to": "1135"}
+{"rule": "hundred", "from": "一百三十", "to": "130"}
+{"rule": "time", "from": "十三点", "to": "13点"}
+{"rule": "approx_duo", "from": "一万一千多", "to": "11000多"}
+{"rule": "approx_duo", "from": "六千多", "to": "6000多"}
+{"rule": "year2", "from": "一九年", "to": "19年"}
+{"rule": "hundred", "from": "七百六十二", "to": "762"}
+{"rule": "hundred", "from": "一百", "to": "100"}
+{"rule": "year2", "from": "一九年", "to": "19年"}
+{"rule": "big", "from": "一千一百三十五", "to": "1135"}
+{"rule": "hundred", "from": "两百", "to": "200"}

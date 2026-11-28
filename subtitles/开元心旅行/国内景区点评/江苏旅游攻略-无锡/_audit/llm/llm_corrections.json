@@ -1,0 +1,346 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "太湖源头组",
+   "new": "太湖鼋头渚",
+   "level": "H",
+   "evidence": "00:00 无锡太湖景区标准名，烧录字幕作電头渚",
+   "line": 1,
+   "t": 0.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "源头组",
+   "new": "鼋头渚",
+   "level": "H",
+   "evidence": "00:22 同上，指鼋头渚",
+   "line": 2,
+   "t": 22.75,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三英寨吕布",
+   "new": "三英战吕布",
+   "level": "H",
+   "evidence": "00:41 三国演义经典桥段，烧录字幕作三英战昌布",
+   "line": 3,
+   "t": 41.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "马寨",
+   "new": "马战",
+   "level": "H",
+   "evidence": "00:41 马术战斗演出，与烧录字幕一致",
+   "line": 3,
+   "t": 41.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "樊宫",
+   "new": "梵宫",
+   "level": "H",
+   "evidence": "00:56 灵山胜境梵宫，同句后文即作梵宫",
+   "line": 4,
+   "t": 56.45,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "单级景区",
+   "new": "单体景区",
+   "level": "H",
+   "evidence": "00:56 烧录字幕作单体景区",
+   "line": 4,
+   "t": 56.45,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "档口",
+   "new": "荡口",
+   "level": "H",
+   "evidence": "02:22 上下文为荡口古镇游客数",
+   "line": 10,
+   "t": 142.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "西汇古镇",
+   "new": "锡惠公园",
+   "level": "H",
+   "evidence": "03:02 上下文讲锡惠公园二次门票，烧录字幕作锡惠",
+   "line": 12,
+   "t": 182.53,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "荣毅人",
+   "new": "荣毅仁",
+   "level": "H",
+   "evidence": "03:19 荣氏家族代表人物荣毅仁",
+   "line": 14,
+   "t": 199.37,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "清明桥",
+   "new": "清名桥",
+   "level": "H",
+   "evidence": "03:40 南长街标志清名桥，标准写法",
+   "line": 16,
+   "t": 220.95,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "千里山堂",
+   "new": "千灯山塘",
+   "level": "L",
+   "evidence": "03:40 疑为苏州山塘街/千灯古镇，拿不准",
+   "line": 16,
+   "t": 220.95,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "云湖景区",
+   "new": "云湖景区",
+   "level": "L",
+   "evidence": "03:59 宜兴云湖，写法存疑",
+   "line": 17,
+   "t": 239.11,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "大爵士",
+   "new": "大觉寺",
+   "level": "M",
+   "evidence": "03:59 宜兴大觉寺，星云大师祖庭",
+   "line": 17,
+   "t": 239.11,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "圆记",
+   "new": "圆寂",
+   "level": "M",
+   "evidence": "04:22 圆寂的星云大师",
+   "line": 18,
+   "t": 262.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "兴隆大师",
+   "new": "星云大师",
+   "level": "H",
+   "evidence": "04:22 上下文为星云大师",
+   "line": 18,
+   "t": 262.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "新闻大师",
+   "new": "星云大师",
+   "level": "H",
+   "evidence": "04:22 同上，ASR误听",
+   "line": 18,
+   "t": 262.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "福光山",
+   "new": "佛光山",
+   "level": "H",
+   "evidence": "04:22 台湾佛光山",
+   "line": 18,
+   "t": 262.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四大名湖",
+   "new": "四大名陶",
+   "level": "M",
+   "evidence": "04:37 宜兴紫砂为四大名陶之一",
+   "line": 19,
+   "t": 277.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "顾景州",
+   "new": "顾景舟",
+   "level": "H",
+   "evidence": "04:37 紫砂大师顾景舟，前文已作顾景舟",
+   "line": 19,
+   "t": 277.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "合票",
+   "new": "猴票",
+   "level": "H",
+   "evidence": "05:03 第一版生肖猴票",
+   "line": 21,
+   "t": 303.57,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三公洞",
+   "new": "张公洞",
+   "level": "H",
+   "evidence": "05:13 宜兴三洞为善卷洞、张公洞、灵谷洞",
+   "line": 22,
+   "t": 313.29,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三川",
+   "new": "山川",
+   "level": "M",
+   "evidence": "05:43 溶洞和山川一类",
+   "line": 24,
+   "t": 343.75,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "陶主胜境",
+   "new": "陶祖圣境",
+   "level": "H",
+   "evidence": "05:43 宜兴陶祖圣境，烧录字幕同",
+   "line": 24,
+   "t": 343.75,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "木泥洞",
+   "new": "慕蠡洞",
+   "level": "M",
+   "evidence": "05:53 陶祖圣境原名慕蠡洞",
+   "line": 25,
+   "t": 353.25,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四海景区",
+   "new": "4A景区",
+   "level": "H",
+   "evidence": "06:22 免费4A景区",
+   "line": 27,
+   "t": 382.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "阳县",
+   "new": "阳羡",
+   "level": "H",
+   "evidence": "06:22 宜兴古称阳羡",
+   "line": 27,
+   "t": 382.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "陆羽茶君",
+   "new": "陆羽茶经",
+   "level": "H",
+   "evidence": "06:22 陆羽《茶经》",
+   "line": 27,
+   "t": 382.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "梨园",
+   "new": "蠡园",
+   "level": "H",
+   "evidence": "06:22 无锡蠡园，与范蠡西施有关",
+   "line": 27,
+   "t": 382.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "范尼西施",
+   "new": "范蠡西施",
+   "level": "H",
+   "evidence": "06:22 范蠡与西施",
+   "line": 27,
+   "t": 382.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "疫景",
+   "new": "夜景",
+   "level": "M",
+   "evidence": "07:05 飞马水城夜景",
+   "line": 29,
+   "t": 425.96,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "中证评测",
+   "new": "中肯评测",
+   "level": "L",
+   "evidence": "08:50 疑为UP主自称，拿不准",
+   "line": 39,
+   "t": 530.24,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大黄龙玉",
+   "new": "大黄龙玉",
+   "level": "L",
+   "evidence": "09:21 疑为黄龙玉，拿不准",
+   "line": 41,
+   "t": 561.98,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "很价比较严格",
+   "new": "评价比较严格",
+   "level": "M",
+   "evidence": "10:06 上下文为评价标准",
+   "line": 44,
+   "t": 606.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "规划形成",
+   "new": "规划行程",
+   "level": "H",
+   "evidence": "10:06 规划行程时的配菜",
+   "line": 44,
+   "t": 606.26,
+   "valid": true
+  }
+ ]
+}

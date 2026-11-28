@@ -1,0 +1,463 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "印尼",
+   "new": "伊犁",
+   "level": "H",
+   "evidence": "00:00 标题与烧录字幕均为伊犁",
+   "line": 1,
+   "t": 0.43,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "伊尼",
+   "new": "伊犁",
+   "level": "H",
+   "evidence": "00:00 同上",
+   "line": 1,
+   "t": 0.43,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "城市风团",
+   "new": "成人封团",
+   "level": "H",
+   "evidence": "00:00 烧录字幕为满2名成人封团",
+   "line": 1,
+   "t": 0.43,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "印尼",
+   "new": "伊犁",
+   "level": "H",
+   "evidence": "00:28 上下文均为伊犁",
+   "line": 3,
+   "t": 28.83,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "印尼",
+   "new": "伊犁",
+   "level": "H",
+   "evidence": "00:43 同上",
+   "line": 4,
+   "t": 43.39,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "低温城",
+   "new": "逆温层",
+   "level": "H",
+   "evidence": "01:00 烧录字幕为天山逆温层",
+   "line": 5,
+   "t": 60.36,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "库尔德宁克",
+   "new": "库尔德宁",
+   "level": "H",
+   "evidence": "01:00 多字",
+   "line": 5,
+   "t": 60.36,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "托库拉夫草原",
+   "new": "托乎拉苏草原",
+   "level": "H",
+   "evidence": "01:16 烧录字幕为托乎拉苏",
+   "line": 6,
+   "t": 76.34,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "那拉吉",
+   "new": "那拉提",
+   "level": "H",
+   "evidence": "01:16 标准写法那拉提",
+   "line": 6,
+   "t": 76.34,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "琼库石台",
+   "new": "琼库什台",
+   "level": "H",
+   "evidence": "01:31 标准写法琼库什台",
+   "line": 7,
+   "t": 91.72,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "下塔",
+   "new": "夏塔",
+   "level": "H",
+   "evidence": "01:31 标准写法夏塔",
+   "line": 7,
+   "t": 91.72,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "验算",
+   "new": "验证",
+   "level": "M",
+   "evidence": "01:48 疑为验证",
+   "line": 8,
+   "t": 108.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "托库拉苏",
+   "new": "托乎拉苏",
+   "level": "H",
+   "evidence": "02:03 标准写法托乎拉苏",
+   "line": 9,
+   "t": 123.56,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "图库拉苏",
+   "new": "托乎拉苏",
+   "level": "H",
+   "evidence": "02:03 同上",
+   "line": 9,
+   "t": 123.56,
+   "valid": false,
+   "reject_reason": "old 不在字幕里"
+  },
+  {
+   "op": "replace",
+   "old": "白女画廊",
+   "new": "百里画廊",
+   "level": "H",
+   "evidence": "02:18 唐布拉百里画廊",
+   "line": 10,
+   "t": 138.82,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大乐远",
+   "new": "大老远",
+   "level": "H",
+   "evidence": "02:35 口语大老远",
+   "line": 11,
+   "t": 155.74,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "一交夜假日酒店",
+   "new": "伊蕉叶假日酒店",
+   "level": "H",
+   "evidence": "02:51 烧录字幕为伊蕉叶假日酒店",
+   "line": 12,
+   "t": 171.0,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "做城绩",
+   "new": "坐城际",
+   "level": "H",
+   "evidence": "03:06 坐城际列车",
+   "line": 13,
+   "t": 186.38,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "无市",
+   "new": "乌市",
+   "level": "H",
+   "evidence": "03:21 乌鲁木齐简称乌市",
+   "line": 14,
+   "t": 201.5,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "事物",
+   "new": "受天山",
+   "level": "M",
+   "evidence": "03:37 疑为受天山山脉抬升影响",
+   "line": 15,
+   "t": 217.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "抬声",
+   "new": "抬升",
+   "level": "H",
+   "evidence": "03:37 地形抬升",
+   "line": 15,
+   "t": 217.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "因位",
+   "new": "因为",
+   "level": "H",
+   "evidence": "03:37 同音误写",
+   "line": 15,
+   "t": 217.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "景郊",
+   "new": "景区",
+   "level": "H",
+   "evidence": "04:25 景区观光车",
+   "line": 18,
+   "t": 265.92,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "景郊",
+   "new": "景区",
+   "level": "H",
+   "evidence": "04:41 景区票",
+   "line": 19,
+   "t": 281.02,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "圣都酒店",
+   "new": "盛都酒店",
+   "level": "M",
+   "evidence": "04:41 疑为酒店名",
+   "line": 19,
+   "t": 281.02,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "图库拉夫草原",
+   "new": "托乎拉苏草原",
+   "level": "H",
+   "evidence": "05:26 标准写法托乎拉苏",
+   "line": 22,
+   "t": 326.85,
+   "valid": false,
+   "reject_reason": "old 不在字幕里"
+  },
+  {
+   "op": "replace",
+   "old": "图布拉苏",
+   "new": "托乎拉苏",
+   "level": "H",
+   "evidence": "05:26 同上",
+   "line": 22,
+   "t": 326.85,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小众利径",
+   "new": "小众秘境",
+   "level": "M",
+   "evidence": "05:26 疑为秘境",
+   "line": 22,
+   "t": 326.85,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "香菜框",
+   "new": "香饽饽",
+   "level": "L",
+   "evidence": "05:41 疑为香饽饽",
+   "line": 23,
+   "t": 341.63,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "车壁老板",
+   "new": "车老板",
+   "level": "L",
+   "evidence": "05:41 疑为车老板",
+   "line": 23,
+   "t": 341.63,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "结合日丽天",
+   "new": "伊蕉叶假日",
+   "level": "M",
+   "evidence": "05:56 疑为伊蕉叶假日酒店",
+   "line": 24,
+   "t": 356.49,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "伊蕉叶假日酒店",
+   "new": "伊蕉叶假日酒店",
+   "level": "H",
+   "evidence": "05:56 对齐烧录写法",
+   "line": 24,
+   "t": 356.49,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "全季尼",
+   "new": "全伊犁",
+   "level": "H",
+   "evidence": "06:27 全伊犁所有草原",
+   "line": 26,
+   "t": 387.92,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "景拔",
+   "new": "性价比",
+   "level": "M",
+   "evidence": "06:42 疑为性价比",
+   "line": 27,
+   "t": 402.7,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "南海御亭西城寺转",
+   "new": "南海御庭西城四钻",
+   "level": "M",
+   "evidence": "06:58 酒店名与钻级",
+   "line": 28,
+   "t": 418.2,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "库尔德林",
+   "new": "库尔德宁",
+   "level": "H",
+   "evidence": "07:07 标准写法库尔德宁",
+   "line": 29,
+   "t": 427.48,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "托墨巴音布鲁克布格达",
+   "new": "托木尔、巴音布鲁克、博格达",
+   "level": "M",
+   "evidence": "07:23 世界自然遗产片区名",
+   "line": 30,
+   "t": 443.06,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "雪岭云山",
+   "new": "雪岭云杉",
+   "level": "H",
+   "evidence": "07:23 标准写法雪岭云杉",
+   "line": 30,
+   "t": 443.06,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "德林零三酒店",
+   "new": "库尔德宁三酒店",
+   "level": "L",
+   "evidence": "08:07 疑为库尔德宁某酒店",
+   "line": 33,
+   "t": 487.49,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "同级杯酒店",
+   "new": "同级备选酒店",
+   "level": "M",
+   "evidence": "08:07 疑为备选",
+   "line": 33,
+   "t": 487.49,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "全盯",
+   "new": "全蹲",
+   "level": "L",
+   "evidence": "08:22 疑为全蹲在这拍",
+   "line": 34,
+   "t": 502.35,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四圈",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "09:05 酒店钻级",
+   "line": 37,
+   "t": 545.44,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "六十美味",
+   "new": "六十每位",
+   "level": "H",
+   "evidence": "09:05 餐标六十每位",
+   "line": 37,
+   "t": 545.44,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "5358人",
+   "new": "5380元",
+   "level": "H",
+   "evidence": "09:21 价格5380元",
+   "line": 38,
+   "t": 561.47,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小吃团",
+   "new": "小车团",
+   "level": "H",
+   "evidence": "09:21 小车团",
+   "line": 38,
+   "t": 561.47,
+   "valid": true
+  }
+ ]
+}

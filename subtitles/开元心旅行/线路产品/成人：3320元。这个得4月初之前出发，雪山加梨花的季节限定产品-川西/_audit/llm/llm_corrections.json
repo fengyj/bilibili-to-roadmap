@@ -1,0 +1,578 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "喀拉郡",
+   "new": "喀拉峻",
+   "level": "H",
+   "evidence": "00:14 烧录字幕作喀拉峻，伊犁景区名",
+   "line": 2,
+   "t": 14.85,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "川西县",
+   "new": "川西线",
+   "level": "H",
+   "evidence": "00:29 烧录字幕作川西线，产品线路",
+   "line": 3,
+   "t": 29.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "生花季",
+   "new": "盛花期",
+   "level": "H",
+   "evidence": "00:29 烧录字幕作盛花期",
+   "line": 3,
+   "t": 29.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "6500晚",
+   "new": "6天5晚",
+   "level": "H",
+   "evidence": "00:46 烧录字幕作6天5晚",
+   "line": 4,
+   "t": 46.41,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四姑主体",
+   "new": "四姑娘山",
+   "level": "M",
+   "evidence": "00:46 上下文指四姑娘山主体",
+   "line": 4,
+   "t": 46.41,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "古雕楼",
+   "new": "古碉楼",
+   "level": "H",
+   "evidence": "01:14 标准写法碉楼",
+   "line": 6,
+   "t": 74.91,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "新辰",
+   "new": "行程",
+   "level": "H",
+   "evidence": "01:30 烧录字幕作行程",
+   "line": 7,
+   "t": 90.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "星辰",
+   "new": "行程",
+   "level": "H",
+   "evidence": "01:30 烧录字幕作行程",
+   "line": 7,
+   "t": 90.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "麦凯伦酒店",
+   "new": "迈凯伦酒店",
+   "level": "M",
+   "evidence": "01:30 烧录字幕作迈凯伦酒店",
+   "line": 7,
+   "t": 90.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四转",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "01:30 携程四钻",
+   "line": 7,
+   "t": 90.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "2944号",
+   "new": "2940四号",
+   "level": "M",
+   "evidence": "02:00 烧录字幕作2940，四号营地",
+   "line": 9,
+   "t": 120.7,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "径山",
+   "new": "进山",
+   "level": "H",
+   "evidence": "02:22 烧录字幕作进山",
+   "line": 11,
+   "t": 142.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "观证点",
+   "new": "换乘点",
+   "level": "M",
+   "evidence": "02:28 烧录字幕作换乘点",
+   "line": 12,
+   "t": 148.38,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "海罗哥",
+   "new": "海螺沟",
+   "level": "H",
+   "evidence": "02:28 地名统一",
+   "line": 12,
+   "t": 148.38,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "太赤天气",
+   "new": "太吃天气",
+   "level": "H",
+   "evidence": "02:28 烧录字幕作太吃天气",
+   "line": 12,
+   "t": 148.38,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "穿临海阅兵川",
+   "new": "穿林海越冰川",
+   "level": "M",
+   "evidence": "02:42 烧录字幕作穿林海越冰川",
+   "line": 13,
+   "t": 162.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "贡嘎祖峰",
+   "new": "贡嘎主峰",
+   "level": "H",
+   "evidence": "02:42 主峰",
+   "line": 13,
+   "t": 162.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大冰铺",
+   "new": "大冰瀑",
+   "level": "H",
+   "evidence": "02:57 冰瀑",
+   "line": 14,
+   "t": 177.99,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "洞尼博士",
+   "new": "洞迪博士",
+   "level": "M",
+   "evidence": "03:12 后文作洞迪",
+   "line": 15,
+   "t": 192.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "海螺哥",
+   "new": "海螺沟",
+   "level": "H",
+   "evidence": "03:12 地名统一",
+   "line": 15,
+   "t": 192.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "介议",
+   "new": "建议",
+   "level": "H",
+   "evidence": "03:12 建议",
+   "line": 15,
+   "t": 192.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "揭晓概率",
+   "new": "概率",
+   "level": "M",
+   "evidence": "03:44 疑为概率相关表述",
+   "line": 17,
+   "t": 224.85,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "备岸",
+   "new": "预案",
+   "level": "H",
+   "evidence": "03:44 预案",
+   "line": 17,
+   "t": 224.85,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "文若贡嘎",
+   "new": "文若贡嘎",
+   "level": "L",
+   "evidence": "04:44 酒店名拿不准",
+   "line": 22,
+   "t": 284.79,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "形成三段",
+   "new": "行程三段",
+   "level": "M",
+   "evidence": "04:44 行程",
+   "line": 22,
+   "t": 284.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "超级测速点",
+   "new": "超级凑数点",
+   "level": "L",
+   "evidence": "04:44 疑为凑数点",
+   "line": 22,
+   "t": 284.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "生花期",
+   "new": "盛花期",
+   "level": "H",
+   "evidence": "05:37 盛花期",
+   "line": 26,
+   "t": 337.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "萎花期",
+   "new": "尾花期",
+   "level": "M",
+   "evidence": "05:37 与盛花期相对",
+   "line": 26,
+   "t": 337.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "携程三段",
+   "new": "携程三钻",
+   "level": "H",
+   "evidence": "05:37 三钻",
+   "line": 26,
+   "t": 337.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "高速俯瞰",
+   "new": "高处俯瞰",
+   "level": "M",
+   "evidence": "05:52 高处俯瞰",
+   "line": 27,
+   "t": 352.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "丹巴线",
+   "new": "丹巴县",
+   "level": "H",
+   "evidence": "06:21 丹巴县",
+   "line": 29,
+   "t": 381.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "甲居葬",
+   "new": "甲居藏寨",
+   "level": "H",
+   "evidence": "06:21 甲居藏寨",
+   "line": 29,
+   "t": 381.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "中路葬寨",
+   "new": "中路藏寨",
+   "level": "H",
+   "evidence": "06:21 中路藏寨",
+   "line": 29,
+   "t": 381.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "缩坡",
+   "new": "梭坡",
+   "level": "H",
+   "evidence": "06:21 丹巴梭坡",
+   "line": 29,
+   "t": 381.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "缩破",
+   "new": "梭坡",
+   "level": "H",
+   "evidence": "06:36 丹巴梭坡",
+   "line": 30,
+   "t": 396.9,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "吊楼",
+   "new": "碉楼",
+   "level": "H",
+   "evidence": "06:36 碉楼",
+   "line": 30,
+   "t": 396.9,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "中短型寨子",
+   "new": "中转进寨子",
+   "level": "M",
+   "evidence": "06:36 换小车中转",
+   "line": 30,
+   "t": 396.9,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "高级不同",
+   "new": "高低不同",
+   "level": "M",
+   "evidence": "06:53 高低不同",
+   "line": 31,
+   "t": 413.04,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "丧尸的楼房",
+   "new": "散落的楼房",
+   "level": "M",
+   "evidence": "06:53 散落",
+   "line": 31,
+   "t": 413.04,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "家戎",
+   "new": "嘉绒",
+   "level": "H",
+   "evidence": "07:08 嘉绒藏族",
+   "line": 32,
+   "t": 428.57,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小金荔湾酒店",
+   "new": "小金丽湾酒店",
+   "level": "L",
+   "evidence": "07:38 酒店名拿不准",
+   "line": 34,
+   "t": 458.53,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四转",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "07:38 四钻",
+   "line": 34,
+   "t": 458.53,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小金线",
+   "new": "小金县",
+   "level": "H",
+   "evidence": "07:38 小金县",
+   "line": 34,
+   "t": 458.53,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "长平沟",
+   "new": "长坪沟",
+   "level": "H",
+   "evidence": "07:57 长坪沟",
+   "line": 35,
+   "t": 477.47,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "红山林",
+   "new": "红杉林",
+   "level": "H",
+   "evidence": "08:13 双桥沟红杉林",
+   "line": 36,
+   "t": 493.21,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "鲶鱼坝",
+   "new": "撵鱼坝",
+   "level": "H",
+   "evidence": "08:41 双桥沟撵鱼坝",
+   "line": 38,
+   "t": 521.41,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "猎人峰",
+   "new": "猎人峰",
+   "level": "L",
+   "evidence": "08:41 峰名拿不准",
+   "line": 38,
+   "t": 521.41,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "雅铃",
+   "new": "雅安",
+   "level": "M",
+   "evidence": "09:11 疑为雅安",
+   "line": 40,
+   "t": 551.16,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "茂壁梁",
+   "new": "猫鼻梁",
+   "level": "H",
+   "evidence": "09:24 猫鼻梁观景台",
+   "line": 41,
+   "t": 564.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "滤铁",
+   "new": "路餐",
+   "level": "M",
+   "evidence": "09:39 双桥沟路餐",
+   "line": 42,
+   "t": 579.06,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "3328种",
+   "new": "3380",
+   "level": "M",
+   "evidence": "09:39 前文4月1号3380",
+   "line": 42,
+   "t": 579.06,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "碧棚沟",
+   "new": "毕棚沟",
+   "level": "H",
+   "evidence": "09:58 毕棚沟",
+   "line": 43,
+   "t": 598.78,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "歌谷景观",
+   "new": "沟谷景观",
+   "level": "M",
+   "evidence": "09:58 沟谷景观",
+   "line": 43,
+   "t": 598.78,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "每囊括",
+   "new": "囊括",
+   "level": "M",
+   "evidence": "09:58 多字",
+   "line": 43,
+   "t": 598.78,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "海之森林",
+   "new": "海子森林",
+   "level": "M",
+   "evidence": "10:13 海子",
+   "line": 44,
+   "t": 613.38,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "画唐卡",
+   "new": "画唐卡",
+   "level": "L",
+   "evidence": "10:13 拿不准",
+   "line": 44,
+   "t": 613.38,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "四转",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "10:13 四钻",
+   "line": 44,
+   "t": 613.38,
+   "valid": true
+  }
+ ]
+}

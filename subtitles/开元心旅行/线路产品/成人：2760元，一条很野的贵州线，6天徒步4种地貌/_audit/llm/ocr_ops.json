@@ -1,0 +1,14 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "青徒步",
+   "new": "轻徒步",
+   "level": "H",
+   "line": 1,
+   "t": 0.05,
+   "evidence": "OCR@1.6s 画面写着「轻徒步 | BEAUTIFULMEMORY | 桥：峰·桃·眼 | 黔西南轻徒步」",
+   "valid": true
+  }
+ ]
+}

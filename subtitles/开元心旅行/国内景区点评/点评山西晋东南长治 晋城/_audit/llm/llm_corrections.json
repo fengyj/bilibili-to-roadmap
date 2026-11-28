@@ -1,0 +1,219 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "六安拉倒",
+   "new": "算了算了",
+   "level": "L",
+   "evidence": "00:00 疑为口语'算了算了'的误识别，但非专名，谨慎标注",
+   "line": 1,
+   "t": 0.59,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "洛安",
+   "new": "",
+   "level": "L",
+   "evidence": "00:00 疑为语气词误识别，无法确定",
+   "line": 1,
+   "t": 0.59,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "两三甲乙股",
+   "new": "",
+   "level": "L",
+   "evidence": "01:40 明显不通，疑为听错，无法确定原词",
+   "line": 8,
+   "t": 100.01,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "守灵",
+   "new": "守陵",
+   "level": "H",
+   "evidence": "01:53 上下文为烈士陵园守陵人",
+   "line": 9,
+   "t": 113.91,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "蒙湾汉",
+   "new": "门外汉",
+   "level": "H",
+   "evidence": "02:52 上下文'专家一讲…门外汉也能听得津津有味'",
+   "line": 14,
+   "t": 172.96,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "世观中",
+   "new": "",
+   "level": "L",
+   "evidence": "03:14 疑为'寺观中'或'现存中'，无法确定",
+   "line": 15,
+   "t": 194.98,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "地觉",
+   "new": "意境",
+   "level": "M",
+   "evidence": "03:55 '深山藏古寺的意境'更通，但非专名",
+   "line": 18,
+   "t": 235.81,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "拱不停",
+   "new": "",
+   "level": "L",
+   "evidence": "04:33 疑为'如数家珍'类表述误识别，无法确定",
+   "line": 20,
+   "t": 273.11,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "烧龙",
+   "new": "",
+   "level": "L",
+   "evidence": "06:08 疑为'烧钱'或'烧脑'误识别，无法确定",
+   "line": 25,
+   "t": 368.13,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "封建正史",
+   "new": "",
+   "level": "L",
+   "evidence": "06:24 疑为'封建正史'前有漏字，语义断裂",
+   "line": 26,
+   "t": 384.07,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "刀劈复凿",
+   "new": "刀劈斧凿",
+   "level": "H",
+   "evidence": "06:45 成语'刀劈斧凿'，斧误为复",
+   "line": 27,
+   "t": 405.73,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "中国六",
+   "new": "",
+   "level": "L",
+   "evidence": "07:14 明显不通，疑为漏字或误识别",
+   "line": 29,
+   "t": 434.5,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "由精到清",
+   "new": "由金到清",
+   "level": "M",
+   "evidence": "07:44 上下文讲金代至清古建，'精'疑为'金'误识别",
+   "line": 31,
+   "t": 464.44,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "东西梳妆楼",
+   "new": "",
+   "level": "L",
+   "evidence": "08:01 疑为'东西梳妆楼'专名，但不确定标准写法",
+   "line": 32,
+   "t": 481.82,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "占地十80000",
+   "new": "占地十万八千",
+   "level": "M",
+   "evidence": "09:06 数字表述混乱，疑为'十万八千'或类似",
+   "line": 36,
+   "t": 546.31,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "豫楼",
+   "new": "",
+   "level": "L",
+   "evidence": "09:06 疑为'豫楼'专名，不确定",
+   "line": 36,
+   "t": 546.31,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "长明洞",
+   "new": "",
+   "level": "L",
+   "evidence": "09:22 疑为'藏兵洞'类专名误识别，不确定",
+   "line": 37,
+   "t": 562.24,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "唐代",
+   "new": "",
+   "level": "L",
+   "evidence": "09:53 '低的是唐代的'与上下文琉璃塔年代可能矛盾，疑为'金代'或'宋代'",
+   "line": 39,
+   "t": 593.1,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "夺冠",
+   "new": "",
+   "level": "L",
+   "evidence": "10:36 '到了夺冠'语义断裂，疑为听错",
+   "line": 42,
+   "t": 636.23,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "地方不算大小",
+   "new": "",
+   "level": "L",
+   "evidence": "10:52 语义不通，疑为漏字",
+   "line": 43,
+   "t": 652.23,
+   "valid": false,
+   "reject_reason": "空或未变"
+  }
+ ]
+}

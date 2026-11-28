@@ -1,0 +1,248 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "春秋秋季",
+   "new": "春秋两季",
+   "level": "H",
+   "evidence": "00:00 烧录字幕为春秋两季",
+   "line": 1,
+   "t": 0.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "退休休人群",
+   "new": "退休人群",
+   "level": "H",
+   "evidence": "00:00 烧录字幕为退休人群",
+   "line": 1,
+   "t": 0.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "做服务范峰",
+   "new": "做服务规范",
+   "level": "H",
+   "evidence": "00:00 烧录字幕为做服务规范",
+   "line": 1,
+   "t": 0.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "国家温酒部",
+   "new": "国家文旅部",
+   "level": "H",
+   "evidence": "00:14 烧录字幕为国家文旅部",
+   "line": 2,
+   "t": 14.11,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "携程四段",
+   "new": "携程四钻",
+   "level": "H",
+   "evidence": "02:04 烧录字幕为携程四钻",
+   "line": 10,
+   "t": 124.58,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大方瑞庭",
+   "new": "大方瑞庭",
+   "level": "L",
+   "evidence": "02:04 酒店名疑似，烧录字幕同形，暂不硬改",
+   "line": 10,
+   "t": 124.58,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "旗鼓祭天",
+   "new": "祈谷祭天",
+   "level": "H",
+   "evidence": "02:33 烧录字幕为祈谷祭天",
+   "line": 12,
+   "t": 153.29,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "正月上新日",
+   "new": "正月上辛日",
+   "level": "H",
+   "evidence": "02:33 烧录字幕为正月上辛日",
+   "line": 12,
+   "t": 153.29,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "云秋潭",
+   "new": "圜丘坛",
+   "level": "H",
+   "evidence": "02:48 天坛三大建筑之一，烧录字幕为圆丘坛",
+   "line": 13,
+   "t": 168.39,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "祁连店",
+   "new": "祈年殿",
+   "level": "H",
+   "evidence": "02:48 天坛三大建筑之一",
+   "line": 13,
+   "t": 168.39,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "北京县",
+   "new": "北京线",
+   "level": "H",
+   "evidence": "03:07 上下文指北京线路",
+   "line": 14,
+   "t": 187.97,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "玉林烤鸭",
+   "new": "玉林烤鸭",
+   "level": "L",
+   "evidence": "03:07 店名疑似，无法确认标准写法",
+   "line": 14,
+   "t": 187.97,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "故宫说书人",
+   "new": "故宫说书人",
+   "level": "L",
+   "evidence": "04:04 疑似专名，烧录字幕同形，暂不硬改",
+   "line": 18,
+   "t": 244.31,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "名十三陵",
+   "new": "明十三陵",
+   "level": "H",
+   "evidence": "04:34 标准写法明十三陵",
+   "line": 20,
+   "t": 274.94,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "林根殿",
+   "new": "祾恩殿",
+   "level": "H",
+   "evidence": "05:04 长陵主殿祾恩殿",
+   "line": 22,
+   "t": 304.45,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "穆库建筑",
+   "new": "木构建筑",
+   "level": "H",
+   "evidence": "05:04 上下文指木构建筑",
+   "line": 22,
+   "t": 304.45,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "北京新城",
+   "new": "北京行程",
+   "level": "M",
+   "evidence": "05:19 上下文指北京行程惯例",
+   "line": 23,
+   "t": 319.35,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "银安殿",
+   "new": "银安殿",
+   "level": "L",
+   "evidence": "05:59 恭王府殿名疑似，暂不硬改",
+   "line": 26,
+   "t": 359.74,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "继新",
+   "new": "继欣",
+   "level": "L",
+   "evidence": "06:12 恭亲王名奕訢，字幕写法存疑",
+   "line": 27,
+   "t": 372.88,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "什刹海岛游会",
+   "new": "什刹海",
+   "level": "M",
+   "evidence": "06:28 后接内容疑为衍文，专名应为什刹海",
+   "line": 28,
+   "t": 388.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "非典室",
+   "new": "非典时",
+   "level": "M",
+   "evidence": "06:42 上下文指非典时期",
+   "line": 29,
+   "t": 402.59,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "秦怀",
+   "new": "情怀",
+   "level": "H",
+   "evidence": "07:34 上下文指情怀",
+   "line": 33,
+   "t": 454.46,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "携程四转",
+   "new": "携程四钻",
+   "level": "H",
+   "evidence": "08:19 烧录字幕为携程四钻",
+   "line": 36,
+   "t": 499.17,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "牧、田峪",
+   "new": "慕田峪",
+   "level": "H",
+   "evidence": "08:46 标准写法慕田峪",
+   "line": 38,
+   "t": 526.53,
+   "valid": true
+  }
+ ]
+}

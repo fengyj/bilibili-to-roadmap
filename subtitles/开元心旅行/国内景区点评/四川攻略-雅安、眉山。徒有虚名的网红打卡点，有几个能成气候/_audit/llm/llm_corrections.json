@@ -1,0 +1,375 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "过渡地",
+   "new": "过渡地带",
+   "level": "L",
+   "evidence": "00:00 字幕烧录为过渡地带，但仅多字非专名，存疑",
+   "line": 1,
+   "t": 0.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "剩在人少",
+   "new": "胜在人少",
+   "level": "H",
+   "evidence": "00:30 胜在，同音误写",
+   "line": 4,
+   "t": 30.48,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "雅雨雅雨雅女",
+   "new": "雅雨雅鱼雅女",
+   "level": "H",
+   "evidence": "00:46 三雅为雅雨雅鱼雅女，烧录字幕可证",
+   "line": 5,
+   "t": 46.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "雅雨是冷水鱼",
+   "new": "雅鱼是冷水鱼",
+   "level": "H",
+   "evidence": "00:46 雅鱼为冷水鱼，同音误写",
+   "line": 5,
+   "t": 46.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "古刺",
+   "new": "骨刺",
+   "level": "H",
+   "evidence": "01:03 雅鱼有宝剑状骨刺",
+   "line": 6,
+   "t": 63.32,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三业氛围",
+   "new": "商业氛围",
+   "level": "M",
+   "evidence": "01:19 上下文指古镇商业氛围",
+   "line": 7,
+   "t": 79.49,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "导师走川西",
+   "new": "倒是走川西",
+   "level": "H",
+   "evidence": "01:19 倒是，同音误写",
+   "line": 7,
+   "t": 79.49,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "自挖乱叫",
+   "new": "吱哇乱叫",
+   "level": "M",
+   "evidence": "01:34 烧录字幕为哎哇乱叫，疑为吱哇乱叫",
+   "line": 8,
+   "t": 94.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "扬子江中水",
+   "new": "扬子江心水",
+   "level": "M",
+   "evidence": "01:37 俗语扬子江心水蒙山顶上茶",
+   "line": 9,
+   "t": 97.08,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "与文字记载",
+   "new": "有文字记载",
+   "level": "H",
+   "evidence": "01:37 烧录字幕为有文字记载",
+   "line": 9,
+   "t": 97.08,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "平人品",
+   "new": "拼人品",
+   "level": "H",
+   "evidence": "02:10 拼人品，同音误写",
+   "line": 11,
+   "t": 130.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "刘备山",
+   "new": "牛背山",
+   "level": "H",
+   "evidence": "02:43 上下文均为牛背山",
+   "line": 13,
+   "t": 163.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "达瓦更扎",
+   "new": "达瓦更扎",
+   "level": "L",
+   "evidence": "03:47 标准写法达瓦更扎，字幕此处正确，后文达瓦根扎需统一",
+   "line": 17,
+   "t": 227.35,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "达瓦根扎",
+   "new": "达瓦更扎",
+   "level": "H",
+   "evidence": "04:07 与前文达瓦更扎不一致，同音误写",
+   "line": 18,
+   "t": 247.83,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "达瓦根扎",
+   "new": "达瓦更扎",
+   "level": "H",
+   "evidence": "04:23 同上",
+   "line": 19,
+   "t": 263.53,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "深丘去",
+   "new": "深秋去",
+   "level": "M",
+   "evidence": "04:23 上下文指秋季",
+   "line": 19,
+   "t": 263.53,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "草还生巨的",
+   "new": "草还是巨的",
+   "level": "L",
+   "evidence": "04:38 语义不通，疑为草还是可以的",
+   "line": 20,
+   "t": 278.57,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "邓池沟",
+   "new": "邓池沟",
+   "level": "L",
+   "evidence": "04:38 标准写法邓池沟，字幕正确",
+   "line": 20,
+   "t": 278.57,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "红也很漂亮",
+   "new": "红叶很漂亮",
+   "level": "M",
+   "evidence": "05:14 彩林红叶，漏字",
+   "line": 23,
+   "t": 314.07,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "宝兴县",
+   "new": "宝兴县",
+   "level": "L",
+   "evidence": "05:29 标准写法宝兴县，字幕正确",
+   "line": 24,
+   "t": 329.93,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "土匪河",
+   "new": "土匪猴",
+   "level": "H",
+   "evidence": "05:46 峨眉山猴子称土匪，同音误写",
+   "line": 25,
+   "t": 346.57,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "龙苍沟叠翠溪",
+   "new": "龙苍沟叠翠溪",
+   "level": "L",
+   "evidence": "05:53 标准写法，字幕正确",
+   "line": 26,
+   "t": 353.69,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "珙桐",
+   "new": "珙桐",
+   "level": "L",
+   "evidence": "06:08 标准写法，字幕正确",
+   "line": 27,
+   "t": 368.93,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "王岗坪",
+   "new": "王岗坪",
+   "level": "L",
+   "evidence": "06:42 标准写法，字幕正确",
+   "line": 29,
+   "t": 402.68,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "沙器一条街",
+   "new": "砂器一条街",
+   "level": "H",
+   "evidence": "07:10 荥经砂器，标准写法",
+   "line": 31,
+   "t": 430.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "于江苏宜兴",
+   "new": "与江苏宜兴",
+   "level": "H",
+   "evidence": "07:10 与…齐名，同音误写",
+   "line": 31,
+   "t": 430.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "荥经",
+   "new": "荥经",
+   "level": "L",
+   "evidence": "07:10 标准写法，字幕正确",
+   "line": 31,
+   "t": 430.54,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "云峰寺",
+   "new": "云峰寺",
+   "level": "L",
+   "evidence": "07:34 标准写法，字幕正确",
+   "line": 33,
+   "t": 454.37,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "桢楠王",
+   "new": "桢楠王",
+   "level": "L",
+   "evidence": "07:34 标准写法，字幕正确",
+   "line": 33,
+   "t": 454.37,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "冥想",
+   "new": "名木",
+   "level": "L",
+   "evidence": "07:34 语义不通，疑为名木",
+   "line": 33,
+   "t": 454.37,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "山子形状",
+   "new": "山体形状",
+   "level": "M",
+   "evidence": "08:17 上下文讲桌山山体",
+   "line": 36,
+   "t": 497.4,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "座山",
+   "new": "桌山",
+   "level": "H",
+   "evidence": "08:31 桌山，同音误写",
+   "line": 37,
+   "t": 511.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "东景的评价",
+   "new": "总的评价",
+   "level": "M",
+   "evidence": "08:48 上下文为总体评价",
+   "line": 38,
+   "t": 528.42,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "有江古镇",
+   "new": "柳江古镇",
+   "level": "H",
+   "evidence": "08:48 眉山柳江古镇，同音误写",
+   "line": 38,
+   "t": 528.42,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "名山上的",
+   "new": "名山上的",
+   "level": "L",
+   "evidence": "09:02 语义存疑，疑为名山上的",
+   "line": 39,
+   "t": 542.92,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "起的一样",
+   "new": "起的一样",
+   "level": "L",
+   "evidence": "09:02 疑为起得一样",
+   "line": 39,
+   "t": 542.92,
+   "valid": false,
+   "reject_reason": "空或未变"
+  }
+ ]
+}

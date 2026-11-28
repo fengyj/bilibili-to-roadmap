@@ -1,0 +1,376 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "五a级",
+   "new": "5A级",
+   "level": "H",
+   "evidence": "00:00 景区等级标准写法",
+   "line": 1,
+   "t": 0.63,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "云强",
+   "new": "云云",
+   "level": "L",
+   "evidence": "00:50 疑为口语'云云'或'还行'，拿不准",
+   "line": 5,
+   "t": 50.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "景郊车",
+   "new": "景交车",
+   "level": "H",
+   "evidence": "01:07 烧录字幕作'景交车'，景区交通车",
+   "line": 6,
+   "t": 67.68,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "花溪区",
+   "new": "花期",
+   "level": "M",
+   "evidence": "01:07 上下文讲春天花期",
+   "line": 6,
+   "t": 67.68,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "贪涂型",
+   "new": "滩涂型",
+   "level": "H",
+   "evidence": "02:17 烧录字幕作'滩涂型'，麋鹿滩涂湿地",
+   "line": 11,
+   "t": 137.29,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "魏喂",
+   "new": "喂喂",
+   "level": "H",
+   "evidence": "02:32 叠词喂喂麋鹿，非姓氏",
+   "line": 12,
+   "t": 152.21,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "遛扭娃",
+   "new": "遛娃",
+   "level": "M",
+   "evidence": "02:32 '遛扭娃'不通，应为遛娃",
+   "line": 12,
+   "t": 152.21,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "野路荡",
+   "new": "野鹿荡",
+   "level": "H",
+   "evidence": "02:41 烧录字幕作'野鹿荡'，麋鹿保护区暗夜星空点",
+   "line": 13,
+   "t": 161.29,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "那区",
+   "new": "那曲",
+   "level": "H",
+   "evidence": "02:41 西藏那曲，烧录字幕作'那曲'",
+   "line": 13,
+   "t": 161.29,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "红谷",
+   "new": "洪谷",
+   "level": "H",
+   "evidence": "02:59 山西太行洪谷，烧录字幕作'洪谷'",
+   "line": 14,
+   "t": 179.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "横风",
+   "new": "横峰",
+   "level": "H",
+   "evidence": "02:59 上饶横峰县，烧录字幕作'横峰'",
+   "line": 14,
+   "t": 179.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "葛云",
+   "new": "葛源",
+   "level": "H",
+   "evidence": "02:59 横峰葛源镇，烧录字幕作'葛源'",
+   "line": 14,
+   "t": 179.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "明目",
+   "new": "名录",
+   "level": "H",
+   "evidence": "02:59 暗夜星空名录，烧录字幕作'名录'",
+   "line": 14,
+   "t": 179.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "明露",
+   "new": "名录",
+   "level": "H",
+   "evidence": "02:59 同上，进名录",
+   "line": 14,
+   "t": 179.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "关心",
+   "new": "观星",
+   "level": "H",
+   "evidence": "03:32 上下文讲观星产品，同音误写",
+   "line": 16,
+   "t": 212.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "关心",
+   "new": "观星",
+   "level": "H",
+   "evidence": "03:46 有兴趣的朋友可以去这里观星",
+   "line": 17,
+   "t": 226.85,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "辽景区",
+   "new": "聊景区",
+   "level": "H",
+   "evidence": "03:50 接着聊景区，同音误写",
+   "line": 18,
+   "t": 230.43,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "东进水城",
+   "new": "东晋水城",
+   "level": "H",
+   "evidence": "03:50 大纵湖东晋水城，同音误写",
+   "line": 18,
+   "t": 230.43,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小批景区",
+   "new": "小景区",
+   "level": "L",
+   "evidence": "04:36 '小批'疑为'小品'或衍字，拿不准",
+   "line": 21,
+   "t": 276.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "条子，泥景区",
+   "new": "条子泥景区",
+   "level": "H",
+   "evidence": "04:36 东台条子泥景区，标点误断",
+   "line": 21,
+   "t": 276.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "诗景演出",
+   "new": "实景演出",
+   "level": "H",
+   "evidence": "05:41 实景演出，同音误写",
+   "line": 26,
+   "t": 341.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三树",
+   "new": "杉树",
+   "level": "H",
+   "evidence": "05:59 黄海森林公园人造杉树林，同音误写",
+   "line": 27,
+   "t": 359.56,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "聚节",
+   "new": "季节",
+   "level": "H",
+   "evidence": "06:30 特定季节去，同音误写",
+   "line": 29,
+   "t": 390.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "曲以小龙虾",
+   "new": "盱眙小龙虾",
+   "level": "H",
+   "evidence": "07:13 盱眙龙虾，同音误写",
+   "line": 32,
+   "t": 433.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "谭振林",
+   "new": "谭震林",
+   "level": "H",
+   "evidence": "07:13 江苏省首任主席谭震林",
+   "line": 32,
+   "t": 433.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "周总理故里古埃",
+   "new": "周总理故里",
+   "level": "M",
+   "evidence": "07:30 '古埃'疑为衍字或'故居'误读",
+   "line": 33,
+   "t": 450.57,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "窦娥渊",
+   "new": "窦娥冤",
+   "level": "H",
+   "evidence": "07:43 关汉卿《窦娥冤》，同音误写",
+   "line": 34,
+   "t": 463.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "潜山市",
+   "new": "铁山寺",
+   "level": "L",
+   "evidence": "08:14 淮安盱眙有铁山寺国家森林公园，'潜山市'疑误，拿不准",
+   "line": 36,
+   "t": 494.64,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "盐佛调",
+   "new": "严佛调",
+   "level": "H",
+   "evidence": "08:37 汉代僧人严佛调，同音误写",
+   "line": 37,
+   "t": 517.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "苏北营",
+   "new": "苏北",
+   "level": "L",
+   "evidence": "08:37 '营'疑为衍字，拿不准",
+   "line": 37,
+   "t": 517.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "叙意",
+   "new": "盱眙",
+   "level": "H",
+   "evidence": "08:51 第一山在盱眙，同音误写",
+   "line": 38,
+   "t": 531.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "米孚",
+   "new": "米芾",
+   "level": "H",
+   "evidence": "08:51 书法家米芾，同音误写",
+   "line": 38,
+   "t": 531.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "石客",
+   "new": "石刻",
+   "level": "H",
+   "evidence": "09:06 文人墨客石刻，同音误写",
+   "line": 39,
+   "t": 546.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "迹下皇陵",
+   "new": "水下皇陵",
+   "level": "H",
+   "evidence": "09:06 明祖陵为水下皇陵，同音误写",
+   "line": 39,
+   "t": 546.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "遥想国",
+   "new": "尧想国",
+   "level": "H",
+   "evidence": "09:23 金湖尧想国景区，同音误写",
+   "line": 40,
+   "t": 563.94,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "瑶地",
+   "new": "尧帝",
+   "level": "H",
+   "evidence": "09:23 尧帝文化，同音误写",
+   "line": 40,
+   "t": 563.94,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "遥想国",
+   "new": "尧想国",
+   "level": "H",
+   "evidence": "09:23 同上，景区名",
+   "line": 40,
+   "t": 563.94,
+   "valid": true
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+{"op": "replace-row-span", "line": 9, "t": 130.76, "old": "不敢泼", "new": "不敢飞", "level": "H", "valid": true, "evidence": "A｜hardsub@130s「就泼交警特警随便泼他们有时候也反击只要不泼脏水都不会急眼」", "applied_at": 9, "occurrences": 1}
+{"op": "replace-row-span", "line": 10, "t": 146.16, "old": "不会挤眼", "new": "不会急眼", "level": "H", "valid": true, "evidence": "A｜hardsub@146s「盆泼高级一点的就是用那种打农药的上战场的感觉很强能很多人」", "applied_at": 10, "occurrences": 1}
+{"op": "replace-row-span", "line": 52, "t": 781.74, "old": "晋如", "new": "晋南", "level": "H", "valid": true, "evidence": "C｜hardsub@781s「有古建只是每个板块的突出点不一样我觉得更需要的是放慢脚步」；全片用法：晋南×2 / 晋如×1", "applied_at": 52, "occurrences": 1}
+{"op": "replace-row-span", "line": 52, "t": 781.74, "old": "靳东南", "new": "晋东南", "level": "H", "valid": true, "evidence": "C｜hardsub@781s「有古建只是每个板块的突出点不一样我觉得更需要的是放慢脚步」", "applied_at": 52, "occurrences": 2}
+{"op": "replace-row-span", "line": 52, "t": 781.74, "old": "彩树", "new": "彩塑", "level": "H", "valid": true, "evidence": "C｜hardsub@781s「有古建只是每个板块的突出点不一样我觉得更需要的是放慢脚步」", "applied_at": 52, "occurrences": 1}
+{"op": "replace-row-span", "line": 52, "t": 781.74, "old": "宋树", "new": "宋塑", "level": "H", "valid": true, "evidence": "C｜hardsub@781s「有古建只是每个板块的突出点不一样我觉得更需要的是放慢脚步」", "applied_at": 52, "occurrences": 2}

@@ -1,0 +1,14 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "唐安梯田",
+   "new": "堂安梯田",
+   "level": "H",
+   "line": 14,
+   "t": 179.07,
+   "evidence": "OCR@180.6s 画面写着「堂安梯田」",
+   "valid": true
+  }
+ ]
+}

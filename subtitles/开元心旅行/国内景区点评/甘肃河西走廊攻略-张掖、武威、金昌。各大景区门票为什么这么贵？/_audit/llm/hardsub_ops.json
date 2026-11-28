@@ -1,0 +1,24 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 20,
+   "t": 288.9,
+   "old": "他通",
+   "new": "它统",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@296s「其它统统不行」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 35,
+   "t": 520.26,
+   "old": "相近",
+   "new": "镶进",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@534s「近看其实是镶进洞里面的」"
+  }
+ ]
+}

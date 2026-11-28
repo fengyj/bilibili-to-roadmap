@@ -1,0 +1,10 @@
+{"rule": "big", "from": "三千八百二", "to": "3820"}
+{"rule": "approx2", "from": "七八", "to": "7-8"}
+{"rule": "year", "from": "一九七四年", "to": "1974年"}
+{"rule": "year2", "from": "七四年", "to": "74年"}
+{"rule": "hundred", "from": "九百", "to": "900"}
+{"rule": "pct", "from": "百分之八八十", "to": "80%"}
+{"rule": "approx_duo", "from": "三百多", "to": "300多"}
+{"rule": "approx2", "from": "两三", "to": "2-3"}
+{"rule": "approx_duo", "from": "两万多", "to": "20000多"}
+{"rule": "big", "from": "三千八百二", "to": "3820"}

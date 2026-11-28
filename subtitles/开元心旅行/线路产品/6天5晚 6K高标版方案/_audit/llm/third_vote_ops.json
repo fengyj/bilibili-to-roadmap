@@ -1,0 +1,16 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "每加一个",
+   "new": "每家一个",
+   "level": "H",
+   "evidence": "第三票：烧录「每家一个」全片 3 次 / ASR「每加一个」1 次",
+   "line": 38,
+   "t": 561.85,
+   "valid": true
+  }
+ ],
+ "pairs": 11,
+ "asr_confirmed": 0
+}

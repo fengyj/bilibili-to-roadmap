@@ -1,0 +1,15 @@
+{"op": "replace", "old": "薛昌峡", "new": "瞿塘峡", "level": "H", "evidence": "00:34 三峡第一峡为瞿塘峡，与巫峡、西陵峡并列", "line": 3, "t": 34.08, "valid": true, "applied_at": 3, "occurrences": 1}
+{"op": "replace", "old": "硬河", "new": "硬核", "level": "M", "evidence": "00:50 上下文为打包评价，疑为硬核", "line": 4, "t": 50.3, "valid": true, "applied_at": 4, "occurrences": 1}
+{"op": "replace", "old": "慕田日长城", "new": "慕田峪长城", "level": "H", "evidence": "01:22 北京长城景点为慕田峪", "line": 6, "t": 82.09, "valid": true, "applied_at": 6, "occurrences": 1}
+{"op": "replace", "old": "层宫", "new": "洞宫", "level": "M", "evidence": "01:56 上下文指洞体内部，疑为洞宫", "line": 8, "t": 116.46, "valid": true, "applied_at": 8, "occurrences": 1}
+{"op": "replace", "old": "咏春正", "new": "酉阳正", "level": "M", "evidence": "02:35 上下文为酉阳桃花源正宗", "line": 11, "t": 155.45, "valid": true, "applied_at": 11, "occurrences": 1}
+{"op": "replace", "old": "天池情缘", "new": "天尺情缘", "level": "M", "evidence": "03:23 白马山景区名为天尺情缘", "line": 15, "t": 203.07, "valid": true, "applied_at": 15, "occurrences": 1}
+{"op": "replace", "old": "沈女溪", "new": "神女溪", "level": "H", "evidence": "04:03 巫山神女溪，与神女峰并列", "line": 18, "t": 243.07, "valid": true, "applied_at": 18, "occurrences": 1}
+{"op": "replace", "old": "阿吉河", "new": "阿依河", "level": "H", "evidence": "04:10 重庆彭水阿依河景区", "line": 19, "t": 250.23, "valid": true, "applied_at": 19, "occurrences": 1}
+{"op": "replace", "old": "渠塘峡", "new": "瞿塘峡", "level": "H", "evidence": "05:01 白帝城瞿塘峡景区", "line": 22, "t": 301.36, "valid": true, "applied_at": 22, "occurrences": 1}
+{"op": "replace", "old": "云阳龙岗", "new": "云阳龙缸", "level": "H", "evidence": "06:08 云阳龙缸景区，天坑地貌", "line": 27, "t": 368.39, "valid": true, "applied_at": 27, "occurrences": 1}
+{"op": "replace", "old": "左嘴古镇", "new": "濯水古镇", "level": "H", "evidence": "06:38 黔江濯水古镇，与风雨廊桥对应", "line": 29, "t": 398.89, "valid": true, "applied_at": 29, "occurrences": 1}
+{"op": "replace", "old": "慈溪口", "new": "磁器口", "level": "H", "evidence": "06:38 重庆磁器口古镇", "line": 29, "t": 398.89, "valid": true, "applied_at": 29, "occurrences": 1}
+{"op": "replace", "old": "浦华暗河", "new": "蒲花暗河", "level": "H", "evidence": "06:57 濯水景区蒲花暗河", "line": 30, "t": 417.25, "valid": true, "applied_at": 30, "occurrences": 1}
+{"op": "replace", "old": "莱滩古镇", "new": "龚滩古镇", "level": "H", "evidence": "07:27 酉阳龚滩古镇", "line": 32, "t": 447.24, "valid": true, "applied_at": 32, "occurrences": 1}
+{"op": "replace", "old": "印象舞龙", "new": "印象武隆", "level": "H", "evidence": "09:37 印象系列实景演出为印象武隆", "line": 42, "t": 577.33, "valid": true, "applied_at": 42, "occurrences": 1}

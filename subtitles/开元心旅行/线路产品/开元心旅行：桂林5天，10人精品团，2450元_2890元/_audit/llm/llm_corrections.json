@@ -1,0 +1,214 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "桂林县",
+   "new": "桂林线",
+   "level": "H",
+   "evidence": "00:34 上下文指桂林线路产品",
+   "line": 2,
+   "t": 34.67,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "希尔镇欢朋",
+   "new": "希尔顿欢朋",
+   "level": "H",
+   "evidence": "01:09 酒店品牌标准写法",
+   "line": 4,
+   "t": 69.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四转",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "01:09 酒店星级/钻级表述",
+   "line": 4,
+   "t": 69.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大泥江",
+   "new": "大漓江",
+   "level": "H",
+   "evidence": "01:28 漓江航线名称",
+   "line": 6,
+   "t": 88.44,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小泥江",
+   "new": "小漓江",
+   "level": "H",
+   "evidence": "01:42 漓江航线名称",
+   "line": 7,
+   "t": 102.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "松舍酒店",
+   "new": "崧舍酒店",
+   "level": "H",
+   "evidence": "02:24 烧录字幕作崧舍酒店",
+   "line": 10,
+   "t": 144.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "自转",
+   "new": "四钻",
+   "level": "M",
+   "evidence": "02:24 疑为四钻，与烧录字幕四钻对应",
+   "line": 10,
+   "t": 144.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "猛东河",
+   "new": "猛洞河",
+   "level": "H",
+   "evidence": "02:58 张家界猛洞河漂流",
+   "line": 12,
+   "t": 178.36,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五龙园",
+   "new": "五龙源",
+   "level": "H",
+   "evidence": "02:58 上饶五龙源漂流",
+   "line": 12,
+   "t": 178.36,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "湿化漂流",
+   "new": "诗画漂流",
+   "level": "H",
+   "evidence": "02:58 烧录字幕作诗画漂流",
+   "line": 12,
+   "t": 178.36,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "金融桥",
+   "new": "金龙桥",
+   "level": "H",
+   "evidence": "02:58 遇龙河金龙桥旧县段",
+   "line": 12,
+   "t": 178.36,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五幺二",
+   "new": "唯二",
+   "level": "M",
+   "evidence": "02:58 烧录字幕作唯二",
+   "line": 12,
+   "t": 178.36,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "灌岩",
+   "new": "冠岩",
+   "level": "H",
+   "evidence": "03:21 桂林溶洞冠岩",
+   "line": 13,
+   "t": 201.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "芦底岩",
+   "new": "芦笛岩",
+   "level": "H",
+   "evidence": "03:21 桂林溶洞芦笛岩",
+   "line": 13,
+   "t": 201.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "因子烟",
+   "new": "银子岩",
+   "level": "H",
+   "evidence": "03:21 桂林溶洞银子岩",
+   "line": 13,
+   "t": 201.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "龙街梯田",
+   "new": "龙脊梯田",
+   "level": "H",
+   "evidence": "03:36 桂林龙脊梯田",
+   "line": 14,
+   "t": 216.08,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "坝梅",
+   "new": "坝美",
+   "level": "H",
+   "evidence": "03:51 云南坝美世外桃源",
+   "line": 15,
+   "t": 231.25,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "象皮山",
+   "new": "象鼻山",
+   "level": "H",
+   "evidence": "04:14 桂林象鼻山",
+   "line": 17,
+   "t": 254.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "穿游大堤江",
+   "new": "船游大漓江",
+   "level": "H",
+   "evidence": "04:50 船游大漓江",
+   "line": 20,
+   "t": 290.64,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "金泥画廊",
+   "new": "十里画廊",
+   "level": "H",
+   "evidence": "04:50 阳朔十里画廊",
+   "line": 20,
+   "t": 290.64,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "云龙河",
+   "new": "遇龙河",
+   "level": "H",
+   "evidence": "04:50 阳朔遇龙河",
+   "line": 20,
+   "t": 290.64,
+   "valid": true
+  }
+ ]
+}

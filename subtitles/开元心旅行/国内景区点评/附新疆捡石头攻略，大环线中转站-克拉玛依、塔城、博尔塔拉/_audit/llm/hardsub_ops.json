@@ -1,0 +1,34 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 7,
+   "t": 92.76,
+   "old": "行程",
+   "new": "形成",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@95s「水蚀慢慢形成的」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 24,
+   "t": 330.74,
+   "old": "的",
+   "new": "得",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@335s「这顿扯得太远了」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 30,
+   "t": 410.42,
+   "old": "他",
+   "new": "她",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@418s「但是她也没敢往脸上歸」"
+  }
+ ]
+}

@@ -1,0 +1,284 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "斯呼伦贝尔",
+   "new": "是呼伦贝尔",
+   "level": "H",
+   "evidence": "00:00 烧录字幕为'上次呼伦贝尔'，'斯'为'是'误写",
+   "line": 1,
+   "t": 0.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "开原心",
+   "new": "开元心",
+   "level": "H",
+   "evidence": "00:35 UP主名标准写法为开元心旅行",
+   "line": 4,
+   "t": 35.91,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "风团",
+   "new": "封团",
+   "level": "H",
+   "evidence": "00:51 烧录字幕为'满2名成人封团'，风为封误写",
+   "line": 5,
+   "t": 51.78,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "b六地",
+   "new": "必遛地",
+   "level": "H",
+   "evidence": "01:06 标题及烧录字幕为'必遛地之一'，b六为必遛误写",
+   "line": 6,
+   "t": 66.92,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "元和平",
+   "new": "元和坪",
+   "level": "H",
+   "evidence": "01:25 烧录字幕为'元和坪的溯溪'，平为坪误写",
+   "line": 7,
+   "t": 85.74,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "宿溪",
+   "new": "溯溪",
+   "level": "H",
+   "evidence": "01:25 烧录字幕为'溯溪'，宿为溯误写",
+   "line": 7,
+   "t": 85.74,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "美豪丽志",
+   "new": "美豪丽致",
+   "level": "H",
+   "evidence": "01:44 烧录字幕为'美豪丽致酒店'，志为致误写",
+   "line": 8,
+   "t": 104.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "枫林",
+   "new": "峰林",
+   "level": "H",
+   "evidence": "01:44 烧录字幕为'喀斯特峰林'，枫为峰误写",
+   "line": 8,
+   "t": 104.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "离江",
+   "new": "漓江",
+   "level": "H",
+   "evidence": "01:44 烧录字幕为'漓江'，离为漓误写",
+   "line": 8,
+   "t": 104.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "兴平佳近",
+   "new": "兴坪佳境",
+   "level": "H",
+   "evidence": "02:02 标准写法为兴坪佳境，平为坪、近为境误写",
+   "line": 9,
+   "t": 122.83,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "走马下船关",
+   "new": "走马观花",
+   "level": "M",
+   "evidence": "02:22 烧录字幕为'走马观花'，此处疑为听错",
+   "line": 10,
+   "t": 142.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "新溪街",
+   "new": "西街",
+   "level": "M",
+   "evidence": "04:04 上下文为阳朔西街，新溪街疑为误写",
+   "line": 17,
+   "t": 244.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "丽城华庭",
+   "new": "丽呈华庭",
+   "level": "L",
+   "evidence": "04:04 酒店名拿不准，疑为丽呈华庭",
+   "line": 17,
+   "t": 244.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "玉龙河",
+   "new": "遇龙河",
+   "level": "H",
+   "evidence": "05:04 标准写法为遇龙河，玉为遇误写",
+   "line": 21,
+   "t": 304.4,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "旧线段",
+   "new": "旧县段",
+   "level": "H",
+   "evidence": "05:28 遇龙河漂流标准段名为金龙桥旧县段",
+   "line": 23,
+   "t": 328.38,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "蓟马综合段",
+   "new": "骥马综合段",
+   "level": "H",
+   "evidence": "05:28 遇龙河漂流标准段名为骥马综合段",
+   "line": 23,
+   "t": 328.38,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "袁和平",
+   "new": "元和坪",
+   "level": "H",
+   "evidence": "06:35 烧录字幕为'元和坪'，袁和平为误写",
+   "line": 27,
+   "t": 395.41,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "素膝",
+   "new": "溯溪",
+   "level": "H",
+   "evidence": "06:35 烧录字幕为'溯溪'，素膝为误写",
+   "line": 27,
+   "t": 395.41,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "素溪",
+   "new": "溯溪",
+   "level": "H",
+   "evidence": "06:59 烧录字幕为'溯溪'，素溪为误写",
+   "line": 28,
+   "t": 419.39,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "速息鞋",
+   "new": "溯溪鞋",
+   "level": "H",
+   "evidence": "07:16 烧录字幕为'溯溪鞋'，速息为误写",
+   "line": 29,
+   "t": 436.47,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "苏溪",
+   "new": "溯溪",
+   "level": "H",
+   "evidence": "07:31 烧录字幕为'溯溪'，苏溪为误写",
+   "line": 30,
+   "t": 451.57,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "宿息",
+   "new": "溯溪",
+   "level": "H",
+   "evidence": "07:53 上下文为溯溪费用，宿息为误写",
+   "line": 31,
+   "t": 473.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "东里古村",
+   "new": "东漓古村",
+   "level": "H",
+   "evidence": "08:09 烧录字幕为'东漓古村'，里为漓误写",
+   "line": 32,
+   "t": 489.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "淘坊",
+   "new": "陶坊",
+   "level": "H",
+   "evidence": "08:09 非遗体验应为陶坊，淘为陶误写",
+   "line": 32,
+   "t": 489.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "青图步",
+   "new": "轻徒步",
+   "level": "H",
+   "evidence": "10:14 烧录字幕为'漓江轻徒步'，青图为轻徒误写",
+   "line": 41,
+   "t": 614.78,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "语音捕鱼",
+   "new": "鱼鹰捕鱼",
+   "level": "H",
+   "evidence": "10:14 烧录字幕为'观看鱼鹰表演'，语音为鱼鹰误写",
+   "line": 41,
+   "t": 614.78,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "古洞瀑布",
+   "new": "古东瀑布",
+   "level": "H",
+   "evidence": "10:14 标准景点名为古东瀑布，洞为东误写",
+   "line": 41,
+   "t": 614.78,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "古状寨",
+   "new": "古壮寨",
+   "level": "H",
+   "evidence": "10:32 龙脊古壮寨，状为壮误写",
+   "line": 42,
+   "t": 632.58,
+   "valid": true
+  }
+ ]
+}

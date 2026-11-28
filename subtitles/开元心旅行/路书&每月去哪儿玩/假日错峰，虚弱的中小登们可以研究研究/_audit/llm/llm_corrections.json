@@ -1,0 +1,788 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "锦鲤",
+   "new": "景美",
+   "level": "M",
+   "evidence": "00:00 上下文在权衡人少和景美",
+   "line": 1,
+   "t": 0.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "中小登",
+   "new": "中小登",
+   "level": "L",
+   "evidence": "00:00 疑为网络用语，拿不准",
+   "line": 1,
+   "t": 0.05,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "惊事美景",
+   "new": "惊世美景",
+   "level": "H",
+   "evidence": "00:16 烧录字幕作惊世美景",
+   "line": 2,
+   "t": 16.45,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "一眼能下",
+   "new": "一眼沦陷",
+   "level": "M",
+   "evidence": "00:32 烧录字幕作眼沦陷",
+   "line": 3,
+   "t": 32.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "旅游记",
+   "new": "旅游地",
+   "level": "H",
+   "evidence": "00:32 上下文为旅游地",
+   "line": 3,
+   "t": 32.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "今下是张家界",
+   "new": "惊艳是张家界",
+   "level": "M",
+   "evidence": "00:32 与九寨沟并列，疑为惊艳",
+   "line": 3,
+   "t": 32.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小洞的地方",
+   "new": "小众的地方",
+   "level": "H",
+   "evidence": "01:10 上下文为小众旅行地",
+   "line": 5,
+   "t": 70.47,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "开始归整两个",
+   "new": "开始贵州两个",
+   "level": "M",
+   "evidence": "01:10 下文介绍贵州安龙、湄潭",
+   "line": 5,
+   "t": 70.47,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "心意",
+   "new": "兴义",
+   "level": "H",
+   "evidence": "01:28 安龙紧邻兴义",
+   "line": 6,
+   "t": 88.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "南冥故都",
+   "new": "南明故都",
+   "level": "H",
+   "evidence": "01:28 南明永历帝",
+   "line": 6,
+   "t": 88.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "永利地",
+   "new": "永历帝",
+   "level": "H",
+   "evidence": "01:28 朱由榔即永历帝",
+   "line": 6,
+   "t": 88.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "朱游狼",
+   "new": "朱由榔",
+   "level": "H",
+   "evidence": "01:28 永历帝名朱由榔",
+   "line": 6,
+   "t": 88.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "差艺",
+   "new": "差役",
+   "level": "H",
+   "evidence": "01:44 派差役上街",
+   "line": 7,
+   "t": 104.97,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "读书生",
+   "new": "读书声",
+   "level": "H",
+   "evidence": "01:44 听到读书声",
+   "line": 7,
+   "t": 104.97,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "蒋板",
+   "new": "桨板",
+   "level": "H",
+   "evidence": "02:01 下文桨板",
+   "line": 8,
+   "t": 121.63,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "方曼斯",
+   "new": "方麦斯",
+   "level": "H",
+   "evidence": "02:04 烧录字幕作方麦斯",
+   "line": 9,
+   "t": 124.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "费拉达",
+   "new": "飞拉达",
+   "level": "H",
+   "evidence": "02:04 烧录字幕作飞拉达",
+   "line": 9,
+   "t": 124.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三d卡丁车",
+   "new": "山地卡丁车",
+   "level": "M",
+   "evidence": "02:04 烧录字幕作山地卡丁车",
+   "line": 9,
+   "t": 124.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大盘",
+   "new": "坝盘",
+   "level": "H",
+   "evidence": "02:20 烧录字幕作坝盘",
+   "line": 10,
+   "t": 140.73,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "碱粉",
+   "new": "剪粉",
+   "level": "H",
+   "evidence": "02:37 烧录字幕作剪粉",
+   "line": 11,
+   "t": 157.99,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "幺零零八六",
+   "new": "10086",
+   "level": "L",
+   "evidence": "02:37 口语梗，拿不准",
+   "line": 11,
+   "t": 157.99,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "环则",
+   "new": "一则",
+   "level": "M",
+   "evidence": "02:54 与二则并列",
+   "line": 12,
+   "t": 174.31,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "二泽",
+   "new": "二则",
+   "level": "H",
+   "evidence": "02:54 与一则并列",
+   "line": 12,
+   "t": 174.31,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四、赚的",
+   "new": "四钻的",
+   "level": "H",
+   "evidence": "03:09 酒店钻级",
+   "line": 13,
+   "t": 189.95,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "西进酒店",
+   "new": "栖境酒店",
+   "level": "H",
+   "evidence": "03:09 烧录字幕作悬崖栖境酒店",
+   "line": 13,
+   "t": 189.95,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "两站",
+   "new": "两钻",
+   "level": "H",
+   "evidence": "03:09 酒店钻级",
+   "line": 13,
+   "t": 189.95,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三菱院子",
+   "new": "山林院子",
+   "level": "H",
+   "evidence": "03:09 烧录字幕作山林院子",
+   "line": 13,
+   "t": 189.95,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "方麦斯三地公园",
+   "new": "方麦斯山地公园",
+   "level": "H",
+   "evidence": "03:09 烧录字幕作山地公园",
+   "line": 13,
+   "t": 189.95,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "季峰国际酒店",
+   "new": "季峰国际酒店",
+   "level": "L",
+   "evidence": "03:21 酒店名拿不准",
+   "line": 14,
+   "t": 201.53,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "朱可珍",
+   "new": "竺可桢",
+   "level": "H",
+   "evidence": "03:37 浙大校长竺可桢",
+   "line": 15,
+   "t": 217.77,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "文君",
+   "new": "文军",
+   "level": "M",
+   "evidence": "03:53 纪录片《文军西征》",
+   "line": 16,
+   "t": 233.11,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "西征",
+   "new": "西征",
+   "level": "L",
+   "evidence": "03:53 纪录片名拿不准",
+   "line": 16,
+   "t": 233.11,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "年片茶园",
+   "new": "连片茶园",
+   "level": "H",
+   "evidence": "03:53 下文连片",
+   "line": 16,
+   "t": 233.11,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "加了年片",
+   "new": "加了连片",
+   "level": "H",
+   "evidence": "04:09 连片茶园",
+   "line": 17,
+   "t": 249.59,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "棉片",
+   "new": "连片",
+   "level": "H",
+   "evidence": "04:27 全世界最大连片茶园",
+   "line": 18,
+   "t": 267.07,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大洪湖",
+   "new": "大茶壶",
+   "level": "M",
+   "evidence": "04:42 茶文化博览园疑为大茶壶",
+   "line": 19,
+   "t": 282.69,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "叶子烟",
+   "new": "叶子烟",
+   "level": "L",
+   "evidence": "05:13 巷名拿不准",
+   "line": 21,
+   "t": 313.29,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "李正道",
+   "new": "李政道",
+   "level": "H",
+   "evidence": "05:13 物理学家李政道",
+   "line": 21,
+   "t": 313.29,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "永兴齐榜",
+   "new": "永兴齐榜",
+   "level": "L",
+   "evidence": "05:22 菜名拿不准",
+   "line": 22,
+   "t": 322.29,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "梅潭",
+   "new": "湄潭",
+   "level": "H",
+   "evidence": "05:40 地名湄潭",
+   "line": 23,
+   "t": 340.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "钱壁春山名著",
+   "new": "钱壁春山名著",
+   "level": "L",
+   "evidence": "05:52 酒店名拿不准",
+   "line": 24,
+   "t": 352.9,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "梅潭胜地酒店",
+   "new": "湄潭胜地酒店",
+   "level": "H",
+   "evidence": "05:52 地名湄潭",
+   "line": 24,
+   "t": 352.9,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "红河平边",
+   "new": "红河屏边",
+   "level": "H",
+   "evidence": "05:52 屏边苗族自治县",
+   "line": 24,
+   "t": 352.9,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "平边",
+   "new": "屏边",
+   "level": "H",
+   "evidence": "06:10 屏边苗族自治县",
+   "line": 25,
+   "t": 370.16,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "靖边",
+   "new": "屏边",
+   "level": "M",
+   "evidence": "06:10 屏边旧称靖边",
+   "line": 25,
+   "t": 370.16,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "滇岳铁路",
+   "new": "滇越铁路",
+   "level": "H",
+   "evidence": "06:10 滇越铁路",
+   "line": 25,
+   "t": 370.16,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "滴水苗城",
+   "new": "滴水苗城",
+   "level": "L",
+   "evidence": "06:26 景点名拿不准",
+   "line": 26,
+   "t": 386.1,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "人字桥",
+   "new": "人字桥",
+   "level": "L",
+   "evidence": "06:43 桥名拿不准",
+   "line": 27,
+   "t": 403.37,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "我们家在铁路桥",
+   "new": "五家寨铁路桥",
+   "level": "M",
+   "evidence": "06:43 人字桥又名五家寨铁路桥",
+   "line": 27,
+   "t": 403.37,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "世界名桥史",
+   "new": "世界名桥史",
+   "level": "L",
+   "evidence": "06:43 拿不准",
+   "line": 27,
+   "t": 403.37,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "人才码头",
+   "new": "人字桥码头",
+   "level": "L",
+   "evidence": "06:58 疑为人力/人字桥，拿不准",
+   "line": 28,
+   "t": 418.27,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "盐轨经营",
+   "new": "沿轨经营",
+   "level": "M",
+   "evidence": "07:38 沿铁路边摆摊",
+   "line": 31,
+   "t": 458.24,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "白河良鸡",
+   "new": "白河凉鸡",
+   "level": "H",
+   "evidence": "07:52 凉鸡",
+   "line": 32,
+   "t": 472.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "染色事路",
+   "new": "染色思路",
+   "level": "M",
+   "evidence": "08:08 思路延续",
+   "line": 33,
+   "t": 488.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "西蒙",
+   "new": "西盟",
+   "level": "H",
+   "evidence": "08:24 西盟佤族自治县",
+   "line": 34,
+   "t": 504.92,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "黑佤族",
+   "new": "黑佤族",
+   "level": "L",
+   "evidence": "08:24 拿不准",
+   "line": 34,
+   "t": 504.92,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "栀子罗",
+   "new": "知子罗",
+   "level": "H",
+   "evidence": "08:41 怒江知子罗",
+   "line": 35,
+   "t": 521.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "电栅",
+   "new": "电诈",
+   "level": "M",
+   "evidence": "09:02 电诈往来",
+   "line": 36,
+   "t": 542.04,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "车方",
+   "new": "车牌",
+   "level": "M",
+   "evidence": "09:02 缅甸车牌",
+   "line": 36,
+   "t": 542.04,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "蒙梭龙潭",
+   "new": "勐梭龙潭",
+   "level": "H",
+   "evidence": "09:17 西盟勐梭龙潭",
+   "line": 37,
+   "t": 557.2,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "猛缩",
+   "new": "勐梭",
+   "level": "H",
+   "evidence": "09:34 勐梭龙潭",
+   "line": 38,
+   "t": 574.64,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "瓦族",
+   "new": "佤族",
+   "level": "H",
+   "evidence": "09:34 佤族",
+   "line": 38,
+   "t": 574.64,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "瓦在稻田庄园",
+   "new": "佤在稻田庄园",
+   "level": "M",
+   "evidence": "09:51 佤族主题酒店",
+   "line": 39,
+   "t": 591.02,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "西康云社",
+   "new": "西康云社",
+   "level": "L",
+   "evidence": "09:51 酒店名拿不准",
+   "line": 39,
+   "t": 591.02,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "食频",
+   "new": "石屏",
+   "level": "H",
+   "evidence": "10:10 石屏县",
+   "line": 40,
+   "t": 610.4,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "食品",
+   "new": "石屏",
+   "level": "H",
+   "evidence": "10:10 石屏县",
+   "line": 40,
+   "t": 610.4,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "食平",
+   "new": "石屏",
+   "level": "H",
+   "evidence": "10:10 石屏县",
+   "line": 40,
+   "t": 610.4,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "食品古城",
+   "new": "石屏古城",
+   "level": "H",
+   "evidence": "10:26 石屏古城",
+   "line": 41,
+   "t": 626.46,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "采县车",
+   "new": "采线车",
+   "level": "M",
+   "evidence": "10:42 踩线",
+   "line": 42,
+   "t": 642.83,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "迷鬼小火车",
+   "new": "米轨小火车",
+   "level": "H",
+   "evidence": "10:57 米轨小火车",
+   "line": 43,
+   "t": 657.67,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "坝兴",
+   "new": "坝心",
+   "level": "M",
+   "evidence": "10:57 石屏坝心镇",
+   "line": 43,
+   "t": 657.67,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "玉龙湖",
+   "new": "异龙湖",
+   "level": "H",
+   "evidence": "10:57 石屏异龙湖",
+   "line": 43,
+   "t": 657.67,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "海菜乡",
+   "new": "海菜腔",
+   "level": "H",
+   "evidence": "11:14 海菜腔非遗",
+   "line": 44,
+   "t": 674.41,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "海泰乡",
+   "new": "海菜腔",
+   "level": "H",
+   "evidence": "11:14 海菜腔",
+   "line": 44,
+   "t": 674.41,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "翼龙湖",
+   "new": "异龙湖",
+   "level": "H",
+   "evidence": "11:31 石屏异龙湖",
+   "line": 45,
+   "t": 691.93,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "镇营村",
+   "new": "郑营村",
+   "level": "M",
+   "evidence": "11:31 石屏郑营村",
+   "line": 45,
+   "t": 691.93,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三圈",
+   "new": "三钻",
+   "level": "H",
+   "evidence": "11:55 酒店钻级",
+   "line": 47,
+   "t": 715.35,
+   "valid": true
+  }
+ ]
+}

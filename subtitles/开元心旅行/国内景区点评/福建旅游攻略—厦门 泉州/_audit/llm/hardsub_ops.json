@@ -1,0 +1,24 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 7,
+   "t": 95.29,
+   "old": "的",
+   "new": "地",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@97s「坐景交一站一站地去走比较丰富」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 23,
+   "t": 316.84,
+   "old": "时间",
+   "new": "始建",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@320s「唐代始建1300多年的历史」"
+  }
+ ]
+}

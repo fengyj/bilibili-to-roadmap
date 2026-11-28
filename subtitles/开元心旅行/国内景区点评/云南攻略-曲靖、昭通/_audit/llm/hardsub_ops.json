@@ -1,0 +1,54 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 6,
+   "t": 63.31,
+   "old": "的",
+   "new": "得",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@67s「开得要比罗平早很多」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 7,
+   "t": 79.11,
+   "old": "他",
+   "new": "它",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@87s「也是其它颜色难以替代的」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 13,
+   "t": 179.01,
+   "old": "做",
+   "new": "坐",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@191s「里面有一个点可以坐竹筏」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 19,
+   "t": 274.73,
+   "old": "文字",
+   "new": "蚊子",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@280s「那个蚊子啊都疯了」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 31,
+   "t": 446.56,
+   "old": "鹦鹉",
+   "new": "英武",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@452s「菌子山现在应该叫英武山了吧」"
+  }
+ ]
+}

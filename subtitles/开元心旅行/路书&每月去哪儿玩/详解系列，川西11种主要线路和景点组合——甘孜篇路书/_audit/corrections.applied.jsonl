@@ -1,0 +1,4 @@
+{"op": "replace-row-span", "line": 2, "t": 15.55, "old": "海之", "new": "海子", "level": "H", "valid": true, "evidence": "C｜hardsub@15s「9种主要的变化如果再加上深度的贡嘎格摄就不知道有多少种了」；全片用法：海子×5 / 海之×1", "applied_at": 2, "occurrences": 1}
+{"op": "replace-row-span", "line": 21, "t": 298.75, "old": "酒品上", "new": "九品上", "level": "H", "valid": true, "evidence": "C｜hardsub@298s「真实的地图是这样的七拐八拐的真实的地图是这样的七拐八拐的」", "applied_at": 21, "occurrences": 1}
+{"op": "replace-row-span", "line": 26, "t": 371.29, "old": "出名女", "new": "出美女", "level": "H", "valid": true, "evidence": "A｜hardsub@371s「一上面了甲居藏寨中路藏寨雅拉雪山还有墨石公园塔公草原等等」", "applied_at": 26, "occurrences": 1}
+{"op": "replace-row-span", "line": 30, "t": 439.89, "old": "峰子县", "new": "疯子线", "level": "H", "valid": true, "evidence": "C｜hardsub@439s「丁的走法是一样的第二站就从新都桥改一路向北了直接到色达县」", "applied_at": 30, "occurrences": 1}

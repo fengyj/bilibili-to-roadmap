@@ -1,0 +1,194 @@
+{
+ "issues": [
+  {
+   "line": 3,
+   "span": "库尔德宁宁",
+   "guess": "库尔德宁",
+   "kind": "D",
+   "why": "重复吐字，多一个「宁」",
+   "conf": 0.95
+  },
+  {
+   "line": 5,
+   "span": "库尔德宁宁",
+   "guess": "库尔德宁",
+   "kind": "D",
+   "why": "重复吐字，多一个「宁」",
+   "conf": 0.95
+  },
+  {
+   "line": 5,
+   "span": "也质大路",
+   "guess": "路质大路",
+   "kind": "A",
+   "why": "「也质」不成词，疑为「路质」或「路况」",
+   "conf": 0.6
+  },
+  {
+   "line": 6,
+   "span": "躲得半死不活",
+   "guess": "堵得半死不活",
+   "kind": "A",
+   "why": "旺季应是「堵」，非「躲」",
+   "conf": 0.85
+  },
+  {
+   "line": 8,
+   "span": "十万200000个",
+   "guess": "十万个",
+   "kind": "D",
+   "why": "数字重复串行",
+   "conf": 0.9
+  },
+  {
+   "line": 9,
+   "span": "不敢泼",
+   "guess": "不敢飞",
+   "kind": "A",
+   "why": "飞机应是「不敢飞」，非「不敢泼」",
+   "conf": 0.85
+  },
+  {
+   "line": 9,
+   "span": "三是一个景区",
+   "guess": "泼水节",
+   "kind": "D",
+   "why": "半句被腰斩，语义断裂",
+   "conf": 0.5
+  },
+  {
+   "line": 10,
+   "span": "不会挤眼",
+   "guess": "不会急眼",
+   "kind": "A",
+   "why": "应为「急眼」",
+   "conf": 0.85
+  },
+  {
+   "line": 10,
+   "span": "在那吃",
+   "guess": "在那呲",
+   "kind": "A",
+   "why": "泼水语境应为「呲」",
+   "conf": 0.6
+  },
+  {
+   "line": 11,
+   "span": "大象也刺人",
+   "guess": "大象也呲人",
+   "kind": "A",
+   "why": "泼水语境应为「呲」",
+   "conf": 0.7
+  },
+  {
+   "line": 3,
+   "span": "林托乎拉苏",
+   "guess": "托乎拉苏",
+   "kind": "D",
+   "why": "多出“林”字，应为托乎拉苏",
+   "conf": 0.85
+  },
+  {
+   "line": 47,
+   "span": "海坛坛南湾",
+   "guess": "海坛南湾",
+   "kind": "D",
+   "why": "“坛”字重复",
+   "conf": 0.85
+  },
+  {
+   "line": 52,
+   "span": "晋如",
+   "guess": "晋南",
+   "kind": "C",
+   "why": "应为晋南，与敦煌并称",
+   "conf": 0.8
+  },
+  {
+   "line": 52,
+   "span": "靳东南",
+   "guess": "晋东南",
+   "kind": "C",
+   "why": "“靳”应为“晋”",
+   "conf": 0.85
+  },
+  {
+   "line": 52,
+   "span": "彩树",
+   "guess": "彩塑",
+   "kind": "C",
+   "why": "法兴寺以彩塑闻名，非彩树",
+   "conf": 0.8
+  },
+  {
+   "line": 52,
+   "span": "宋树",
+   "guess": "宋塑",
+   "kind": "C",
+   "why": "宋代彩塑，非宋树",
+   "conf": 0.8
+  }
+ ],
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 9,
+   "t": 130.76,
+   "old": "不敢泼",
+   "new": "不敢飞",
+   "level": "H",
+   "valid": true,
+   "evidence": "A｜hardsub@130s「就泼交警特警随便泼他们有时候也反击只要不泼脏水都不会急眼」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 10,
+   "t": 146.16,
+   "old": "不会挤眼",
+   "new": "不会急眼",
+   "level": "H",
+   "valid": true,
+   "evidence": "A｜hardsub@146s「盆泼高级一点的就是用那种打农药的上战场的感觉很强能很多人」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 52,
+   "t": 781.74,
+   "old": "晋如",
+   "new": "晋南",
+   "level": "H",
+   "valid": true,
+   "evidence": "C｜hardsub@781s「有古建只是每个板块的突出点不一样我觉得更需要的是放慢脚步」；全片用法：晋南×2 / 晋如×1"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 52,
+   "t": 781.74,
+   "old": "靳东南",
+   "new": "晋东南",
+   "level": "H",
+   "valid": true,
+   "evidence": "C｜hardsub@781s「有古建只是每个板块的突出点不一样我觉得更需要的是放慢脚步」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 52,
+   "t": 781.74,
+   "old": "彩树",
+   "new": "彩塑",
+   "level": "H",
+   "valid": true,
+   "evidence": "C｜hardsub@781s「有古建只是每个板块的突出点不一样我觉得更需要的是放慢脚步」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 52,
+   "t": 781.74,
+   "old": "宋树",
+   "new": "宋塑",
+   "level": "H",
+   "valid": true,
+   "evidence": "C｜hardsub@781s「有古建只是每个板块的突出点不一样我觉得更需要的是放慢脚步」"
+  }
+ ]
+}

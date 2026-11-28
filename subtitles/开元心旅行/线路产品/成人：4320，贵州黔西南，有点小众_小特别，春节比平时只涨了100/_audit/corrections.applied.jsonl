@@ -1,0 +1,2 @@
+{"op": "replace-row-span", "line": 32, "t": 444.36, "old": "他", "new": "她", "level": "H", "valid": true, "evidence": "hardsub@454s「记录了她的快乐和我的快乐」", "applied_at": 32, "occurrences": 3}
+{"op": "replace-row-span", "line": 42, "t": 600.03, "old": "的", "new": "得", "level": "H", "valid": true, "evidence": "hardsub@609s「春节期间报得晚了」", "applied_at": 42, "occurrences": 4}

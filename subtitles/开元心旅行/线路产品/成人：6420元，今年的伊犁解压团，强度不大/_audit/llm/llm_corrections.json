@@ -1,0 +1,377 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "伊尼",
+   "new": "伊犁",
+   "level": "H",
+   "evidence": "00:00 标题与烧录字幕均为伊犁",
+   "line": 1,
+   "t": 0.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "印尼",
+   "new": "伊犁",
+   "level": "H",
+   "evidence": "00:00 同音误写，上下文指伊犁",
+   "line": 1,
+   "t": 0.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "喀拉郡",
+   "new": "喀拉峻",
+   "level": "H",
+   "evidence": "00:00 标准景区名喀拉峻",
+   "line": 1,
+   "t": 0.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "东尼博士",
+   "new": "冻梨博士",
+   "level": "H",
+   "evidence": "00:00 烧录字幕为冻梨博士",
+   "line": 1,
+   "t": 0.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "波导",
+   "new": "博导",
+   "level": "H",
+   "evidence": "00:13 烧录字幕为博导",
+   "line": 2,
+   "t": 13.59,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "伊林级",
+   "new": "伊宁集合",
+   "level": "M",
+   "evidence": "00:13 烧录字幕为伊宁集合",
+   "line": 2,
+   "t": 13.59,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "赛尼木",
+   "new": "赛里木",
+   "level": "H",
+   "evidence": "00:27 赛里木湖",
+   "line": 3,
+   "t": 27.35,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "下塔",
+   "new": "夏塔",
+   "level": "H",
+   "evidence": "00:27 标准景区名夏塔",
+   "line": 3,
+   "t": 27.35,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "纳拉旗",
+   "new": "那拉提",
+   "level": "H",
+   "evidence": "00:27 标准景区名那拉提",
+   "line": 3,
+   "t": 27.35,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "莫名的",
+   "new": "牧民的",
+   "level": "H",
+   "evidence": "00:27 烧录字幕为哈萨克牧民的毡房",
+   "line": 3,
+   "t": 27.35,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "印尼见天山",
+   "new": "伊犁见天山",
+   "level": "H",
+   "evidence": "00:42 线路名伊犁见天山",
+   "line": 4,
+   "t": 42.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "库尔德林",
+   "new": "库尔德宁",
+   "level": "H",
+   "evidence": "00:58 标准地名库尔德宁",
+   "line": 5,
+   "t": 58.48,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "恒裕相悦",
+   "new": "恒裕香悦",
+   "level": "M",
+   "evidence": "02:25 烧录字幕为恒裕香悦",
+   "line": 10,
+   "t": 145.23,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "通机杯",
+   "new": "同级酒店",
+   "level": "M",
+   "evidence": "02:25 上下文为改到同级酒店",
+   "line": 10,
+   "t": 145.23,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "伊零结合",
+   "new": "伊宁集合",
+   "level": "H",
+   "evidence": "02:54 烧录字幕为伊宁集合",
+   "line": 12,
+   "t": 174.69,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "亳州",
+   "new": "博州",
+   "level": "H",
+   "evidence": "03:17 博尔塔拉蒙古自治州简称博州",
+   "line": 14,
+   "t": 197.16,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "霍城云朵酒店",
+   "new": "霍城云朵酒店",
+   "level": "L",
+   "evidence": "04:13 酒店名存疑，待画面确认",
+   "line": 17,
+   "t": 253.61,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "姑凉峰",
+   "new": "姑娘峰",
+   "level": "H",
+   "evidence": "04:49 阿克塔斯姑娘峰景区",
+   "line": 19,
+   "t": 289.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "下塔",
+   "new": "夏塔",
+   "level": "H",
+   "evidence": "05:20 标准景区名夏塔",
+   "line": 21,
+   "t": 320.71,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "穆扎尔特",
+   "new": "木扎尔特",
+   "level": "H",
+   "evidence": "05:52 木扎尔特冰川",
+   "line": 23,
+   "t": 352.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "喀拉拉",
+   "new": "喀拉峻",
+   "level": "H",
+   "evidence": "07:08 标准景区名喀拉峻",
+   "line": 29,
+   "t": 428.97,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "丽鹰台",
+   "new": "猎鹰台",
+   "level": "H",
+   "evidence": "07:08 喀拉峻景点猎鹰台",
+   "line": 29,
+   "t": 428.97,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "巩牛县",
+   "new": "巩留县",
+   "level": "H",
+   "evidence": "07:23 标准地名巩留县",
+   "line": 30,
+   "t": 443.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "瑞典酒店",
+   "new": "瑞典酒店",
+   "level": "L",
+   "evidence": "07:23 酒店名存疑，待画面确认",
+   "line": 30,
+   "t": 443.54,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "晚拉拉提",
+   "new": "那拉提",
+   "level": "H",
+   "evidence": "07:23 标准景区名那拉提",
+   "line": 30,
+   "t": 443.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "换警轿车",
+   "new": "换景交车",
+   "level": "M",
+   "evidence": "07:38 景区交通车",
+   "line": 31,
+   "t": 458.18,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "那拉齐",
+   "new": "那拉提",
+   "level": "H",
+   "evidence": "07:38 标准景区名那拉提",
+   "line": 31,
+   "t": 458.18,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "纳拉齐",
+   "new": "那拉提",
+   "level": "H",
+   "evidence": "07:38 标准景区名那拉提",
+   "line": 31,
+   "t": 458.18,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "沃尔塔加",
+   "new": "沃尔塔交塔",
+   "level": "M",
+   "evidence": "07:38 那拉提景点沃尔塔交塔",
+   "line": 31,
+   "t": 458.18,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "挤压船",
+   "new": "解压团",
+   "level": "H",
+   "evidence": "07:52 产品名解压团",
+   "line": 32,
+   "t": 472.88,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "天云台",
+   "new": "天鹰台",
+   "level": "H",
+   "evidence": "08:07 那拉提景点天鹰台",
+   "line": 33,
+   "t": 487.43,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "那拉吉望林苑",
+   "new": "那拉提望林苑",
+   "level": "M",
+   "evidence": "08:23 民宿名，那拉提望林苑",
+   "line": 34,
+   "t": 503.91,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "桥马",
+   "new": "乔尔玛",
+   "level": "H",
+   "evidence": "08:40 独库公路地名乔尔玛",
+   "line": 35,
+   "t": 520.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "忘记报名池",
+   "new": "旺季报名时",
+   "level": "M",
+   "evidence": "09:12 上下文为旺季报名时",
+   "line": 37,
+   "t": 552.59,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "阿科塔斯",
+   "new": "阿克塔斯",
+   "level": "H",
+   "evidence": "09:27 标准地名阿克塔斯",
+   "line": 38,
+   "t": 567.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "喀拉郡",
+   "new": "喀拉峻",
+   "level": "H",
+   "evidence": "09:42 标准景区名喀拉峻",
+   "line": 39,
+   "t": 582.49,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "招书",
+   "new": "昭苏",
+   "level": "H",
+   "evidence": "10:12 标准地名昭苏",
+   "line": 41,
+   "t": 612.53,
+   "valid": true
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 14,
+   "t": 204.09,
+   "old": "得",
+   "new": "的",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@211s「但是弄的跟被接待的受灾群众一样」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 41,
+   "t": 562.73,
+   "old": "做",
+   "new": "坐",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@572s「全程相当于坐个慢艇」"
+  }
+ ]
+}

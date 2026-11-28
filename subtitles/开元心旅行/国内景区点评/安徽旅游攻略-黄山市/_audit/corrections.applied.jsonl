@@ -1,0 +1,2 @@
+{"op": "replace-row-span", "line": 14, "t": 156.6, "old": "的", "new": "得", "level": "H", "valid": true, "evidence": "hardsub@167s「我觉得总结得非常到位」", "applied_at": 14, "occurrences": 5}
+{"op": "replace-row-span", "line": 37, "t": 550.44, "old": "远方", "new": "源芳", "level": "H", "valid": true, "evidence": "hardsub@567s「那个源芳漂流很好」", "applied_at": 37, "occurrences": 1}

@@ -1,0 +1,166 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "开源新旅行",
+   "new": "开元心旅行",
+   "level": "H",
+   "evidence": "00:00 烧录字幕与UP主名均为开元心旅行",
+   "line": 1,
+   "t": 0.96,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五爱天香园",
+   "new": "五A天香园",
+   "level": "M",
+   "evidence": "01:17 五爱为五A误听，天香园为南昌景区",
+   "line": 6,
+   "t": 77.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "珠海明珠",
+   "new": "竹海明珠",
+   "level": "H",
+   "evidence": "02:06 梅岭竹海明珠，烧录字幕作竹海明珠",
+   "line": 9,
+   "t": 126.88,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小母书",
+   "new": "小红书",
+   "level": "H",
+   "evidence": "02:15 小红书为常用平台名",
+   "line": 10,
+   "t": 135.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "洪崖丹景",
+   "new": "洪崖丹井",
+   "level": "H",
+   "evidence": "02:35 南昌梅岭洪崖丹井为景点名",
+   "line": 12,
+   "t": 155.02,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "猎侯的墓",
+   "new": "列侯的墓",
+   "level": "M",
+   "evidence": "02:35 上下文为西汉列侯墓，烧录字幕作列候",
+   "line": 12,
+   "t": 155.02,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "阳阳湖",
+   "new": "鄱阳湖",
+   "level": "H",
+   "evidence": "04:35 长江与鄱阳湖分界线在石钟山",
+   "line": 20,
+   "t": 275.35,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "海运沙滩",
+   "new": "海韵沙滩",
+   "level": "M",
+   "evidence": "05:33 八里湖海韵沙滩为九江景区",
+   "line": 26,
+   "t": 333.06,
+   "valid": false,
+   "reject_reason": "old 不在字幕里"
+  },
+  {
+   "op": "replace",
+   "old": "东湖寨",
+   "new": "东浒寨",
+   "level": "H",
+   "evidence": "05:48 修水东浒寨景区",
+   "line": 27,
+   "t": 348.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "蹦泥桥",
+   "new": "蹦极桥",
+   "level": "M",
+   "evidence": "05:48 攀岩标配项目疑为蹦极",
+   "line": 27,
+   "t": 348.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "起义",
+   "new": "宜春",
+   "level": "M",
+   "evidence": "06:20 上下文重复宜春，疑为同音误写",
+   "line": 29,
+   "t": 380.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "青明栈道",
+   "new": "青云栈道",
+   "level": "H",
+   "evidence": "06:39 明月山青云栈道为景点名",
+   "line": 30,
+   "t": 399.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "浊江溶洞",
+   "new": "酌江溶洞",
+   "level": "H",
+   "evidence": "06:55 宜春酌江溶洞为景点名",
+   "line": 31,
+   "t": 415.8,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "赛岛人森林公园",
+   "new": "酌江国家森林公园",
+   "level": "L",
+   "evidence": "07:32 疑为森林公园名误听，拿不准",
+   "line": 34,
+   "t": 452.54,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "蜗宁漂流",
+   "new": "卧龙漂流",
+   "level": "L",
+   "evidence": "07:32 疑为漂流项目名，拿不准",
+   "line": 34,
+   "t": 452.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "千古琴",
+   "new": "千古情",
+   "level": "H",
+   "evidence": "07:52 宋城集团明月千古情演出",
+   "line": 35,
+   "t": 472.59,
+   "valid": true
+  }
+ ]
+}

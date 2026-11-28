@@ -1,0 +1,13 @@
+{"rule": "md", "from": "十一月十一号", "to": "11月11号"}
+{"rule": "big", "from": "两千九百九十", "to": "2990"}
+{"rule": "approx2", "from": "三两", "to": "2-3"}
+{"rule": "year", "from": "二零二一年", "to": "2021年"}
+{"rule": "time", "from": "三点", "to": "3点"}
+{"rule": "approx_duo", "from": "五百多", "to": "500多"}
+{"rule": "hundred", "from": "两百", "to": "200"}
+{"rule": "year2", "from": "二一年", "to": "21年"}
+{"rule": "hundred", "from": "一百一十七", "to": "117"}
+{"rule": "approx_k", "from": "一千五一", "to": "1500多"}
+{"rule": "big", "from": "六万", "to": "60000"}
+{"rule": "big", "from": "一千", "to": "1000"}
+{"rule": "big", "from": "两千九百九十", "to": "2990"}

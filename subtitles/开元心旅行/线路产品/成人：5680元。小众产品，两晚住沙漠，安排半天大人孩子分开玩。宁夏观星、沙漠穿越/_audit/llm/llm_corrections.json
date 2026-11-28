@@ -1,0 +1,608 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "弱鸡团",
+   "new": "弱鸡团",
+   "level": "L",
+   "evidence": "00:00 烧录字幕同写弱鸡团，疑为产品自嘲名，暂不改",
+   "line": 1,
+   "t": 0.05,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "亲徒步团",
+   "new": "轻徒步团",
+   "level": "H",
+   "evidence": "00:00 烧录字幕与英文均为轻徒步",
+   "line": 1,
+   "t": 0.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "满十二名成人分团",
+   "new": "满十二名成人分团",
+   "level": "L",
+   "evidence": "00:15 语义可疑，疑为满十二人成团",
+   "line": 2,
+   "t": 15.55,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "沙漠珊瑚",
+   "new": "沙漠穿越",
+   "level": "H",
+   "evidence": "00:46 上下文与英文均为沙漠穿越",
+   "line": 4,
+   "t": 46.67,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "珊瑚穿越",
+   "new": "沙漠穿越",
+   "level": "H",
+   "evidence": "01:02 同上，英文为desert crossing",
+   "line": 5,
+   "t": 62.17,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "新星",
+   "new": "星空",
+   "level": "H",
+   "evidence": "01:02 上下文观星，英文stargazing",
+   "line": 5,
+   "t": 62.17,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "关心宁夏",
+   "new": "观星宁夏",
+   "level": "H",
+   "evidence": "01:02 同段讲观星，英文stargazing",
+   "line": 5,
+   "t": 62.17,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "全年的关心",
+   "new": "全年的观星",
+   "level": "H",
+   "evidence": "01:02 同上",
+   "line": 5,
+   "t": 62.17,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "颠巴起步",
+   "new": "颠巴几步",
+   "level": "M",
+   "evidence": "01:18 烧录字幕为颠吧几步",
+   "line": 6,
+   "t": 78.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "北京现上",
+   "new": "北京线上",
+   "level": "H",
+   "evidence": "01:32 烧录字幕为北京线上",
+   "line": 7,
+   "t": 92.4,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "短暂放暑",
+   "new": "短暂放手",
+   "level": "H",
+   "evidence": "01:32 烧录字幕为短暂放手",
+   "line": 7,
+   "t": 92.4,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "悦彩城",
+   "new": "阅彩城",
+   "level": "H",
+   "evidence": "01:46 烧录字幕为阅彩城",
+   "line": 8,
+   "t": 106.78,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五钻陵",
+   "new": "五钻酒店",
+   "level": "H",
+   "evidence": "01:46 上下文酒店等级",
+   "line": 8,
+   "t": 106.78,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "升级成功",
+   "new": "申遗成功",
+   "level": "H",
+   "evidence": "01:46 烧录字幕为申遗成功",
+   "line": 8,
+   "t": 106.78,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "九座地陵",
+   "new": "九座帝陵",
+   "level": "H",
+   "evidence": "01:46 烧录字幕为帝陵",
+   "line": 8,
+   "t": 106.78,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "西夏零设计成功",
+   "new": "西夏陵申遗成功",
+   "level": "H",
+   "evidence": "02:03 烧录字幕为西夏陵申遗成功",
+   "line": 9,
+   "t": 123.12,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "金奖团队",
+   "new": "精讲团队",
+   "level": "H",
+   "evidence": "02:18 烧录字幕为精讲团队",
+   "line": 10,
+   "t": 138.39,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "更沉静",
+   "new": "更沉浸",
+   "level": "H",
+   "evidence": "02:18 烧录字幕为更沉浸",
+   "line": 10,
+   "t": 138.39,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "敬奖",
+   "new": "精讲",
+   "level": "H",
+   "evidence": "02:33 上下文精讲老师",
+   "line": 11,
+   "t": 153.64,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "西西林林后",
+   "new": "西夏陵讲解后",
+   "level": "M",
+   "evidence": "02:48 上下文西夏陵参观后",
+   "line": 12,
+   "t": 168.16,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "贺兰山素集",
+   "new": "贺兰山宿集",
+   "level": "H",
+   "evidence": "03:02 烧录字幕为贺兰山宿集",
+   "line": 13,
+   "t": 182.64,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "国家级飞机老师",
+   "new": "国家级非遗老师",
+   "level": "H",
+   "evidence": "03:02 烧录字幕为非遗",
+   "line": 13,
+   "t": 182.64,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "泥蛙屋",
+   "new": "泥哇呜",
+   "level": "M",
+   "evidence": "03:02 宁夏乐器泥哇呜，字幕多处异写",
+   "line": 13,
+   "t": 182.64,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "贺兰山东路",
+   "new": "贺兰山东麓",
+   "level": "H",
+   "evidence": "03:17 葡萄酒产区标准写法东麓",
+   "line": 14,
+   "t": 197.99,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "第四届的",
+   "new": "递进的",
+   "level": "L",
+   "evidence": "03:47 疑为依山势递进，语义待定",
+   "line": 16,
+   "t": 227.07,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "杨达武德",
+   "new": "杨达吾德",
+   "level": "M",
+   "evidence": "04:40 非遗传承人杨达吾德",
+   "line": 20,
+   "t": 280.02,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "泥娲屋",
+   "new": "泥哇呜",
+   "level": "M",
+   "evidence": "04:40 同泥哇呜",
+   "line": 20,
+   "t": 280.02,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "刑警",
+   "new": "行李",
+   "level": "H",
+   "evidence": "05:24 上下文带行李",
+   "line": 23,
+   "t": 324.75,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "沙湖穿越",
+   "new": "沙漠穿越",
+   "level": "H",
+   "evidence": "05:24 英文为desert crossing",
+   "line": 23,
+   "t": 324.75,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "开竖起来的",
+   "new": "开竖起来",
+   "level": "L",
+   "evidence": "05:39 疑为开得竖起来，口语",
+   "line": 24,
+   "t": 339.17,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "乌兰湖骆驼湖吉他湖",
+   "new": "乌兰湖骆驼湖吉他湖",
+   "level": "L",
+   "evidence": "05:56 湖名待画面确认",
+   "line": 25,
+   "t": 356.35,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "丰田巡洋舰",
+   "new": "丰田陆地巡洋舰",
+   "level": "M",
+   "evidence": "06:11 车型标准名",
+   "line": 26,
+   "t": 371.26,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "成片",
+   "new": "航拍成片",
+   "level": "L",
+   "evidence": "06:25 语义待定",
+   "line": 27,
+   "t": 385.52,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "三圈的民宿",
+   "new": "三圈的民宿",
+   "level": "L",
+   "evidence": "06:53 疑为营地品牌名，待确认",
+   "line": 29,
+   "t": 413.96,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "沙井房",
+   "new": "沙景房",
+   "level": "H",
+   "evidence": "06:53 上下文玻璃朝向沙漠，沙景房",
+   "line": 29,
+   "t": 413.96,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "沙井房",
+   "new": "沙景房",
+   "level": "H",
+   "evidence": "07:09 同上",
+   "line": 30,
+   "t": 429.38,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "关心课程",
+   "new": "观星课程",
+   "level": "H",
+   "evidence": "07:56 上下文观星",
+   "line": 33,
+   "t": 476.85,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "迎河",
+   "new": "银河",
+   "level": "H",
+   "evidence": "07:56 上下文满天繁星银河",
+   "line": 33,
+   "t": 476.85,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "关心机构",
+   "new": "观星机构",
+   "level": "H",
+   "evidence": "08:13 上下文观星",
+   "line": 34,
+   "t": 493.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "观心",
+   "new": "观星",
+   "level": "H",
+   "evidence": "08:13 同上",
+   "line": 34,
+   "t": 493.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "歌户晚会",
+   "new": "篝火晚会",
+   "level": "H",
+   "evidence": "08:13 烧录字幕为篝火晚会",
+   "line": 34,
+   "t": 493.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "执行日出",
+   "new": "告知日出",
+   "level": "M",
+   "evidence": "08:42 上下文告知时间",
+   "line": 36,
+   "t": 522.36,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "景郊",
+   "new": "景交",
+   "level": "H",
+   "evidence": "09:14 景区交通车",
+   "line": 38,
+   "t": 554.42,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "人字比湘菜还高",
+   "new": "人字比香菜还高",
+   "level": "L",
+   "evidence": "09:29 疑为车身高度比喻，待确认",
+   "line": 39,
+   "t": 569.93,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "人子大",
+   "new": "人字大",
+   "level": "L",
+   "evidence": "09:29 同上",
+   "line": 39,
+   "t": 569.93,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "299美人",
+   "new": "299每人",
+   "level": "H",
+   "evidence": "10:01 价格每人",
+   "line": 41,
+   "t": 601.23,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "沙井房",
+   "new": "沙景房",
+   "level": "H",
+   "evidence": "10:17 同上",
+   "line": 42,
+   "t": 617.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "气性大黑得洞",
+   "new": "急性大黑得早",
+   "level": "L",
+   "evidence": "10:17 口语，疑为急性子天黑得早",
+   "line": 42,
+   "t": 617.6,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "沙漠治你",
+   "new": "沙漠治理",
+   "level": "H",
+   "evidence": "10:47 上下文治沙",
+   "line": 44,
+   "t": 647.48,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "中卫自杀研究所",
+   "new": "中卫治沙研究所",
+   "level": "H",
+   "evidence": "10:47 上下文治沙",
+   "line": 44,
+   "t": 647.48,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "自杀的方式",
+   "new": "治沙的方式",
+   "level": "H",
+   "evidence": "11:03 同上",
+   "line": 45,
+   "t": 663.24,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "人类自杀史",
+   "new": "人类治沙史",
+   "level": "H",
+   "evidence": "11:03 同上",
+   "line": 45,
+   "t": 663.24,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "搓骰子",
+   "new": "搓馓子",
+   "level": "M",
+   "evidence": "11:32 回族面食馓子",
+   "line": 47,
+   "t": 692.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "花儿国家级飞遗传人",
+   "new": "花儿国家级非遗传承人",
+   "level": "H",
+   "evidence": "11:32 非遗传承人",
+   "line": 47,
+   "t": 692.62,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "五端酒店",
+   "new": "五钻酒店",
+   "level": "H",
+   "evidence": "12:01 上下文酒店等级",
+   "line": 49,
+   "t": 721.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三碗",
+   "new": "三晚",
+   "level": "H",
+   "evidence": "12:01 上下文住宿晚数",
+   "line": 49,
+   "t": 721.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "武端",
+   "new": "五钻",
+   "level": "H",
+   "evidence": "12:01 同上",
+   "line": 49,
+   "t": 721.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "全城酒店",
+   "new": "全程酒店",
+   "level": "H",
+   "evidence": "12:16 上下文行程",
+   "line": 50,
+   "t": 736.72,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "腾讯狠难",
+   "new": "腾讯很难",
+   "level": "L",
+   "evidence": "12:35 口语吐槽，待确认",
+   "line": 51,
+   "t": 755.62,
+   "valid": true
+  }
+ ]
+}

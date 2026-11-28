@@ -1,0 +1,54 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 7,
+   "t": 88.17,
+   "old": "忘记",
+   "new": "旺季",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@106s「于是旺季大家就排队」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 12,
+   "t": 160.11,
+   "old": "海底",
+   "new": "还得",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@170s「草原还得是呼伦贝尔么」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 19,
+   "t": 268.88,
+   "old": "秘藏",
+   "new": "密葬",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@279s「因为密葬的传统」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 24,
+   "t": 344.25,
+   "old": "他",
+   "new": "它",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@344s「不过它主要看的是沙漠治理」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 42,
+   "t": 612.91,
+   "old": "的",
+   "new": "得",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@614s「也被小那个书弄得要死要活的」"
+  }
+ ]
+}

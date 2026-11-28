@@ -1,0 +1,16 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "溪兰陵阁花",
+   "new": "溪兰林阁花",
+   "level": "H",
+   "evidence": "第三票：烧录「溪兰林阁花」全片 2 次 / ASR「溪兰陵阁花」1 次",
+   "line": 21,
+   "t": 294.73,
+   "valid": true
+  }
+ ],
+ "pairs": 12,
+ "asr_confirmed": 0
+}

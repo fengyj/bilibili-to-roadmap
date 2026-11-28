@@ -1,0 +1,3 @@
+{"op": "replace-row-span", "line": 18, "t": 236.68, "old": "草肥水里", "new": "草肥水美", "level": "H", "valid": true, "evidence": "A｜hardsub@236s「积是107万平方公里上海是不到1万好像只有0607的样子」", "applied_at": 18, "occurrences": 1}
+{"op": "replace-row-span", "line": 21, "t": 281.85, "old": "金藏海", "new": "金帐汗", "level": "H", "valid": true, "evidence": "C｜hardsub@281s「的草原公园不过这个地方就算以后开放了也没有什么太大的价值」", "applied_at": 21, "occurrences": 1}
+{"op": "replace-row-span", "line": 33, "t": 441.97, "old": "出进呼伦贝尔", "new": "初进呼伦贝尔", "level": "H", "valid": true, "evidence": "A｜hardsub@441s「就哇不动了所以这种高度雷同的就别去了这期就给大家介绍到这」", "applied_at": 33, "occurrences": 1}

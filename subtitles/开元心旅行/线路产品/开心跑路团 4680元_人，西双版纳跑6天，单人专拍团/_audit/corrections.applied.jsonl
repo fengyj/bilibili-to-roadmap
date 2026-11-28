@@ -1,0 +1,2 @@
+{"op": "replace-row-span", "line": 5, "t": 54.72, "old": "他", "new": "它", "level": "H", "valid": true, "evidence": "hardsub@66s「只能调到同级别其它酒店」", "applied_at": 5, "occurrences": 1}
+{"op": "replace-row-span", "line": 11, "t": 139.28, "old": "在", "new": "再", "level": "H", "valid": true, "evidence": "hardsub@144s「第三天我们再往市区返回」", "applied_at": 11, "occurrences": 1}

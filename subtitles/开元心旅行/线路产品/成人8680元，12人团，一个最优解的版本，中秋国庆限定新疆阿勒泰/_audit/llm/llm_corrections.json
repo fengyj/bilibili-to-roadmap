@@ -1,0 +1,572 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "印尼",
+   "new": "伊犁",
+   "level": "H",
+   "evidence": "00:00 上下文北疆两个王炸，后文说伊犁适合5月中到8月中上旬",
+   "line": 1,
+   "t": 0.15,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小社团",
+   "new": "小车团",
+   "level": "H",
+   "evidence": "00:00 烧录字幕为小车团，全文多次出现小车团",
+   "line": 1,
+   "t": 0.15,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小社团",
+   "new": "小车团",
+   "level": "H",
+   "evidence": "00:14 同上，私家团小车团精品团标准团并列",
+   "line": 2,
+   "t": 14.49,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小社团",
+   "new": "小车团",
+   "level": "H",
+   "evidence": "00:38 同上",
+   "line": 4,
+   "t": 38.45,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "满十二名成人风团",
+   "new": "满十二名成人发团",
+   "level": "M",
+   "evidence": "01:53 风团疑为发团",
+   "line": 9,
+   "t": 113.1,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "后贵",
+   "new": "禾木",
+   "level": "M",
+   "evidence": "02:06 白哈巴村喀纳斯村禾木村各住一晚，后贵疑为禾木",
+   "line": 10,
+   "t": 126.06,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "和睦村",
+   "new": "禾木村",
+   "level": "H",
+   "evidence": "02:06 标准写法禾木，烧录字幕为禾木村",
+   "line": 10,
+   "t": 126.06,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "出一点风",
+   "new": "错一点峰",
+   "level": "M",
+   "evidence": "02:14 烧录字幕为错一点峰",
+   "line": 11,
+   "t": 134.08,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "橘子水晶",
+   "new": "桔子水晶",
+   "level": "H",
+   "evidence": "02:27 烧录字幕为桔子水晶万达广场店",
+   "line": 12,
+   "t": 147.34,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "携程四转",
+   "new": "携程四钻",
+   "level": "H",
+   "evidence": "02:27 四钻酒店，转疑为钻",
+   "line": 12,
+   "t": 147.34,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "臀部做好准备",
+   "new": "",
+   "level": "L",
+   "evidence": "02:27 疑为听错，语义不通",
+   "line": 12,
+   "t": 147.34,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "古堡班",
+   "new": "古尔班",
+   "level": "H",
+   "evidence": "02:27 古尔班通古特沙漠",
+   "line": 12,
+   "t": 147.34,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "通古镇",
+   "new": "通古特",
+   "level": "H",
+   "evidence": "02:27 古尔班通古特沙漠",
+   "line": 12,
+   "t": 147.34,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "佛海",
+   "new": "福海",
+   "level": "H",
+   "evidence": "02:27 福海县",
+   "line": 12,
+   "t": 147.34,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "特殊的一点",
+   "new": "凑数的点",
+   "level": "M",
+   "evidence": "02:42 烧录字幕为稍微有点凑数的点",
+   "line": 13,
+   "t": 162.23,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "邻水",
+   "new": "临水",
+   "level": "H",
+   "evidence": "02:56 临水雅丹",
+   "line": 14,
+   "t": 176.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "吉利湖",
+   "new": "吉力湖",
+   "level": "H",
+   "evidence": "02:56 烧录字幕为吉力湖",
+   "line": 14,
+   "t": 176.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "宁水",
+   "new": "临水",
+   "level": "H",
+   "evidence": "03:04 临水的小的雅丹景区",
+   "line": 15,
+   "t": 184.59,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "您的是",
+   "new": "临的是",
+   "level": "H",
+   "evidence": "03:04 临的是额尔齐斯河",
+   "line": 15,
+   "t": 184.59,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "雅丹季貌",
+   "new": "雅丹地貌",
+   "level": "H",
+   "evidence": "03:19 雅丹地貌",
+   "line": 16,
+   "t": 199.93,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "湖阳准是黄",
+   "new": "夕阳准时黄",
+   "level": "M",
+   "evidence": "03:35 疑为夕阳准时黄",
+   "line": 17,
+   "t": 215.15,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "新城四转",
+   "new": "新城四钻",
+   "level": "M",
+   "evidence": "03:50 四钻酒店",
+   "line": 18,
+   "t": 230.77,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "同级杯酒店",
+   "new": "同级备酒店",
+   "level": "M",
+   "evidence": "03:50 同级备选酒店",
+   "line": 18,
+   "t": 230.77,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "布尔金",
+   "new": "布尔津",
+   "level": "H",
+   "evidence": "04:05 布尔津",
+   "line": 19,
+   "t": 245.25,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "贾敦峪",
+   "new": "贾登峪",
+   "level": "H",
+   "evidence": "04:05 贾登峪集散中心",
+   "line": 19,
+   "t": 245.25,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "铁日克机乡",
+   "new": "铁热克提乡",
+   "level": "M",
+   "evidence": "04:20 哈巴河县铁热克提乡",
+   "line": 20,
+   "t": 260.15,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "贾德峪",
+   "new": "贾登峪",
+   "level": "H",
+   "evidence": "04:36 贾登峪",
+   "line": 21,
+   "t": 276.29,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "贾藤峪",
+   "new": "贾登峪",
+   "level": "H",
+   "evidence": "04:36 贾登峪",
+   "line": 21,
+   "t": 276.29,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "贾登玉",
+   "new": "贾登峪",
+   "level": "H",
+   "evidence": "04:36 贾登峪",
+   "line": 21,
+   "t": 276.29,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "铁质客题乡",
+   "new": "铁热克提乡",
+   "level": "M",
+   "evidence": "04:51 同上，铁热克提乡",
+   "line": 22,
+   "t": 291.17,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "浏阳满坡",
+   "new": "夕阳满坡",
+   "level": "M",
+   "evidence": "05:19 夕阳西下，夕阳满坡",
+   "line": 24,
+   "t": 319.2,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "两段的小木屋",
+   "new": "两钻的小木屋",
+   "level": "M",
+   "evidence": "05:50 后文两钻民宿",
+   "line": 26,
+   "t": 350.24,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "早餐不如看守所",
+   "new": "",
+   "level": "L",
+   "evidence": "05:50 语义不通，疑为听错",
+   "line": 26,
+   "t": 350.24,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "奇石山庄",
+   "new": "",
+   "level": "L",
+   "evidence": "06:05 酒店名拿不准",
+   "line": 27,
+   "t": 365.72,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "柯亚特牧舍",
+   "new": "",
+   "level": "L",
+   "evidence": "06:05 酒店名拿不准",
+   "line": 27,
+   "t": 365.72,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "两转",
+   "new": "两钻",
+   "level": "H",
+   "evidence": "06:05 两钻民宿",
+   "line": 27,
+   "t": 365.72,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "观音台",
+   "new": "观鱼台",
+   "level": "H",
+   "evidence": "06:38 俯瞰喀纳斯最佳位置为观鱼台",
+   "line": 30,
+   "t": 398.42,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "观云台",
+   "new": "观鱼台",
+   "level": "H",
+   "evidence": "06:54 同上",
+   "line": 31,
+   "t": 414.26,
+   "valid": false,
+   "reject_reason": "old 不在字幕里"
+  },
+  {
+   "op": "replace",
+   "old": "汉塔",
+   "new": "旱獭",
+   "level": "M",
+   "evidence": "06:54 图瓦乐队旱獭乐队",
+   "line": 31,
+   "t": 414.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "上央",
+   "new": "上过",
+   "level": "M",
+   "evidence": "06:54 上过央视",
+   "line": 31,
+   "t": 414.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "山湾",
+   "new": "三湾",
+   "level": "H",
+   "evidence": "07:20 三湾徒步，神仙湾月亮湾卧龙湾",
+   "line": 33,
+   "t": 440.78,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "山湾",
+   "new": "三湾",
+   "level": "H",
+   "evidence": "07:35 三湾",
+   "line": 34,
+   "t": 455.8,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "做景郊",
+   "new": "坐景交",
+   "level": "H",
+   "evidence": "07:53 坐景交到月亮湾",
+   "line": 35,
+   "t": 473.46,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "盐湖",
+   "new": "沿湖",
+   "level": "H",
+   "evidence": "07:53 沿湖徒步",
+   "line": 35,
+   "t": 473.46,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "和睦",
+   "new": "禾木",
+   "level": "H",
+   "evidence": "08:08 禾木",
+   "line": 36,
+   "t": 488.71,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "禾睦",
+   "new": "禾木",
+   "level": "H",
+   "evidence": "08:08 禾木",
+   "line": 36,
+   "t": 488.71,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小美蜜蜂",
+   "new": "",
+   "level": "L",
+   "evidence": "08:39 地名拿不准",
+   "line": 38,
+   "t": 519.67,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "乌额河魔鬼城",
+   "new": "乌尔禾魔鬼城",
+   "level": "H",
+   "evidence": "09:08 克拉玛依乌尔禾魔鬼城",
+   "line": 40,
+   "t": 548.91,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "沃尔河海棠酒店",
+   "new": "乌尔禾海棠酒店",
+   "level": "H",
+   "evidence": "09:22 乌尔禾海棠酒店",
+   "line": 41,
+   "t": 562.99,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "和太药",
+   "new": "和太太",
+   "level": "L",
+   "evidence": "09:22 语义不通，疑为听错",
+   "line": 41,
+   "t": 562.99,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "安庆海大峡谷",
+   "new": "安集海大峡谷",
+   "level": "H",
+   "evidence": "09:44 安集海大峡谷",
+   "line": 42,
+   "t": 584.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "独三子",
+   "new": "独山子",
+   "level": "H",
+   "evidence": "09:44 独山子大峡谷",
+   "line": 42,
+   "t": 584.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四碗",
+   "new": "四晚",
+   "level": "H",
+   "evidence": "09:59 四晚四钻酒店",
+   "line": 43,
+   "t": 599.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四碗",
+   "new": "四晚",
+   "level": "H",
+   "evidence": "10:14 四晚",
+   "line": 44,
+   "t": 614.73,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "两转",
+   "new": "两钻",
+   "level": "H",
+   "evidence": "10:14 两钻民宿",
+   "line": 44,
+   "t": 614.73,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "一碗",
+   "new": "一晚",
+   "level": "H",
+   "evidence": "10:14 1000几百块一晚",
+   "line": 44,
+   "t": 614.73,
+   "valid": true
+  }
+ ]
+}

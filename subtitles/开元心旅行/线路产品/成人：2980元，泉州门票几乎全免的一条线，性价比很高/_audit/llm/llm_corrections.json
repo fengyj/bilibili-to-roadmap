@@ -1,0 +1,519 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "烧人精品团",
+   "new": "小团精品团",
+   "level": "L",
+   "evidence": "00:00 烧人疑为小团/散拼等听误，画面烧录字幕未出现该词",
+   "line": 1,
+   "t": 0.13,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "风团",
+   "new": "封团",
+   "level": "H",
+   "evidence": "00:00 烧录字幕作满12名成人封团",
+   "line": 1,
+   "t": 0.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五爱",
+   "new": "5A",
+   "level": "H",
+   "evidence": "00:14 烧录字幕作五A的清源山",
+   "line": 2,
+   "t": 14.95,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "国宝单位",
+   "new": "国保单位",
+   "level": "H",
+   "evidence": "00:14 烧录字幕作首批国保单位",
+   "line": 2,
+   "t": 14.95,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "张花围",
+   "new": "簪花围",
+   "level": "H",
+   "evidence": "00:31 烧录字幕作赵丽颖替花围，标准写法簪花围",
+   "line": 3,
+   "t": 31.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "剩余",
+   "new": "申遗",
+   "level": "H",
+   "evidence": "00:31 烧录字幕作泉州申遗的22处代表性古迹",
+   "line": 3,
+   "t": 31.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "雄浦村",
+   "new": "蟳埔村",
+   "level": "H",
+   "evidence": "01:45 标准写法蟳埔村",
+   "line": 8,
+   "t": 105.43,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "张花围",
+   "new": "簪花围",
+   "level": "H",
+   "evidence": "01:45 标准写法簪花围",
+   "line": 8,
+   "t": 105.43,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "天河宫",
+   "new": "天后宫",
+   "level": "H",
+   "evidence": "01:59 标准写法天后宫",
+   "line": 9,
+   "t": 119.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "闽台园博物馆",
+   "new": "闽台缘博物馆",
+   "level": "H",
+   "evidence": "01:59 烧录字幕作福建中国闽台缘博物馆",
+   "line": 9,
+   "t": 119.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "采县",
+   "new": "踩线",
+   "level": "H",
+   "evidence": "02:15 烧录字幕作去年我们同事去踩线",
+   "line": 10,
+   "t": 135.0,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "九层",
+   "new": "九成",
+   "level": "H",
+   "evidence": "02:15 烧录字幕作九成的酒店都有类似投诉",
+   "line": 10,
+   "t": 135.0,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "同级杯",
+   "new": "同级别",
+   "level": "H",
+   "evidence": "02:28 烧录字幕作会调到同级别酒店",
+   "line": 11,
+   "t": 148.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "石照像",
+   "new": "石造像",
+   "level": "H",
+   "evidence": "02:59 烧录字幕作道教石造像",
+   "line": 13,
+   "t": 179.63,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "红一法师",
+   "new": "弘一法师",
+   "level": "H",
+   "evidence": "02:59 标准写法弘一法师",
+   "line": 13,
+   "t": 179.63,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "戏林音社",
+   "new": "西泠印社",
+   "level": "M",
+   "evidence": "03:14 弘一法师为西泠印社早期社员",
+   "line": 14,
+   "t": 194.59,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "平钓",
+   "new": "凭吊",
+   "level": "H",
+   "evidence": "03:14 专程来清源山凭吊",
+   "line": 14,
+   "t": 194.59,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "悲心交集",
+   "new": "悲欣交集",
+   "level": "H",
+   "evidence": "03:14 弘一法师临终绝笔为悲欣交集",
+   "line": 14,
+   "t": 194.59,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "旧济",
+   "new": "旧迹",
+   "level": "M",
+   "evidence": "03:45 寻访古城旧迹",
+   "line": 16,
+   "t": 225.24,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "圣一到",
+   "new": "申遗的",
+   "level": "M",
+   "evidence": "03:45 烧录字幕作泉州申遗的22处代表性古迹",
+   "line": 16,
+   "t": 225.24,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "citi work",
+   "new": "city walk",
+   "level": "H",
+   "evidence": "04:15 英文拼写错误",
+   "line": 18,
+   "t": 255.72,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "红砖巷目",
+   "new": "红砖巷陌",
+   "level": "M",
+   "evidence": "04:15 巷陌指街巷",
+   "line": 18,
+   "t": 255.72,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "红砖古作",
+   "new": "红砖古厝",
+   "level": "H",
+   "evidence": "04:15 闽南红砖古厝",
+   "line": 18,
+   "t": 255.72,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "自旅",
+   "new": "自理",
+   "level": "H",
+   "evidence": "04:15 晚餐自理",
+   "line": 18,
+   "t": 255.72,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "梁石",
+   "new": "梁式",
+   "level": "M",
+   "evidence": "04:32 跨海梁式石桥",
+   "line": 19,
+   "t": 272.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "国报单位",
+   "new": "国保单位",
+   "level": "H",
+   "evidence": "04:48 第三批国保单位",
+   "line": 20,
+   "t": 288.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "世于泉州",
+   "new": "申遗泉州",
+   "level": "M",
+   "evidence": "04:48 申遗子项目",
+   "line": 20,
+   "t": 288.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "毛启森",
+   "new": "茅以升",
+   "level": "L",
+   "evidence": "04:48 疑为桥梁专家茅以升，但上下文不确定",
+   "line": 20,
+   "t": 288.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "闽中多明桥",
+   "new": "闽中多明经",
+   "level": "L",
+   "evidence": "05:07 疑为谚语，拿不准",
+   "line": 21,
+   "t": 307.49,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "洛阳市状元",
+   "new": "洛阳桥状元",
+   "level": "M",
+   "evidence": "05:07 上下文讲洛阳桥",
+   "line": 21,
+   "t": 307.49,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "有两个洛阳桥",
+   "new": "又到了洛阳桥",
+   "level": "M",
+   "evidence": "05:21 疑为又到了洛阳桥",
+   "line": 22,
+   "t": 321.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "图门街",
+   "new": "涂门街",
+   "level": "H",
+   "evidence": "05:52 标准写法涂门街",
+   "line": 24,
+   "t": 352.89,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "半城鲜",
+   "new": "半城仙",
+   "level": "H",
+   "evidence": "05:52 半城烟火半城仙",
+   "line": 24,
+   "t": 352.89,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "观月庙",
+   "new": "关岳庙",
+   "level": "H",
+   "evidence": "06:07 标准写法通淮关岳庙",
+   "line": 25,
+   "t": 367.89,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "全州府文庙",
+   "new": "泉州府文庙",
+   "level": "H",
+   "evidence": "06:07 标准写法泉州府文庙",
+   "line": 25,
+   "t": 367.89,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "观岳庙",
+   "new": "关岳庙",
+   "level": "H",
+   "evidence": "06:24 标准写法关岳庙",
+   "line": 26,
+   "t": 384.31,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "东门街",
+   "new": "涂门街",
+   "level": "M",
+   "evidence": "06:24 上下文讲涂门街",
+   "line": 26,
+   "t": 384.31,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "梁祝",
+   "new": "梁柱",
+   "level": "H",
+   "evidence": "06:24 市内的梁柱和房顶",
+   "line": 26,
+   "t": 384.31,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "德兴酒店",
+   "new": "德商酒店",
+   "level": "L",
+   "evidence": "06:42 疑为德化中国白德商酒店，拿不准",
+   "line": 27,
+   "t": 402.87,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "福建三里",
+   "new": "福建三明",
+   "level": "M",
+   "evidence": "06:42 疑为福建三明的饭菜",
+   "line": 27,
+   "t": 402.87,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "德化祠",
+   "new": "德化瓷",
+   "level": "H",
+   "evidence": "07:00 上下文讲德化瓷",
+   "line": 28,
+   "t": 420.87,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "万肖祠",
+   "new": "外销瓷",
+   "level": "M",
+   "evidence": "07:00 行销世界的外销瓷品类",
+   "line": 28,
+   "t": 420.87,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "曲斗宫",
+   "new": "屈斗宫",
+   "level": "H",
+   "evidence": "07:16 标准写法屈斗宫古窑遗址",
+   "line": 29,
+   "t": 436.95,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "最个",
+   "new": "这个",
+   "level": "M",
+   "evidence": "07:16 这个也是申遗泉州",
+   "line": 29,
+   "t": 436.95,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "适宜泉州",
+   "new": "申遗泉州",
+   "level": "M",
+   "evidence": "07:16 申遗泉州22处代表性遗址",
+   "line": 29,
+   "t": 436.95,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "拉胚",
+   "new": "拉坯",
+   "level": "H",
+   "evidence": "07:32 陶瓷制作拉坯",
+   "line": 30,
+   "t": 452.91,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "连视",
+   "new": "莲塘",
+   "level": "L",
+   "evidence": "07:47 疑为传统街区名，拿不准",
+   "line": 31,
+   "t": 467.47,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "烧人精品团",
+   "new": "小团精品团",
+   "level": "L",
+   "evidence": "08:04 同前，疑为小团",
+   "line": 32,
+   "t": 484.62,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "满烧人成人疯团",
+   "new": "满12名成人封团",
+   "level": "H",
+   "evidence": "08:04 烧录字幕作满12名成人封团",
+   "line": 32,
+   "t": 484.62,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "三凳",
+   "new": "三顿",
+   "level": "H",
+   "evidence": "08:04 含了三顿六十块钱的午餐",
+   "line": 32,
+   "t": 484.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "娃的费用",
+   "new": "儿童的费用",
+   "level": "M",
+   "evidence": "08:19 上下文讲儿童价",
+   "line": 33,
+   "t": 499.16,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  }
+ ]
+}

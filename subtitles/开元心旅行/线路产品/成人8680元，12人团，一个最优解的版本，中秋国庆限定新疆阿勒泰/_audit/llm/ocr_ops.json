@@ -1,0 +1,14 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "橘子水晶",
+   "new": "桔子水晶",
+   "level": "H",
+   "line": 12,
+   "t": 147.34,
+   "evidence": "OCR@148.8s 画面写着「草业大厦 | 桔子水晶酒店CRYSTAL | 桔子水晶酒店」",
+   "valid": true
+  }
+ ]
+}

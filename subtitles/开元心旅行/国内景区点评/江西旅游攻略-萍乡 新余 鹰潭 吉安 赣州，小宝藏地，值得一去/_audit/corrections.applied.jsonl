@@ -1,0 +1,3 @@
+{"op": "replace-row-span", "line": 9, "t": 100.95, "old": "在", "new": "再", "level": "H", "valid": true, "evidence": "hardsub@101s「我们再聊吉安」", "applied_at": 9, "occurrences": 1}
+{"op": "replace-row-span", "line": 27, "t": 374.22, "old": "风中", "new": "峰终", "level": "H", "valid": true, "evidence": "hardsub@379s「就没有办法达成峰终体验」", "applied_at": 27, "occurrences": 1}
+{"op": "replace-row-span", "line": 43, "t": 566.38, "old": "导师", "new": "倒是", "level": "H", "valid": true, "evidence": "hardsub@574s「山上倒是有几万亩的高山草甸」", "applied_at": 43, "occurrences": 1}

@@ -1,0 +1,24 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 10,
+   "t": 132.29,
+   "old": "氛围",
+   "new": "粪味",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@133s「进去粪味就扑面而来一」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 22,
+   "t": 301.27,
+   "old": "闭式",
+   "new": "避世",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@309s「也是一个很避世的村子」"
+  }
+ ]
+}

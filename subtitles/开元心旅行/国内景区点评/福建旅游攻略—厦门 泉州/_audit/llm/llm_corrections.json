@@ -1,0 +1,254 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "鼓桥",
+   "new": "鼓浪屿",
+   "level": "H",
+   "evidence": "00:43 上下文讲厦门必打卡小岛，应为鼓浪屿",
+   "line": 4,
+   "t": 43.58,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小吃贩",
+   "new": "小资范",
+   "level": "M",
+   "evidence": "00:43 与后文文艺小资范对应",
+   "line": 4,
+   "t": 43.58,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小资贩",
+   "new": "小资范",
+   "level": "M",
+   "evidence": "00:43 同段反复出现，应为小资范",
+   "line": 4,
+   "t": 43.58,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "界界",
+   "new": "租界",
+   "level": "M",
+   "evidence": "01:03 前文有历史原因造成的租界",
+   "line": 5,
+   "t": 63.56,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "梳庄",
+   "new": "菽庄",
+   "level": "H",
+   "evidence": "01:03 鼓浪屿景点菽庄花园",
+   "line": 5,
+   "t": 63.56,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "风情博物馆",
+   "new": "风琴博物馆",
+   "level": "H",
+   "evidence": "01:03 鼓浪屿景点风琴博物馆",
+   "line": 5,
+   "t": 63.56,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "热带园区",
+   "new": "热带雨林区",
+   "level": "M",
+   "evidence": "01:18 万石植物园热带雨林区",
+   "line": 6,
+   "t": 78.84,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "做景郊",
+   "new": "坐景交",
+   "level": "H",
+   "evidence": "01:35 景交即景区交通车",
+   "line": 7,
+   "t": 95.29,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "奥园",
+   "new": "鳌园",
+   "level": "H",
+   "evidence": "02:30 集美学村鳌园，陈嘉庚安葬处",
+   "line": 10,
+   "t": 150.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "鉴于",
+   "new": "建于",
+   "level": "M",
+   "evidence": "02:47 炮台建于清晚期",
+   "line": 11,
+   "t": 167.66,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "克鲁伯",
+   "new": "克虏伯",
+   "level": "H",
+   "evidence": "02:47 克虏伯大炮",
+   "line": 11,
+   "t": 167.66,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "曾醋庵",
+   "new": "曾厝垵",
+   "level": "H",
+   "evidence": "04:21 厦门景点曾厝垵",
+   "line": 19,
+   "t": 261.85,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "地藏看泉州",
+   "new": "地下看泉州",
+   "level": "M",
+   "evidence": "05:01 俗语地下看西安地上看泉州，疑为地上",
+   "line": 22,
+   "t": 301.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "全周山",
+   "new": "清源山",
+   "level": "H",
+   "evidence": "05:16 泉州清源山有二十二处遗迹",
+   "line": 23,
+   "t": 316.84,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "武安",
+   "new": "5A",
+   "level": "M",
+   "evidence": "05:30 清源山为泉州唯一5A景区",
+   "line": 24,
+   "t": 330.08,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "清源站",
+   "new": "清源山",
+   "level": "H",
+   "evidence": "06:25 前文讲清源山",
+   "line": 28,
+   "t": 385.69,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "梅州女",
+   "new": "湄洲女",
+   "level": "H",
+   "evidence": "07:02 福建三大渔女为湄洲女、蟳埔女、惠安女",
+   "line": 33,
+   "t": 422.34,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "巡浦女",
+   "new": "蟳埔女",
+   "level": "H",
+   "evidence": "07:02 蟳埔女标准写法",
+   "line": 33,
+   "t": 422.34,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "巡埔村",
+   "new": "蟳埔村",
+   "level": "H",
+   "evidence": "07:22 蟳埔村标准写法",
+   "line": 34,
+   "t": 442.57,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "推牛",
+   "new": "带火",
+   "level": "M",
+   "evidence": "07:22 被赵丽颖带火",
+   "line": 34,
+   "t": 442.57,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "巡蒲女",
+   "new": "蟳埔女",
+   "level": "H",
+   "evidence": "07:42 蟳埔女标准写法",
+   "line": 36,
+   "t": 462.77,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "扎花",
+   "new": "簪花",
+   "level": "M",
+   "evidence": "07:42 蟳埔女簪花围",
+   "line": 36,
+   "t": 462.77,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四季级",
+   "new": "4A级",
+   "level": "M",
+   "evidence": "07:57 景区等级4A",
+   "line": 37,
+   "t": 477.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "松动",
+   "new": "出众",
+   "level": "L",
+   "evidence": "08:12 景观不算特别出众",
+   "line": 38,
+   "t": 492.56,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "摆在",
+   "new": "百丈",
+   "level": "L",
+   "evidence": "08:59 疑为百丈岩之类，拿不准",
+   "line": 42,
+   "t": 539.74,
+   "valid": true
+  }
+ ]
+}

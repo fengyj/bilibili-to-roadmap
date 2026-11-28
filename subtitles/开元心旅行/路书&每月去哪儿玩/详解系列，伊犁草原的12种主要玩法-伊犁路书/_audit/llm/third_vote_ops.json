@@ -1,0 +1,16 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "就是塞里木",
+   "new": "就是赛里木",
+   "level": "H",
+   "evidence": "第三票：烧录「就是赛里木」全片 3 次 / ASR「就是塞里木」1 次",
+   "line": 15,
+   "t": 227.53,
+   "valid": true
+  }
+ ],
+ "pairs": 11,
+ "asr_confirmed": 0
+}

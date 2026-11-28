@@ -1,0 +1,16 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "山一直排开",
+   "new": "山一字排开",
+   "level": "H",
+   "evidence": "第三票：烧录「山一字排开」全片 3 次 / ASR「山一直排开」1 次",
+   "line": 41,
+   "t": 572.0,
+   "valid": true
+  }
+ ],
+ "pairs": 8,
+ "asr_confirmed": 0
+}

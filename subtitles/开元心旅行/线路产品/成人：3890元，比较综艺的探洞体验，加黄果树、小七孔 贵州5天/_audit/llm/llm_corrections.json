@@ -1,0 +1,400 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "贵州县",
+   "new": "贵州线",
+   "level": "H",
+   "evidence": "00:00 上下文是线路产品，应为贵州线",
+   "line": 1,
+   "t": 0.09,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "满烧民成人风团",
+   "new": "满烧民成人团",
+   "level": "L",
+   "evidence": "00:00 疑似ASR误写，无法确定原词",
+   "line": 1,
+   "t": 0.09,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "埃级景区",
+   "new": "A级景区",
+   "level": "H",
+   "evidence": "00:13 国有A级景区为固定说法",
+   "line": 2,
+   "t": 13.39,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "锦郊游船",
+   "new": "景交游船",
+   "level": "H",
+   "evidence": "00:28 烧录字幕为景交游船",
+   "line": 3,
+   "t": 28.37,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "诺夫特酒店",
+   "new": "诺富特酒店",
+   "level": "H",
+   "evidence": "00:43 烧录字幕为诺富特酒店",
+   "line": 4,
+   "t": 43.87,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "综合起",
+   "new": "综合体",
+   "level": "H",
+   "evidence": "00:58 烧录字幕为综合体",
+   "line": 5,
+   "t": 58.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "蓝星藏",
+   "new": "蓝星上",
+   "level": "H",
+   "evidence": "00:58 烧录字幕为蓝星上",
+   "line": 5,
+   "t": 58.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "风中体验",
+   "new": "峰终体验",
+   "level": "H",
+   "evidence": "01:14 烧录字幕为峰终体验",
+   "line": 6,
+   "t": 74.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "酷安森林",
+   "new": "酷玩森林",
+   "level": "H",
+   "evidence": "01:29 烧录字幕为酷玩森林",
+   "line": 7,
+   "t": 89.84,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "旅游性玩法峰会",
+   "new": "旅游新玩法峰会",
+   "level": "H",
+   "evidence": "01:44 烧录字幕为旅游新玩法峰会",
+   "line": 8,
+   "t": 104.9,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "湘菜",
+   "new": "香菜",
+   "level": "H",
+   "evidence": "02:06 烧录字幕为香菜",
+   "line": 9,
+   "t": 126.31,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "自然圆洞",
+   "new": "自然原洞",
+   "level": "H",
+   "evidence": "02:20 烧录字幕为自然原洞",
+   "line": 10,
+   "t": 140.87,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "酷兰森林",
+   "new": "酷玩森林",
+   "level": "H",
+   "evidence": "02:35 烧录字幕为酷玩森林",
+   "line": 11,
+   "t": 155.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "地貌的行程",
+   "new": "地貌的形成",
+   "level": "H",
+   "evidence": "02:50 烧录字幕为形成",
+   "line": 12,
+   "t": 170.08,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "倾听动中",
+   "new": "倾听洞中",
+   "level": "H",
+   "evidence": "03:04 上下文为溶洞中",
+   "line": 13,
+   "t": 184.5,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "洞室体验",
+   "new": "洞是体验",
+   "level": "L",
+   "evidence": "03:23 疑似听错，无法确定",
+   "line": 14,
+   "t": 203.46,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "利菲肽",
+   "new": "内啡肽",
+   "level": "H",
+   "evidence": "03:38 多巴胺并列，应为内啡肽",
+   "line": 15,
+   "t": 218.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "野生小动项目",
+   "new": "野生小洞项目",
+   "level": "H",
+   "evidence": "03:38 上下文为探洞项目",
+   "line": 15,
+   "t": 218.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "探洞符",
+   "new": "探洞服",
+   "level": "H",
+   "evidence": "03:53 上下文为装备",
+   "line": 16,
+   "t": 233.38,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "仙城四转",
+   "new": "县城四钻",
+   "level": "M",
+   "evidence": "04:23 荔波县城四钻酒店",
+   "line": 18,
+   "t": 263.36,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "黄小溪",
+   "new": "黄小西",
+   "level": "H",
+   "evidence": "04:38 黄果树小七孔西江简称",
+   "line": 19,
+   "t": 278.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小气孔",
+   "new": "小七孔",
+   "level": "H",
+   "evidence": "04:38 标准写法小七孔",
+   "line": 19,
+   "t": 278.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "西市",
+   "new": "西是",
+   "level": "L",
+   "evidence": "04:38 疑似听错",
+   "line": 19,
+   "t": 278.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小气孔",
+   "new": "小七孔",
+   "level": "H",
+   "evidence": "04:54 标准写法小七孔",
+   "line": 20,
+   "t": 294.41,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "原生带",
+   "new": "原生态",
+   "level": "H",
+   "evidence": "04:54 原生态寨子",
+   "line": 20,
+   "t": 294.41,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小气孔",
+   "new": "小七孔",
+   "level": "H",
+   "evidence": "05:14 标准写法小七孔",
+   "line": 21,
+   "t": 314.73,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "橙色碧绿",
+   "new": "澄澈碧绿",
+   "level": "M",
+   "evidence": "05:14 形容水色",
+   "line": 21,
+   "t": 314.73,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "集成起立",
+   "new": "集成起立",
+   "level": "L",
+   "evidence": "05:30 疑似听错，无法确定",
+   "line": 22,
+   "t": 330.01,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "373点六公里",
+   "new": "373.6公里",
+   "level": "H",
+   "evidence": "05:44 数字写法",
+   "line": 23,
+   "t": 344.9,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "407点九公里",
+   "new": "407.9公里",
+   "level": "H",
+   "evidence": "05:44 数字写法",
+   "line": 23,
+   "t": 344.9,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "曼格兰",
+   "new": "曼格兰",
+   "level": "L",
+   "evidence": "06:15 酒店名拿不准",
+   "line": 25,
+   "t": 375.1,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "携程四转",
+   "new": "携程四钻",
+   "level": "H",
+   "evidence": "06:15 钻是携程评级",
+   "line": 25,
+   "t": 375.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "慢的过渡",
+   "new": "慢慢地过渡",
+   "level": "H",
+   "evidence": "07:08 漏字",
+   "line": 29,
+   "t": 428.91,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "水黄午前后",
+   "new": "水黄梅前后",
+   "level": "L",
+   "evidence": "07:24 疑似听错",
+   "line": 30,
+   "t": 444.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "几条条",
+   "new": "几条",
+   "level": "H",
+   "evidence": "07:40 多字",
+   "line": 31,
+   "t": 460.85,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "两碗",
+   "new": "两晚",
+   "level": "H",
+   "evidence": "07:55 住宿两晚",
+   "line": 32,
+   "t": 475.17,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "养餐",
+   "new": "两餐",
+   "level": "H",
+   "evidence": "08:09 三个中餐含两餐",
+   "line": 34,
+   "t": 489.95,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "库安森林",
+   "new": "酷玩森林",
+   "level": "H",
+   "evidence": "08:09 烧录字幕为酷玩森林",
+   "line": 34,
+   "t": 489.95,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四星里面",
+   "new": "置顶里面",
+   "level": "H",
+   "evidence": "08:25 上下文为动态置顶",
+   "line": 35,
+   "t": 505.43,
+   "valid": true
+  }
+ ]
+}

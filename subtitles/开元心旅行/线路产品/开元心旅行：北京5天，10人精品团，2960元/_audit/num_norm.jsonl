@@ -1,0 +1,9 @@
+{"rule": "big", "from": "两千九百六十", "to": "2960"}
+{"rule": "md", "from": "一月二十三日", "to": "1月23日"}
+{"rule": "big", "from": "一千", "to": "1000"}
+{"rule": "year", "from": "二零一九年", "to": "2019年"}
+{"rule": "big", "from": "二十五万", "to": "250000"}
+{"rule": "time", "from": "七点半", "to": "7点半"}
+{"rule": "time", "from": "四点五十", "to": "4点50"}
+{"rule": "time", "from": "一点", "to": "1点"}
+{"rule": "big", "from": "两千九百六十", "to": "2960"}

@@ -1,0 +1,720 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "印尼",
+   "new": "伊犁",
+   "level": "H",
+   "evidence": "00:13 上下文讲新疆伊犁草原苏醒季，与烧录字幕一致",
+   "line": 2,
+   "t": 13.99,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "六温城",
+   "new": "逆温层",
+   "level": "H",
+   "evidence": "00:29 天山逆温层，烧录字幕作逆温层",
+   "line": 3,
+   "t": 29.87,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "库尔德",
+   "new": "库尔德宁",
+   "level": "H",
+   "evidence": "00:29 景区名库尔德宁",
+   "line": 3,
+   "t": 29.87,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "托库拉苏",
+   "new": "托乎拉苏",
+   "level": "H",
+   "evidence": "00:29 烧录字幕作托乎拉苏",
+   "line": 3,
+   "t": 29.87,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "托拉拉苏",
+   "new": "托乎拉苏",
+   "level": "H",
+   "evidence": "00:29 同上",
+   "line": 3,
+   "t": 29.87,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "恰溪",
+   "new": "恰西",
+   "level": "H",
+   "evidence": "00:46 景区名恰西",
+   "line": 4,
+   "t": 46.23,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "库尔德林",
+   "new": "库尔德宁",
+   "level": "H",
+   "evidence": "01:02 景区名库尔德宁",
+   "line": 5,
+   "t": 62.83,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "采线",
+   "new": "踩线",
+   "level": "H",
+   "evidence": "01:18 旅游行业术语踩线",
+   "line": 6,
+   "t": 78.69,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "潘庙高原",
+   "new": "帕米尔高原",
+   "level": "H",
+   "evidence": "01:34 帕米尔高原杏花",
+   "line": 7,
+   "t": 94.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大海盗",
+   "new": "大海道",
+   "level": "H",
+   "evidence": "01:34 哈密大海道雅丹地貌",
+   "line": 7,
+   "t": 94.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "敢摆",
+   "new": "赶摆",
+   "level": "H",
+   "evidence": "01:50 傣族活动赶摆，烧录字幕作赶摆",
+   "line": 8,
+   "t": 110.32,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "百纳",
+   "new": "版纳",
+   "level": "H",
+   "evidence": "02:41 西双版纳简称版纳",
+   "line": 11,
+   "t": 161.36,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "百纳",
+   "new": "版纳",
+   "level": "H",
+   "evidence": "02:56 同上",
+   "line": 12,
+   "t": 176.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "德宏洲",
+   "new": "德宏州",
+   "level": "H",
+   "evidence": "02:56 德宏州",
+   "line": 12,
+   "t": 176.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "宝山",
+   "new": "保山",
+   "level": "H",
+   "evidence": "02:56 保山市",
+   "line": 12,
+   "t": 176.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "高级贡山",
+   "new": "高黎贡山",
+   "level": "H",
+   "evidence": "02:56 高黎贡山",
+   "line": 12,
+   "t": 176.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "高级公山",
+   "new": "高黎贡山",
+   "level": "H",
+   "evidence": "03:12 同上",
+   "line": 13,
+   "t": 192.5,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "旧龙山",
+   "new": "基诺山",
+   "level": "H",
+   "evidence": "03:12 烧录字幕作基诺山徒步",
+   "line": 13,
+   "t": 192.5,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "蒙巴拉",
+   "new": "勐巴娜西",
+   "level": "H",
+   "evidence": "03:12 勐巴娜西珍奇园",
+   "line": 13,
+   "t": 192.5,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "国山墓园",
+   "new": "国殇墓园",
+   "level": "H",
+   "evidence": "03:28 腾冲国殇墓园",
+   "line": 14,
+   "t": 208.63,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大宁",
+   "new": "大理",
+   "level": "M",
+   "evidence": "04:14 昆明、大理、丽江并列",
+   "line": 17,
+   "t": 254.0,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "兰花营",
+   "new": "蓝花楹",
+   "level": "H",
+   "evidence": "04:14 昆明蓝花楹盛花期",
+   "line": 17,
+   "t": 254.0,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三月间",
+   "new": "三月街",
+   "level": "H",
+   "evidence": "04:30 大理三月街赶集",
+   "line": 18,
+   "t": 270.56,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "滇动兰",
+   "new": "滇东南",
+   "level": "M",
+   "evidence": "05:32 元阳梯田在滇东南",
+   "line": 22,
+   "t": 332.8,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "原阳梯田",
+   "new": "元阳梯田",
+   "level": "H",
+   "evidence": "05:32 元阳梯田",
+   "line": 22,
+   "t": 332.8,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "白里杜鹃",
+   "new": "百里杜鹃",
+   "level": "H",
+   "evidence": "05:48 毕节百里杜鹃",
+   "line": 23,
+   "t": 348.06,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "造心洞",
+   "new": "肇兴侗寨",
+   "level": "M",
+   "evidence": "06:58 黔东南肇兴侗寨谷雨节",
+   "line": 28,
+   "t": 418.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "傣族",
+   "new": "侗族",
+   "level": "M",
+   "evidence": "06:58 黔东南为侗族，与傣族泼水对应",
+   "line": 28,
+   "t": 418.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "谷雨洁",
+   "new": "谷雨节",
+   "level": "H",
+   "evidence": "07:14 谷雨节",
+   "line": 29,
+   "t": 434.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "白泥杜鹃",
+   "new": "百里杜鹃",
+   "level": "H",
+   "evidence": "08:02 百里杜鹃",
+   "line": 32,
+   "t": 482.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小气孔",
+   "new": "小七孔",
+   "level": "H",
+   "evidence": "08:02 荔波小七孔",
+   "line": 32,
+   "t": 482.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "巴沙",
+   "new": "岜沙",
+   "level": "H",
+   "evidence": "08:18 岜沙苗寨",
+   "line": 33,
+   "t": 498.0,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "龙昌沟",
+   "new": "龙苍沟",
+   "level": "H",
+   "evidence": "08:50 雅安龙苍沟叠翠溪",
+   "line": 35,
+   "t": 530.09,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "喧冥拱桐",
+   "new": "珙桐",
+   "level": "M",
+   "evidence": "09:05 珙桐即鸽子花",
+   "line": 36,
+   "t": 545.71,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "龙昌沟乡",
+   "new": "龙苍沟乡",
+   "level": "H",
+   "evidence": "09:05 同上",
+   "line": 36,
+   "t": 545.71,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "腾格里",
+   "new": "腾格里",
+   "level": "L",
+   "evidence": "09:21 腾格里沙漠，字幕疑为腾格里",
+   "line": 37,
+   "t": 561.41,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "沙漠头",
+   "new": "沙坡头",
+   "level": "H",
+   "evidence": "09:38 沙坡头景区",
+   "line": 38,
+   "t": 578.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "下张泉",
+   "new": "厦漳泉",
+   "level": "H",
+   "evidence": "10:25 福建厦漳泉",
+   "line": 42,
+   "t": 625.93,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "采茶记",
+   "new": "采茶季",
+   "level": "H",
+   "evidence": "10:25 采茶季",
+   "line": 42,
+   "t": 625.93,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "风谷",
+   "new": "峰谷",
+   "level": "L",
+   "evidence": "10:42 张家界峰谷，疑为峰谷",
+   "line": 43,
+   "t": 642.15,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五爱",
+   "new": "5A",
+   "level": "H",
+   "evidence": "10:57 5A级景区",
+   "line": 44,
+   "t": 657.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "平潭岛",
+   "new": "平潭岛",
+   "level": "L",
+   "evidence": "11:13 平潭岛，字幕疑为平潭",
+   "line": 45,
+   "t": 673.84,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "海潭",
+   "new": "海坛",
+   "level": "H",
+   "evidence": "11:44 平潭海坛湾",
+   "line": 47,
+   "t": 704.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "湾潭潭湾",
+   "new": "坛南湾",
+   "level": "M",
+   "evidence": "11:44 平潭坛南湾蓝眼泪",
+   "line": 47,
+   "t": 704.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "陆地古城",
+   "new": "洛邑古城",
+   "level": "H",
+   "evidence": "12:14 洛阳洛邑古城",
+   "line": 49,
+   "t": 734.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "福光寺",
+   "new": "佛光寺",
+   "level": "H",
+   "evidence": "12:45 五台山佛光寺",
+   "line": 51,
+   "t": 765.52,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "吉画",
+   "new": "壁画",
+   "level": "H",
+   "evidence": "13:01 晋南壁画",
+   "line": 52,
+   "t": 781.74,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "永乐宫",
+   "new": "永乐宫",
+   "level": "L",
+   "evidence": "13:01 永乐宫，字幕疑为永乐宫",
+   "line": 52,
+   "t": 781.74,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "法心寺",
+   "new": "法兴寺",
+   "level": "H",
+   "evidence": "13:01 长子法兴寺宋塑",
+   "line": 52,
+   "t": 781.74,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "重庆寺",
+   "new": "崇庆寺",
+   "level": "H",
+   "evidence": "13:01 崇庆寺宋塑罗汉",
+   "line": 52,
+   "t": 781.74,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "徒部",
+   "new": "头部",
+   "level": "M",
+   "evidence": "13:32 郴州景区头部",
+   "line": 54,
+   "t": 812.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "蟒山",
+   "new": "莽山",
+   "level": "H",
+   "evidence": "13:46 郴州莽山烙铁头",
+   "line": 55,
+   "t": 826.0,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "绕铁头",
+   "new": "烙铁头",
+   "level": "H",
+   "evidence": "13:46 莽山烙铁头蛇",
+   "line": 55,
+   "t": 826.0,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "平山大峡谷",
+   "new": "屏山大峡谷",
+   "level": "H",
+   "evidence": "14:38 恩施屏山大峡谷",
+   "line": 59,
+   "t": 878.68,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "青疆古书堂",
+   "new": "清江古河床",
+   "level": "M",
+   "evidence": "14:54 恩施清江古河床徒步",
+   "line": 60,
+   "t": 894.17,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "不脱公路",
+   "new": "不拖公路",
+   "level": "L",
+   "evidence": "14:54 疑为不拖公路",
+   "line": 60,
+   "t": 894.17,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "陆雁坪",
+   "new": "鹿院坪",
+   "level": "H",
+   "evidence": "14:54 恩施鹿院坪",
+   "line": 60,
+   "t": 894.17,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "白里杜鹃",
+   "new": "百里杜鹃",
+   "level": "H",
+   "evidence": "15:10 百里杜鹃",
+   "line": 61,
+   "t": 910.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "神龙顶",
+   "new": "神农顶",
+   "level": "H",
+   "evidence": "15:10 神农架神农顶",
+   "line": 61,
+   "t": 910.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "关门山",
+   "new": "关门山",
+   "level": "L",
+   "evidence": "15:10 神农架关门山",
+   "line": 61,
+   "t": 910.03,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "大酒湖",
+   "new": "大九湖",
+   "level": "H",
+   "evidence": "15:10 神农架大九湖",
+   "line": 61,
+   "t": 910.03,
+   "valid": false,
+   "reject_reason": "old 不在字幕里"
+  },
+  {
+   "op": "replace",
+   "old": "天宴",
+   "new": "天燕",
+   "level": "H",
+   "evidence": "15:10 神农架天燕景区",
+   "line": 61,
+   "t": 910.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "神龙祭坛",
+   "new": "神农祭坛",
+   "level": "M",
+   "evidence": "15:10 神农祭坛",
+   "line": 61,
+   "t": 910.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "天成桥",
+   "new": "天生桥",
+   "level": "H",
+   "evidence": "15:10 神农架天生桥",
+   "line": 61,
+   "t": 910.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "银子岩",
+   "new": "银子岩",
+   "level": "L",
+   "evidence": "15:32 银子岩，字幕疑为银子岩",
+   "line": 62,
+   "t": 932.5,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "云龙河",
+   "new": "遇龙河",
+   "level": "H",
+   "evidence": "15:48 阳朔遇龙河漂流",
+   "line": 63,
+   "t": 948.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "潍洲岛",
+   "new": "涠洲岛",
+   "level": "H",
+   "evidence": "15:48 涠洲岛观鲸",
+   "line": 63,
+   "t": 948.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "青州",
+   "new": "钦州",
+   "level": "H",
+   "evidence": "15:48 钦州三娘湾",
+   "line": 63,
+   "t": 948.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三梁湾",
+   "new": "三娘湾",
+   "level": "H",
+   "evidence": "15:48 钦州三娘湾",
+   "line": 63,
+   "t": 948.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三连湾",
+   "new": "三娘湾",
+   "level": "H",
+   "evidence": "16:24 同上",
+   "line": 66,
+   "t": 984.02,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "马中岭",
+   "new": "马鬃岭",
+   "level": "M",
+   "evidence": "16:24 六安马鬃岭杜鹃",
+   "line": 66,
+   "t": 984.02,
+   "valid": true
+  }
+ ]
+}

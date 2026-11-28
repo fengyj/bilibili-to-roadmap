@@ -1,0 +1,2 @@
+{"op": "replace-row-span", "line": 3, "t": 29.35, "old": "得", "new": "的", "level": "H", "valid": true, "evidence": "hardsub@33s「很可能会堵的非常厉害」", "applied_at": 3, "occurrences": 1}
+{"op": "replace-row-span", "line": 6, "t": 80.43, "old": "它", "new": "他", "level": "H", "valid": true, "evidence": "hardsub@91s「另外他的中餐也有差别」", "applied_at": 6, "occurrences": 1}

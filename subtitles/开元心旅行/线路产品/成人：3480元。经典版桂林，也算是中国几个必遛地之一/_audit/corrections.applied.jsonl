@@ -1,0 +1,2 @@
+{"op": "replace-row-span", "line": 13, "t": 200.63, "old": "的", "new": "地", "level": "H", "valid": true, "evidence": "hardsub@204s「水不停地渗进洞里面」", "applied_at": 13, "occurrences": 3}
+{"op": "replace-row-span", "line": 21, "t": 304.4, "old": "在", "new": "再", "level": "H", "valid": true, "evidence": "hardsub@304s「现在再想」", "applied_at": 21, "occurrences": 3}

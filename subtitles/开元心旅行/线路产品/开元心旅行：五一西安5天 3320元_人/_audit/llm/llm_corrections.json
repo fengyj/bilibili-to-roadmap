@@ -1,0 +1,298 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "新城",
+   "new": "行程",
+   "level": "M",
+   "evidence": "00:13 上下文是介绍行程",
+   "line": 2,
+   "t": 13.93,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "烧石城",
+   "new": "十二时辰",
+   "level": "L",
+   "evidence": "00:13 疑为长安十二时辰",
+   "line": 2,
+   "t": 13.93,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "脐程四转",
+   "new": "行程四天",
+   "level": "M",
+   "evidence": "00:29 上下文为四晚同住",
+   "line": 4,
+   "t": 29.95,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "个人演",
+   "new": "个轮演",
+   "level": "M",
+   "evidence": "01:02 烧录字幕作轮演",
+   "line": 6,
+   "t": 62.48,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "闪利博",
+   "new": "陕历博",
+   "level": "H",
+   "evidence": "01:37 陕西历史博物馆简称",
+   "line": 9,
+   "t": 97.56,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "较藏",
+   "new": "窖藏",
+   "level": "H",
+   "evidence": "01:37 何家村窖藏",
+   "line": 9,
+   "t": 97.56,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "陕立博",
+   "new": "陕历博",
+   "level": "H",
+   "evidence": "02:00 陕西历史博物馆简称",
+   "line": 11,
+   "t": 120.2,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "绵羊肉泡馍",
+   "new": "明阳楼泡馍",
+   "level": "L",
+   "evidence": "02:00 烧录字幕作明扬楼泡馍宴",
+   "line": 11,
+   "t": 120.2,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "同车",
+   "new": "铜车",
+   "level": "H",
+   "evidence": "02:20 铜车马",
+   "line": 13,
+   "t": 140.83,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "救驳车",
+   "new": "接驳车",
+   "level": "H",
+   "evidence": "02:36 景区接驳车",
+   "line": 14,
+   "t": 156.53,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "首座",
+   "new": "手作",
+   "level": "H",
+   "evidence": "02:55 兵马俑手作",
+   "line": 15,
+   "t": 175.69,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "韩泽平",
+   "new": "韩哲平",
+   "level": "M",
+   "evidence": "02:55 非遗大师姓名",
+   "line": 15,
+   "t": 175.69,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "贵兽俑",
+   "new": "跪射俑",
+   "level": "L",
+   "evidence": "03:10 疑为跪射俑",
+   "line": 16,
+   "t": 190.7,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "会重建",
+   "new": "会重建",
+   "level": "L",
+   "evidence": "03:31 语义不通，疑为会重建",
+   "line": 18,
+   "t": 211.24,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "长安十二市城",
+   "new": "长安十二时辰",
+   "level": "H",
+   "evidence": "04:48 景点名",
+   "line": 23,
+   "t": 288.56,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "长安十二市城",
+   "new": "长安十二时辰",
+   "level": "H",
+   "evidence": "05:03 景点名",
+   "line": 24,
+   "t": 303.94,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "长安十号时城",
+   "new": "长安十二时辰",
+   "level": "H",
+   "evidence": "05:31 景点名",
+   "line": 26,
+   "t": 331.49,
+   "valid": false,
+   "reject_reason": "old 不在字幕里"
+  },
+  {
+   "op": "replace",
+   "old": "十号时城",
+   "new": "十二时辰",
+   "level": "H",
+   "evidence": "05:50 景点名",
+   "line": 27,
+   "t": 350.5,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "烂松",
+   "new": "烂松",
+   "level": "L",
+   "evidence": "05:50 疑为地名，拿不准",
+   "line": 27,
+   "t": 350.5,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "增身舍利",
+   "new": "真身舍利",
+   "level": "M",
+   "evidence": "06:20 法门寺真身舍利",
+   "line": 29,
+   "t": 380.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "钱陵",
+   "new": "乾陵",
+   "level": "H",
+   "evidence": "06:37 唐高宗武则天合葬陵",
+   "line": 30,
+   "t": 397.69,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "林无字碑",
+   "new": "陵无字碑",
+   "level": "M",
+   "evidence": "06:37 乾陵无字碑",
+   "line": 30,
+   "t": 397.69,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "义德",
+   "new": "懿德",
+   "level": "H",
+   "evidence": "06:37 懿德太子墓",
+   "line": 30,
+   "t": 397.69,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "义德",
+   "new": "懿德",
+   "level": "H",
+   "evidence": "07:03 懿德太子墓",
+   "line": 31,
+   "t": 423.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "一德",
+   "new": "懿德",
+   "level": "H",
+   "evidence": "08:12 懿德太子墓",
+   "line": 35,
+   "t": 492.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "服企宴",
+   "new": "汉服体验",
+   "level": "L",
+   "evidence": "08:12 上下文为汉服体验",
+   "line": 35,
+   "t": 492.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "金贸酒店",
+   "new": "金茂酒店",
+   "level": "H",
+   "evidence": "08:30 酒店名",
+   "line": 36,
+   "t": 510.57,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "同级杯",
+   "new": "同级别",
+   "level": "M",
+   "evidence": "08:30 同级别酒店",
+   "line": 36,
+   "t": 510.57,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "疯团",
+   "new": "封团",
+   "level": "M",
+   "evidence": "08:30 满六人成团封团",
+   "line": 36,
+   "t": 510.57,
+   "valid": true
+  }
+ ]
+}

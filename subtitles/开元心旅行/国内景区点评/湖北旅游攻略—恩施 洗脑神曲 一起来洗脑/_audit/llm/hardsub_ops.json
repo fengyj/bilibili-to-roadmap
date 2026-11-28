@@ -1,0 +1,34 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 33,
+   "t": 473.94,
+   "old": "警郊",
+   "new": "景交",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@476s「进洞以后是要做景交的」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 38,
+   "t": 543.2,
+   "old": "滞销",
+   "new": "制硝",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@553s「在山里面制硝的还不错」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 40,
+   "t": 570.52,
+   "old": "内溪",
+   "new": "那期",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@576s「我的评价和那期贵州的海龙屯一样」"
+  }
+ ]
+}

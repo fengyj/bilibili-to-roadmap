@@ -1,0 +1,213 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "潘帕斯草原",
+   "new": "潘帕斯草原",
+   "level": "H",
+   "evidence": "00:00 烧录字幕作潘帕斯草原，ASR断行误作潘/帕斯",
+   "line": 1,
+   "t": 0.98,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "十一点30000",
+   "new": "11.3万",
+   "level": "H",
+   "evidence": "00:16 烧录字幕为113万平方公里，数字读法误识",
+   "line": 2,
+   "t": 16.16,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "二点40000",
+   "new": "2.4万",
+   "level": "H",
+   "evidence": "00:16 烧录字幕为24万",
+   "line": 2,
+   "t": 16.16,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "760000",
+   "new": "76万",
+   "level": "H",
+   "evidence": "00:16 烧录字幕为76万",
+   "line": 2,
+   "t": 16.16,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五里曼",
+   "new": "五一",
+   "level": "M",
+   "evidence": "00:31 烧录字幕为在忙五一，疑为五一误识",
+   "line": 3,
+   "t": 31.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "第七个哨哨所",
+   "new": "第七个哨所",
+   "level": "H",
+   "evidence": "01:03 重复字，烧录字幕为第七个哨所",
+   "line": 5,
+   "t": 63.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "呼呼和尔旅游区",
+   "new": "呼和诺尔旅游区",
+   "level": "H",
+   "evidence": "01:19 烧录字幕为呼和诺尔旅游区",
+   "line": 6,
+   "t": 79.6,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "湖河就是青色洛就是湖",
+   "new": "呼和就是青色诺尔就是湖",
+   "level": "H",
+   "evidence": "01:19 烧录字幕为呼和就是青色诺尔就是湖",
+   "line": 6,
+   "t": 79.6,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "联想给革",
+   "new": "勉强给个",
+   "level": "M",
+   "evidence": "01:43 烧录字幕为勉强给个还不错",
+   "line": 7,
+   "t": 103.17,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "兵宫遗址",
+   "new": "兵工遗址",
+   "level": "H",
+   "evidence": "01:45 烧录字幕为兵工遗址",
+   "line": 8,
+   "t": 105.66,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "有点娘",
+   "new": "有点凉",
+   "level": "H",
+   "evidence": "01:57 烧录字幕为有点凉",
+   "line": 9,
+   "t": 117.16,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "达沃尔民族园",
+   "new": "达斡尔民族园",
+   "level": "H",
+   "evidence": "01:57 标准写法达斡尔",
+   "line": 9,
+   "t": 117.16,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "金藏海旅游部落",
+   "new": "金帐汗旅游部落",
+   "level": "M",
+   "evidence": "04:41 呼伦贝尔著名蒙古包景区金帐汗，疑音近误识",
+   "line": 21,
+   "t": 281.85,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "莫日格勒全部收购",
+   "new": "莫日格勒河全部收购",
+   "level": "M",
+   "evidence": "04:41 烧录字幕为莫日格勒河，漏河字",
+   "line": 21,
+   "t": 281.85,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "中国的冷级",
+   "new": "中国的冷极",
+   "level": "H",
+   "evidence": "04:56 冷极根河，标准写法冷极",
+   "line": 22,
+   "t": 296.23,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "来决例",
+   "new": "来举例",
+   "level": "H",
+   "evidence": "05:26 烧录字幕为来举例",
+   "line": 24,
+   "t": 326.67,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "巴尔滨湖",
+   "new": "巴尔虎",
+   "level": "M",
+   "evidence": "06:41 呼伦贝尔有巴尔虎相关地名，疑为巴尔虎误识",
+   "line": 30,
+   "t": 401.2,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "若干湖",
+   "new": "嘎鲁湖",
+   "level": "L",
+   "evidence": "07:21 呼伦贝尔有嘎鲁湖，音近但不确定",
+   "line": 33,
+   "t": 441.97,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "自哇乱叫",
+   "new": "吱哇乱叫",
+   "level": "M",
+   "evidence": "07:21 烧录字幕为吱哇乱叫",
+   "line": 33,
+   "t": 441.97,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "自挖",
+   "new": "吱哇",
+   "level": "M",
+   "evidence": "07:21 烧录字幕为吱哇",
+   "line": 33,
+   "t": 441.97,
+   "valid": true
+  }
+ ]
+}

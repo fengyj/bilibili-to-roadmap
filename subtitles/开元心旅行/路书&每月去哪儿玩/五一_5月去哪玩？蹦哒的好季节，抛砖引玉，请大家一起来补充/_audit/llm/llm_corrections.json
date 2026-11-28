@@ -1,0 +1,846 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "遗路",
+   "new": "遗漏",
+   "level": "H",
+   "evidence": "00:00 上下文说信息量大，会有遗漏",
+   "line": 1,
+   "t": 0.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "灯顶",
+   "new": "登顶",
+   "level": "H",
+   "evidence": "00:57 哈巴雪山登顶",
+   "line": 5,
+   "t": 57.96,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "花苞绿绿",
+   "new": "花花绿绿",
+   "level": "H",
+   "evidence": "01:14 形容山上人多，与烧录字幕一致",
+   "line": 6,
+   "t": 74.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "资产",
+   "new": "遗产",
+   "level": "H",
+   "evidence": "01:29 三江并流世界自然遗产",
+   "line": 7,
+   "t": 89.89,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "肉鸡",
+   "new": "弱鸡",
+   "level": "H",
+   "evidence": "01:45 脆皮弱鸡，烧录字幕为弱鸡",
+   "line": 8,
+   "t": 105.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "南极路",
+   "new": "南极洛",
+   "level": "H",
+   "evidence": "02:02 云南南极洛，后文即写南极洛",
+   "line": 9,
+   "t": 122.73,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "只限价格",
+   "new": "只限价格",
+   "level": "L",
+   "evidence": "02:02 疑为只等价格/只限价格，拿不准",
+   "line": 9,
+   "t": 122.73,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "河子的精品",
+   "new": "红河州的金平",
+   "level": "H",
+   "evidence": "02:18 红河州金平县蝴蝶谷",
+   "line": 10,
+   "t": 138.25,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "剑环蝶",
+   "new": "箭环蝶",
+   "level": "H",
+   "evidence": "02:18 箭环蝶集中羽化",
+   "line": 10,
+   "t": 138.25,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "存在的边上",
+   "new": "村寨边上",
+   "level": "M",
+   "evidence": "02:18 烧录字幕为村寨边上飞舞",
+   "line": 10,
+   "t": 138.25,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "慕尼黑节",
+   "new": "摸你黑节",
+   "level": "H",
+   "evidence": "02:40 沧源佤族摸你黑节",
+   "line": 12,
+   "t": 160.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "傣州",
+   "new": "傣族",
+   "level": "H",
+   "evidence": "02:40 傣族泼水节",
+   "line": 12,
+   "t": 160.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "瓦族",
+   "new": "佤族",
+   "level": "H",
+   "evidence": "02:40 佤族抹锅底灰",
+   "line": 12,
+   "t": 160.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "流血",
+   "new": "牛血",
+   "level": "H",
+   "evidence": "02:55 牛血和泥土混合",
+   "line": 13,
+   "t": 175.78,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "娘部落",
+   "new": "娘布洛",
+   "level": "H",
+   "evidence": "02:55 佤族摸你黑用的娘布洛",
+   "line": 13,
+   "t": 175.78,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "茉莉黑",
+   "new": "摸你黑",
+   "level": "H",
+   "evidence": "03:12 摸你黑节",
+   "line": 15,
+   "t": 192.89,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "王黄果树",
+   "new": "黄果树",
+   "level": "H",
+   "evidence": "03:30 贵州黄果树瀑布",
+   "line": 16,
+   "t": 210.18,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "向风水期",
+   "new": "向丰水期",
+   "level": "H",
+   "evidence": "03:30 丰水期",
+   "line": 16,
+   "t": 210.18,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小气孔",
+   "new": "小七孔",
+   "level": "H",
+   "evidence": "04:00 贵州小七孔景区",
+   "line": 18,
+   "t": 240.9,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大气孔",
+   "new": "大七孔",
+   "level": "H",
+   "evidence": "04:16 与小七孔并列的大七孔",
+   "line": 19,
+   "t": 256.81,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "檀江姊蜜节",
+   "new": "台江姊妹节",
+   "level": "H",
+   "evidence": "04:39 贵州台江苗族姊妹节",
+   "line": 21,
+   "t": 279.75,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "姊蜜节",
+   "new": "姊妹节",
+   "level": "H",
+   "evidence": "04:39 台江姊妹节",
+   "line": 21,
+   "t": 279.75,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "盛庄巡游",
+   "new": "盛装巡游",
+   "level": "H",
+   "evidence": "04:55 盛装巡游",
+   "line": 22,
+   "t": 295.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "盛庄熏游",
+   "new": "盛装巡游",
+   "level": "H",
+   "evidence": "04:55 盛装巡游",
+   "line": 22,
+   "t": 295.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "姊米饭",
+   "new": "姊妹饭",
+   "level": "H",
+   "evidence": "05:10 姊妹节吃姊妹饭",
+   "line": 23,
+   "t": 310.2,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "哑丁",
+   "new": "亚丁",
+   "level": "H",
+   "evidence": "05:30 稻城亚丁",
+   "line": 24,
+   "t": 330.2,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "表是",
+   "new": "表示",
+   "level": "M",
+   "evidence": "05:45 表示这个时段",
+   "line": 25,
+   "t": 345.4,
+   "valid": false,
+   "reject_reason": "old 不在字幕里"
+  },
+  {
+   "op": "replace",
+   "old": "大奥峰",
+   "new": "大峰",
+   "level": "M",
+   "evidence": "06:00 四姑娘山大峰",
+   "line": 26,
+   "t": 360.63,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "贾格坝",
+   "new": "甲根坝",
+   "level": "H",
+   "evidence": "06:36 甘孜州甲根坝",
+   "line": 28,
+   "t": 396.96,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "鹅色花",
+   "new": "俄色花",
+   "level": "H",
+   "evidence": "06:36 贡嘎海棠又叫俄色花",
+   "line": 28,
+   "t": 396.96,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "贾各坝",
+   "new": "甲根坝",
+   "level": "H",
+   "evidence": "06:52 甲根坝",
+   "line": 29,
+   "t": 412.56,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "穆格措",
+   "new": "木格措",
+   "level": "H",
+   "evidence": "07:01 康定木格措",
+   "line": 30,
+   "t": 421.4,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大珠山",
+   "new": "大桌山",
+   "level": "H",
+   "evidence": "07:01 瓦屋山是世界第二大桌山",
+   "line": 30,
+   "t": 421.4,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "拱桐",
+   "new": "珙桐",
+   "level": "H",
+   "evidence": "07:16 珙桐鸽子花",
+   "line": 31,
+   "t": 436.88,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "龙首山",
+   "new": "龙头山",
+   "level": "M",
+   "evidence": "07:48 凉山州龙头山",
+   "line": 33,
+   "t": 468.44,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "李蕴",
+   "new": "底蕴",
+   "level": "M",
+   "evidence": "08:04 人文底蕴",
+   "line": 34,
+   "t": 484.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "被击估",
+   "new": "被低估",
+   "level": "H",
+   "evidence": "08:50 被低估",
+   "line": 37,
+   "t": 530.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "什么本事",
+   "new": "什么标准",
+   "level": "M",
+   "evidence": "08:50 评选标准",
+   "line": 37,
+   "t": 530.54,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "五清山",
+   "new": "三清山",
+   "level": "H",
+   "evidence": "09:05 三清山",
+   "line": 38,
+   "t": 545.46,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "杨树木",
+   "new": "阳树墓",
+   "level": "L",
+   "evidence": "09:05 疑为阳树墓/杨树墓，拿不准",
+   "line": 38,
+   "t": 545.46,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "杨树木",
+   "new": "阳树墓",
+   "level": "L",
+   "evidence": "09:21 同上，拿不准",
+   "line": 39,
+   "t": 561.0,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "杨树墓",
+   "new": "阳树墓",
+   "level": "L",
+   "evidence": "09:21 同上，拿不准",
+   "line": 39,
+   "t": 561.0,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "硬涂",
+   "new": "硬徒",
+   "level": "M",
+   "evidence": "09:46 硬徒步",
+   "line": 41,
+   "t": 586.64,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "镜涂",
+   "new": "徒步",
+   "level": "M",
+   "evidence": "09:46 徒步过",
+   "line": 41,
+   "t": 586.64,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "赣州三宝梯田",
+   "new": "赣州上堡梯田",
+   "level": "M",
+   "evidence": "10:00 后文提到上堡梯田",
+   "line": 42,
+   "t": 600.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "龙集",
+   "new": "龙脊",
+   "level": "H",
+   "evidence": "10:00 龙脊梯田",
+   "line": 42,
+   "t": 600.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小鳌睡青蛙一跳",
+   "new": "小鳌睡青蛙一跳",
+   "level": "L",
+   "evidence": "10:00 疑为小蝌蚪/小青蛙一跳三块田，拿不准",
+   "line": 42,
+   "t": 600.86,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "曾公元",
+   "new": "张家界",
+   "level": "L",
+   "evidence": "10:22 疑为张家界，拿不准",
+   "line": 43,
+   "t": 622.32,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "雾曼",
+   "new": "雾漫",
+   "level": "H",
+   "evidence": "10:54 雾漫小东江",
+   "line": 45,
+   "t": 654.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小龙江",
+   "new": "小东江",
+   "level": "H",
+   "evidence": "10:54 郴州小东江",
+   "line": 45,
+   "t": 654.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "模特相专专业",
+   "new": "模特相当专业",
+   "level": "M",
+   "evidence": "11:10 模特相当专业",
+   "line": 46,
+   "t": 670.59,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "胜错",
+   "new": "圣湖",
+   "level": "M",
+   "evidence": "11:26 三大圣湖之一",
+   "line": 47,
+   "t": 686.53,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "马蹄堆",
+   "new": "玛尼堆",
+   "level": "H",
+   "evidence": "11:43 藏区玛尼堆",
+   "line": 48,
+   "t": 703.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "库拉港",
+   "new": "库拉岗日",
+   "level": "H",
+   "evidence": "11:43 西藏库拉岗日雪山",
+   "line": 48,
+   "t": 703.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "库拉港州",
+   "new": "库拉岗日",
+   "level": "H",
+   "evidence": "11:58 库拉岗日",
+   "line": 49,
+   "t": 718.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "藏明家",
+   "new": "藏民家",
+   "level": "H",
+   "evidence": "11:58 住藏民家",
+   "line": 49,
+   "t": 718.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "东海索道",
+   "new": "东海索道",
+   "level": "L",
+   "evidence": "12:13 黄山索道名，拿不准",
+   "line": 50,
+   "t": 733.58,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "喀拉峻",
+   "new": "喀拉峻",
+   "level": "L",
+   "evidence": "12:42 新疆喀拉峻，此处疑为下一期计划，拿不准",
+   "line": 52,
+   "t": 762.37,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "西地红村",
+   "new": "西递宏村",
+   "level": "H",
+   "evidence": "12:55 皖南西递宏村",
+   "line": 53,
+   "t": 775.95,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "璧山",
+   "new": "碧山",
+   "level": "M",
+   "evidence": "12:55 黟县碧山",
+   "line": 53,
+   "t": 775.95,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "陈坎",
+   "new": "呈坎",
+   "level": "M",
+   "evidence": "12:55 徽州呈坎",
+   "line": 53,
+   "t": 775.95,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "西夏陵",
+   "new": "西夏王陵",
+   "level": "H",
+   "evidence": "13:37 西夏王陵",
+   "line": 57,
+   "t": 817.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "女拍",
+   "new": "旅拍",
+   "level": "H",
+   "evidence": "13:51 喜欢旅拍的",
+   "line": 58,
+   "t": 831.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "龙集梯田",
+   "new": "龙脊梯田",
+   "level": "H",
+   "evidence": "14:08 龙脊梯田",
+   "line": 59,
+   "t": 848.17,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "金色荡浪",
+   "new": "金色稻浪",
+   "level": "H",
+   "evidence": "14:08 稻子黄了金色稻浪",
+   "line": 59,
+   "t": 848.17,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "束秧节",
+   "new": "开秧节",
+   "level": "M",
+   "evidence": "14:22 开秧节",
+   "line": 60,
+   "t": 862.53,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "收秧节",
+   "new": "收秧节",
+   "level": "L",
+   "evidence": "14:22 疑为开秧节对应，拿不准",
+   "line": 60,
+   "t": 862.53,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "板约",
+   "new": "板约",
+   "level": "L",
+   "evidence": "14:52 越南板约瀑布，拿不准",
+   "line": 62,
+   "t": 892.09,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "福南秘境",
+   "new": "福南秘境",
+   "level": "L",
+   "evidence": "15:26 景区名，拿不准",
+   "line": 65,
+   "t": 926.17,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "其海南",
+   "new": "继海南",
+   "level": "H",
+   "evidence": "15:43 继海南之后",
+   "line": 66,
+   "t": 943.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "最类成功率",
+   "new": "追泪成功率",
+   "level": "M",
+   "evidence": "15:43 追蓝眼泪成功率",
+   "line": 66,
+   "t": 943.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "夜光岛",
+   "new": "夜光藻",
+   "level": "H",
+   "evidence": "15:43 夜光藻",
+   "line": 66,
+   "t": 943.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "湾潭、潭湾",
+   "new": "坛南湾",
+   "level": "M",
+   "evidence": "15:59 平潭坛南湾",
+   "line": 67,
+   "t": 959.17,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "到夜以后",
+   "new": "入夜以后",
+   "level": "M",
+   "evidence": "15:59 入夜以后",
+   "line": 67,
+   "t": 959.17,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "华庭景区",
+   "new": "华顶景区",
+   "level": "H",
+   "evidence": "16:18 天台山华顶景区",
+   "line": 68,
+   "t": 978.82,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "云河梯田",
+   "new": "云和梯田",
+   "level": "H",
+   "evidence": "16:18 丽水云和梯田",
+   "line": 68,
+   "t": 978.82,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "王大",
+   "new": "王炸",
+   "level": "M",
+   "evidence": "16:36 新疆五月份就是王炸",
+   "line": 69,
+   "t": 996.74,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "包吃瓜、烂椒",
+   "new": "包吃瓜、烂椒",
+   "level": "L",
+   "evidence": "16:36 疑为包吃住/包车，拿不准",
+   "line": 69,
+   "t": 996.74,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "伊尼",
+   "new": "伊犁",
+   "level": "H",
+   "evidence": "16:36 伊犁",
+   "line": 69,
+   "t": 996.74,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "库尔德林河",
+   "new": "库尔德宁",
+   "level": "H",
+   "evidence": "16:36 库尔德宁",
+   "line": 69,
+   "t": 996.74,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "托拉苏",
+   "new": "托乎拉苏",
+   "level": "H",
+   "evidence": "16:52 托乎拉苏草原",
+   "line": 70,
+   "t": 1012.27,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "琼库石台",
+   "new": "琼库什台",
+   "level": "H",
+   "evidence": "16:52 琼库什台",
+   "line": 70,
+   "t": 1012.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "下塔",
+   "new": "夏塔",
+   "level": "H",
+   "evidence": "17:05 夏塔",
+   "line": 71,
+   "t": 1025.93,
+   "valid": true
+  }
+ ]
+}

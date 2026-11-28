@@ -1,0 +1,264 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "福期",
+   "new": "福建",
+   "level": "H",
+   "evidence": "00:55 上下文讲福建旅游，同音误写",
+   "line": 4,
+   "t": 55.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "淡居",
+   "new": "蛋居",
+   "level": "H",
+   "evidence": "01:53 烧录字幕作蛋居，云顶蛋居为景点名",
+   "line": 8,
+   "t": 113.34,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "虞山景区",
+   "new": "于山景区",
+   "level": "H",
+   "evidence": "02:12 烧录字幕作于山景区，福州于山",
+   "line": 9,
+   "t": 132.3,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "北极沟",
+   "new": "百沟",
+   "level": "M",
+   "evidence": "02:28 烧录字幕作百沟，福州周边四A景区",
+   "line": 10,
+   "t": 148.9,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "海深地貌",
+   "new": "海蚀地貌",
+   "level": "H",
+   "evidence": "03:16 海蚀地貌为地质术语，同音误写",
+   "line": 13,
+   "t": 196.23,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "海棠湾",
+   "new": "坛南湾",
+   "level": "M",
+   "evidence": "03:29 平潭蓝眼泪常见海湾为坛南湾",
+   "line": 14,
+   "t": 209.37,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "石头错村子",
+   "new": "石头厝村子",
+   "level": "H",
+   "evidence": "04:01 平潭石头厝为特色民居，厝误作错",
+   "line": 16,
+   "t": 241.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三十六角湖",
+   "new": "三十六脚湖",
+   "level": "H",
+   "evidence": "04:24 平潭景点三十六脚湖，脚误作角",
+   "line": 17,
+   "t": 264.17,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "邓家岛",
+   "new": "东庠岛",
+   "level": "M",
+   "evidence": "05:08 平潭岛屿东庠岛，与塘屿岛并列",
+   "line": 20,
+   "t": 308.36,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "龙王头沙滩",
+   "new": "龙凤头沙滩",
+   "level": "H",
+   "evidence": "05:34 平潭龙凤头沙滩，标准写法",
+   "line": 22,
+   "t": 334.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "长江、澳沙滩",
+   "new": "长江澳沙滩",
+   "level": "H",
+   "evidence": "05:53 平潭长江澳沙滩，顿号误插",
+   "line": 23,
+   "t": 353.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "太姆山",
+   "new": "太姥山",
+   "level": "H",
+   "evidence": "06:38 宁德太姥山，姥误作姆",
+   "line": 27,
+   "t": 398.84,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "硬河",
+   "new": "宁德",
+   "level": "M",
+   "evidence": "06:55 上下文讲宁德霞浦，疑同音误写",
+   "line": 28,
+   "t": 415.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "荣峰公园",
+   "new": "榕枫公园",
+   "level": "H",
+   "evidence": "07:16 杨家溪榕枫公园，烧录字幕作榕枫",
+   "line": 29,
+   "t": 436.7,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "古龙树",
+   "new": "古榕树",
+   "level": "H",
+   "evidence": "07:16 榕树误作龙树",
+   "line": 29,
+   "t": 436.7,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "东壁滩图",
+   "new": "东壁滩涂",
+   "level": "H",
+   "evidence": "08:00 滩涂误作滩图",
+   "line": 32,
+   "t": 480.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "观影栈道",
+   "new": "观景栈道",
+   "level": "H",
+   "evidence": "08:00 观景栈道，景误作影",
+   "line": 32,
+   "t": 480.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大金沙滩",
+   "new": "大京沙滩",
+   "level": "H",
+   "evidence": "08:40 霞浦大京沙滩，京误作金",
+   "line": 35,
+   "t": 520.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "渔山岛",
+   "new": "嵛山岛",
+   "level": "H",
+   "evidence": "09:00 福鼎嵛山岛，嵛误作渔",
+   "line": 37,
+   "t": 540.34,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四双列岛",
+   "new": "四礵列岛",
+   "level": "H",
+   "evidence": "09:16 霞浦四礵列岛，礵误作双",
+   "line": 38,
+   "t": 556.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "北霜",
+   "new": "北礵",
+   "level": "H",
+   "evidence": "09:39 四礵列岛主岛北礵岛",
+   "line": 39,
+   "t": 579.9,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "于山岛",
+   "new": "嵛山岛",
+   "level": "H",
+   "evidence": "09:39 与嵛山岛比较，于误作嵛",
+   "line": 39,
+   "t": 579.9,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "浦园村",
+   "new": "浦源村",
+   "level": "H",
+   "evidence": "09:55 周宁鲤鱼溪所在浦源村，源误作园",
+   "line": 41,
+   "t": 595.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "九龙记",
+   "new": "九龙漈",
+   "level": "H",
+   "evidence": "10:33 周宁九龙漈瀑布，漈误作记",
+   "line": 44,
+   "t": 633.15,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "和你玉溪",
+   "new": "和鲤鱼溪",
+   "level": "H",
+   "evidence": "10:33 鲤鱼溪误作玉溪",
+   "line": 44,
+   "t": 633.15,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "潜水广场",
+   "new": "浅水广场",
+   "level": "H",
+   "evidence": "10:44 白水洋浅水广场，浅误作潜",
+   "line": 45,
+   "t": 644.79,
+   "valid": true
+  }
+ ]
+}

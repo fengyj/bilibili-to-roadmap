@@ -1,0 +1,207 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "我口绕前",
+   "new": "我六库前",
+   "level": "L",
+   "evidence": "00:00 疑为六库，但语音差异较大，存疑",
+   "line": 1,
+   "t": 0.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "独克宗古城",
+   "new": "独克宗古城",
+   "level": "H",
+   "evidence": "01:36 字幕原文如此，标准写法一致，无需改",
+   "line": 7,
+   "t": 96.93,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "泉州不收门票",
+   "new": "全州不收门票",
+   "level": "H",
+   "evidence": "02:07 上下文为怒江全州免票，泉州为同音误写",
+   "line": 9,
+   "t": 127.07,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "从周降为村",
+   "new": "从州降为村",
+   "level": "H",
+   "evidence": "02:55 知子罗原为怒江州政府所在地，州误写为周",
+   "line": 12,
+   "t": 175.48,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "怒江匹河中学",
+   "new": "怒江匹河中学",
+   "level": "H",
+   "evidence": "03:26 匹河为地名，写法正确，无需改",
+   "line": 14,
+   "t": 206.57,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "一般是月亮",
+   "new": "一般是月亮",
+   "level": "L",
+   "evidence": "03:42 疑为石月亮景点名，但字幕作一般，存疑",
+   "line": 15,
+   "t": 222.29,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "登埂澡堂会",
+   "new": "登埂澡堂会",
+   "level": "H",
+   "evidence": "03:57 登埂澡堂会为怒江景点标准名，写法正确",
+   "line": 16,
+   "t": 237.15,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "普化寺",
+   "new": "普化寺",
+   "level": "H",
+   "evidence": "05:29 丙中洛藏传寺院标准名，写法正确",
+   "line": 22,
+   "t": 329.88,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "贡当神山",
+   "new": "贡当神山",
+   "level": "H",
+   "evidence": "06:01 标准景点名，写法正确",
+   "line": 24,
+   "t": 361.76,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "嘎瓦嘎普雪山",
+   "new": "嘎瓦嘎普雪山",
+   "level": "H",
+   "evidence": "06:31 怒江最高峰标准名，写法正确",
+   "line": 26,
+   "t": 391.51,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "露族文化",
+   "new": "怒族文化",
+   "level": "H",
+   "evidence": "06:48 上下文为怒族村子，露族为同音误写",
+   "line": 27,
+   "t": 408.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "与世隔局",
+   "new": "与世隔绝",
+   "level": "H",
+   "evidence": "07:19 成语隔绝误写为隔局",
+   "line": 29,
+   "t": 439.63,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "任安守",
+   "new": "任安守",
+   "level": "H",
+   "evidence": "08:11 法国传教士标准名，写法正确",
+   "line": 33,
+   "t": 491.76,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "查腊村",
+   "new": "查腊村",
+   "level": "H",
+   "evidence": "08:26 丙中洛村名标准写法，正确",
+   "line": 34,
+   "t": 506.78,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "普卡旺",
+   "new": "普卡旺",
+   "level": "H",
+   "evidence": "09:35 独龙江村名标准写法，正确",
+   "line": 39,
+   "t": 575.58,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "月亮大瀑布",
+   "new": "月亮大瀑布",
+   "level": "H",
+   "evidence": "09:48 独龙江瀑布标准名，正确",
+   "line": 40,
+   "t": 588.58,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "闻面",
+   "new": "纹面",
+   "level": "H",
+   "evidence": "10:03 独龙族纹面女风俗，闻面为同音误写",
+   "line": 41,
+   "t": 603.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "迪麻洛村",
+   "new": "迪麻洛村",
+   "level": "H",
+   "evidence": "10:25 村名标准写法，正确",
+   "line": 42,
+   "t": 625.71,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "阿鲁腊卡",
+   "new": "阿鲁腊卡",
+   "level": "H",
+   "evidence": "10:39 迪麻洛小寨名标准写法，正确",
+   "line": 43,
+   "t": 639.87,
+   "valid": false,
+   "reject_reason": "空或未变"
+  }
+ ]
+}

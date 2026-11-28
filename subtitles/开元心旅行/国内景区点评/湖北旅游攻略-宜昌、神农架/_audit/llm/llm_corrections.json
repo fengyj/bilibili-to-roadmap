@@ -1,0 +1,416 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "超级RAP玩",
+   "new": "超级IP",
+   "level": "H",
+   "evidence": "00:29 英文误判，上下文为自带流量的超级IP",
+   "line": 3,
+   "t": 29.66,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "接动",
+   "new": "激动",
+   "level": "H",
+   "evidence": "00:45 老同志看了容易激动",
+   "line": 4,
+   "t": 45.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "壮弯",
+   "new": "壮观",
+   "level": "H",
+   "evidence": "00:45 工程本身很壮观",
+   "line": 4,
+   "t": 45.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "秭归县城子",
+   "new": "秭归县橙子",
+   "level": "H",
+   "evidence": "01:10 秭归脐橙有名，漏字",
+   "line": 6,
+   "t": 70.78,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "从那个角度度看看",
+   "new": "从那个角度看看",
+   "level": "M",
+   "evidence": "01:10 多字重复",
+   "line": 6,
+   "t": 70.78,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "秭归归",
+   "new": "秭归",
+   "level": "M",
+   "evidence": "01:26 多字重复",
+   "line": 7,
+   "t": 86.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三峡、猴溪",
+   "new": "三峡猴溪",
+   "level": "H",
+   "evidence": "01:54 景点名三峡猴溪，顿号误插",
+   "line": 9,
+   "t": 114.71,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "苏家三夫子",
+   "new": "苏家三父子",
+   "level": "H",
+   "evidence": "02:09 苏洵苏轼苏辙三父子",
+   "line": 10,
+   "t": 129.97,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "人文里",
+   "new": "人文类",
+   "level": "M",
+   "evidence": "02:09 人文类景区",
+   "line": 10,
+   "t": 129.97,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三峡旅游",
+   "new": "三峡游轮",
+   "level": "H",
+   "evidence": "02:24 不坐三峡游轮玩全程",
+   "line": 11,
+   "t": 144.44,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五级双线城",
+   "new": "五级双线船闸",
+   "level": "M",
+   "evidence": "02:42 三峡五级双线船闸",
+   "line": 12,
+   "t": 162.4,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "水级区",
+   "new": "丰水期",
+   "level": "H",
+   "evidence": "02:42 哪个瀑布都有丰水期",
+   "line": 12,
+   "t": 162.4,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五a八",
+   "new": "五A吧",
+   "level": "M",
+   "evidence": "03:18 语气词误写",
+   "line": 14,
+   "t": 198.23,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "一个甘南半个",
+   "new": "一个甘南半个",
+   "level": "L",
+   "evidence": "03:34 语义不通，疑为人口对比表述",
+   "line": 15,
+   "t": 214.43,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "五爱",
+   "new": "五A",
+   "level": "H",
+   "evidence": "03:44 多处五A误写为五爱",
+   "line": 16,
+   "t": 224.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "新城景",
+   "new": "行程",
+   "level": "M",
+   "evidence": "03:44 做到行程里",
+   "line": 16,
+   "t": 224.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "游客诉",
+   "new": "游客投诉",
+   "level": "M",
+   "evidence": "03:44 漏字",
+   "line": 16,
+   "t": 224.51,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "南京湾大峡谷",
+   "new": "南津关大峡谷",
+   "level": "M",
+   "evidence": "04:01 宜昌景点南津关大峡谷",
+   "line": 17,
+   "t": 241.23,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "有点辛苦",
+   "new": "有点辛苦",
+   "level": "L",
+   "evidence": "04:01 疑为有点秀美/一般，语义不通",
+   "line": 17,
+   "t": 241.23,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "美团必推",
+   "new": "每团必推",
+   "level": "H",
+   "evidence": "04:21 与后文有团必推对应",
+   "line": 18,
+   "t": 261.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "奇山小山不高",
+   "new": "其实山不高",
+   "level": "M",
+   "evidence": "04:52 语义应为山不高",
+   "line": 20,
+   "t": 292.57,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "同一座山",
+   "new": "同一山脉",
+   "level": "M",
+   "evidence": "05:19 武陵山脉",
+   "line": 22,
+   "t": 319.21,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "一三二建",
+   "new": "一三二建",
+   "level": "L",
+   "evidence": "05:32 疑为景区板块编号，语义不明",
+   "line": 23,
+   "t": 332.67,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "西边",
+   "new": "溪边",
+   "level": "H",
+   "evidence": "05:32 溪边人家",
+   "line": 23,
+   "t": 332.67,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小气孔",
+   "new": "小七孔",
+   "level": "H",
+   "evidence": "05:32 贵州小七孔",
+   "line": 23,
+   "t": 332.67,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "龙进溪",
+   "new": "龙进溪",
+   "level": "L",
+   "evidence": "05:52 疑为龙津溪",
+   "line": 24,
+   "t": 352.37,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "主庭",
+   "new": "祖庭",
+   "level": "H",
+   "evidence": "06:32 天台宗祖庭",
+   "line": 27,
+   "t": 392.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "介于北宋",
+   "new": "建于北宋",
+   "level": "H",
+   "evidence": "06:32 建于北宋年间",
+   "line": 27,
+   "t": 392.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "观光客就不介意了",
+   "new": "观光客就不建议了",
+   "level": "M",
+   "evidence": "06:50 不建议去",
+   "line": 28,
+   "t": 410.72,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "绝迹",
+   "new": "绝技",
+   "level": "M",
+   "evidence": "07:06 道士算命是绝技",
+   "line": 29,
+   "t": 426.18,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "山个景区",
+   "new": "这个景区",
+   "level": "M",
+   "evidence": "07:06 多字/误写",
+   "line": 29,
+   "t": 426.18,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "y级景区",
+   "new": "5A级景区",
+   "level": "M",
+   "evidence": "08:54 神农架为5A",
+   "line": 37,
+   "t": 534.04,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "神农顶观、文山大酒、湖天、宴、神龙、祭坛、天生桥",
+   "new": "神农顶、大九湖、天燕、神农祭坛、天生桥",
+   "level": "M",
+   "evidence": "08:54 六大景点名断句错乱",
+   "line": 37,
+   "t": 534.04,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "天井票期",
+   "new": "联票",
+   "level": "L",
+   "evidence": "09:13 疑为联票/年票表述",
+   "line": 38,
+   "t": 553.39,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "宁波渔镇",
+   "new": "木鱼镇",
+   "level": "H",
+   "evidence": "09:13 木鱼镇",
+   "line": 38,
+   "t": 553.39,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "坪阡镇",
+   "new": "坪阡古镇",
+   "level": "M",
+   "evidence": "09:48 标准写法坪阡古镇",
+   "line": 40,
+   "t": 588.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "天燕",
+   "new": "天燕",
+   "level": "L",
+   "evidence": "10:13 疑为天燕景区，前后写法不一",
+   "line": 42,
+   "t": 613.39,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "千年古山",
+   "new": "千年古杉",
+   "level": "H",
+   "evidence": "10:38 神农祭坛千年古杉",
+   "line": 44,
+   "t": 638.04,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "伪景区",
+   "new": "大景区",
+   "level": "L",
+   "evidence": "11:16 疑为打包成一个大景区",
+   "line": 46,
+   "t": 676.17,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "天艳",
+   "new": "天燕",
+   "level": "H",
+   "evidence": "11:32 景区名天燕",
+   "line": 47,
+   "t": 692.2,
+   "valid": true
+  }
+ ]
+}

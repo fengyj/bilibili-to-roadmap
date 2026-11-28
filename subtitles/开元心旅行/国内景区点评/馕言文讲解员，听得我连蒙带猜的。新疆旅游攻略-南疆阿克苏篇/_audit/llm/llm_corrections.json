@@ -1,0 +1,111 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "克兹尼亚大峡谷",
+   "new": "克孜利亚大峡谷",
+   "level": "H",
+   "evidence": "00:44 烧录字幕作克孜利亚胜景/克孜利亚大峡谷",
+   "line": 4,
+   "t": 44.34,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "克兹瓦嘎哈烽燧",
+   "new": "克孜尔尕哈烽燧",
+   "level": "H",
+   "evidence": "01:14 标准名克孜尔尕哈烽燧，烧录字幕作克孜尔尕哈",
+   "line": 6,
+   "t": 74.78,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "克孜岛嘎哈风碎",
+   "new": "克孜尔尕哈烽燧",
+   "level": "H",
+   "evidence": "06:49 同指克孜尔尕哈烽燧，音近写错",
+   "line": 28,
+   "t": 409.45,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "托莫尔",
+   "new": "托木尔",
+   "level": "H",
+   "evidence": "07:34 标准名托木尔峰",
+   "line": 31,
+   "t": 454.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "托木尔峡谷",
+   "new": "托木尔大峡谷",
+   "level": "M",
+   "evidence": "07:34 前文作托木尔大峡谷，此处漏字",
+   "line": 31,
+   "t": 454.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "帕克勒克草原",
+   "new": "帕克勒克草原",
+   "level": "L",
+   "evidence": "08:06 烧录字幕作帕克勒克草原，存疑待核",
+   "line": 33,
+   "t": 486.48,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "沙雁洲",
+   "new": "沙雁洲",
+   "level": "L",
+   "evidence": "04:46 烧录字幕作沙雁洲，疑为沙雅洲，待核",
+   "line": 20,
+   "t": 286.72,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "139胡杨秘境",
+   "new": "139胡杨秘境",
+   "level": "L",
+   "evidence": "05:17 疑为139胡杨秘境公路，专名待核",
+   "line": 22,
+   "t": 317.67,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "囊言文",
+   "new": "馕言文",
+   "level": "H",
+   "evidence": "06:34 标题及标准写法为馕言文",
+   "line": 27,
+   "t": 394.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大馕城",
+   "new": "大馕城",
+   "level": "L",
+   "evidence": "04:09 烧录字幕作大馕城，疑为库车大馕城，待核",
+   "line": 18,
+   "t": 249.02,
+   "valid": false,
+   "reject_reason": "空或未变"
+  }
+ ]
+}

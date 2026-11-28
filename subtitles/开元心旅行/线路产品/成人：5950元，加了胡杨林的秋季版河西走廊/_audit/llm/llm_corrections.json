@@ -1,0 +1,447 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "烧人标准团",
+   "new": "散人标准团",
+   "level": "L",
+   "evidence": "00:00 疑为散客拼团表述，语音不清",
+   "line": 1,
+   "t": 0.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "满韶民成人风团",
+   "new": "",
+   "level": "L",
+   "evidence": "00:00 整段疑为ASR误判，无法确定原词",
+   "line": 1,
+   "t": 0.55,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "张义",
+   "new": "张掖",
+   "level": "H",
+   "evidence": "00:14 河西四郡为武威张掖酒泉敦煌",
+   "line": 2,
+   "t": 14.37,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "无乐牛肉面",
+   "new": "吾穆勒牛肉面",
+   "level": "H",
+   "evidence": "00:43 烧录字幕作吾穆勒牛肉面",
+   "line": 4,
+   "t": 43.38,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "金阳老师",
+   "new": "精讲老师",
+   "level": "M",
+   "evidence": "01:10 上下文多次出现精讲老师",
+   "line": 6,
+   "t": 70.02,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三大保重宝",
+   "new": "三大镇馆之宝",
+   "level": "M",
+   "evidence": "01:24 近音误写",
+   "line": 7,
+   "t": 84.8,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "铜本马",
+   "new": "铜奔马",
+   "level": "H",
+   "evidence": "01:24 马踏飞燕即铜奔马",
+   "line": 7,
+   "t": 84.8,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "意识图",
+   "new": "驿使图",
+   "level": "H",
+   "evidence": "01:51 中国邮政驿使图",
+   "line": 9,
+   "t": 111.92,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "金奖老师",
+   "new": "精讲老师",
+   "level": "M",
+   "evidence": "01:51 同前文精讲老师",
+   "line": 9,
+   "t": 111.92,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "天地山石",
+   "new": "天梯山石窟",
+   "level": "H",
+   "evidence": "02:07 烧录字幕为天梯山石窟",
+   "line": 10,
+   "t": 127.08,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "一佛两地子",
+   "new": "一佛两弟子",
+   "level": "H",
+   "evidence": "02:21 大佛造像组合",
+   "line": 11,
+   "t": 141.82,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "百梁",
+   "new": "北凉",
+   "level": "H",
+   "evidence": "02:36 天梯山石窟为北凉开凿",
+   "line": 12,
+   "t": 156.08,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "扬州模式",
+   "new": "凉州模式",
+   "level": "H",
+   "evidence": "02:36 烧录字幕作凉州模式",
+   "line": 12,
+   "t": 156.08,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "公园三六六",
+   "new": "公元366年",
+   "level": "H",
+   "evidence": "02:50 莫高窟开凿年代",
+   "line": 13,
+   "t": 170.96,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "乐敦和尚",
+   "new": "乐僔和尚",
+   "level": "H",
+   "evidence": "02:50 莫高窟开凿者乐僔",
+   "line": 13,
+   "t": 170.96,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "马达飞燕",
+   "new": "马踏飞燕",
+   "level": "H",
+   "evidence": "03:05 铜奔马别称",
+   "line": 14,
+   "t": 185.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "武功君威",
+   "new": "武威",
+   "level": "M",
+   "evidence": "03:19 疑为酒店名误听",
+   "line": 15,
+   "t": 199.8,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "天马名珠酒店",
+   "new": "天马明珠酒店",
+   "level": "M",
+   "evidence": "03:19 近音误写",
+   "line": 15,
+   "t": 199.8,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "奇成寺传",
+   "new": "",
+   "level": "L",
+   "evidence": "03:19 疑为ASR垃圾串，无法确定",
+   "line": 15,
+   "t": 199.8,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "牛海之草原",
+   "new": "",
+   "level": "L",
+   "evidence": "03:19 疑为草原名误听",
+   "line": 15,
+   "t": 199.8,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "小洞景区",
+   "new": "小众景区",
+   "level": "H",
+   "evidence": "03:50 上下文为知名度不大的小众景区",
+   "line": 17,
+   "t": 230.36,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "青干",
+   "new": "青甘",
+   "level": "H",
+   "evidence": "04:01 青甘环线常用表述",
+   "line": 18,
+   "t": 241.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "二幺五四",
+   "new": "二一五四",
+   "level": "M",
+   "evidence": "04:30 观景台顺序编号",
+   "line": 20,
+   "t": 270.38,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小熬金",
+   "new": "",
+   "level": "L",
+   "evidence": "04:30 疑为开胃小菜形容，无法确定",
+   "line": 20,
+   "t": 270.38,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "张裕瑞士酒店",
+   "new": "张掖瑞士酒店",
+   "level": "M",
+   "evidence": "04:46 张掖酒店名",
+   "line": 21,
+   "t": 286.66,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "同级杯酒店",
+   "new": "同级备选酒店",
+   "level": "M",
+   "evidence": "05:01 近音误写",
+   "line": 22,
+   "t": 301.14,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "玄权制",
+   "new": "悬泉置",
+   "level": "H",
+   "evidence": "06:13 汉代驿站悬泉置",
+   "line": 27,
+   "t": 373.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "简读",
+   "new": "简牍",
+   "level": "H",
+   "evidence": "06:28 汉代简牍",
+   "line": 28,
+   "t": 388.11,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "玄玄制",
+   "new": "悬泉置",
+   "level": "H",
+   "evidence": "06:41 同前",
+   "line": 29,
+   "t": 401.47,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "区六娃",
+   "new": "",
+   "level": "L",
+   "evidence": "06:41 疑为ASR垃圾串",
+   "line": 29,
+   "t": 401.47,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "杨解",
+   "new": "讲解",
+   "level": "M",
+   "evidence": "07:10 VIP专门讲解",
+   "line": 31,
+   "t": 430.23,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "找到打匈奴",
+   "new": "找到打匈奴",
+   "level": "L",
+   "evidence": "07:42 疑为找打匈奴的感觉，语义存疑",
+   "line": 33,
+   "t": 462.13,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "傍合唱",
+   "new": "傍晚上山",
+   "level": "L",
+   "evidence": "07:55 疑为傍晚看日落合唱",
+   "line": 34,
+   "t": 475.77,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "四传",
+   "new": "四钻",
+   "level": "M",
+   "evidence": "08:23 酒店星级表述",
+   "line": 36,
+   "t": 503.74,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "硬中印",
+   "new": "硬重头",
+   "level": "L",
+   "evidence": "08:23 疑为重头戏",
+   "line": 36,
+   "t": 503.74,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "湘菜说",
+   "new": "",
+   "level": "L",
+   "evidence": "09:08 疑为ASR误判",
+   "line": 39,
+   "t": 548.2,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "河河走走线",
+   "new": "河西走廊线",
+   "level": "M",
+   "evidence": "09:31 同前文线路名",
+   "line": 41,
+   "t": 571.3,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "青青环线",
+   "new": "青甘环线",
+   "level": "H",
+   "evidence": "09:31 青甘环线",
+   "line": 41,
+   "t": 571.3,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "观心活动",
+   "new": "观星活动",
+   "level": "H",
+   "evidence": "09:31 沙漠营地观星",
+   "line": 41,
+   "t": 571.3,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "关心",
+   "new": "观星",
+   "level": "H",
+   "evidence": "09:44 同前观星",
+   "line": 42,
+   "t": 584.73,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "费店",
+   "new": "费用",
+   "level": "M",
+   "evidence": "09:44 近音误写",
+   "line": 42,
+   "t": 584.73,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "闲程四转",
+   "new": "行程四钻",
+   "level": "M",
+   "evidence": "09:59 行程酒店四钻",
+   "line": 43,
+   "t": 599.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "带手抓羊肉",
+   "new": "",
+   "level": "L",
+   "evidence": "09:59 疑为含手抓羊肉的晚餐",
+   "line": 43,
+   "t": 599.05,
+   "valid": false,
+   "reject_reason": "空或未变"
+  }
+ ]
+}

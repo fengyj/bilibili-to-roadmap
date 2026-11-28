@@ -1,0 +1,14 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "九鼎",
+   "new": "九顶",
+   "level": "H",
+   "line": 16,
+   "t": 200.63,
+   "evidence": "OCR@199.6s 画面写着「九顶培中华民族欢乐园 | 狂欢节」",
+   "valid": true
+  }
+ ]
+}

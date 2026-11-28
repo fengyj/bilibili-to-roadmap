@@ -1,0 +1,12 @@
+{"rule": "approx2", "from": "两三", "to": "2-3"}
+{"rule": "big", "from": "五千三百三", "to": "5330"}
+{"rule": "big", "from": "五千四百三", "to": "5430"}
+{"rule": "big", "from": "五千二百六", "to": "5260"}
+{"rule": "big", "from": "五千三", "to": "5300"}
+{"rule": "md", "from": "九月十二号", "to": "9月12号"}
+{"rule": "hundred", "from": "两百", "to": "200"}
+{"rule": "time", "from": "六点", "to": "6点"}
+{"rule": "big", "from": "五千二百六", "to": "5260"}
+{"rule": "big", "from": "五千三百六四", "to": "5346"}
+{"rule": "big", "from": "五千三百三", "to": "5330"}
+{"rule": "big", "from": "五千四百三", "to": "5430"}

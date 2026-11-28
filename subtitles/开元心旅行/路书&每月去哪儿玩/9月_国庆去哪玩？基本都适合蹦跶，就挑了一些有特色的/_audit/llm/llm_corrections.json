@@ -1,0 +1,515 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "不算画",
+   "new": "不算话",
+   "level": "H",
+   "evidence": "00:14 固定说法“立秋都不算话”",
+   "line": 2,
+   "t": 14.83,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "沃尔道嘎",
+   "new": "莫尔道嘎",
+   "level": "H",
+   "evidence": "00:43 呼伦贝尔标志性森林公园",
+   "line": 4,
+   "t": 43.7,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "鄂本纳湿地",
+   "new": "额尔古纳湿地",
+   "level": "H",
+   "evidence": "00:57 呼伦贝尔著名湿地",
+   "line": 5,
+   "t": 57.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "二三属属内蒙蒙古的兴安蒙",
+   "new": "阿尔山属于内蒙的兴安盟",
+   "level": "M",
+   "evidence": "01:48 阿尔山属兴安盟，ASR重复错乱",
+   "line": 9,
+   "t": 108.54,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "中半段",
+   "new": "中段",
+   "level": "M",
+   "evidence": "01:48 大兴安岭中段",
+   "line": 9,
+   "t": 108.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "天池头峰岭",
+   "new": "天池驼峰岭",
+   "level": "M",
+   "evidence": "02:11 阿尔山景点驼峰岭天池",
+   "line": 11,
+   "t": 131.36,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "石塘岭",
+   "new": "石塘林",
+   "level": "H",
+   "evidence": "02:11 阿尔山火山熔岩台地石塘林",
+   "line": 11,
+   "t": 131.36,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三台峡",
+   "new": "三潭峡",
+   "level": "H",
+   "evidence": "02:11 阿尔山景点三潭峡",
+   "line": 11,
+   "t": 131.36,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "俄济大",
+   "new": "额济纳",
+   "level": "H",
+   "evidence": "02:37 胡杨林代名词额济纳",
+   "line": 13,
+   "t": 157.85,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "阿拉塞盟",
+   "new": "阿拉善盟",
+   "level": "H",
+   "evidence": "02:37 额济纳属阿拉善盟",
+   "line": 13,
+   "t": 157.85,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "乌兰不统",
+   "new": "乌兰布统",
+   "level": "H",
+   "evidence": "02:51 内蒙著名秋景地乌兰布统",
+   "line": 14,
+   "t": 171.63,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小溪、甘岭",
+   "new": "小兴安岭",
+   "level": "H",
+   "evidence": "03:15 伊春属小兴安岭腹地",
+   "line": 16,
+   "t": 195.29,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "汤漠河临海其石",
+   "new": "汤旺河林海奇石",
+   "level": "M",
+   "evidence": "03:15 伊春汤旺河林海奇石景区",
+   "line": 16,
+   "t": 195.29,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "武林森林公园",
+   "new": "五营森林公园",
+   "level": "M",
+   "evidence": "03:52 伊春五营国家森林公园",
+   "line": 19,
+   "t": 232.91,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "金山路苑",
+   "new": "金山鹿苑",
+   "level": "H",
+   "evidence": "03:52 伊春金山鹿苑",
+   "line": 19,
+   "t": 232.91,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "毛兰沟",
+   "new": "茅兰沟",
+   "level": "H",
+   "evidence": "03:52 伊春茅兰沟景区",
+   "line": 19,
+   "t": 232.91,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "一春",
+   "new": "伊春",
+   "level": "H",
+   "evidence": "04:22 与长白山秋景同步指伊春",
+   "line": 21,
+   "t": 262.16,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "辽溪",
+   "new": "辽宁",
+   "level": "H",
+   "evidence": "04:51 黑吉辽并列，指辽宁本溪",
+   "line": 23,
+   "t": 291.63,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "赏风地",
+   "new": "赏枫地",
+   "level": "H",
+   "evidence": "04:51 本溪红叶赏枫",
+   "line": 23,
+   "t": 291.63,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "盘锦的红海滩廊道",
+   "new": "盘锦红海滩廊道",
+   "level": "H",
+   "evidence": "05:21 盘锦红海滩",
+   "line": 25,
+   "t": 321.43,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "看搜所",
+   "new": "看心情",
+   "level": "L",
+   "evidence": "05:37 与后文“看心情”呼应存疑",
+   "line": 26,
+   "t": 337.93,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "库尔德林",
+   "new": "库尔德宁",
+   "level": "M",
+   "evidence": "07:06 伊犁库尔德宁",
+   "line": 32,
+   "t": 426.12,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "拱乃寺河谷",
+   "new": "巩乃斯河谷",
+   "level": "H",
+   "evidence": "07:06 伊犁巩乃斯河谷",
+   "line": 32,
+   "t": 426.12,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "灵芝",
+   "new": "林芝",
+   "level": "H",
+   "evidence": "07:20 西藏林芝",
+   "line": 33,
+   "t": 440.99,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "新错",
+   "new": "新措",
+   "level": "H",
+   "evidence": "07:20 林芝新措",
+   "line": 33,
+   "t": 440.99,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "南夷沟",
+   "new": "南伊沟",
+   "level": "H",
+   "evidence": "07:20 林芝南伊沟",
+   "line": 33,
+   "t": 440.99,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "78年",
+   "new": "近几年",
+   "level": "L",
+   "evidence": "07:37 疑为“这几年”",
+   "line": 34,
+   "t": 457.91,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "小溪、孔",
+   "new": "小七孔",
+   "level": "M",
+   "evidence": "08:09 贵州小七孔",
+   "line": 36,
+   "t": 489.09,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "喀什特锥状",
+   "new": "喀斯特锥状",
+   "level": "H",
+   "evidence": "08:24 万峰林喀斯特地貌",
+   "line": 37,
+   "t": 504.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "西南奇盛",
+   "new": "西南奇胜",
+   "level": "H",
+   "evidence": "08:24 徐霞客称万峰林为西南奇胜",
+   "line": 37,
+   "t": 504.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "长安夏阁加绑",
+   "new": "加榜梯田",
+   "level": "L",
+   "evidence": "09:00 贵州加榜梯田，前段存疑",
+   "line": 39,
+   "t": 540.18,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "比加沙苗寨",
+   "new": "岜沙苗寨",
+   "level": "H",
+   "evidence": "09:00 贵州岜沙苗寨",
+   "line": 39,
+   "t": 540.18,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "河量塞丘",
+   "new": "禾晾晒秋",
+   "level": "M",
+   "evidence": "09:34 岜沙晒秋，疑为禾晾",
+   "line": 41,
+   "t": 574.46,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "赛丘",
+   "new": "晒秋",
+   "level": "H",
+   "evidence": "09:34 婺源晒秋",
+   "line": 41,
+   "t": 574.46,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "阿西里奇韭菜坪",
+   "new": "阿西里西韭菜坪",
+   "level": "H",
+   "evidence": "09:49 毕节阿西里西韭菜坪",
+   "line": 42,
+   "t": 589.51,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "大韭菜瓶",
+   "new": "大韭菜坪",
+   "level": "H",
+   "evidence": "10:00 韭菜坪",
+   "line": 43,
+   "t": 600.43,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小韭菜瓶",
+   "new": "小韭菜坪",
+   "level": "H",
+   "evidence": "10:00 韭菜坪",
+   "line": 43,
+   "t": 600.43,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "龙集梯田",
+   "new": "龙脊梯田",
+   "level": "H",
+   "evidence": "10:24 桂林龙脊梯田",
+   "line": 45,
+   "t": 624.9,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "隆集梯田",
+   "new": "龙脊梯田",
+   "level": "H",
+   "evidence": "10:42 桂林龙脊梯田",
+   "line": 46,
+   "t": 642.36,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "扬低烟雨",
+   "new": "杨堤烟雨",
+   "level": "H",
+   "evidence": "10:56 漓江杨堤烟雨",
+   "line": 47,
+   "t": 656.58,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "浪池仙境",
+   "new": "浪石仙境",
+   "level": "M",
+   "evidence": "10:56 漓江浪石仙境",
+   "line": 47,
+   "t": 656.58,
+   "valid": false,
+   "reject_reason": "old 不在字幕里"
+  },
+  {
+   "op": "replace",
+   "old": "九马华山",
+   "new": "九马画山",
+   "level": "H",
+   "evidence": "10:56 漓江九马画山",
+   "line": 47,
+   "t": 656.58,
+   "valid": false,
+   "reject_reason": "old 不在字幕里"
+  },
+  {
+   "op": "replace",
+   "old": "川游大丽江",
+   "new": "船游大漓江",
+   "level": "H",
+   "evidence": "10:56 漓江游览方式",
+   "line": 47,
+   "t": 656.58,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "玉龙河",
+   "new": "遇龙河",
+   "level": "H",
+   "evidence": "11:12 阳朔遇龙河漂流",
+   "line": 48,
+   "t": 672.91,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "蓟马综河段",
+   "new": "骥马古河段",
+   "level": "L",
+   "evidence": "11:42 遇龙河漂流河段名存疑",
+   "line": 50,
+   "t": 702.35,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "白头进猴",
+   "new": "白头叶猴",
+   "level": "H",
+   "evidence": "12:15 崇左白头叶猴保护区",
+   "line": 53,
+   "t": 735.16,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "白头界猴",
+   "new": "白头叶猴",
+   "level": "H",
+   "evidence": "12:15 崇左白头叶猴",
+   "line": 53,
+   "t": 735.16,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "名仕田园",
+   "new": "明仕田园",
+   "level": "H",
+   "evidence": "12:29 崇左明仕田园",
+   "line": 54,
+   "t": 749.34,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "青钢环线",
+   "new": "青甘环线",
+   "level": "H",
+   "evidence": "12:44 青海甘肃大环线",
+   "line": 55,
+   "t": 764.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "丹霞、季貌",
+   "new": "丹霞地貌",
+   "level": "H",
+   "evidence": "12:44 张掖丹霞地貌",
+   "line": 55,
+   "t": 764.14,
+   "valid": true
+  }
+ ]
+}

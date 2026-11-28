@@ -1,0 +1,2 @@
+{"op": "replace-row-span", "line": 16, "t": 225.72, "old": "做", "new": "坐", "level": "H", "valid": true, "evidence": "hardsub@228s「需要坐冲浪车进酒店营地」", "applied_at": 16, "occurrences": 1}
+{"op": "replace-row-span", "line": 38, "t": 556.4, "old": "美味", "new": "每位", "level": "H", "valid": true, "evidence": "hardsub@561s「沙漠那晚是138元每位的沙漠小火锅」", "applied_at": 38, "occurrences": 1}

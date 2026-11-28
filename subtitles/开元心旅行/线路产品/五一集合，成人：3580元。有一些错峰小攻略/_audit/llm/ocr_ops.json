@@ -1,0 +1,14 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "人风团",
+   "new": "人封团",
+   "level": "H",
+   "line": 1,
+   "t": 0.15,
+   "evidence": "OCR@1.6s 画面写着「梦回 | 盛世长安 | Seau/ifulmemak | 精品团 5天4晚 | 」",
+   "valid": true
+  }
+ ]
+}

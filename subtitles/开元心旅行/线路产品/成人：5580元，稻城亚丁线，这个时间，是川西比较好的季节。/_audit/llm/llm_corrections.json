@@ -1,0 +1,456 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "梦想节",
+   "new": "梦想级",
+   "level": "H",
+   "evidence": "00:00 烧录字幕作梦想级",
+   "line": 1,
+   "t": 0.49,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "骚人",
+   "new": "12人",
+   "level": "H",
+   "evidence": "00:00 烧录字幕作12人精品团",
+   "line": 1,
+   "t": 0.49,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "梦想集",
+   "new": "梦想级",
+   "level": "H",
+   "evidence": "00:00 同音误写，烧录字幕为梦想级",
+   "line": 1,
+   "t": 0.49,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "观光力",
+   "new": "观光类",
+   "level": "H",
+   "evidence": "00:30 烧录字幕作观光类",
+   "line": 3,
+   "t": 30.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "幻花锦城",
+   "new": "花锦城",
+   "level": "H",
+   "evidence": "00:44 烧录字幕作花锦城酒店",
+   "line": 4,
+   "t": 44.17,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "新城四段",
+   "new": "携程4钻",
+   "level": "H",
+   "evidence": "00:44 烧录字幕作携程4钻",
+   "line": 4,
+   "t": 44.17,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "去城",
+   "new": "去程",
+   "level": "H",
+   "evidence": "00:58 同音误写",
+   "line": 5,
+   "t": 58.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "亚拉雪山",
+   "new": "雅拉雪山",
+   "level": "H",
+   "evidence": "00:58 标准写法雅拉雪山",
+   "line": 5,
+   "t": 58.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "青岛",
+   "new": "青绕",
+   "level": "H",
+   "evidence": "00:58 烧录字幕作青绕",
+   "line": 5,
+   "t": 58.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四段",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "01:32 酒店钻级，同音误写",
+   "line": 7,
+   "t": 92.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "黑青科庄园",
+   "new": "黑青稞庄园",
+   "level": "H",
+   "evidence": "01:32 烧录字幕作黑青稞庄园",
+   "line": 7,
+   "t": 92.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "鱼子溪",
+   "new": "鱼子西",
+   "level": "H",
+   "evidence": "01:32 烧录字幕作鱼子西",
+   "line": 7,
+   "t": 92.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "某音某素",
+   "new": "某音某书",
+   "level": "H",
+   "evidence": "01:32 烧录字幕作某音某书",
+   "line": 7,
+   "t": 92.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "贾格坝",
+   "new": "甲根坝",
+   "level": "H",
+   "evidence": "02:08 烧录字幕作甲根坝",
+   "line": 10,
+   "t": 128.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "盛世景区",
+   "new": "胜似景区",
+   "level": "H",
+   "evidence": "02:23 烧录字幕作胜似景区",
+   "line": 11,
+   "t": 143.3,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "独让村",
+   "new": "夺让村",
+   "level": "H",
+   "evidence": "02:23 烧录字幕作夺让村",
+   "line": 11,
+   "t": 143.3,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "海之",
+   "new": "海子",
+   "level": "H",
+   "evidence": "02:42 烧录字幕作海子",
+   "line": 12,
+   "t": 162.49,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "常规塘",
+   "new": "常规团",
+   "level": "H",
+   "evidence": "02:42 烧录字幕作常规团",
+   "line": 12,
+   "t": 162.49,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "静逸",
+   "new": "静谧",
+   "level": "H",
+   "evidence": "02:42 烧录字幕作静谧",
+   "line": 12,
+   "t": 162.49,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "环湖青",
+   "new": "环湖轻",
+   "level": "H",
+   "evidence": "02:57 轻徒步，同音误写",
+   "line": 13,
+   "t": 177.71,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "路在观景民宿",
+   "new": "鹿寨观景民宿",
+   "level": "H",
+   "evidence": "03:11 烧录字幕作鹿寨观景民宿",
+   "line": 14,
+   "t": 191.04,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "斜程两段",
+   "new": "携程两钻",
+   "level": "H",
+   "evidence": "03:11 烧录字幕作携程两钻",
+   "line": 14,
+   "t": 191.04,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "定的池",
+   "new": "订得迟",
+   "level": "M",
+   "evidence": "03:11 疑为订得迟会调到附近民宿",
+   "line": 14,
+   "t": 191.04,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "世界高层理塘",
+   "new": "世界高城理塘",
+   "level": "H",
+   "evidence": "03:41 理塘称世界高城",
+   "line": 16,
+   "t": 221.16,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "千湖藏",
+   "new": "千户藏",
+   "level": "H",
+   "evidence": "03:41 烧录字幕作千户藏寨",
+   "line": 16,
+   "t": 221.16,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "乐通古镇",
+   "new": "勒通古镇",
+   "level": "H",
+   "evidence": "03:41 理塘勒通古镇",
+   "line": 16,
+   "t": 221.16,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "长江嘉措牌",
+   "new": "仓央嘉措牌",
+   "level": "H",
+   "evidence": "03:56 勒通古镇主打仓央嘉措",
+   "line": 17,
+   "t": 236.57,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "礼塘",
+   "new": "理塘",
+   "level": "H",
+   "evidence": "03:56 同音误写",
+   "line": 17,
+   "t": 236.57,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "海之山",
+   "new": "海子山",
+   "level": "H",
+   "evidence": "04:10 标准写法海子山",
+   "line": 18,
+   "t": 250.97,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五转",
+   "new": "五钻",
+   "level": "H",
+   "evidence": "04:26 酒店钻级",
+   "line": 19,
+   "t": 266.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四转",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "04:26 酒店钻级",
+   "line": 19,
+   "t": 266.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "王大街",
+   "new": "往大街",
+   "level": "M",
+   "evidence": "04:50 疑为往亚丁景区方向",
+   "line": 21,
+   "t": 290.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "层立体景",
+   "new": "层次立体",
+   "level": "M",
+   "evidence": "04:50 疑为层次立体",
+   "line": 21,
+   "t": 290.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "珍珠海",
+   "new": "珍珠海",
+   "level": "H",
+   "evidence": "04:50 标准写法珍珠海",
+   "line": 21,
+   "t": 290.26,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "摩凡新城",
+   "new": "摩梵星辰",
+   "level": "M",
+   "evidence": "05:22 亚丁村酒店名，疑为摩梵星辰",
+   "line": 23,
+   "t": 322.58,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "皇教寺庙",
+   "new": "黄教寺庙",
+   "level": "H",
+   "evidence": "05:37 格鲁派即黄教",
+   "line": 24,
+   "t": 337.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "鹿茸牛场",
+   "new": "洛绒牛场",
+   "level": "H",
+   "evidence": "05:52 标准写法洛绒牛场",
+   "line": 25,
+   "t": 352.18,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五十海",
+   "new": "五色海",
+   "level": "H",
+   "evidence": "05:52 标准写法五色海",
+   "line": 25,
+   "t": 352.18,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "牛连海",
+   "new": "牛奶海",
+   "level": "H",
+   "evidence": "05:52 标准写法牛奶海",
+   "line": 25,
+   "t": 352.18,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "杀虫剂式",
+   "new": "按压式",
+   "level": "M",
+   "evidence": "06:21 疑为按压式氧气瓶",
+   "line": 27,
+   "t": 381.27,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "雅江线",
+   "new": "雅江县",
+   "level": "H",
+   "evidence": "06:35 雅江县，同音误写",
+   "line": 28,
+   "t": 395.69,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "加荣新城",
+   "new": "嘉绒新城",
+   "level": "M",
+   "evidence": "06:51 疑为嘉绒新城酒店",
+   "line": 29,
+   "t": 411.52,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "二转",
+   "new": "二钻",
+   "level": "H",
+   "evidence": "07:07 酒店钻级",
+   "line": 30,
+   "t": 427.66,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "贾庚坝",
+   "new": "甲根坝",
+   "level": "H",
+   "evidence": "07:38 标准写法甲根坝",
+   "line": 32,
+   "t": 458.69,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "成真价",
+   "new": "成人价",
+   "level": "H",
+   "evidence": "07:38 同音误写",
+   "line": 32,
+   "t": 458.69,
+   "valid": true
+  }
+ ]
+}

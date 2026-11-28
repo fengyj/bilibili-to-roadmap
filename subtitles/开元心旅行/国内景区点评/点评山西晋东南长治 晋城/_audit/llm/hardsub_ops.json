@@ -1,0 +1,44 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 6,
+   "t": 67.71,
+   "old": "坐",
+   "new": "做",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@68s「有索道的最多做半程」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 15,
+   "t": 194.98,
+   "old": "他",
+   "new": "它",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@203s「其它大多都是」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 19,
+   "t": 255.65,
+   "old": "它",
+   "new": "他",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@271s「你问他几个古建类的问题」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 26,
+   "t": 384.07,
+   "old": "政时",
+   "new": "正史",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@398s「封建正史笔下」"
+  }
+ ]
+}

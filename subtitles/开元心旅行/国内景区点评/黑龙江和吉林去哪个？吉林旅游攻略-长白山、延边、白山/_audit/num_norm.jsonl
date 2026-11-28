@@ -1,0 +1,7 @@
+{"rule": "hundred", "from": "三百六十", "to": "360"}
+{"rule": "pct", "from": "百分之五十二", "to": "52%"}
+{"rule": "year", "from": "一九六二年", "to": "1962年"}
+{"rule": "approx_duo", "from": "一千四百多", "to": "1400多"}
+{"rule": "approx2", "from": "两三", "to": "2-3"}
+{"rule": "hundred", "from": "一百", "to": "100"}
+{"rule": "hundred", "from": "三百六十", "to": "360"}

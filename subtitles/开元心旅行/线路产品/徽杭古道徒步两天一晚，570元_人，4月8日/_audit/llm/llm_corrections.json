@@ -1,0 +1,145 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "鸡西县",
+   "new": "绩溪县",
+   "level": "H",
+   "evidence": "00:16 上下文为安徽绩溪县，烧录字幕亦作绩溪县",
+   "line": 2,
+   "t": 16.5,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "鸡西县",
+   "new": "绩溪县",
+   "level": "H",
+   "evidence": "00:33 同上，安徽绩溪县",
+   "line": 3,
+   "t": 33.24,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "鸡溪县",
+   "new": "绩溪县",
+   "level": "H",
+   "evidence": "01:49 同上，安徽绩溪县",
+   "line": 8,
+   "t": 109.47,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "于川村",
+   "new": "鱼川村",
+   "level": "H",
+   "evidence": "01:49 徽杭古道入口为鱼川村，烧录字幕作鱼川村",
+   "line": 8,
+   "t": 109.47,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "下血糖",
+   "new": "下雪堂",
+   "level": "H",
+   "evidence": "02:09 上下文住宿点即下雪堂，同音误写",
+   "line": 9,
+   "t": 129.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "郑川",
+   "new": "正穿",
+   "level": "H",
+   "evidence": "01:34 上下文正穿/反穿对比，同音误写",
+   "line": 7,
+   "t": 94.45,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "郑川",
+   "new": "正穿",
+   "level": "H",
+   "evidence": "01:34 同上，从安徽进杭州出即正穿",
+   "line": 7,
+   "t": 94.45,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "镇川",
+   "new": "正穿",
+   "level": "H",
+   "evidence": "03:20 上下文从安徽正穿的乐趣，同音误写",
+   "line": 14,
+   "t": 200.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "像蓝天凹",
+   "new": "向蓝天凹",
+   "level": "H",
+   "evidence": "03:04 向蓝天凹进军，同音误写",
+   "line": 13,
+   "t": 184.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "撒个眼",
+   "new": "撒个野",
+   "level": "M",
+   "evidence": "00:50 烧录字幕作发个疯撒个野",
+   "line": 4,
+   "t": 50.04,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "形成辛苦",
+   "new": "行程辛苦",
+   "level": "M",
+   "evidence": "00:00 上下文讲行程强度，同音误写",
+   "line": 1,
+   "t": 0.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "疫行",
+   "new": "疫情",
+   "level": "M",
+   "evidence": "00:50 烧录字幕作疫情也耗了三年",
+   "line": 4,
+   "t": 50.04,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "空归正传",
+   "new": "言归正传",
+   "level": "M",
+   "evidence": "01:03 成语言归正传，同音误写",
+   "line": 5,
+   "t": 63.72,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "没心思想",
+   "new": "没心思想",
+   "level": "L",
+   "evidence": "02:54 语义可疑，疑为没心思/没信号之类，暂不硬改",
+   "line": 12,
+   "t": 174.7,
+   "valid": false,
+   "reject_reason": "空或未变"
+  }
+ ]
+}

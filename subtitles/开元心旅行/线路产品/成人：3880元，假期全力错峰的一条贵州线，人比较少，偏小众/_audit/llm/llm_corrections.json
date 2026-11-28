@@ -1,0 +1,307 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "墨黑区",
+   "new": "摸黑去",
+   "level": "H",
+   "evidence": "00:00 烧录字幕为摸黑去",
+   "line": 1,
+   "t": 0.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "爬高上街",
+   "new": "爬高上低",
+   "level": "H",
+   "evidence": "00:00 烧录字幕为爬高上低",
+   "line": 1,
+   "t": 0.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小气孔",
+   "new": "小七孔",
+   "level": "H",
+   "evidence": "00:32 标准写法小七孔",
+   "line": 4,
+   "t": 32.32,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "铜鼓荡",
+   "new": "铜鼓荡",
+   "level": "L",
+   "evidence": "00:32 疑似地名，烧录字幕同形，暂不改",
+   "line": 4,
+   "t": 32.32,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "巴陵河大桥",
+   "new": "坝陵河大桥",
+   "level": "H",
+   "evidence": "00:32 标准写法坝陵河大桥",
+   "line": 4,
+   "t": 32.32,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "汇庭酒店",
+   "new": "惠庭酒店",
+   "level": "H",
+   "evidence": "01:18 希尔顿惠庭酒店",
+   "line": 7,
+   "t": 78.49,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四转",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "01:18 携程四钻",
+   "line": 7,
+   "t": 78.49,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "通过当彩线",
+   "new": "铜鼓荡踩线",
+   "level": "H",
+   "evidence": "01:48 烧录字幕为铜鼓荡踩线",
+   "line": 9,
+   "t": 108.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "扁平产品",
+   "new": "扁平足产品",
+   "level": "H",
+   "evidence": "01:48 烧录字幕为扁平足产品经理",
+   "line": 9,
+   "t": 108.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四区区角并用",
+   "new": "四驱手脚并用",
+   "level": "H",
+   "evidence": "02:03 烧录字幕为四驱手脚并用",
+   "line": 10,
+   "t": 123.42,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "巴林河大桥",
+   "new": "坝陵河大桥",
+   "level": "H",
+   "evidence": "03:08 标准写法坝陵河大桥",
+   "line": 15,
+   "t": 188.89,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "第无三尺平",
+   "new": "地无三尺平",
+   "level": "H",
+   "evidence": "03:08 贵州地无三尺平",
+   "line": 15,
+   "t": 188.89,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "马林河大桥",
+   "new": "坝陵河大桥",
+   "level": "H",
+   "evidence": "03:23 同一桥名前后不一致",
+   "line": 16,
+   "t": 203.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "西城四段",
+   "new": "携程四钻",
+   "level": "H",
+   "evidence": "03:38 携程四钻",
+   "line": 17,
+   "t": 218.83,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "丰围酒店",
+   "new": "丰玮酒店",
+   "level": "M",
+   "evidence": "03:38 黄果树丰玮酒店",
+   "line": 17,
+   "t": 218.83,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "两个",
+   "new": "那个",
+   "level": "M",
+   "evidence": "04:27 顶宽105米，疑为那个",
+   "line": 20,
+   "t": 267.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "主机",
+   "new": "主题",
+   "level": "H",
+   "evidence": "04:27 夜游主题是西游",
+   "line": 20,
+   "t": 267.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "采线的小能",
+   "new": "踩线的小能",
+   "level": "H",
+   "evidence": "04:41 踩线",
+   "line": 21,
+   "t": 281.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "驱迟了",
+   "new": "去迟了",
+   "level": "H",
+   "evidence": "05:11 去迟了瀑布下面",
+   "line": 23,
+   "t": 311.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "风水期",
+   "new": "丰水期",
+   "level": "H",
+   "evidence": "05:55 丰水期",
+   "line": 26,
+   "t": 355.02,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "埃级景区",
+   "new": "A级景区",
+   "level": "H",
+   "evidence": "06:16 国有A级景区",
+   "line": 27,
+   "t": 376.29,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "仅郊电梯",
+   "new": "景交电梯",
+   "level": "H",
+   "evidence": "06:32 景交电梯不免",
+   "line": 28,
+   "t": 392.37,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四转的意林酒店",
+   "new": "四钻的宜林酒店",
+   "level": "M",
+   "evidence": "06:45 独山县四钻宜林酒店",
+   "line": 29,
+   "t": 405.61,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "酷兰森林",
+   "new": "酷玩森林",
+   "level": "H",
+   "evidence": "07:37 标准写法酷玩森林",
+   "line": 33,
+   "t": 457.77,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "压制布",
+   "new": "鸭子步",
+   "level": "M",
+   "evidence": "08:08 探洞需走鸭子步",
+   "line": 35,
+   "t": 488.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "的行程",
+   "new": "的形成",
+   "level": "H",
+   "evidence": "08:23 喀斯特地貌的形成",
+   "line": 36,
+   "t": 503.78,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "一灯、灯光火",
+   "new": "一盏灯光火",
+   "level": "M",
+   "evidence": "08:54 疑为一盏",
+   "line": 38,
+   "t": 534.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "鸡架子蔬叉子",
+   "new": "鸡架子酥叉子",
+   "level": "L",
+   "evidence": "09:23 疑为酥叉子，拿不准",
+   "line": 40,
+   "t": 563.06,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "采县",
+   "new": "踩线",
+   "level": "H",
+   "evidence": "09:40 去年去踩线",
+   "line": 41,
+   "t": 580.02,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "同级杯酒店",
+   "new": "同级备选酒店",
+   "level": "M",
+   "evidence": "09:54 疑为同级备选酒店",
+   "line": 42,
+   "t": 594.56,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  }
+ ]
+}

@@ -1,0 +1,141 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "云岗",
+   "new": "云冈",
+   "level": "H",
+   "evidence": "00:22 四大石窟标准写法为云冈石窟",
+   "line": 3,
+   "t": 22.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "持造像",
+   "new": "石造像",
+   "level": "H",
+   "evidence": "00:36 烧录字幕作石造像，与龙门石造像数量对应",
+   "line": 4,
+   "t": 36.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "缺个不少腿",
+   "new": "缺胳膊少腿",
+   "level": "H",
+   "evidence": "00:50 烧录字幕作缺胳膊少腿",
+   "line": 5,
+   "t": 50.07,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "今代的齐云塔",
+   "new": "金代的齐云塔",
+   "level": "H",
+   "evidence": "01:22 烧录字幕作金代，齐云塔为金代建筑",
+   "line": 8,
+   "t": 82.42,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "先行的",
+   "new": "先行的",
+   "level": "L",
+   "evidence": "01:53 疑为汉代之后的朝代名，拿不准",
+   "line": 10,
+   "t": 113.61,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "寨沟景区",
+   "new": "寨沟景区",
+   "level": "L",
+   "evidence": "02:52 老君山板块名，疑为追梦谷/寨沟，拿不准",
+   "line": 14,
+   "t": 172.76,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "曾车生",
+   "new": "曾侯乙",
+   "level": "L",
+   "evidence": "04:13 疑为天子驾六相关器物名，拿不准",
+   "line": 20,
+   "t": 253.94,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "大运河博物馆",
+   "new": "大运河博物馆",
+   "level": "L",
+   "evidence": "04:13 烧录字幕作大运河博物馆，与扬州馆名对应，存疑",
+   "line": 20,
+   "t": 253.94,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "河南省运会",
+   "new": "河南省运会",
+   "level": "L",
+   "evidence": "04:57 疑为省运会开幕式地点，拿不准",
+   "line": 23,
+   "t": 297.88,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "原子附件",
+   "new": "原址附近",
+   "level": "M",
+   "evidence": "05:46 上下文为原址与外景，疑为原址附近",
+   "line": 27,
+   "t": 346.2,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "宣武、帝名",
+   "new": "宣武帝陵",
+   "level": "M",
+   "evidence": "06:26 北魏宣武帝景陵，疑为宣武帝陵",
+   "line": 30,
+   "t": 386.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "木札岭",
+   "new": "木札岭",
+   "level": "L",
+   "evidence": "07:27 标准写法为木札岭，字幕已近，存疑",
+   "line": 34,
+   "t": 447.96,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "水塘村遗址植物园",
+   "new": "隋唐城遗址植物园",
+   "level": "M",
+   "evidence": "09:16 洛阳牡丹观赏地为隋唐城遗址植物园",
+   "line": 40,
+   "t": 556.47,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  }
+ ]
+}

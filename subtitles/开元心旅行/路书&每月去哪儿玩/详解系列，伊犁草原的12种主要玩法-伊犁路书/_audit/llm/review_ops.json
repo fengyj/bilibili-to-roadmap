@@ -1,0 +1,172 @@
+{
+ "issues": [
+  {
+   "line": 2,
+   "span": "吉一起绿到位",
+   "guess": "基本一起绿到位",
+   "kind": "D",
+   "why": "吐字残缺，语义不通",
+   "conf": 0.85
+  },
+  {
+   "line": 4,
+   "span": "独护",
+   "guess": "独库",
+   "kind": "C",
+   "why": "独库公路误写为独护",
+   "conf": 0.9
+  },
+  {
+   "line": 5,
+   "span": "独护公路",
+   "guess": "独库公路",
+   "kind": "C",
+   "why": "独库公路误写",
+   "conf": 0.9
+  },
+  {
+   "line": 6,
+   "span": "包孜哇乱叫",
+   "guess": "包子哇乱叫",
+   "kind": "D",
+   "why": "与后文喀拉峻登场处用词不一致，疑为吐字错乱",
+   "conf": 0.5
+  },
+  {
+   "line": 8,
+   "span": "老黄瓜双地切",
+   "guess": "老黄瓜刷绿漆",
+   "kind": "A",
+   "why": "俗语搭配错误，应为刷绿漆",
+   "conf": 0.85
+  },
+  {
+   "line": 9,
+   "span": "小批车速点",
+   "guess": "小景点",
+   "kind": "D",
+   "why": "吐字错乱不成词",
+   "conf": 0.8
+  },
+  {
+   "line": 12,
+   "span": "人文景景",
+   "guess": "人文景观",
+   "kind": "D",
+   "why": "重复吐字",
+   "conf": 0.85
+  },
+  {
+   "line": 12,
+   "span": "景景区",
+   "guess": "景区",
+   "kind": "D",
+   "why": "重复吐字",
+   "conf": 0.85
+  },
+  {
+   "line": 13,
+   "span": "印尼将军府",
+   "guess": "伊犁将军府",
+   "kind": "C",
+   "why": "伊犁将军府误写",
+   "conf": 0.9
+  },
+  {
+   "line": 14,
+   "span": "会远",
+   "guess": "惠远",
+   "kind": "C",
+   "why": "惠远古城误写",
+   "conf": 0.85
+  },
+  {
+   "line": 16,
+   "span": "赛尼木湖",
+   "guess": "赛里木湖",
+   "kind": "C",
+   "why": "赛里木湖，写错字",
+   "conf": 0.9
+  },
+  {
+   "line": 18,
+   "span": "早连是收了一个月的",
+   "guess": "早先是收了一个月的",
+   "kind": "A",
+   "why": "语义不通，疑似吐字错误",
+   "conf": 0.6
+  }
+ ],
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 4,
+   "t": 45.69,
+   "old": "独护",
+   "new": "独库",
+   "level": "H",
+   "valid": true,
+   "evidence": "C｜hardsub@45s「别介绍不同的玩法根据独库公路是否开通分成了4月下旬到5月」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 5,
+   "t": 63.53,
+   "old": "独护公路",
+   "new": "独库公路",
+   "level": "H",
+   "valid": true,
+   "evidence": "C｜hardsub@63s「又根据草原绿的先后顺序分成了5月15号前和5月15号以后」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 8,
+   "t": 115.34,
+   "old": "老黄瓜双地切",
+   "new": "老黄瓜刷绿漆",
+   "level": "H",
+   "valid": true,
+   "evidence": "A｜hardsub@115s「过多的可以去还有那个那拉提湿地公园离这个地方一百多公里吧」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 14,
+   "t": 206.65,
+   "old": "会远",
+   "new": "惠远",
+   "level": "H",
+   "valid": true,
+   "evidence": "C｜hardsub@206s「可能更愿意去看蓝哇哇的天绿油油的草刚才介绍的这个小环线上」；全片用法：惠远×3 / 会远×1"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 16,
+   "t": 234.71,
+   "old": "赛尼木湖",
+   "new": "赛里木湖",
+   "level": "H",
+   "valid": true,
+   "evidence": "C｜hardsub@234s「犁的中每年都会有客户问我说我要去新疆伊犁的那个什么什么湖」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 5,
+   "t": 63.53,
+   "old": "独护",
+   "new": "独库",
+   "level": "H",
+   "valid": true,
+   "evidence": "同形扩散（独护×2 → 独库×19，源自行 4）"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 33,
+   "t": 464.34,
+   "old": "赛尼木湖",
+   "new": "赛里木湖",
+   "level": "H",
+   "valid": true,
+   "evidence": "同形扩散（赛尼木湖×2 → 赛里木湖×11，源自行 16）"
+  }
+ ]
+}

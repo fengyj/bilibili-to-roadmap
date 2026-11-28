@@ -1,0 +1,34 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 4,
+   "t": 44.34,
+   "old": "他",
+   "new": "她",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@56s「我问她这个景点怎么样」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 27,
+   "t": 394.13,
+   "old": "他",
+   "new": "它",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@399s「包括它的技法也更接近」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 28,
+   "t": 409.45,
+   "old": "刻字",
+   "new": "克孜",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@413s「这边很多景区都是克孜开头」"
+  }
+ ]
+}

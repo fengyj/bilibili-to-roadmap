@@ -1,0 +1,693 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "印尼",
+   "new": "伊犁",
+   "level": "H",
+   "evidence": "00:00 上下文与英文 Ili 对应，全片地名应为伊犁",
+   "line": 1,
+   "t": 0.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "串味",
+   "new": "踩线",
+   "level": "M",
+   "evidence": "00:00 烧录字幕为“天天想踩线，月月想串味”，此处疑为踩线",
+   "line": 1,
+   "t": 0.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "餐会",
+   "new": "餐费",
+   "level": "M",
+   "evidence": "00:14 大车含导游含餐，疑为餐费",
+   "line": 2,
+   "t": 14.71,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "托？库拉苏",
+   "new": "托乎拉苏",
+   "level": "H",
+   "evidence": "00:30 后文与烧录字幕均为托乎拉苏",
+   "line": 3,
+   "t": 30.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "纳拉提",
+   "new": "那拉提",
+   "level": "H",
+   "evidence": "00:30 标准写法那拉提",
+   "line": 3,
+   "t": 30.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "阿格塔斯",
+   "new": "阿克塔斯",
+   "level": "H",
+   "evidence": "00:30 烧录字幕为阿克塔斯",
+   "line": 3,
+   "t": 30.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "下塔",
+   "new": "夏塔",
+   "level": "H",
+   "evidence": "00:30 标准写法夏塔",
+   "line": 3,
+   "t": 30.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "琼库、石台",
+   "new": "琼库什台",
+   "level": "H",
+   "evidence": "00:30 标准写法琼库什台",
+   "line": 3,
+   "t": 30.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "草距",
+   "new": "草绿",
+   "level": "M",
+   "evidence": "00:30 上下文讲草原变绿时间",
+   "line": 3,
+   "t": 30.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "喀拉郡",
+   "new": "喀拉峻",
+   "level": "H",
+   "evidence": "01:00 标准写法喀拉峻",
+   "line": 5,
+   "t": 60.22,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "托库拉苏",
+   "new": "托乎拉苏",
+   "level": "H",
+   "evidence": "01:00 标准写法托乎拉苏",
+   "line": 5,
+   "t": 60.22,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "下塔",
+   "new": "夏塔",
+   "level": "H",
+   "evidence": "01:15 标准写法夏塔",
+   "line": 6,
+   "t": 75.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "孟科特",
+   "new": "孟克特",
+   "level": "H",
+   "evidence": "01:15 烧录字幕为孟克特",
+   "line": 6,
+   "t": 75.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "自挖乱叫",
+   "new": "哇哇乱叫",
+   "level": "M",
+   "evidence": "01:15 烧录字幕为哇乱叫，疑为哇哇乱叫",
+   "line": 6,
+   "t": 75.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "独户",
+   "new": "独库",
+   "level": "H",
+   "evidence": "01:31 上下文为独库公路",
+   "line": 7,
+   "t": 91.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四段",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "01:31 酒店星级应为四钻",
+   "line": 7,
+   "t": 91.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "同级杯",
+   "new": "同级别",
+   "level": "M",
+   "evidence": "01:45 疑为同级别酒店",
+   "line": 8,
+   "t": 105.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "图库拉苏",
+   "new": "托乎拉苏",
+   "level": "H",
+   "evidence": "01:45 标准写法托乎拉苏",
+   "line": 8,
+   "t": 105.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "托格拉苏",
+   "new": "托乎拉苏",
+   "level": "H",
+   "evidence": "02:00 标准写法托乎拉苏",
+   "line": 9,
+   "t": 120.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "牧民潭",
+   "new": "牧民谈",
+   "level": "M",
+   "evidence": "02:15 疑为牧民谈租地方",
+   "line": 10,
+   "t": 135.48,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "挖个铲子",
+   "new": "发个铲子",
+   "level": "M",
+   "evidence": "02:31 烧录字幕为发个铲子",
+   "line": 11,
+   "t": 151.48,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "印尼州政府",
+   "new": "伊犁州政府",
+   "level": "H",
+   "evidence": "02:45 应为伊犁州政府",
+   "line": 12,
+   "t": 165.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "天目",
+   "new": "天幕",
+   "level": "H",
+   "evidence": "02:45 前文为天幕",
+   "line": 12,
+   "t": 165.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "里里木湖",
+   "new": "赛里木湖",
+   "level": "H",
+   "evidence": "03:01 标准写法赛里木湖",
+   "line": 13,
+   "t": 181.22,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "丽城别院",
+   "new": "丽呈别院",
+   "level": "M",
+   "evidence": "03:16 酒店名疑为丽呈别院",
+   "line": 14,
+   "t": 196.88,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "将江假日",
+   "new": "江假日",
+   "level": "M",
+   "evidence": "03:16 疑为江假日酒店",
+   "line": 14,
+   "t": 196.88,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四转",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "03:16 酒店星级应为四钻",
+   "line": 14,
+   "t": 196.88,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "我们耗",
+   "new": "我们花",
+   "level": "M",
+   "evidence": "03:32 疑为花了巨资",
+   "line": 15,
+   "t": 212.7,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "池是",
+   "new": "其实是",
+   "level": "M",
+   "evidence": "04:04 疑为其实是",
+   "line": 17,
+   "t": 244.08,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "湘菜",
+   "new": "香菜",
+   "level": "H",
+   "evidence": "04:04 人物名香菜",
+   "line": 17,
+   "t": 244.08,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "塞宁池",
+   "new": "赛里木湖",
+   "level": "M",
+   "evidence": "04:19 疑为赛里木湖酒店",
+   "line": 18,
+   "t": 259.37,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "镜湖",
+   "new": "进湖",
+   "level": "M",
+   "evidence": "04:49 疑为两次进湖",
+   "line": 20,
+   "t": 289.66,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "松树头",
+   "new": "松树头",
+   "level": "L",
+   "evidence": "05:05 景点名待核",
+   "line": 21,
+   "t": 305.1,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "踹了",
+   "new": "踹了",
+   "level": "L",
+   "evidence": "05:05 疑为踹了个洞",
+   "line": 21,
+   "t": 305.1,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "胡家桥",
+   "new": "果子沟大桥",
+   "level": "M",
+   "evidence": "05:18 上下文为果子沟大桥",
+   "line": 22,
+   "t": 318.88,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "松树图",
+   "new": "松树头",
+   "level": "H",
+   "evidence": "05:32 景点名松树头",
+   "line": 23,
+   "t": 332.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "金花指挥着",
+   "new": "金花指挥着",
+   "level": "L",
+   "evidence": "05:48 语义不通待核",
+   "line": 24,
+   "t": 348.96,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "松树图",
+   "new": "松树头",
+   "level": "H",
+   "evidence": "05:48 景点名松树头",
+   "line": 24,
+   "t": 348.96,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "国塞享收费",
+   "new": "果子沟",
+   "level": "M",
+   "evidence": "06:03 疑为果子沟景区",
+   "line": 25,
+   "t": 363.9,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "松树图",
+   "new": "松树头",
+   "level": "H",
+   "evidence": "06:20 景点名松树头",
+   "line": 26,
+   "t": 380.23,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "国塞享收费",
+   "new": "果子沟",
+   "level": "M",
+   "evidence": "06:20 疑为果子沟景区",
+   "line": 26,
+   "t": 380.23,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "皇宫巴扎",
+   "new": "皇宫巴扎",
+   "level": "L",
+   "evidence": "06:34 巴扎名待核",
+   "line": 27,
+   "t": 394.37,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "黄瓜巴扎",
+   "new": "皇宫巴扎",
+   "level": "M",
+   "evidence": "06:34 上下文为皇宫巴扎",
+   "line": 27,
+   "t": 394.37,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "养驼肥牛",
+   "new": "羊驼肥牛",
+   "level": "L",
+   "evidence": "07:17 疑为羊驼肥牛",
+   "line": 30,
+   "t": 437.73,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "印尼村民",
+   "new": "伊犁牧民",
+   "level": "M",
+   "evidence": "07:38 疑为伊犁牧民",
+   "line": 32,
+   "t": 458.85,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "天鹰台",
+   "new": "天鹰台",
+   "level": "L",
+   "evidence": "07:38 景点名待核",
+   "line": 32,
+   "t": 458.85,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "沃尔塔吊塔",
+   "new": "沃尔塔交塔",
+   "level": "M",
+   "evidence": "07:38 景点名疑为沃尔塔交塔",
+   "line": 32,
+   "t": 458.85,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "逆城",
+   "new": "驿城",
+   "level": "M",
+   "evidence": "07:53 酒店名疑为驿城",
+   "line": 33,
+   "t": 473.09,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "库尔德林",
+   "new": "库尔德宁",
+   "level": "H",
+   "evidence": "08:39 标准写法库尔德宁",
+   "line": 36,
+   "t": 519.15,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四转",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "08:39 酒店星级应为四钻",
+   "line": 36,
+   "t": 519.15,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "柏林",
+   "new": "柏林",
+   "level": "L",
+   "evidence": "08:39 酒店名待核",
+   "line": 36,
+   "t": 519.15,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "低温层",
+   "new": "逆温层",
+   "level": "H",
+   "evidence": "08:54 前文为逆温层",
+   "line": 37,
+   "t": 534.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "雪岭云山",
+   "new": "雪岭云杉",
+   "level": "H",
+   "evidence": "09:08 植物名雪岭云杉",
+   "line": 38,
+   "t": 548.53,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "奇蒙的",
+   "new": "其蒙的",
+   "level": "L",
+   "evidence": "09:23 语义不通待核",
+   "line": 39,
+   "t": 563.73,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "踏展垂污渍",
+   "new": "踏展",
+   "level": "L",
+   "evidence": "09:37 语义不通待核",
+   "line": 40,
+   "t": 577.83,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "辟登",
+   "new": "攀登",
+   "level": "M",
+   "evidence": "09:52 疑为攀登极限",
+   "line": 41,
+   "t": 592.81,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "拉江城",
+   "new": "拉缰绳",
+   "level": "M",
+   "evidence": "09:52 疑为拉缰绳",
+   "line": 41,
+   "t": 592.81,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "托克拉苏",
+   "new": "托乎拉苏",
+   "level": "H",
+   "evidence": "10:11 标准写法托乎拉苏",
+   "line": 42,
+   "t": 611.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "喀拉拉拉拉提",
+   "new": "喀拉峻那拉提",
+   "level": "M",
+   "evidence": "10:25 疑为喀拉峻、那拉提",
+   "line": 43,
+   "t": 625.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "喀拉郡",
+   "new": "喀拉峻",
+   "level": "H",
+   "evidence": "10:25 标准写法喀拉峻",
+   "line": 43,
+   "t": 625.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "丽英台",
+   "new": "丽英台",
+   "level": "L",
+   "evidence": "10:39 景点名待核",
+   "line": 44,
+   "t": 639.77,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "三阶级平面",
+   "new": "三阶夷平面",
+   "level": "M",
+   "evidence": "10:39 地貌术语疑为三阶夷平面",
+   "line": 44,
+   "t": 639.77,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "无村下路",
+   "new": "无村下路",
+   "level": "L",
+   "evidence": "10:47 景点名待核",
+   "line": 45,
+   "t": 647.45,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "骑码",
+   "new": "骑马",
+   "level": "H",
+   "evidence": "11:02 上下文为骑马",
+   "line": 46,
+   "t": 662.37,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "塔蕉塔",
+   "new": "塔蕉塔",
+   "level": "L",
+   "evidence": "11:02 景点名待核",
+   "line": 46,
+   "t": 662.37,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "形程四转",
+   "new": "行程四钻",
+   "level": "H",
+   "evidence": "11:16 应为行程四钻",
+   "line": 47,
+   "t": 676.93,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "托和拉苏",
+   "new": "托乎拉苏",
+   "level": "H",
+   "evidence": "11:16 标准写法托乎拉苏",
+   "line": 47,
+   "t": 676.93,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "质定",
+   "new": "置顶",
+   "level": "M",
+   "evidence": "11:30 疑为置顶",
+   "line": 48,
+   "t": 690.46,
+   "valid": true
+  }
+ ]
+}

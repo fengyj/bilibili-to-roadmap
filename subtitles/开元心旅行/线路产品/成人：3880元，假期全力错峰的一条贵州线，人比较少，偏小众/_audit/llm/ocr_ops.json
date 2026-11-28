@@ -1,0 +1,14 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "小气孔",
+   "new": "小七孔",
+   "level": "H",
+   "line": 4,
+   "t": 32.32,
+   "evidence": "OCR@36.3s 画面写着「小七孔 | 天星桥 | 酷玩森林探洞」",
+   "valid": true
+  }
+ ]
+}

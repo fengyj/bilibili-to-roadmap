@@ -1,0 +1,396 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "彩铃",
+   "new": "彩林",
+   "level": "H",
+   "evidence": "00:15 川西深秋看彩林，同音误写",
+   "line": 2,
+   "t": 15.25,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "刘背山",
+   "new": "牛背山",
+   "level": "H",
+   "evidence": "00:30 上下文讲牛背山景交停运",
+   "line": 3,
+   "t": 30.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "初背山",
+   "new": "牛背山",
+   "level": "H",
+   "evidence": "00:45 同上，同音误写",
+   "line": 4,
+   "t": 45.72,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "景礁",
+   "new": "景交",
+   "level": "H",
+   "evidence": "00:45 景区交通车，烧录字幕作景交",
+   "line": 4,
+   "t": 45.72,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "碧棚沟",
+   "new": "毕棚沟",
+   "level": "H",
+   "evidence": "01:01 标准景点名毕棚沟",
+   "line": 5,
+   "t": 61.64,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三段",
+   "new": "三钻",
+   "level": "H",
+   "evidence": "01:18 酒店钻级，烧录字幕作3钻",
+   "line": 6,
+   "t": 78.67,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "写成三段",
+   "new": "携程三钻",
+   "level": "M",
+   "evidence": "01:18 疑为携程三钻，与后文携程三转对应",
+   "line": 6,
+   "t": 78.67,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "上海至",
+   "new": "上海子",
+   "level": "H",
+   "evidence": "01:50 毕棚沟站点名上海子",
+   "line": 8,
+   "t": 110.17,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "盘阳湖",
+   "new": "磐羊湖",
+   "level": "H",
+   "evidence": "02:05 标准写法磐羊湖",
+   "line": 9,
+   "t": 125.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "高山海至",
+   "new": "高山海子",
+   "level": "H",
+   "evidence": "02:37 海子即高原湖泊",
+   "line": 11,
+   "t": 157.24,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "阿坝坝",
+   "new": "阿坝",
+   "level": "H",
+   "evidence": "02:37 阿坝、甘孜并列，多字",
+   "line": 11,
+   "t": 157.24,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "碧棚沟",
+   "new": "毕棚沟",
+   "level": "H",
+   "evidence": "02:53 标准景点名",
+   "line": 12,
+   "t": 173.32,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "古瓦沟",
+   "new": "古尔沟",
+   "level": "H",
+   "evidence": "03:08 上下文古尔沟温泉",
+   "line": 13,
+   "t": 188.72,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "携程三转",
+   "new": "携程三钻",
+   "level": "M",
+   "evidence": "03:08 酒店钻级，同音误写",
+   "line": 13,
+   "t": 188.72,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "遮沽山",
+   "new": "鹧鸪山",
+   "level": "H",
+   "evidence": "03:32 标准写法鹧鸪山滑雪场",
+   "line": 15,
+   "t": 212.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "遮沽山",
+   "new": "鹧鸪山",
+   "level": "H",
+   "evidence": "03:47 同上",
+   "line": 16,
+   "t": 227.95,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "雪仗",
+   "new": "雪杖",
+   "level": "H",
+   "evidence": "04:03 滑雪杖，同音误写",
+   "line": 17,
+   "t": 243.15,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "周鸪山",
+   "new": "鹧鸪山",
+   "level": "H",
+   "evidence": "04:34 同上",
+   "line": 19,
+   "t": 274.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "周沽山",
+   "new": "鹧鸪山",
+   "level": "H",
+   "evidence": "04:49 同上",
+   "line": 20,
+   "t": 289.48,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "雪鲜",
+   "new": "雪圈",
+   "level": "M",
+   "evidence": "04:49 前文提到雪圈体验，疑同音误写",
+   "line": 20,
+   "t": 289.48,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "鹧沽山",
+   "new": "鹧鸪山",
+   "level": "H",
+   "evidence": "05:17 同上",
+   "line": 22,
+   "t": 317.72,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "家绒藏族",
+   "new": "嘉绒藏族",
+   "level": "H",
+   "evidence": "05:17 嘉绒藏族为川西藏族支系",
+   "line": 22,
+   "t": 317.72,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "央中林卡",
+   "new": "羊茸林卡",
+   "level": "M",
+   "evidence": "05:32 黑水县酒店名，疑与羊茸哈德对应",
+   "line": 23,
+   "t": 332.69,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "携程三转",
+   "new": "携程三钻",
+   "level": "M",
+   "evidence": "05:32 酒店钻级",
+   "line": 23,
+   "t": 332.69,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "达国冰川",
+   "new": "达古冰川",
+   "level": "H",
+   "evidence": "05:47 标准景点名达古冰川",
+   "line": 24,
+   "t": 347.73,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "洋中卡",
+   "new": "羊茸林卡",
+   "level": "M",
+   "evidence": "05:47 同上酒店名",
+   "line": 24,
+   "t": 347.73,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "达国冰川",
+   "new": "达古冰川",
+   "level": "H",
+   "evidence": "06:04 同上",
+   "line": 25,
+   "t": 364.63,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "阿莱",
+   "new": "阿来",
+   "level": "H",
+   "evidence": "06:04 作家阿来，同音误写",
+   "line": 25,
+   "t": 364.63,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "洛克斯神山",
+   "new": "洛格斯圣山",
+   "level": "H",
+   "evidence": "06:21 标准写法洛格斯圣山",
+   "line": 26,
+   "t": 381.78,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "达国冰川",
+   "new": "达古冰川",
+   "level": "H",
+   "evidence": "06:21 同上",
+   "line": 26,
+   "t": 381.78,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "紧郊",
+   "new": "景交",
+   "level": "H",
+   "evidence": "06:36 景区交通，同音误写",
+   "line": 27,
+   "t": 396.92,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "杀虫剂",
+   "new": "便携式",
+   "level": "L",
+   "evidence": "06:51 疑为便携式氧气罐，听写不清",
+   "line": 28,
+   "t": 411.96,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "小氧殖罐",
+   "new": "小氧气罐",
+   "level": "M",
+   "evidence": "06:51 氧气罐，同音误写",
+   "line": 28,
+   "t": 411.96,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "全季造君四店",
+   "new": "全季昭觉寺店",
+   "level": "M",
+   "evidence": "07:12 第一天集合为昭觉寺地铁站店",
+   "line": 29,
+   "t": 432.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "碧红沟",
+   "new": "毕棚沟",
+   "level": "H",
+   "evidence": "07:27 标准景点名",
+   "line": 30,
+   "t": 447.95,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三段",
+   "new": "三钻",
+   "level": "H",
+   "evidence": "07:37 酒店钻级",
+   "line": 31,
+   "t": 457.74,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "毕棚沟沟天",
+   "new": "毕棚沟这天",
+   "level": "M",
+   "evidence": "07:37 多字，指毕棚沟当天",
+   "line": 31,
+   "t": 457.74,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "紧交车",
+   "new": "景交车",
+   "level": "H",
+   "evidence": "07:51 景区交通车",
+   "line": 32,
+   "t": 471.36,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "进购",
+   "new": "进沟",
+   "level": "H",
+   "evidence": "07:51 进沟游览，同音误写",
+   "line": 32,
+   "t": 471.36,
+   "valid": true
+  }
+ ]
+}

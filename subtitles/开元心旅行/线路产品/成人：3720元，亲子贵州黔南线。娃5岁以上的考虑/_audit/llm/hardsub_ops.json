@@ -1,0 +1,34 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 14,
+   "t": 180.43,
+   "old": "形成",
+   "new": "行程",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@183s「这也是这个行程的一个重点体验项目」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 18,
+   "t": 244.32,
+   "old": "枫叶",
+   "new": "丰业",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@257s「我们赶到平塘丰业大酒店入住」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 27,
+   "t": 381.31,
+   "old": "坐",
+   "new": "做",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@392s「然后做景交到山下」"
+  }
+ ]
+}

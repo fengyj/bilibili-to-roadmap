@@ -1,0 +1,499 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "岛皮",
+   "new": "倒不是",
+   "level": "H",
+   "evidence": "00:00 烧录字幕为'倒不是'，ASR误听",
+   "line": 1,
+   "t": 0.15,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "十万人",
+   "new": "10万人",
+   "level": "H",
+   "evidence": "00:00 烧录字幕为'10万人'，数字写法",
+   "line": 1,
+   "t": 0.15,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "七点五个",
+   "new": "75个",
+   "level": "H",
+   "evidence": "00:16 烧录字幕为'75个'，国际长寿乡标准",
+   "line": 2,
+   "t": 16.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三十七点五个",
+   "new": "375个",
+   "level": "H",
+   "evidence": "00:16 烧录字幕为'375个'，巴马2020年统计",
+   "line": 2,
+   "t": 16.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "巴马女居团",
+   "new": "巴马旅居团",
+   "level": "H",
+   "evidence": "00:16 上下文为旅居团，烧录字幕为'旅居团'",
+   "line": 2,
+   "t": 16.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "横掌见识",
+   "new": "很长见识",
+   "level": "H",
+   "evidence": "00:16 烧录字幕为'很长见识'",
+   "line": 2,
+   "t": 16.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "八盘屯",
+   "new": "巴盘屯",
+   "level": "H",
+   "evidence": "00:30 烧录字幕为'巴盘屯'，长寿村指巴盘屯",
+   "line": 3,
+   "t": 30.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大瘦子",
+   "new": "大寿字",
+   "level": "H",
+   "evidence": "00:30 烧录字幕为'大寿字'，山上刻红色寿字",
+   "line": 3,
+   "t": 30.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "八盘屯",
+   "new": "巴盘屯",
+   "level": "H",
+   "evidence": "00:46 同上，烧录字幕为'巴盘屯'",
+   "line": 4,
+   "t": 46.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "呼吸含量",
+   "new": "富硒含量",
+   "level": "H",
+   "evidence": "01:15 烧录字幕为'富硒含量'，土壤富硒",
+   "line": 6,
+   "t": 75.92,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "测测",
+   "new": "扯扯",
+   "level": "H",
+   "evidence": "01:31 烧录字幕为'扯扯'，口语'扯扯这个'",
+   "line": 7,
+   "t": 91.22,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "百鸟区",
+   "new": "磁疗区",
+   "level": "H",
+   "evidence": "01:31 烧录字幕为'磁疗区'，上下文讲地磁",
+   "line": 7,
+   "t": 91.22,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "百百魔洞",
+   "new": "百魔洞",
+   "level": "H",
+   "evidence": "01:45 多字，烧录字幕为'百魔洞'",
+   "line": 8,
+   "t": 105.24,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四眼八叉",
+   "new": "四仰八叉",
+   "level": "H",
+   "evidence": "02:01 烧录字幕为'四仰八叉'",
+   "line": 9,
+   "t": 121.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "癌症地方",
+   "new": "癌症病人",
+   "level": "H",
+   "evidence": "02:01 烧录字幕为'癌症病人'",
+   "line": 9,
+   "t": 121.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "价格一行规",
+   "new": "价格依行规",
+   "level": "H",
+   "evidence": "02:24 烧录字幕为'价格依行规'",
+   "line": 10,
+   "t": 144.07,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "黑雾隆咚",
+   "new": "黑咕隆咚",
+   "level": "H",
+   "evidence": "02:39 烧录字幕为'黑雾隆咚'，疑为黑咕隆咚",
+   "line": 11,
+   "t": 159.69,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四a",
+   "new": "4A",
+   "level": "H",
+   "evidence": "02:54 景区等级写法",
+   "line": 12,
+   "t": 174.57,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "山水井",
+   "new": "山水景",
+   "level": "H",
+   "evidence": "02:54 烧录字幕为'山水景观'，漏字",
+   "line": 12,
+   "t": 174.57,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "富吸",
+   "new": "富硒",
+   "level": "H",
+   "evidence": "03:15 烧录字幕为'富硒'，小分子且富硒",
+   "line": 13,
+   "t": 195.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "八卦之女",
+   "new": "巴马之旅",
+   "level": "H",
+   "evidence": "03:27 烧录字幕为'巴马之旅'",
+   "line": 14,
+   "t": 207.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "念俗",
+   "new": "年俗",
+   "level": "M",
+   "evidence": "03:27 疑为'年俗'，洞不大年俗",
+   "line": 14,
+   "t": 207.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "灯红水绿",
+   "new": "灯红酒绿",
+   "level": "H",
+   "evidence": "03:42 烧录字幕为'灯红水绿'，疑为灯红酒绿",
+   "line": 15,
+   "t": 222.34,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "比狗远一点",
+   "new": "比狗圆一点",
+   "level": "M",
+   "evidence": "03:57 疑为'比狗圆一点'，形容小香猪",
+   "line": 16,
+   "t": 237.89,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "压住",
+   "new": "押注",
+   "level": "M",
+   "evidence": "03:57 疑为'押注'，赛跑押注",
+   "line": 16,
+   "t": 237.89,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "孟巴马",
+   "new": "梦巴马",
+   "level": "H",
+   "evidence": "04:28 烧录字幕为'梦巴马'，实景演出名",
+   "line": 18,
+   "t": 268.74,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "人寿园",
+   "new": "仁寿园",
+   "level": "H",
+   "evidence": "05:00 烧录字幕为'人寿园'，疑为仁寿园景区",
+   "line": 21,
+   "t": 300.47,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "为忍者寿",
+   "new": "惟仁者寿",
+   "level": "H",
+   "evidence": "05:00 光绪赐匾'惟仁者寿'",
+   "line": 21,
+   "t": 300.47,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "刀山下火改",
+   "new": "刀山下火海",
+   "level": "H",
+   "evidence": "05:18 烧录字幕为'刀山下火改'，疑为刀山下火海",
+   "line": 22,
+   "t": 318.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "700弄",
+   "new": "七百弄",
+   "level": "H",
+   "evidence": "05:26 标准写法为七百弄",
+   "line": 23,
+   "t": 326.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "没大闹的明白",
+   "new": "没大闹明白",
+   "level": "M",
+   "evidence": "05:26 多字，疑为'没大闹明白'",
+   "line": 23,
+   "t": 326.76,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "千山万弄",
+   "new": "千山万弄",
+   "level": "L",
+   "evidence": "05:46 观景台名，待画面确认",
+   "line": 24,
+   "t": 346.97,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "700弄",
+   "new": "七百弄",
+   "level": "H",
+   "evidence": "05:46 标准写法为七百弄",
+   "line": 24,
+   "t": 346.97,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "洪水河",
+   "new": "红水河",
+   "level": "H",
+   "evidence": "06:17 标准写法为红水河",
+   "line": 26,
+   "t": 377.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "牛角在瀑布群",
+   "new": "牛角寨瀑布群",
+   "level": "H",
+   "evidence": "06:34 标准写法为牛角寨瀑布群",
+   "line": 27,
+   "t": 394.63,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "傲销",
+   "new": "奥销",
+   "level": "M",
+   "evidence": "07:06 疑为'奥销'，二次消费项目",
+   "line": 29,
+   "t": 426.64,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "华索",
+   "new": "滑索",
+   "level": "H",
+   "evidence": "07:06 烧录字幕为'华索'，疑为滑索",
+   "line": 29,
+   "t": 426.64,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "故你",
+   "new": "故里",
+   "level": "H",
+   "evidence": "07:29 烧录字幕为'故里'，刘三姐故里",
+   "line": 30,
+   "t": 449.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "深塌",
+   "new": "生造",
+   "level": "M",
+   "evidence": "07:29 疑为'生造'，虚构出来的景区",
+   "line": 30,
+   "t": 449.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三搭",
+   "new": "三搭",
+   "level": "L",
+   "evidence": "07:53 疑为'山寨'，待确认",
+   "line": 32,
+   "t": 473.3,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "男雅斯古",
+   "new": "南丹里湖",
+   "level": "L",
+   "evidence": "07:53 疑为地名，待画面确认",
+   "line": 32,
+   "t": 473.3,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "白寇窑",
+   "new": "白裤瑶",
+   "level": "H",
+   "evidence": "07:53 标准写法为白裤瑶",
+   "line": 32,
+   "t": 473.3,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "白扣窑",
+   "new": "白裤瑶",
+   "level": "H",
+   "evidence": "07:53 标准写法为白裤瑶",
+   "line": 32,
+   "t": 473.3,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "白裤窑",
+   "new": "白裤瑶",
+   "level": "H",
+   "evidence": "08:14 标准写法为白裤瑶",
+   "line": 33,
+   "t": 494.72,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "格雅斯古",
+   "new": "歌娅思谷",
+   "level": "H",
+   "evidence": "08:14 标准写法为歌娅思谷",
+   "line": 33,
+   "t": 494.72,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四海景区",
+   "new": "4A景区",
+   "level": "H",
+   "evidence": "08:14 景区等级写法",
+   "line": 33,
+   "t": 494.72,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "白寇窑",
+   "new": "白裤瑶",
+   "level": "H",
+   "evidence": "08:33 标准写法为白裤瑶",
+   "line": 34,
+   "t": 513.59,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "50000灯洞",
+   "new": "50000吨洞",
+   "level": "M",
+   "evidence": "08:46 疑为'50000吨'，酒洞储量",
+   "line": 35,
+   "t": 526.48,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "谢谢",
+   "new": "谢谢",
+   "level": "L",
+   "evidence": "08:46 疑为'歇歇'或语气词，待确认",
+   "line": 35,
+   "t": 526.48,
+   "valid": false,
+   "reject_reason": "空或未变"
+  }
+ ]
+}

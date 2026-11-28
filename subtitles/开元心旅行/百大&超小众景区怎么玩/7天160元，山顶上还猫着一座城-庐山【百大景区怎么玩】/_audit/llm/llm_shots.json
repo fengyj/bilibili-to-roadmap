@@ -1,0 +1,155 @@
+[
+ {
+  "line": 10,
+  "cue": "一张大门票，160块七天有效",
+  "expect": "价格表",
+  "note": "门票价格",
+  "t": 64.81,
+  "cue_full": "整个庐山风景区有330多平方公里，一张大门票，160块七天有效，可以无限次的入园。这个大",
+  "url": "https://www.bilibili.com/video/BV1xz4y6BEjw?t=64"
+ },
+ {
+  "line": 17,
+  "cue": "靠东西两条观光线串起来",
+  "expect": "路线图",
+  "note": "东西线路线",
+  "t": 120.35,
+  "cue_full": "我觉得庐山非常适合夏天带娃带长辈去闲几天。庐山山上的景点铺的很散，靠东西两条观光线串起来",
+  "url": "https://www.bilibili.com/video/BV1xz4y6BEjw?t=120"
+ },
+ {
+  "line": 31,
+  "cue": "庐山有南门北门和东门三个大门",
+  "expect": "地图",
+  "note": "三个大门位置",
+  "t": 233.89,
+  "cue_full": "下面的玩法部分，我们先从山上开始介绍，庐山有南门北门和东门三个大门，还有一个索道口，这个也可",
+  "url": "https://www.bilibili.com/video/BV1xz4y6BEjw?t=233"
+ },
+ {
+  "line": 41,
+  "cue": "集中在牯岭镇和合面街",
+  "expect": "地图",
+  "note": "牯岭镇商业区",
+  "t": 316.62,
+  "cue_full": "再往下就是牯岭镇的中心，这里是吃饭采买的大本营集中在牯岭镇和合面街。这条路就是正中心的古",
+  "url": "https://www.bilibili.com/video/BV1xz4y6BEjw?t=316"
+ },
+ {
+  "line": 62,
+  "cue": "如琴湖天气好的时候是这样的",
+  "expect": "其他",
+  "note": "如琴湖全景",
+  "t": 479.04,
+  "cue_full": "如琴湖天气好的时候是这样的，它其实是一个人工小水库。如琴就是说空中俯瞰湖面，像一把小提琴",
+  "url": "https://www.bilibili.com/video/BV1xz4y6BEjw?t=479"
+ },
+ {
+  "line": 137,
+  "cue": "票价是四十块钱",
+  "expect": "价格表",
+  "note": "电影院票价",
+  "t": 1022.9,
+  "cue_full": "影院现在还在放庐山恋，票价是四十块钱，也放别的电影猫眼就能够订票，就是场次会少一些。下一个点",
+  "url": "https://www.bilibili.com/video/BV1xz4y6BEjw?t=1022"
+ },
+ {
+  "line": 172,
+  "cue": "庐山博物馆的新馆从8月17号开始试运行",
+  "expect": "其他",
+  "note": "新馆试运行信息",
+  "t": 1241.08,
+  "cue_full": "个方向都可以走到回来。写稿子的时候，庐山博物馆的新馆从8月17号开始试运行，展出了一些压箱",
+  "url": "https://www.bilibili.com/video/BV1xz4y6BEjw?t=1241"
+ },
+ {
+  "line": 188,
+  "cue": "依次是含鄱亭、望鄱亭和望归亭",
+  "expect": "地图",
+  "note": "亭子位置",
+  "t": 1358.47,
+  "cue_full": "从含鄱口观景台左边的台阶上，依次是含鄱亭、望鄱亭和望归亭。这三个亭子离得不远，看到风景大差不",
+  "url": "https://www.bilibili.com/video/BV1xz4y6BEjw?t=1358"
+ },
+ {
+  "line": 202,
+  "cue": "每100级台阶都会给一个进度条",
+  "expect": "其他",
+  "note": "台阶进度条",
+  "t": 1470.71,
+  "cue_full": "个台阶景区，每100级台阶都会给一个进度条再灌一通鸡汤。什么每一步都是挑战，重要的是不要失去",
+  "url": "https://www.bilibili.com/video/BV1xz4y6BEjw?t=1470"
+ },
+ {
+  "line": 230,
+  "cue": "包含了山下七个收费景点，分别是",
+  "expect": "列表",
+  "note": "七个收费景点列表",
+  "t": 1683.9,
+  "cue_full": "庐山160块钱的大门票包含了山下七个收费景点，分别是三叠泉、碧龙潭、石门、泉石、花源、旧峰、观音",
+  "url": "https://www.bilibili.com/video/BV1xz4y6BEjw?t=1683"
+ },
+ {
+  "line": 262,
+  "cue": "虽然有环山直通车相连，但是班次比较少，一天只有四班",
+  "expect": "表格",
+  "note": "环山旅游直通车时刻表",
+  "t": 1910.55,
+  "cue_full": "离很远走全了。我们觉得至少需要三天，虽然有环山，直通车相连，但是班次比较少，一天只有四班，也不是",
+  "url": "https://www.bilibili.com/video/BV1xz4y6BEjw?t=1910"
+ },
+ {
+  "line": 264,
+  "cue": "把环山的景点分成了三个梯队",
+  "expect": "其他",
+  "note": "景点梯队分级",
+  "t": 1927.43,
+  "cue_full": "把环山的景点分成了三个梯队，第一梯队就是三叠泉和白鹿洞书院。第二梯队是秀峰东林寺、碧龙潭、第",
+  "url": "https://www.bilibili.com/video/BV1xz4y6BEjw?t=1927"
+ },
+ {
+  "line": 292,
+  "cue": "我们把地图切换成这样，再看一下",
+  "expect": "地图",
+  "note": "山上观光车线路图",
+  "t": 2129.99,
+  "cue_full": "我们把地图切换成这样，再看一下，从小天池站一直到电站大坝站，这一整条线就是西线反方向，一路延",
+  "url": "https://www.bilibili.com/video/BV1xz4y6BEjw?t=2129"
+ },
+ {
+  "line": 299,
+  "cue": "我们把容易堵的时段也列一下",
+  "expect": "表格",
+  "note": "易堵时段表",
+  "t": 2179.06,
+  "cue_full": "转。我们把容易堵的时段也列一下，方便大家错峰包车分成五座和七座两种，五座是400块钱一天，七座",
+  "url": "https://www.bilibili.com/video/BV1xz4y6BEjw?t=2179"
+ },
+ {
+  "line": 300,
+  "cue": "我们把联系方式打在屏幕上",
+  "expect": "其他",
+  "note": "包车联系方式",
+  "t": 2186.0,
+  "cue_full": "是600块钱一天。我们把联系方式打在屏幕上，最后是出租车，它的灵活路径观、观光车和包车之间，晚上",
+  "url": "https://www.bilibili.com/video/BV1xz4y6BEjw?t=2186"
+ },
+ {
+  "line": 316,
+  "cue": "每个方案的必要花费也都打在屏幕上了",
+  "expect": "价格表",
+  "note": "行程必要花费",
+  "t": 2306.99,
+  "cue_full": "在屏幕上了。非自驾做了一天两天三天三个版本一天版。针对体力比较好的特种兵，上山以后，先走西线",
+  "url": "https://www.bilibili.com/video/BV1xz4y6BEjw?t=2306"
+ },
+ {
+  "line": 316,
+  "cue": "非自驾做了一天两天三天三个版本",
+  "expect": "行程卡",
+  "note": "非自驾行程方案",
+  "t": 2306.99,
+  "cue_full": "在屏幕上了。非自驾做了一天两天三天三个版本一天版。针对体力比较好的特种兵，上山以后，先走西线",
+  "url": "https://www.bilibili.com/video/BV1xz4y6BEjw?t=2306"
+ }
+]

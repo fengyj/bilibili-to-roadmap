@@ -1,0 +1,34 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 2,
+   "t": 15.27,
+   "old": "他",
+   "new": "它",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@24s「中间还有其它各种纠结啊」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 4,
+   "t": 43.19,
+   "old": "得",
+   "new": "的",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@48s「今年北京涨的很高」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 36,
+   "t": 518.04,
+   "old": "他",
+   "new": "她",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@525s「我们一个同事说她今年也想带娃去」"
+  }
+ ]
+}

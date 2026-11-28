@@ -1,0 +1,380 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "历城东",
+   "new": "丽呈东谷",
+   "level": "H",
+   "evidence": "00:40 烧录字幕作丽呈东谷钟楼省政府店",
+   "line": 4,
+   "t": 40.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "历城东谷",
+   "new": "丽呈东谷",
+   "level": "H",
+   "evidence": "00:40 烧录字幕作丽呈东谷",
+   "line": 4,
+   "t": 40.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "行程四转",
+   "new": "携程四钻",
+   "level": "H",
+   "evidence": "00:54 烧录字幕作携程四钻",
+   "line": 5,
+   "t": 54.9,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四段酒店",
+   "new": "四钻酒店",
+   "level": "H",
+   "evidence": "01:07 上下文为携程四钻酒店",
+   "line": 6,
+   "t": 67.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "艺俗社",
+   "new": "易俗社",
+   "level": "H",
+   "evidence": "02:49 烧录字幕作易俗社",
+   "line": 13,
+   "t": 169.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "艺术社",
+   "new": "易俗社",
+   "level": "H",
+   "evidence": "03:19 烧录字幕作易俗社",
+   "line": 15,
+   "t": 199.68,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "一封艺俗",
+   "new": "一风易俗",
+   "level": "M",
+   "evidence": "03:19 易俗社得名于移风易俗",
+   "line": 15,
+   "t": 199.68,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "艺术社",
+   "new": "易俗社",
+   "level": "H",
+   "evidence": "03:29 烧录字幕作易俗社",
+   "line": 16,
+   "t": 209.02,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "艺术社",
+   "new": "易俗社",
+   "level": "H",
+   "evidence": "03:36 烧录字幕作易俗社",
+   "line": 17,
+   "t": 216.22,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "永金坊",
+   "new": "永兴坊",
+   "level": "H",
+   "evidence": "03:36 烧录字幕作永兴坊",
+   "line": 17,
+   "t": 216.22,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "新村灯会",
+   "new": "新春灯会",
+   "level": "H",
+   "evidence": "04:05 烧录字幕作新春灯会",
+   "line": 19,
+   "t": 245.84,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "携城寺转",
+   "new": "携程四钻",
+   "level": "H",
+   "evidence": "04:20 上下文为携程四钻酒店",
+   "line": 20,
+   "t": 260.59,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "古城西质选",
+   "new": "古城西智选",
+   "level": "M",
+   "evidence": "04:20 智选假日酒店",
+   "line": 20,
+   "t": 260.59,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "骊山垣",
+   "new": "骊山园",
+   "level": "H",
+   "evidence": "04:36 下文作秦始皇陵遗址公园",
+   "line": 21,
+   "t": 276.23,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "百溪俑坑",
+   "new": "百戏俑坑",
+   "level": "H",
+   "evidence": "04:52 秦陵百戏俑坑",
+   "line": 22,
+   "t": 292.57,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "百姓俑坑",
+   "new": "百戏俑坑",
+   "level": "H",
+   "evidence": "04:52 秦陵百戏俑坑",
+   "line": 22,
+   "t": 292.57,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "洋气一下",
+   "new": "洋气一下",
+   "level": "L",
+   "evidence": "04:52 疑为衔接语，暂不硬改",
+   "line": 22,
+   "t": 292.57,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "形城园",
+   "new": "行程",
+   "level": "M",
+   "evidence": "05:11 疑为行程安排口误",
+   "line": 23,
+   "t": 311.02,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "飞机大师",
+   "new": "非遗大师",
+   "level": "M",
+   "evidence": "05:25 上下文为兵马俑制作体验",
+   "line": 24,
+   "t": 325.32,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "韩平哲",
+   "new": "韩平哲",
+   "level": "L",
+   "evidence": "05:25 人名写法待核",
+   "line": 24,
+   "t": 325.32,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "贵射俑",
+   "new": "跪射俑",
+   "level": "H",
+   "evidence": "05:38 兵马俑常见类型",
+   "line": 25,
+   "t": 338.82,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "老情人",
+   "new": "老秦人",
+   "level": "H",
+   "evidence": "06:06 上下文指秦人",
+   "line": 27,
+   "t": 366.83,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "势力演出",
+   "new": "实景演出",
+   "level": "M",
+   "evidence": "06:06 上下文为舞台剧",
+   "line": 27,
+   "t": 366.83,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "姜文章",
+   "new": "文章",
+   "level": "M",
+   "evidence": "06:37 演员名并列，疑多字",
+   "line": 29,
+   "t": 397.39,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "女生绿幕",
+   "new": "拟声绿幕",
+   "level": "L",
+   "evidence": "06:55 疑为配音拟声",
+   "line": 30,
+   "t": 415.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "声光殿",
+   "new": "声光殿",
+   "level": "L",
+   "evidence": "06:55 疑为声光电展示区",
+   "line": 30,
+   "t": 415.13,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "试影厂",
+   "new": "西影厂",
+   "level": "H",
+   "evidence": "06:55 西安电影制片厂简称",
+   "line": 30,
+   "t": 415.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "试影体验中心",
+   "new": "西影体验中心",
+   "level": "H",
+   "evidence": "06:55 西安电影制片厂",
+   "line": 30,
+   "t": 415.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大唐灯具城",
+   "new": "大唐不夜城",
+   "level": "H",
+   "evidence": "07:10 下文作官方叫法大唐不夜城",
+   "line": 31,
+   "t": 430.67,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "骑士",
+   "new": "歧视",
+   "level": "H",
+   "evidence": "07:10 价格一样，无歧视",
+   "line": 31,
+   "t": 430.67,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "长安十号时城",
+   "new": "长安十二时辰",
+   "level": "H",
+   "evidence": "07:26 西安知名主题街区",
+   "line": 32,
+   "t": 446.31,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "汉服挨着汉服",
+   "new": "汉服挨着汉服",
+   "level": "L",
+   "evidence": "07:41 疑为汉服挨着汉服，待核",
+   "line": 33,
+   "t": 461.94,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "全速回顾",
+   "new": "快速回顾",
+   "level": "M",
+   "evidence": "07:57 上下文为总结",
+   "line": 34,
+   "t": 477.64,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四转酒店",
+   "new": "四钻酒店",
+   "level": "H",
+   "evidence": "07:57 上下文为携程四钻",
+   "line": 34,
+   "t": 477.64,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "散利泊",
+   "new": "陕西历史博物馆",
+   "level": "L",
+   "evidence": "07:57 疑为约票口误，待核",
+   "line": 34,
+   "t": 477.64,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "首座试营场",
+   "new": "西影体验中心",
+   "level": "L",
+   "evidence": "08:10 上下文为西影体验中心",
+   "line": 35,
+   "t": 490.56,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "汉服装造",
+   "new": "汉服装造",
+   "level": "L",
+   "evidence": "08:27 疑为汉服妆造",
+   "line": 36,
+   "t": 507.76,
+   "valid": false,
+   "reject_reason": "空或未变"
+  }
+ ]
+}

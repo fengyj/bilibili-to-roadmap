@@ -1,0 +1,367 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "云阳梯田",
+   "new": "元阳梯田",
+   "level": "H",
+   "evidence": "00:14 英文作Yuanyang Rice Terraces，烧录字幕为元阳梯田",
+   "line": 2,
+   "t": 14.11,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "原阳梯田",
+   "new": "元阳梯田",
+   "level": "H",
+   "evidence": "00:43 同上，元阳梯田标准写法",
+   "line": 4,
+   "t": 43.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "原阳梯田",
+   "new": "元阳梯田",
+   "level": "H",
+   "evidence": "00:43 同上",
+   "line": 4,
+   "t": 43.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "原阳梯田",
+   "new": "元阳梯田",
+   "level": "H",
+   "evidence": "00:57 同上",
+   "line": 5,
+   "t": 57.85,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "原阳",
+   "new": "元阳",
+   "level": "H",
+   "evidence": "01:12 同上",
+   "line": 6,
+   "t": 72.71,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "荆鸡蜂虫",
+   "new": "金鸡峰丛",
+   "level": "H",
+   "evidence": "01:41 烧录字幕作金鸡峰丛，喀斯特峰丛地貌",
+   "line": 8,
+   "t": 101.59,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "曲径",
+   "new": "曲靖",
+   "level": "H",
+   "evidence": "01:41 罗平属曲靖市",
+   "line": 8,
+   "t": 101.59,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "金鸡蜂虫",
+   "new": "金鸡峰丛",
+   "level": "H",
+   "evidence": "01:41 同上",
+   "line": 8,
+   "t": 101.59,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "喀斯的蜂虫",
+   "new": "喀斯特峰丛",
+   "level": "H",
+   "evidence": "01:41 喀斯特峰丛地貌",
+   "line": 8,
+   "t": 101.59,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "蜂虫",
+   "new": "峰丛",
+   "level": "H",
+   "evidence": "02:31 上下文指喀斯特峰丛",
+   "line": 12,
+   "t": 151.82,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "蜂虫",
+   "new": "峰丛",
+   "level": "H",
+   "evidence": "02:46 同上",
+   "line": 13,
+   "t": 166.92,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "蜂虫",
+   "new": "峰丛",
+   "level": "H",
+   "evidence": "02:46 同上",
+   "line": 13,
+   "t": 166.92,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "纽约船",
+   "new": "游船",
+   "level": "M",
+   "evidence": "03:08 荷花塘里打水仗应为游船",
+   "line": 14,
+   "t": 188.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "喀斯特蜂虫",
+   "new": "喀斯特峰丛",
+   "level": "H",
+   "evidence": "03:23 同上",
+   "line": 15,
+   "t": 203.8,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小七孔",
+   "new": "小七孔",
+   "level": "L",
+   "evidence": "04:27 标准写法为小七孔，此处疑为小七孔桥",
+   "line": 19,
+   "t": 267.25,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "世千千户苗寨",
+   "new": "西江千户苗寨",
+   "level": "H",
+   "evidence": "05:29 标准写法西江千户苗寨",
+   "line": 23,
+   "t": 329.0,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "张张家界",
+   "new": "张家界",
+   "level": "H",
+   "evidence": "05:43 重复字，应为张家界",
+   "line": 24,
+   "t": 343.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "黄小溪",
+   "new": "黄果树",
+   "level": "M",
+   "evidence": "06:29 贵州三大名片疑为黄果树、万峰林、织金洞",
+   "line": 27,
+   "t": 389.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "追撞",
+   "new": "织金洞",
+   "level": "L",
+   "evidence": "06:29 疑为织金洞，拿不准",
+   "line": 27,
+   "t": 389.05,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "万枫林",
+   "new": "万峰林",
+   "level": "H",
+   "evidence": "06:45 标准写法万峰林",
+   "line": 28,
+   "t": 405.63,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "风林蜂丛",
+   "new": "峰林峰丛",
+   "level": "H",
+   "evidence": "06:45 圆锥状峰林峰丛景观",
+   "line": 28,
+   "t": 405.63,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "蜂",
+   "new": "峰",
+   "level": "H",
+   "evidence": "06:45 20000多座峰",
+   "line": 28,
+   "t": 405.63,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "一坐",
+   "new": "一座",
+   "level": "M",
+   "evidence": "07:15 20000多座",
+   "line": 30,
+   "t": 435.44,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "碧蓬沟",
+   "new": "毕棚沟",
+   "level": "H",
+   "evidence": "07:33 标准写法毕棚沟",
+   "line": 32,
+   "t": 453.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "碧棚沟",
+   "new": "毕棚沟",
+   "level": "H",
+   "evidence": "07:49 同上",
+   "line": 33,
+   "t": 469.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "牛臂山",
+   "new": "牛背山",
+   "level": "H",
+   "evidence": "07:49 标准写法牛背山",
+   "line": 33,
+   "t": 469.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "牛臂山",
+   "new": "牛背山",
+   "level": "H",
+   "evidence": "08:05 同上",
+   "line": 34,
+   "t": 485.66,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "雨玲珑",
+   "new": "吕玲珑",
+   "level": "H",
+   "evidence": "08:05 探险摄影家吕玲珑",
+   "line": 34,
+   "t": 485.66,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "丹八甲居藏",
+   "new": "丹巴甲居藏寨",
+   "level": "H",
+   "evidence": "08:35 丹巴甲居藏寨",
+   "line": 36,
+   "t": 515.81,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "古雕楼",
+   "new": "古碉楼",
+   "level": "H",
+   "evidence": "09:05 甲居藏寨古碉楼",
+   "line": 38,
+   "t": 545.64,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "青安地区",
+   "new": "青甘地区",
+   "level": "M",
+   "evidence": "09:05 青海甘肃地区",
+   "line": 38,
+   "t": 545.64,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "彩色秋陵",
+   "new": "彩色丘陵",
+   "level": "H",
+   "evidence": "09:28 七彩丹霞为彩色丘陵",
+   "line": 39,
+   "t": 568.32,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "反乡",
+   "new": "反向",
+   "level": "H",
+   "evidence": "09:57 反向旅游",
+   "line": 41,
+   "t": 597.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "十天三天",
+   "new": "离得",
+   "level": "L",
+   "evidence": "10:22 疑为离得近，拿不准",
+   "line": 43,
+   "t": 622.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "反乡",
+   "new": "反向",
+   "level": "H",
+   "evidence": "10:22 反向旅游",
+   "line": 43,
+   "t": 622.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "100块枯",
+   "new": "100块",
+   "level": "M",
+   "evidence": "10:36 多字，门票100块",
+   "line": 44,
+   "t": 636.47,
+   "valid": true
+  }
+ ]
+}

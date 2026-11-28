@@ -1,0 +1,16 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "护吸管",
+   "new": "呼吸管",
+   "level": "H",
+   "evidence": "第三票：烧录「呼吸管」全片 3 次 / ASR「护吸管」1 次",
+   "line": 16,
+   "t": 223.17,
+   "valid": true
+  }
+ ],
+ "pairs": 12,
+ "asr_confirmed": 0
+}

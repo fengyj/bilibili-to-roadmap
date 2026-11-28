@@ -1,0 +1,460 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "要喝",
+   "new": "吆喝",
+   "level": "H",
+   "evidence": "00:00 烧录字幕为'吆喝爸妈团'",
+   "line": 1,
+   "t": 0.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "平湖报恩寺",
+   "new": "平武报恩寺",
+   "level": "H",
+   "evidence": "00:58 烧录字幕为'平武报恩寺'，四川绵阳平武县",
+   "line": 5,
+   "t": 58.37,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "中茶",
+   "new": "中查",
+   "level": "H",
+   "evidence": "00:58 烧录字幕为'中查沟'，九寨沟中查沟",
+   "line": 5,
+   "t": 58.37,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "中茶沟",
+   "new": "中查沟",
+   "level": "H",
+   "evidence": "01:13 同上，中查沟",
+   "line": 6,
+   "t": 73.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "明宇历城",
+   "new": "明宇丽呈",
+   "level": "H",
+   "evidence": "01:51 烧录字幕为'明宇丽呈西南交大店'",
+   "line": 9,
+   "t": 111.48,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "景野楼",
+   "new": "景银楼",
+   "level": "L",
+   "evidence": "02:51 疑为都江堰玉垒山附近楼名，拿不准",
+   "line": 13,
+   "t": 171.32,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "离绿公园",
+   "new": "离堆公园",
+   "level": "H",
+   "evidence": "02:51 烧录字幕为'离堆古园出入口'，都江堰离堆公园",
+   "line": 13,
+   "t": 171.32,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "离绿公园",
+   "new": "离堆公园",
+   "level": "H",
+   "evidence": "03:06 同上",
+   "line": 14,
+   "t": 186.88,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "膝概",
+   "new": "膝盖",
+   "level": "H",
+   "evidence": "03:06 上下文为台阶对老年人膝盖不友好",
+   "line": 14,
+   "t": 186.88,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "蜀怪老魏",
+   "new": "蜀怪老魏",
+   "level": "L",
+   "evidence": "03:28 餐厅名拿不准，疑为'蜀怪老魏'或'蜀味老魏'",
+   "line": 15,
+   "t": 208.34,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "罗锅龙",
+   "new": "罗国荣",
+   "level": "L",
+   "evidence": "03:28 疑为川菜大师罗国荣，拿不准",
+   "line": 15,
+   "t": 208.34,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "必达卡",
+   "new": "必打卡",
+   "level": "H",
+   "evidence": "03:44 上下文为必打卡的博物馆",
+   "line": 16,
+   "t": 224.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "古属文物",
+   "new": "古蜀文物",
+   "level": "H",
+   "evidence": "03:44 三星堆为古蜀文明",
+   "line": 16,
+   "t": 224.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "青铜神速",
+   "new": "青铜神树",
+   "level": "H",
+   "evidence": "03:44 三星堆青铜神树高3.96米",
+   "line": 16,
+   "t": 224.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "青铜大力人",
+   "new": "青铜大立人",
+   "level": "H",
+   "evidence": "03:44 三星堆青铜大立人高2.61米",
+   "line": 16,
+   "t": 224.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "最稿",
+   "new": "最好",
+   "level": "M",
+   "evidence": "04:14 疑为'最好的讲解词'，ASR近音",
+   "line": 18,
+   "t": 254.15,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "扬州大运河博物馆",
+   "new": "扬州大运河博物馆",
+   "level": "L",
+   "evidence": "04:36 疑为'扬州中国大运河博物馆'，拿不准",
+   "line": 20,
+   "t": 276.73,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "市仙城寺段",
+   "new": "市仙城寺段",
+   "level": "L",
+   "evidence": "05:04 绵阳酒店名拿不准",
+   "line": 22,
+   "t": 304.82,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "牛菲林",
+   "new": "牛菲力",
+   "level": "L",
+   "evidence": "05:04 疑为牛排部位名，拿不准",
+   "line": 22,
+   "t": 304.82,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四维菜",
+   "new": "四维菜",
+   "level": "L",
+   "evidence": "05:04 疑为餐厅名，拿不准",
+   "line": 22,
+   "t": 304.82,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "明陵宗",
+   "new": "明英宗",
+   "level": "M",
+   "evidence": "05:26 报恩寺建于明英宗时期",
+   "line": 23,
+   "t": 326.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "中茶沟",
+   "new": "中查沟",
+   "level": "H",
+   "evidence": "06:12 同上，中查沟",
+   "line": 26,
+   "t": 372.97,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "一山之阁",
+   "new": "一山之隔",
+   "level": "H",
+   "evidence": "06:27 上下文为离九寨沟一山之隔",
+   "line": 27,
+   "t": 387.35,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "到茶沟",
+   "new": "中查沟",
+   "level": "H",
+   "evidence": "06:27 同上，中查沟",
+   "line": 27,
+   "t": 387.35,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "中茶哥",
+   "new": "中查沟",
+   "level": "H",
+   "evidence": "06:42 同上，中查沟",
+   "line": 28,
+   "t": 402.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "家纺",
+   "new": "家访",
+   "level": "H",
+   "evidence": "06:56 上下文为藏族家访",
+   "line": 29,
+   "t": 416.97,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "家纺",
+   "new": "家访",
+   "level": "H",
+   "evidence": "07:13 同上，家访",
+   "line": 30,
+   "t": 433.69,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "张家乐",
+   "new": "藏家乐",
+   "level": "H",
+   "evidence": "07:30 上下文为藏家乐环境好",
+   "line": 31,
+   "t": 450.07,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "士龄",
+   "new": "适龄",
+   "level": "M",
+   "evidence": "08:02 疑为'适龄爸妈表示不服'",
+   "line": 33,
+   "t": 482.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "携程四转",
+   "new": "携程四钻",
+   "level": "H",
+   "evidence": "08:02 上下文为携程四钻酒店",
+   "line": 33,
+   "t": 482.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "宜上九寨沟店",
+   "new": "宜尚九寨沟店",
+   "level": "L",
+   "evidence": "08:17 疑为酒店品牌'宜尚'，拿不准",
+   "line": 34,
+   "t": 497.45,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "瓶器",
+   "new": "瓶颈",
+   "level": "M",
+   "evidence": "08:17 疑为'找不到瓶颈的存在'",
+   "line": 34,
+   "t": 497.45,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "石塑",
+   "new": "实属",
+   "level": "L",
+   "evidence": "08:32 疑为'官方找到了实属'，拿不准",
+   "line": 35,
+   "t": 512.75,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "锐丽散射",
+   "new": "瑞利散射",
+   "level": "H",
+   "evidence": "09:01 下文即'瑞利散射'",
+   "line": 37,
+   "t": 541.83,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "米式反射",
+   "new": "米氏反射",
+   "level": "H",
+   "evidence": "09:01 下文即'米氏反射'",
+   "line": 37,
+   "t": 541.83,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "包子瓜乱叫",
+   "new": "包子瓜乱叫",
+   "level": "L",
+   "evidence": "09:01 语义不明，疑为口语，拿不准",
+   "line": 37,
+   "t": 541.83,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "川楚寺镇",
+   "new": "川主寺镇",
+   "level": "H",
+   "evidence": "09:16 松潘川主寺镇",
+   "line": 38,
+   "t": 556.74,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "盖华池",
+   "new": "钙华池",
+   "level": "H",
+   "evidence": "09:23 黄龙钙华池",
+   "line": 39,
+   "t": 563.92,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "盖华梯田",
+   "new": "钙华梯田",
+   "level": "H",
+   "evidence": "09:39 黄龙钙华梯田",
+   "line": 40,
+   "t": 579.82,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五彩石",
+   "new": "五彩池",
+   "level": "H",
+   "evidence": "09:56 黄龙五彩池",
+   "line": 41,
+   "t": 596.09,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "蓝光念",
+   "new": "蓝光鉴",
+   "level": "M",
+   "evidence": "10:40 现代川菜奠基人蓝光鉴",
+   "line": 45,
+   "t": 640.92,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "轩轩小院",
+   "new": "轩轩小院",
+   "level": "L",
+   "evidence": "10:40 餐厅名拿不准",
+   "line": 45,
+   "t": 640.92,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "试传",
+   "new": "师传",
+   "level": "M",
+   "evidence": "10:57 疑为'师传以后被复原'",
+   "line": 46,
+   "t": 657.64,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "川楚寺",
+   "new": "川主寺",
+   "level": "H",
+   "evidence": "11:28 同上，川主寺",
+   "line": 48,
+   "t": 688.82,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "中茶沟",
+   "new": "中查沟",
+   "level": "H",
+   "evidence": "11:28 同上，中查沟",
+   "line": 48,
+   "t": 688.82,
+   "valid": true
+  }
+ ]
+}

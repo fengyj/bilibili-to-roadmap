@@ -1,0 +1,216 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "巴拉格",
+   "new": "巴拉格宗",
+   "level": "H",
+   "evidence": "01:08 上下文并列景点，标准写法为巴拉格宗",
+   "line": 6,
+   "t": 68.97,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "丽城别苑圣博酒店",
+   "new": "丽呈别苑盛铂酒店",
+   "level": "M",
+   "evidence": "01:58 烧录字幕作丽呈别苑盛铂酒店",
+   "line": 9,
+   "t": 118.0,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "金陵几家团",
+   "new": "青年解压团",
+   "level": "M",
+   "evidence": "01:58 上下文团型名，疑为青年解压团",
+   "line": 9,
+   "t": 118.0,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "德钦巨谷十三",
+   "new": "德钦居谷拾叁",
+   "level": "M",
+   "evidence": "02:47 烧录字幕作德钦居谷是拾叁供氧智能酒店",
+   "line": 12,
+   "t": 167.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "巴拉格中",
+   "new": "巴拉格宗",
+   "level": "H",
+   "evidence": "03:37 同段后文即作巴拉格宗",
+   "line": 15,
+   "t": 217.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "巴拉格中",
+   "new": "巴拉格宗",
+   "level": "H",
+   "evidence": "03:59 景点标准写法",
+   "line": 16,
+   "t": 239.46,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "经帆",
+   "new": "经幡",
+   "level": "H",
+   "evidence": "04:22 藏区飘动的经幡",
+   "line": 17,
+   "t": 262.8,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "华索",
+   "new": "滑索",
+   "level": "H",
+   "evidence": "04:55 景区自费项目，与漂流并列",
+   "line": 19,
+   "t": 295.72,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "水装大酒店",
+   "new": "水庄大酒店",
+   "level": "M",
+   "evidence": "05:11 酒店名，疑为水庄",
+   "line": 20,
+   "t": 311.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "松丹林寺",
+   "new": "松赞林寺",
+   "level": "H",
+   "evidence": "05:27 标准写法噶丹松赞林寺",
+   "line": 21,
+   "t": 327.37,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "林浪县城",
+   "new": "宁蒗县城",
+   "level": "H",
+   "evidence": "07:09 泸沽湖所在宁蒗县",
+   "line": 27,
+   "t": 429.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "珠巢船",
+   "new": "猪槽船",
+   "level": "H",
+   "evidence": "07:29 泸沽湖摩梭人独木舟",
+   "line": 28,
+   "t": 449.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "牛逼岛",
+   "new": "牛鼻岛",
+   "level": "H",
+   "evidence": "07:29 后文即作牛鼻岛",
+   "line": 28,
+   "t": 449.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "珠潮船",
+   "new": "猪槽船",
+   "level": "H",
+   "evidence": "07:29 同上",
+   "line": 28,
+   "t": 449.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "珠巢船",
+   "new": "猪槽船",
+   "level": "H",
+   "evidence": "07:47 同上",
+   "line": 29,
+   "t": 467.95,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "金城山段",
+   "new": "金城山段",
+   "level": "L",
+   "evidence": "08:13 酒店星级表述存疑，暂不硬改",
+   "line": 30,
+   "t": 493.34,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "篝湖晚会",
+   "new": "篝火晚会",
+   "level": "H",
+   "evidence": "08:13 摩梭人篝火晚会",
+   "line": 30,
+   "t": 493.34,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "潮海",
+   "new": "草海",
+   "level": "H",
+   "evidence": "08:46 泸沽湖草海走婚桥",
+   "line": 32,
+   "t": 526.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "松丹林寺",
+   "new": "松赞林寺",
+   "level": "H",
+   "evidence": "09:49 标准写法",
+   "line": 36,
+   "t": 589.92,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "魔兽人",
+   "new": "摩梭人",
+   "level": "H",
+   "evidence": "09:49 泸沽湖摩梭人",
+   "line": 36,
+   "t": 589.92,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "藏仪走廊",
+   "new": "藏彝走廊",
+   "level": "H",
+   "evidence": "09:49 民族走廊术语",
+   "line": 36,
+   "t": 589.92,
+   "valid": true
+  }
+ ]
+}

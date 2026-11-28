@@ -1,0 +1,11 @@
+{"rule": "approx2", "from": "七八", "to": "7-8"}
+{"rule": "time", "from": "十点", "to": "10点"}
+{"rule": "approx2", "from": "一两", "to": "1-2"}
+{"rule": "md", "from": "四月三十号", "to": "4月30号"}
+{"rule": "year2", "from": "七八年", "to": "78年"}
+{"rule": "hundred", "from": "两百", "to": "200"}
+{"rule": "big", "from": "一千八百", "to": "1800"}
+{"rule": "md", "from": "五月十五号", "to": "5月15号"}
+{"rule": "big", "from": "一千八百", "to": "1800"}
+{"rule": "big", "from": "两千八百四十八", "to": "2848"}
+{"rule": "hundred", "from": "一百", "to": "100"}

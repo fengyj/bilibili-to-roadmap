@@ -1,0 +1,569 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "阳坚",
+   "new": "扬奸",
+   "level": "H",
+   "evidence": "00:14 烧录字幕作'扬奸'，指被指不为家乡做贡献的人",
+   "line": 2,
+   "t": 14.91,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大名寺",
+   "new": "大明寺",
+   "level": "H",
+   "evidence": "00:30 标准景点名大明寺",
+   "line": 3,
+   "t": 30.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "银湖",
+   "new": "沿湖",
+   "level": "H",
+   "evidence": "00:30 沿湖建园，非银湖",
+   "line": 3,
+   "t": 30.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "狭长时宽十窄",
+   "new": "狭长时宽时窄",
+   "level": "M",
+   "evidence": "00:46 时宽时窄，形容湖形",
+   "line": 4,
+   "t": 46.0,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "银联",
+   "new": "楹联",
+   "level": "H",
+   "evidence": "00:53 导游讲楹联，非银联",
+   "line": 5,
+   "t": 53.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "写迹丹青",
+   "new": "写意丹青",
+   "level": "H",
+   "evidence": "01:08 烧录字幕作'写意丹青'",
+   "line": 6,
+   "t": 68.44,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "文举派乐",
+   "new": "文旅派来",
+   "level": "H",
+   "evidence": "01:24 烧录字幕作'扬州文旅派来的一样'",
+   "line": 7,
+   "t": 84.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三觉",
+   "new": "感觉",
+   "level": "H",
+   "evidence": "01:36 感觉是靠豪华和科技出圈",
+   "line": 8,
+   "t": 96.74,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "黑岛",
+   "new": "黑导",
+   "level": "H",
+   "evidence": "01:52 黑导游，非黑岛",
+   "line": 9,
+   "t": 112.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "白岛",
+   "new": "白导",
+   "level": "H",
+   "evidence": "01:52 官方白导，对应黑导",
+   "line": 9,
+   "t": 112.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "扬州博博馆馆",
+   "new": "扬州博物馆",
+   "level": "H",
+   "evidence": "02:41 重复字，应为扬州博物馆",
+   "line": 12,
+   "t": 161.8,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "枚屏",
+   "new": "梅瓶",
+   "level": "H",
+   "evidence": "02:55 元代梅瓶",
+   "line": 13,
+   "t": 175.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "眉屏",
+   "new": "梅瓶",
+   "level": "H",
+   "evidence": "02:55 梅瓶背后文物商店",
+   "line": 13,
+   "t": 175.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "朱丽恒",
+   "new": "朱立恒",
+   "level": "H",
+   "evidence": "02:55 烧录字幕作朱立恒",
+   "line": 13,
+   "t": 175.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "民谣",
+   "new": "民窑",
+   "level": "H",
+   "evidence": "03:10 鉴定为清代民窑",
+   "line": 14,
+   "t": 190.89,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "欧思成",
+   "new": "梁思成",
+   "level": "H",
+   "evidence": "03:35 鉴真纪念堂设计者梁思成",
+   "line": 16,
+   "t": 215.94,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "唐召题寺",
+   "new": "唐招提寺",
+   "level": "H",
+   "evidence": "03:35 鉴真在日本建的唐招提寺",
+   "line": 16,
+   "t": 215.94,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "曹中错",
+   "new": "醉翁亭记",
+   "level": "L",
+   "evidence": "03:52 疑为欧阳修文章名，上下文提醉翁亭记",
+   "line": 17,
+   "t": 232.12,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "烂生五",
+   "new": "烂山芋",
+   "level": "L",
+   "evidence": "03:52 疑为俗语烂山芋，拿不准",
+   "line": 17,
+   "t": 232.12,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "福门种地",
+   "new": "佛门重地",
+   "level": "M",
+   "evidence": "04:06 佛门重地，与和尚法师呼应",
+   "line": 18,
+   "t": 246.81,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "成了避暑山庄",
+   "new": "承德避暑山庄",
+   "level": "M",
+   "evidence": "04:23 四大名园之一承德避暑山庄",
+   "line": 19,
+   "t": 263.09,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "苏州牛园",
+   "new": "苏州留园",
+   "level": "H",
+   "evidence": "04:23 苏州留园与个园争老四",
+   "line": 19,
+   "t": 263.09,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "我们比较吼",
+   "new": "我们比较横",
+   "level": "L",
+   "evidence": "04:23 疑为比较横，拿不准",
+   "line": 19,
+   "t": 263.09,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "至孝",
+   "new": "寄啸",
+   "level": "H",
+   "evidence": "05:05 何园又名寄啸山庄",
+   "line": 23,
+   "t": 305.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "古剑专家",
+   "new": "古建专家",
+   "level": "H",
+   "evidence": "05:05 古建专家称晚清第一园",
+   "line": 23,
+   "t": 305.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "牛须",
+   "new": "刘胥",
+   "level": "H",
+   "evidence": "05:19 第一代广陵王刘胥",
+   "line": 24,
+   "t": 319.68,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "墓师",
+   "new": "墓室",
+   "level": "H",
+   "evidence": "05:19 墓室在高邮发现",
+   "line": 24,
+   "t": 319.68,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "黄塘奇厕",
+   "new": "黄肠题凑",
+   "level": "H",
+   "evidence": "05:35 汉代葬制黄肠题凑",
+   "line": 25,
+   "t": 335.4,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "宋家城",
+   "new": "宋夹城",
+   "level": "H",
+   "evidence": "05:50 标准名宋夹城",
+   "line": 26,
+   "t": 350.04,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "主镇期间",
+   "new": "主政期间",
+   "level": "M",
+   "evidence": "05:50 主政期间修公园",
+   "line": 26,
+   "t": 350.04,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "六娃谈年寿",
+   "new": "遛娃谈恋爱的",
+   "level": "M",
+   "evidence": "06:05 遛娃谈恋爱的地方",
+   "line": 27,
+   "t": 365.32,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "扬州八卦纪念馆",
+   "new": "扬州八怪纪念馆",
+   "level": "H",
+   "evidence": "06:19 八怪纪念馆，非八卦",
+   "line": 28,
+   "t": 379.86,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "更有光头",
+   "new": "更有逛头",
+   "level": "H",
+   "evidence": "07:03 小巷子更有逛头",
+   "line": 31,
+   "t": 423.95,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "长者",
+   "new": "朱自清",
+   "level": "L",
+   "evidence": "07:03 疑指朱自清故居，长者不确定",
+   "line": 31,
+   "t": 423.95,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "商丘怀古",
+   "new": "伤秋怀古",
+   "level": "M",
+   "evidence": "07:50 秋天银杏黄时伤秋怀古",
+   "line": 34,
+   "t": 470.92,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五道台宅地",
+   "new": "吴道台宅第",
+   "level": "H",
+   "evidence": "07:50 吴道台宅第",
+   "line": 34,
+   "t": 470.92,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "世人一霸占",
+   "new": "市人医霸占",
+   "level": "L",
+   "evidence": "08:06 疑为市人医占用，拿不准",
+   "line": 35,
+   "t": 486.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "侧海楼",
+   "new": "测海楼",
+   "level": "H",
+   "evidence": "08:22 吴道台宅第藏书楼测海楼",
+   "line": 36,
+   "t": 502.94,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "思文与文艺",
+   "new": "斯文与文艺",
+   "level": "H",
+   "evidence": "08:37 斯文与文艺",
+   "line": 37,
+   "t": 517.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "樱花山月",
+   "new": "烟花三月",
+   "level": "H",
+   "evidence": "09:07 扬州烟花三月",
+   "line": 39,
+   "t": 547.91,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "汪世时间酒店",
+   "new": "汪氏时间酒店",
+   "level": "L",
+   "evidence": "09:07 疑为汪氏，拿不准",
+   "line": 39,
+   "t": 547.91,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "广陵有岩",
+   "new": "广陵有盐",
+   "level": "H",
+   "evidence": "09:23 文化街区名广陵有盐",
+   "line": 40,
+   "t": 563.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "成园",
+   "new": "陈园",
+   "level": "H",
+   "evidence": "09:23 现代版私家园林陈园",
+   "line": 40,
+   "t": 563.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "安徽山西",
+   "new": "安徽",
+   "level": "L",
+   "evidence": "09:23 疑多字，拿不准",
+   "line": 40,
+   "t": 563.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "茱峪湾",
+   "new": "茱萸湾",
+   "level": "H",
+   "evidence": "09:54 标准名茱萸湾",
+   "line": 42,
+   "t": 594.91,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "杨地",
+   "new": "炀帝",
+   "level": "H",
+   "evidence": "10:27 隋炀帝名声不好",
+   "line": 44,
+   "t": 627.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "鲜花的迁度",
+   "new": "兴化的千垛",
+   "level": "M",
+   "evidence": "11:26 兴化千垛菜花，与湖上花海对比",
+   "line": 48,
+   "t": 686.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "迁垛",
+   "new": "千垛",
+   "level": "H",
+   "evidence": "11:26 兴化千垛",
+   "line": 48,
+   "t": 686.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "文幽台",
+   "new": "文游台",
+   "level": "H",
+   "evidence": "11:26 烧录字幕作文游台",
+   "line": 48,
+   "t": 686.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "介于唐代",
+   "new": "建于唐代",
+   "level": "H",
+   "evidence": "11:42 建于唐代的砖塔",
+   "line": 49,
+   "t": 702.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "镇六年",
+   "new": "镇国寺",
+   "level": "L",
+   "evidence": "11:58 疑为镇国寺塔相关，拿不准",
+   "line": 50,
+   "t": 718.05,
+   "valid": false,
+   "reject_reason": "old 不在字幕里"
+  },
+  {
+   "op": "replace",
+   "old": "南方烂松余成义",
+   "new": "南方大驿站盂城驿",
+   "level": "L",
+   "evidence": "11:58 盂城驿为高邮驿站，写法拿不准",
+   "line": 50,
+   "t": 718.05,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "汪曾祺迹店馆",
+   "new": "汪曾祺纪念馆",
+   "level": "H",
+   "evidence": "12:15 烧录字幕作汪曾祺纪念馆",
+   "line": 51,
+   "t": 735.4,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "拉山地质公园",
+   "new": "捺山地质公园",
+   "level": "H",
+   "evidence": "12:28 烧录字幕作捺山地质公园",
+   "line": 52,
+   "t": 748.66,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "水山陵",
+   "new": "水杉林",
+   "level": "H",
+   "evidence": "12:43 宝应湖湿地水杉林",
+   "line": 53,
+   "t": 763.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "宁国寺",
+   "new": "镇国寺",
+   "level": "L",
+   "evidence": "12:57 疑为镇国寺，佛珠舍利说法拿不准",
+   "line": 54,
+   "t": 777.56,
+   "valid": true
+  }
+ ]
+}

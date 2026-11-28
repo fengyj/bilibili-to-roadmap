@@ -1,0 +1,109 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "这五华山一条道",
+   "new": "自古华山一条道",
+   "level": "M",
+   "evidence": "00:15 俗语，ASR近音误写",
+   "line": 2,
+   "t": 15.19,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "潜力比",
+   "new": "体力比",
+   "level": "H",
+   "evidence": "00:45 上下文对比体力不好/较好",
+   "line": 4,
+   "t": 45.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "魏南南黑陶",
+   "new": "渭南黑陶",
+   "level": "M",
+   "evidence": "02:44 渭南地名，字幕烧录为渭南",
+   "line": 12,
+   "t": 164.71,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "富富平县",
+   "new": "富平县",
+   "level": "H",
+   "evidence": "02:44 重复字，标准地名富平",
+   "line": 12,
+   "t": 164.71,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "黄帝手植本",
+   "new": "黄帝手植柏",
+   "level": "H",
+   "evidence": "03:30 黄帝陵古柏，柏误为本",
+   "line": 15,
+   "t": 210.53,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "5000年树林",
+   "new": "5000年树龄",
+   "level": "M",
+   "evidence": "03:49 树龄误为树林",
+   "line": 16,
+   "t": 229.96,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "雨岔大峡谷",
+   "new": "雨岔大峡谷",
+   "level": "L",
+   "evidence": "06:24 官方名甘泉大峡谷，雨岔为俗称，存疑",
+   "line": 26,
+   "t": 384.66,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "溪山胜境",
+   "new": "溪山胜境",
+   "level": "L",
+   "evidence": "07:44 疑为溪山胜境/溪山行旅景区，拿不准",
+   "line": 32,
+   "t": 464.73,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "关歌精陵主能",
+   "new": "关窑青瓷",
+   "level": "L",
+   "evidence": "08:56 疑为耀州窑与官窑青瓷对比，听写混乱",
+   "line": 37,
+   "t": 536.62,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "讲演",
+   "new": "讲解",
+   "level": "M",
+   "evidence": "09:28 讲解员误为讲演员",
+   "line": 39,
+   "t": 568.33,
+   "valid": true
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{"rule": "md", "from": "十二月十六号", "to": "12月16号"}
+{"rule": "big", "from": "四千九百", "to": "4900"}
+{"rule": "big", "from": "一千", "to": "1000"}
+{"rule": "big", "from": "三千九百八", "to": "3980"}
+{"rule": "year", "from": "一九三六年", "to": "1936年"}
+{"rule": "approx_duo", "from": "六百多", "to": "600多"}
+{"rule": "hundred", "from": "两百", "to": "200"}
+{"rule": "approx2", "from": "一两", "to": "1-2"}
+{"rule": "approx_duo", "from": "一千三百多", "to": "1300多"}
+{"rule": "time", "from": "一点", "to": "1点"}
+{"rule": "time", "from": "两三点", "to": "23点"}
+{"rule": "approx2", "from": "七八", "to": "7-8"}
+{"rule": "approx_duo", "from": "一万八千多", "to": "18000多"}
+{"rule": "time", "from": "一点", "to": "1点"}
+{"rule": "year2", "from": "七八年", "to": "78年"}
+{"rule": "big", "from": "四千九百八", "to": "4980"}
+{"rule": "big", "from": "三千九百", "to": "3900"}

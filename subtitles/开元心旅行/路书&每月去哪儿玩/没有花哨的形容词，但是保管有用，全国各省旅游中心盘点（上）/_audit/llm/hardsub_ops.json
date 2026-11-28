@@ -1,0 +1,44 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 3,
+   "t": 29.03,
+   "old": "派",
+   "new": "拍",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@30s「去跟外拍小分队汇合」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 15,
+   "t": 178.57,
+   "old": "拍拍",
+   "new": "排排",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@181s「要看雪山排排站还得是甘孜」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 40,
+   "t": 552.68,
+   "old": "的",
+   "new": "地",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@559s「等大家就可以尽情地在雪地打滚前栽后栽」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 40,
+   "t": 552.68,
+   "old": "潜灾",
+   "new": "前栽",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@559s「等大家就可以尽情地在雪地打滚前栽后栽」"
+  }
+ ]
+}

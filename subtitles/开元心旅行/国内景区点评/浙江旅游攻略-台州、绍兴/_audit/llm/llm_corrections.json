@@ -1,0 +1,476 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "围绕",
+   "new": "唯一",
+   "level": "H",
+   "evidence": "00:00 上下文说台州五A景区，应为唯一",
+   "line": 1,
+   "t": 0.87,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小屋",
+   "new": "小巫",
+   "level": "H",
+   "evidence": "00:15 小巫见大巫固定搭配",
+   "line": 2,
+   "t": 15.85,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "打包平",
+   "new": "打包评",
+   "level": "H",
+   "evidence": "00:15 评五A",
+   "line": 2,
+   "t": 15.85,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "打包平",
+   "new": "打包评",
+   "level": "H",
+   "evidence": "00:34 评五A",
+   "line": 3,
+   "t": 34.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "天台中的发源地",
+   "new": "天台宗的发源地",
+   "level": "H",
+   "evidence": "00:40 国清寺为天台宗祖庭",
+   "line": 4,
+   "t": 40.15,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "李修园",
+   "new": "李修缘",
+   "level": "H",
+   "evidence": "00:40 济公本名李修缘",
+   "line": 4,
+   "t": 40.15,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "水美",
+   "new": "隋梅",
+   "level": "H",
+   "evidence": "00:40 国清寺隋梅",
+   "line": 4,
+   "t": 40.15,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "国立山洲",
+   "new": "国内三株",
+   "level": "M",
+   "evidence": "00:40 国内三株最老梅树",
+   "line": 4,
+   "t": 40.15,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "梅素",
+   "new": "梅树",
+   "level": "H",
+   "evidence": "00:40 梅树",
+   "line": 4,
+   "t": 40.15,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "华亭景区",
+   "new": "华顶景区",
+   "level": "H",
+   "evidence": "00:40 天台山华顶",
+   "line": 4,
+   "t": 40.15,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "龙川峡",
+   "new": "龙穿峡",
+   "level": "H",
+   "evidence": "00:58 天台龙穿峡",
+   "line": 5,
+   "t": 58.34,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "穿龙峡",
+   "new": "龙穿峡",
+   "level": "H",
+   "evidence": "00:58 同上",
+   "line": 5,
+   "t": 58.34,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "琼台仙谷",
+   "new": "琼台仙谷",
+   "level": "L",
+   "evidence": "01:15 标准写法琼台仙谷，字幕疑为琼台仙谷",
+   "line": 6,
+   "t": 75.52,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "一团江糊",
+   "new": "一团浆糊",
+   "level": "H",
+   "evidence": "01:37 一团浆糊",
+   "line": 7,
+   "t": 97.46,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "打包平",
+   "new": "打包评",
+   "level": "H",
+   "evidence": "02:09 评五A",
+   "line": 10,
+   "t": 129.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "玄门湾",
+   "new": "漩门湾",
+   "level": "H",
+   "evidence": "02:33 玉环漩门湾湿地公园",
+   "line": 12,
+   "t": 153.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大陆岛",
+   "new": "大鹿岛",
+   "level": "H",
+   "evidence": "02:33 玉环大鹿岛",
+   "line": 12,
+   "t": 153.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "长于洞天",
+   "new": "长屿硐天",
+   "level": "H",
+   "evidence": "02:57 温岭长屿硐天",
+   "line": 14,
+   "t": 177.02,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三栋五栋",
+   "new": "三洞五洞",
+   "level": "H",
+   "evidence": "03:21 洞的门票",
+   "line": 16,
+   "t": 201.46,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "均持",
+   "new": "军事",
+   "level": "M",
+   "evidence": "04:15 军事防御目的",
+   "line": 20,
+   "t": 255.02,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "接极光",
+   "new": "戚继光",
+   "level": "H",
+   "evidence": "04:15 抗倭名将戚继光",
+   "line": 20,
+   "t": 255.02,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "沈源",
+   "new": "沈园",
+   "level": "H",
+   "evidence": "04:53 绍兴沈园",
+   "line": 24,
+   "t": 293.16,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五爱",
+   "new": "五A",
+   "level": "H",
+   "evidence": "04:53 五A景区",
+   "line": 24,
+   "t": 293.16,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "打包平",
+   "new": "打包评",
+   "level": "H",
+   "evidence": "04:53 评五A",
+   "line": 24,
+   "t": 293.16,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "沼子",
+   "new": "灶子",
+   "level": "L",
+   "evidence": "05:10 三味书屋灶间，疑为灶",
+   "line": 25,
+   "t": 310.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "必拉卡",
+   "new": "必打卡",
+   "level": "H",
+   "evidence": "05:10 必打卡",
+   "line": 25,
+   "t": 310.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "拆头凤",
+   "new": "钗头凤",
+   "level": "H",
+   "evidence": "05:27 陆游词牌钗头凤",
+   "line": 26,
+   "t": 327.59,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "猜头凤",
+   "new": "钗头凤",
+   "level": "H",
+   "evidence": "05:48 同上",
+   "line": 27,
+   "t": 348.07,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "猜头凤",
+   "new": "钗头凤",
+   "level": "H",
+   "evidence": "06:03 同上",
+   "line": 28,
+   "t": 363.53,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "木村之初",
+   "new": "暮春之初",
+   "level": "H",
+   "evidence": "06:57 兰亭集序原文",
+   "line": 33,
+   "t": 417.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "英之",
+   "new": "阴之",
+   "level": "H",
+   "evidence": "06:57 会稽山阴之兰亭",
+   "line": 33,
+   "t": 417.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "玻泥",
+   "new": "玻璃",
+   "level": "H",
+   "evidence": "07:27 玻璃桥",
+   "line": 35,
+   "t": 447.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "文贸单位",
+   "new": "文保单位",
+   "level": "H",
+   "evidence": "08:11 全国文保单位",
+   "line": 38,
+   "t": 491.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "周身如故",
+   "new": "周生如故",
+   "level": "H",
+   "evidence": "08:30 剧名周生如故",
+   "line": 39,
+   "t": 510.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "崔思仪",
+   "new": "崔时宜",
+   "level": "H",
+   "evidence": "08:30 周生如故角色崔时宜",
+   "line": 39,
+   "t": 510.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "复制山",
+   "new": "覆卮山",
+   "level": "H",
+   "evidence": "08:38 绍兴覆卮山油菜花",
+   "line": 40,
+   "t": 518.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五榭景区",
+   "new": "五泄景区",
+   "level": "H",
+   "evidence": "08:54 诸暨五泄",
+   "line": 41,
+   "t": 534.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五穴",
+   "new": "五泄",
+   "level": "H",
+   "evidence": "08:54 五泄即五个瀑布",
+   "line": 41,
+   "t": 534.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "西施店",
+   "new": "西施殿",
+   "level": "H",
+   "evidence": "08:54 西施殿",
+   "line": 41,
+   "t": 534.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "科研",
+   "new": "柯岩",
+   "level": "H",
+   "evidence": "09:15 绍兴柯岩",
+   "line": 42,
+   "t": 555.81,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "镜湖",
+   "new": "鉴湖",
+   "level": "H",
+   "evidence": "09:15 柯岩鉴湖鲁镇",
+   "line": 42,
+   "t": 555.81,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大香陵",
+   "new": "大香林",
+   "level": "H",
+   "evidence": "09:43 柯桥大香林",
+   "line": 44,
+   "t": 583.53,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "都帅天宫",
+   "new": "兜率天宫",
+   "level": "H",
+   "evidence": "09:43 会稽山兜率天宫",
+   "line": 44,
+   "t": 583.53,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "香妃",
+   "new": "香榧",
+   "level": "H",
+   "evidence": "10:05 诸暨香榧",
+   "line": 46,
+   "t": 605.49,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "迁筑屋",
+   "new": "千柱屋",
+   "level": "H",
+   "evidence": "10:05 诸暨千柱屋",
+   "line": 46,
+   "t": 605.49,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "重点环保单位",
+   "new": "重点文保单位",
+   "level": "H",
+   "evidence": "10:05 全国重点文保单位",
+   "line": 46,
+   "t": 605.49,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "侯山",
+   "new": "吼山",
+   "level": "H",
+   "evidence": "10:29 绍兴吼山桃花节",
+   "line": 47,
+   "t": 629.56,
+   "valid": true
+  }
+ ]
+}

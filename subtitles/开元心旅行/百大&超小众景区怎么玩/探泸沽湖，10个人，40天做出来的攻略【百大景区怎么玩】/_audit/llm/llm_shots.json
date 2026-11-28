@@ -1,0 +1,119 @@
+[
+ {
+  "line": 9,
+  "cue": "湖面沿虚线，左边属于云南，右边属于四川",
+  "expect": "地图",
+  "note": "泸沽湖省界分布",
+  "t": 87.79,
+  "cue_full": "泸沽湖架在四川和云南交界处，具体就是丽江的宁蒗县和四川。凉山的盐源县湖面沿虚线，左边属于云",
+  "url": "https://www.bilibili.com/video/BV1MVNFzGE6v?t=87"
+ },
+ {
+  "line": 21,
+  "cue": "这里也有一个甲码",
+  "expect": "站点图",
+  "note": "机场位置",
+  "t": 177.07,
+  "cue_full": "里面订票五十九块钱，有客运站和古城南门两个上车点。这里也有一个甲码，甲码的小机场就叫泸沽湖",
+  "url": "https://www.bilibili.com/video/BV1MVNFzGE6v?t=177"
+ },
+ {
+  "line": 29,
+  "cue": "一口气把这十个全部对比了",
+  "expect": "表格",
+  "note": "十个观景台对比",
+  "t": 237.48,
+  "cue_full": "半岛、泸源崖格姆、女神山、走婚桥日尊寺、德庆林寺、大悲海螺经堂。还有格姆山上的那个祭神台，一口气把",
+  "url": "https://www.bilibili.com/video/BV1MVNFzGE6v?t=237"
+ },
+ {
+  "line": 37,
+  "cue": "现在一口气对比完主要的十三个住宿点",
+  "expect": "表格",
+  "note": "住宿点对比",
+  "t": 300.98,
+  "cue_full": "繁华，吃得住的一应俱全。现在一口气对比完主要的十三个住宿点，泸沽湖很大，里面各种酒店民宿加在",
+  "url": "https://www.bilibili.com/video/BV1MVNFzGE6v?t=300"
+ },
+ {
+  "line": 59,
+  "cue": "泸沽湖有五个岛",
+  "expect": "地图",
+  "note": "五个岛分布",
+  "t": 476.14,
+  "cue_full": "泸沽湖有五个岛，最大的里务比岛从大陆水码头过去，最近还有媳娃娥岛，又叫洛克岛，洛克在这里住过",
+  "url": "https://www.bilibili.com/video/BV1MVNFzGE6v?t=476"
+ },
+ {
+  "line": 67,
+  "cue": "这些码头我们也全部都摸排了一遍",
+  "expect": "表格",
+  "note": "码头列表",
+  "t": 527.5,
+  "cue_full": "泸沽湖环湖一圈有二十来个码头，最大的普洛码头有102条船，小码头只有十来条船。这些码头我",
+  "url": "https://www.bilibili.com/video/BV1MVNFzGE6v?t=527"
+ },
+ {
+  "line": 76,
+  "cue": "地图上能够看得出来，有七个码头可以到达",
+  "expect": "地图",
+  "note": "登岛码头分布",
+  "t": 594.74,
+  "cue_full": "第一种灯，你雾必岛地图上能够看得出来，有七个码头可以到达综合费用和时间。大陆水码头和三家村",
+  "url": "https://www.bilibili.com/video/BV1MVNFzGE6v?t=594"
+ },
+ {
+  "line": 79,
+  "cue": "图上这片区域是密集区",
+  "expect": "地图",
+  "note": "水性杨花密集区",
+  "t": 618.0,
+  "cue_full": "阳光才可以冒头开花，完全打开。典型的日出开工日落，下班阴天就不怎么开第。图上这片区域是密集区",
+  "url": "https://www.bilibili.com/video/BV1MVNFzGE6v?t=618"
+ },
+ {
+  "line": 81,
+  "cue": "地图上这片区域因为空气的流动性比较弱",
+  "expect": "地图",
+  "note": "晨雾区域",
+  "t": 634.99,
+  "cue_full": "个目的看日出看晨雾。每年的十一月中，到次年的一月中，地图的概率是最高的，同时雾也浓。地图上这片",
+  "url": "https://www.bilibili.com/video/BV1MVNFzGE6v?t=634"
+ },
+ {
+  "line": 91,
+  "cue": "电动车在大陆水广场和村里面的一个客车终点站",
+  "expect": "站点图",
+  "note": "电动车停放点",
+  "t": 715.09,
+  "cue_full": "是指运行在三家村、大陆水、大鱼坝、小鱼坝这个范围内，电动车在大陆水广场和村里面的一个客车终点",
+  "url": "https://www.bilibili.com/video/BV1MVNFzGE6v?t=715"
+ },
+ {
+  "line": 99,
+  "cue": "票可以在这两个小程序买也可以",
+  "expect": "价格表",
+  "note": "缆车票价",
+  "t": 771.28,
+  "cue_full": "车是那种纯敞篷，就是双脚悬空、风吹屁股凉。最原始的那种票，可以在这两个小程序买也可以。携程买票",
+  "url": "https://www.bilibili.com/video/BV1MVNFzGE6v?t=771"
+ },
+ {
+  "line": 113,
+  "cue": "平时免费九月中到十月底个上花季的时候收二十块钱",
+  "expect": "价格表",
+  "note": "情人牧场门票",
+  "t": 868.48,
+  "cue_full": "人，也不怎么牧场。平时免费九月中到十月底个上花季的时候收二十块钱。一个人傻不拉几的意思不大。",
+  "url": "https://www.bilibili.com/video/BV1MVNFzGE6v?t=868"
+ },
+ {
+  "line": 150,
+  "cue": "最后再说四个博物馆",
+  "expect": "表格",
+  "note": "四个博物馆对比",
+  "t": 1152.97,
+  "cue_full": "最后再说四个博物馆，非遗馆这一类的第一个是大洛水的摩梭人博物馆，现在是云南博物馆分馆。它是",
+  "url": "https://www.bilibili.com/video/BV1MVNFzGE6v?t=1152"
+ }
+]

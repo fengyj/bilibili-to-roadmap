@@ -1,0 +1,9 @@
+{"rule": "big", "from": "三千六百八", "to": "3680"}
+{"rule": "year2", "from": "一九年", "to": "19年"}
+{"rule": "md", "from": "十二月七号", "to": "12月7号"}
+{"rule": "hundred", "from": "两百一十", "to": "210"}
+{"rule": "time", "from": "两点半", "to": "2点半"}
+{"rule": "year", "from": "二零二一年", "to": "2021年"}
+{"rule": "year", "from": "二零一九年", "to": "2019年"}
+{"rule": "hundred", "from": "一百", "to": "100"}
+{"rule": "big", "from": "三千六百八", "to": "3680"}

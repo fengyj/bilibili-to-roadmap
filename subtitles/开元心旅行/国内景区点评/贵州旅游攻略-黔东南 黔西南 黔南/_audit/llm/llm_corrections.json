@@ -1,0 +1,66 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "猴场会议的绘制",
+   "new": "猴场会议会址",
+   "level": "M",
+   "evidence": "02:32 猴场会议会址为专名，绘制疑为会址近音误写",
+   "line": 12,
+   "t": 152.49,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "双玉峰",
+   "new": "双乳峰",
+   "level": "H",
+   "evidence": "04:35 标准景区名为双乳峰，上下文描述喀斯特绝品",
+   "line": 22,
+   "t": 275.91,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "边岜沙苗寨",
+   "new": "岜沙苗寨",
+   "level": "M",
+   "evidence": "08:03 岜沙苗寨为专名，边为多字",
+   "line": 36,
+   "t": 483.63,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "郎德苗寨",
+   "new": "郎德上寨",
+   "level": "M",
+   "evidence": "08:40 标准写法为郎德上寨",
+   "line": 39,
+   "t": 520.47,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "琅德",
+   "new": "郎德",
+   "level": "H",
+   "evidence": "09:03 上下文指郎德上寨，琅为同音误写",
+   "line": 41,
+   "t": 543.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "洋河景区",
+   "new": "舞阳河景区",
+   "level": "M",
+   "evidence": "10:56 镇远舞阳河为专名，洋河疑漏字近音",
+   "line": 51,
+   "t": 656.33,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  }
+ ]
+}

@@ -1,0 +1,5 @@
+{"op": "replace-row-span", "line": 13, "t": 177.23, "old": "就游了嘛", "new": "旅游了嘛", "level": "H", "valid": true, "evidence": "D｜hardsub@177s「绍景区吧特别旅游区些这个就是我说的那个这是一个很大的范围」", "applied_at": 13, "occurrences": 1}
+{"op": "replace-row-span", "line": 13, "t": 177.23, "old": "狠经利用", "new": "狠狠利用", "level": "H", "valid": true, "evidence": "D｜hardsub@177s「绍景区吧特别旅游区些这个就是我说的那个这是一个很大的范围」", "applied_at": 13, "occurrences": 1}
+{"op": "replace-row-span", "line": 27, "t": 404.81, "old": "竹柯基吐司关寨", "new": "卓克基土司官寨", "level": "H", "valid": true, "evidence": "C｜hardsub@404s「红色元素红军长路过的地方嗯没什么特别的感觉黄河九曲第一湾」", "applied_at": 27, "occurrences": 1}
+{"op": "replace-row-span", "line": 11, "t": 139.0, "old": "种啊", "new": "总啊", "level": "H", "valid": true, "evidence": "C｜hardsub@139s「也是个总啊面子就给我了只能掏钱数年以后才知道正经的藏红花」", "applied_at": 11, "occurrences": 1}
+{"op": "replace-row-span", "line": 14, "t": 197.73, "old": "结果多年", "new": "经过多年", "level": "H", "valid": true, "evidence": "A｜hardsub@197s「下去的好像是五层变三层的吧都可以去看到就不应该拿出来评啊」", "applied_at": 14, "occurrences": 1}

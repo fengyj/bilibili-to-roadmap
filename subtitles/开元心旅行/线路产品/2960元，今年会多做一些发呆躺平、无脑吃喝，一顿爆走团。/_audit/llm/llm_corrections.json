@@ -1,0 +1,461 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "聊好酒",
+   "new": "聊好久",
+   "level": "M",
+   "evidence": "00:00 上下文是路边聊天时间长，非喝酒",
+   "line": 1,
+   "t": 0.23,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "烧人精品团",
+   "new": "小团精品团",
+   "level": "L",
+   "evidence": "00:44 疑为人数描述，烧人不成词",
+   "line": 4,
+   "t": 44.07,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "烧民",
+   "new": "小民",
+   "level": "L",
+   "evidence": "00:44 疑为人数描述",
+   "line": 4,
+   "t": 44.07,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "成人疯团",
+   "new": "成人封团",
+   "level": "H",
+   "evidence": "00:58 封团为报名截止术语，与烧录字幕一致",
+   "line": 5,
+   "t": 58.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四转",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "01:12 酒店星级术语，烧录字幕作四钻",
+   "line": 6,
+   "t": 72.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四转",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "01:27 同上，酒店钻级",
+   "line": 7,
+   "t": 87.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "两明一岸",
+   "new": "两明一暗",
+   "level": "H",
+   "evidence": "01:27 后文两明是美食园林，暗是运河文化",
+   "line": 7,
+   "t": 87.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "依案",
+   "new": "一暗",
+   "level": "H",
+   "evidence": "01:27 同上，暗线",
+   "line": 7,
+   "t": 87.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "行城",
+   "new": "行程",
+   "level": "H",
+   "evidence": "01:58 行程为线路术语",
+   "line": 9,
+   "t": 118.08,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "黑岛",
+   "new": "黑导",
+   "level": "H",
+   "evidence": "01:58 黑导游简称，烧录字幕作黑导",
+   "line": 9,
+   "t": 118.08,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "白岛",
+   "new": "白导",
+   "level": "H",
+   "evidence": "02:13 与黑导对应，官方导游",
+   "line": 10,
+   "t": 133.04,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "一按",
+   "new": "一暗",
+   "level": "H",
+   "evidence": "02:13 暗线，与两明对应",
+   "line": 10,
+   "t": 133.04,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "休闲制度",
+   "new": "休闲之都",
+   "level": "H",
+   "evidence": "02:26 扬州为休闲之都，烧录字幕作休闲之都",
+   "line": 11,
+   "t": 146.44,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "梅屏",
+   "new": "梅瓶",
+   "level": "H",
+   "evidence": "02:54 元代梅瓶为扬州博物馆名文物",
+   "line": 13,
+   "t": 174.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "不可出进文物",
+   "new": "不可出境文物",
+   "level": "H",
+   "evidence": "02:54 文物等级术语",
+   "line": 13,
+   "t": 174.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "平山堰",
+   "new": "平山宴",
+   "level": "H",
+   "evidence": "03:09 饭店名，后文亦作平山宴",
+   "line": 14,
+   "t": 189.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "杨大",
+   "new": "扬大",
+   "level": "H",
+   "evidence": "03:09 扬州大学简称",
+   "line": 14,
+   "t": 189.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "杨大",
+   "new": "扬大",
+   "level": "H",
+   "evidence": "03:24 同上",
+   "line": 15,
+   "t": 204.57,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "周小燕",
+   "new": "周晓燕",
+   "level": "M",
+   "evidence": "03:24 淮扬菜大师周晓燕，疑同音写错",
+   "line": 15,
+   "t": 204.57,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "轻功的菜",
+   "new": "亲工的菜",
+   "level": "L",
+   "evidence": "03:24 疑为亲自动手做菜，语义不通",
+   "line": 15,
+   "t": 204.57,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "饭沓子",
+   "new": "饭搭子",
+   "level": "H",
+   "evidence": "04:07 饭搭子为网络用语",
+   "line": 18,
+   "t": 247.94,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四五大个瘦",
+   "new": "四大五A瘦西湖",
+   "level": "L",
+   "evidence": "04:07 疑为景区等级简称，听写混乱",
+   "line": 18,
+   "t": 247.94,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大名寺",
+   "new": "大明寺",
+   "level": "H",
+   "evidence": "04:07 扬州大明寺",
+   "line": 18,
+   "t": 247.94,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "天龙六下江南",
+   "new": "乾隆六下江南",
+   "level": "H",
+   "evidence": "04:23 乾隆下江南典故",
+   "line": 19,
+   "t": 263.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "瑶鲁船",
+   "new": "摇橹船",
+   "level": "H",
+   "evidence": "04:23 瘦西湖水上摇橹船",
+   "line": 19,
+   "t": 263.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "乡镇",
+   "new": "巷子",
+   "level": "L",
+   "evidence": "04:37 疑为巷子吃全鹅宴，乡镇语义可疑",
+   "line": 20,
+   "t": 277.82,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "鲁鹅",
+   "new": "卤鹅",
+   "level": "H",
+   "evidence": "04:37 潮州卤鹅",
+   "line": 20,
+   "t": 277.82,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "唐赵济司",
+   "new": "唐招提寺",
+   "level": "H",
+   "evidence": "05:08 鉴真在日本建的唐招提寺",
+   "line": 22,
+   "t": 308.29,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "曹中错",
+   "new": "醉翁亭记",
+   "level": "L",
+   "evidence": "05:08 疑为醉翁亭记，与后文醉翁亭记呼应",
+   "line": 22,
+   "t": 308.29,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "烂生武",
+   "new": "烂散文",
+   "level": "L",
+   "evidence": "05:26 疑为烂散文，语义不通",
+   "line": 23,
+   "t": 326.58,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "CT work",
+   "new": "city walk",
+   "level": "H",
+   "evidence": "05:26 城市漫步英文误写",
+   "line": 23,
+   "t": 326.58,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "段段CT work",
+   "new": "段city walk",
+   "level": "H",
+   "evidence": "05:26 同上，英文误写",
+   "line": 23,
+   "t": 326.58,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "长者故居",
+   "new": "朱自清故居",
+   "level": "L",
+   "evidence": "05:41 疑为另一故居名，长者不成词",
+   "line": 24,
+   "t": 341.3,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "古节",
+   "new": "古籍",
+   "level": "H",
+   "evidence": "05:54 古籍修复",
+   "line": 25,
+   "t": 354.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "他印浮生记",
+   "new": "还有浮生记",
+   "level": "L",
+   "evidence": "05:54 疑为还有浮生记，他印不通",
+   "line": 25,
+   "t": 354.76,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "秦淮南",
+   "new": "秦淮河",
+   "level": "L",
+   "evidence": "05:54 疑为秦淮河，书名来源",
+   "line": 25,
+   "t": 354.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "成的避暑山庄",
+   "new": "承德避暑山庄",
+   "level": "H",
+   "evidence": "06:13 承德避暑山庄",
+   "line": 26,
+   "t": 373.66,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "比较吼",
+   "new": "比较牛",
+   "level": "M",
+   "evidence": "06:13 口语比较牛，吼为误听",
+   "line": 26,
+   "t": 373.66,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "扬州枣茶",
+   "new": "扬州早茶",
+   "level": "H",
+   "evidence": "06:58 早茶为扬州特色",
+   "line": 30,
+   "t": 418.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "富春野村",
+   "new": "富春冶春",
+   "level": "H",
+   "evidence": "06:58 富春、冶春为扬州早茶名店",
+   "line": 30,
+   "t": 418.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "共和村",
+   "new": "共和春",
+   "level": "H",
+   "evidence": "06:58 共和春为扬州早茶名店",
+   "line": 30,
+   "t": 418.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "161位",
+   "new": "161元/位",
+   "level": "M",
+   "evidence": "07:11 价格单位，疑漏字",
+   "line": 31,
+   "t": 431.69,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "长几天知识",
+   "new": "长几点知识",
+   "level": "L",
+   "evidence": "07:57 疑为长点知识，几天不通",
+   "line": 35,
+   "t": 477.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "质顶",
+   "new": "置顶",
+   "level": "H",
+   "evidence": "08:12 动态置顶",
+   "line": 36,
+   "t": 492.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "3月23号",
+   "new": "3月28号",
+   "level": "H",
+   "evidence": "08:12 前文集合日期为3月28号，前后矛盾",
+   "line": 36,
+   "t": 492.14,
+   "valid": true
+  }
+ ]
+}

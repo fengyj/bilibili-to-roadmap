@@ -1,0 +1,400 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "弱鸡不已",
+   "new": "弱鸡不宜",
+   "level": "M",
+   "evidence": "00:57 与后文恐高不宜并列，应为不宜",
+   "line": 5,
+   "t": 57.5,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "若鸡",
+   "new": "弱鸡",
+   "level": "H",
+   "evidence": "00:57 同段前文作弱鸡，指体能差的人",
+   "line": 5,
+   "t": 57.5,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "喜巴",
+   "new": "哈巴",
+   "level": "H",
+   "evidence": "00:57 上下文为哈巴雪山半山腰",
+   "line": 5,
+   "t": 57.5,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "雪山的半半山腰",
+   "new": "雪山的半山腰",
+   "level": "H",
+   "evidence": "01:12 叠字误识，应为半山腰",
+   "line": 6,
+   "t": 72.0,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "精关",
+   "new": "无关",
+   "level": "M",
+   "evidence": "01:12 与唯一可旅游和无关的内容语义通",
+   "line": 6,
+   "t": 72.0,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "热心的拉你骑马",
+   "new": "热心的拉你骑马",
+   "level": "L",
+   "evidence": "01:58 疑漏字，热心人拉你骑马",
+   "line": 9,
+   "t": 118.51,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "瞎看看",
+   "new": "瞎看看",
+   "level": "L",
+   "evidence": "02:12 疑为随便看看，但不确定",
+   "line": 10,
+   "t": 132.29,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "拉姆央措",
+   "new": "拉姆央措",
+   "level": "L",
+   "evidence": "02:43 标准名拉姆央措，字幕已对，错字在下一句",
+   "line": 12,
+   "t": 163.18,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "错站在对岸",
+   "new": "站在对岸",
+   "level": "M",
+   "evidence": "02:43 错字为衍字，应为站在对岸",
+   "line": 12,
+   "t": 163.18,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "自律",
+   "new": "自虐",
+   "level": "M",
+   "evidence": "02:50 吃尽辛苦语境应为自虐",
+   "line": 13,
+   "t": 170.11,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "自挖乱叫",
+   "new": "哇哇乱叫",
+   "level": "M",
+   "evidence": "03:04 拟声词误识，应为哇哇乱叫",
+   "line": 14,
+   "t": 184.75,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "慌当慌当",
+   "new": "晃当晃当",
+   "level": "M",
+   "evidence": "03:04 形容颠簸，应为晃当",
+   "line": 14,
+   "t": 184.75,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "采线",
+   "new": "踩线",
+   "level": "H",
+   "evidence": "03:18 全文统一为踩线",
+   "line": 15,
+   "t": 198.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "采线",
+   "new": "踩线",
+   "level": "H",
+   "evidence": "03:33 同上",
+   "line": 16,
+   "t": 213.74,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "南觉洛",
+   "new": "南姐洛",
+   "level": "H",
+   "evidence": "03:48 同段前文作南姐洛",
+   "line": 17,
+   "t": 228.18,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "南极路",
+   "new": "南姐洛",
+   "level": "M",
+   "evidence": "03:48 疑为南姐洛的接电量有限",
+   "line": 17,
+   "t": 228.18,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "拼着坝",
+   "new": "拼着吧",
+   "level": "L",
+   "evidence": "04:18 口语语气词，不确定",
+   "line": 19,
+   "t": 258.16,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "格咱乡",
+   "new": "格咱乡",
+   "level": "L",
+   "evidence": "04:33 标准名格咱乡，字幕已对",
+   "line": 20,
+   "t": 273.08,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "浪都村",
+   "new": "浪都村",
+   "level": "L",
+   "evidence": "04:33 标准名浪都村，字幕已对",
+   "line": 20,
+   "t": 273.08,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "倒霉浪司机",
+   "new": "倒霉司机",
+   "level": "L",
+   "evidence": "04:47 浪字疑衍，不确定",
+   "line": 21,
+   "t": 287.8,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "背背面",
+   "new": "背面",
+   "level": "H",
+   "evidence": "05:01 叠字误识",
+   "line": 22,
+   "t": 301.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "村村瀑",
+   "new": "尼汝",
+   "level": "L",
+   "evidence": "05:14 疑为尼汝村徒步，不确定",
+   "line": 23,
+   "t": 314.89,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "起用",
+   "new": "启用",
+   "level": "M",
+   "evidence": "05:14 应为启用",
+   "line": 23,
+   "t": 314.89,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "多克松古城",
+   "new": "独克宗古城",
+   "level": "H",
+   "evidence": "05:30 标准名独克宗古城",
+   "line": 24,
+   "t": 330.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "摩的光光滑滑",
+   "new": "磨得光光滑滑",
+   "level": "M",
+   "evidence": "05:45 马蹄磨得光滑",
+   "line": 25,
+   "t": 345.93,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "十八、雪山",
+   "new": "石卡雪山",
+   "level": "M",
+   "evidence": "06:01 上下文讲石卡雪山",
+   "line": 26,
+   "t": 361.11,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "几百万颠",
+   "new": "几百万颠",
+   "level": "L",
+   "evidence": "06:24 疑为几公里颠，不确定",
+   "line": 27,
+   "t": 384.88,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "巨亮的村民",
+   "new": "巨亮的村民",
+   "level": "L",
+   "evidence": "06:24 疑为聚拢的村民，不确定",
+   "line": 27,
+   "t": 384.88,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "青多",
+   "new": "青苔",
+   "level": "L",
+   "evidence": "06:43 嘴像青苔，不确定",
+   "line": 29,
+   "t": 403.3,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大嘴唇子",
+   "new": "大嘴唇子",
+   "level": "L",
+   "evidence": "06:57 疑指滇金丝猴香肠嘴，不确定",
+   "line": 30,
+   "t": 417.84,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "同乐村",
+   "new": "同乐村",
+   "level": "L",
+   "evidence": "07:13 标准名同乐村，字幕已对",
+   "line": 31,
+   "t": 433.66,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "采线",
+   "new": "踩线",
+   "level": "H",
+   "evidence": "07:28 全文统一为踩线",
+   "line": 32,
+   "t": 448.43,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "匡荒干杯",
+   "new": "匡荒干杯",
+   "level": "L",
+   "evidence": "07:44 疑为葡萄酒干杯，不确定",
+   "line": 33,
+   "t": 464.57,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "看贵了",
+   "new": "看哭了",
+   "level": "M",
+   "evidence": "08:04 与哇哇哭并列，应为看哭了",
+   "line": 34,
+   "t": 484.09,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "弱降一级",
+   "new": "要降一级",
+   "level": "M",
+   "evidence": "08:19 配套比飞来寺要弱，降一级",
+   "line": 35,
+   "t": 499.07,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "也个香巴拉佛塔",
+   "new": "那个香巴拉佛塔",
+   "level": "M",
+   "evidence": "08:34 也个疑为那个",
+   "line": 36,
+   "t": 514.1,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "斯那定珠",
+   "new": "斯那定珠",
+   "level": "L",
+   "evidence": "08:34 标准名斯那定珠，字幕已对",
+   "line": 36,
+   "t": 514.1,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "从治以来",
+   "new": "从做视频以来",
+   "level": "L",
+   "evidence": "08:57 疑为从业以来，不确定",
+   "line": 38,
+   "t": 537.94,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  }
+ ]
+}

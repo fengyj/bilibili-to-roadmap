@@ -1,0 +1,9 @@
+{"op": "replace-row-span", "line": 1, "t": 0.79, "old": "下不下秋", "new": "不上不下", "level": "M", "valid": true, "evidence": "A｜语义不通（A，conf 0.90）", "applied_at": 1, "occurrences": 1}
+{"op": "replace-row-span", "line": 16, "t": 195.29, "old": "吃蛙乱叫", "new": "叽哇乱叫", "level": "M", "valid": true, "evidence": "A｜语义不通（A，conf 0.90）", "applied_at": 16, "occurrences": 1}
+{"op": "replace-row-span", "line": 1, "t": 0.79, "old": "让我很难下水", "new": "让我很难下手", "level": "M", "valid": true, "evidence": "A｜语义不通（A，conf 0.90）", "applied_at": 1, "occurrences": 1}
+{"op": "replace-row-span", "line": 3, "t": 28.91, "old": "新安", "new": "兴安", "level": "H", "valid": true, "evidence": "C｜hardsub@28s「客种颜色交错看各种颜色交错着下牛以石城猛吸一口清冷的空气」；全片用法：兴安×5 / 新安×1", "applied_at": 3, "occurrences": 1}
+{"op": "replace-row-span", "line": 21, "t": 262.16, "old": "九月旬旬", "new": "九月下旬", "level": "H", "valid": true, "evidence": "D｜全片用法：九月下旬×4 / 九月旬旬×1", "applied_at": 21, "occurrences": 1}
+{"op": "replace-row-span", "line": 30, "t": 397.25, "old": "汉湖阳", "new": "旱胡杨", "level": "H", "valid": true, "evidence": "C｜hardsub@397s「胡杨贫瘠的荒漠里面一抹金黄哈密的规模更大里面分成了几个区」", "applied_at": 30, "occurrences": 2}
+{"op": "replace-row-span", "line": 43, "t": 600.43, "old": "上花期", "new": "盛花期", "level": "M", "valid": true, "evidence": "A｜语义不通（A，conf 0.90）", "applied_at": 43, "occurrences": 1}
+{"op": "replace-row-span", "line": 45, "t": 624.9, "old": "谈年寿", "new": "谈恋爱", "level": "M", "valid": true, "evidence": "A｜语义不通（A，conf 0.90）", "applied_at": 45, "occurrences": 1}
+{"op": "replace-row-span", "line": 49, "t": 687.65, "old": "林坑暗坑", "new": "明坑暗坑", "level": "M", "valid": true, "evidence": "A｜语义不通（A，conf 0.90）", "applied_at": 49, "occurrences": 1}

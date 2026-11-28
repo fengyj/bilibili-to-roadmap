@@ -1,0 +1,24 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 36,
+   "t": 478.29,
+   "old": "岩穴",
+   "new": "研学",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@489s「这里可以带孩子做观鸟小研学」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 39,
+   "t": 521.03,
+   "old": "城",
+   "new": "成",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@522s「信那些塔成等腰三角形有」"
+  }
+ ]
+}

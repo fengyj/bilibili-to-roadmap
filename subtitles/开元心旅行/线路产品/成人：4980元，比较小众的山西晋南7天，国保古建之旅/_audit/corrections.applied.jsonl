@@ -1,0 +1,2 @@
+{"op": "replace-row-span", "line": 21, "t": 309.69, "old": "他", "new": "它", "level": "H", "valid": true, "evidence": "hardsub@311s「是很难在其它地方找到对等平替的」", "applied_at": 21, "occurrences": 1}
+{"op": "replace-row-span", "line": 34, "t": 513.23, "old": "建筑", "new": "减柱", "level": "H", "valid": true, "evidence": "hardsub@522s「和辽金时期的减柱法」", "applied_at": 34, "occurrences": 3}

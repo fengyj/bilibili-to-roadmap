@@ -1,0 +1,198 @@
+{
+  "bvid": "BV1iycHejEJ9",
+  "url": "https://www.bilibili.com/video/BV1iycHejEJ9",
+  "title": "4960元，单人专拍团，正月初二集合，西双版纳跑6天",
+  "uploader": "开元心旅行",
+  "uploader_id": "570095551",
+  "collection": "线路产品",
+  "part": null,
+  "duration_s": 592.434,
+  "upload_date": "20250110",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-11-26T17:48:34+00:00",
+  "degraded": [],
+  "video_height_limit": 720,
+  "video_role": "720p：烧录字幕 OCR + 截图检测（同一份，复用）",
+  "subtitle_source": "asr-paraformer",
+  "asr_engines": [
+    "paraformer"
+  ],
+  "asr_model": null,
+  "hotwords": [
+    "西双版纳",
+    "基诺山",
+    "云南",
+    "正月初二",
+    "单人专拍团",
+    "开元心旅行",
+    "线路产品",
+    "我的年度游记",
+    "过年去哪玩",
+    "旅游攻略",
+    "徒步",
+    "景洪",
+    "告庄",
+    "星光夜市",
+    "澜沧江",
+    "野象谷",
+    "中科院植物园",
+    "热带雨林",
+    "傣族园",
+    "曼听公园",
+    "总佛寺",
+    "泼水节",
+    "傣族",
+    "基诺族",
+    "哈尼族",
+    "布朗族",
+    "勐海",
+    "勐腊",
+    "打洛",
+    "磨憨",
+    "望天树",
+    "南糯山",
+    "布朗山",
+    "易武",
+    "古茶山",
+    "普洱茶",
+    "傣味",
+    "菠萝饭",
+    "香茅草烤鱼",
+    "包车",
+    "观光车",
+    "摆渡车",
+    "旺季",
+    "客栈",
+    "民宿",
+    "雨林徒步",
+    "原始森林",
+    "边境",
+    "口岸"
+  ],
+  "hotwords_source": "llm:title+desc+tags",
+  "media_files": [
+    "video-hs.mp4",
+    "audio.m4a"
+  ],
+  "ocr_frames_with_text": 0,
+  "segment_count": 40,
+  "files": [
+    "4960元，单人专拍团，正月初二集合，西双版纳跑6天.jsonl",
+    "4960元，单人专拍团，正月初二集合，西双版纳跑6天.srt",
+    "_audit/corrections.applied.jsonl",
+    "_audit/evidence.md",
+    "_audit/hardsub.jsonl",
+    "_audit/hardsub.srt",
+    "_audit/hardsub_samples.jsonl",
+    "_audit/hotwords.txt",
+    "_audit/latin_keep.jsonl",
+    "_audit/llm/hardsub_ops.json",
+    "_audit/llm/llm_corrections.json",
+    "_audit/llm/llm_issues.json",
+    "_audit/llm/llm_pass.raw.json",
+    "_audit/llm/llm_review.md",
+    "_audit/llm/llm_shots.json",
+    "_audit/llm/ocr_ops.json",
+    "_audit/llm/third_vote_ops.json",
+    "_audit/num_norm.jsonl",
+    "_audit/subtitle.raw.jsonl",
+    "_audit/subtitle.raw.srt",
+    "metadata.json"
+  ],
+  "hardsub": {
+    "blocks": 275,
+    "coverage": 0.62,
+    "strip": [
+      0.66,
+      0.995
+    ],
+    "watermark_char": null,
+    "step": 0.7,
+    "upscale": 1.0,
+    "min_votes": 1,
+    "min_span": 0.4,
+    "mask_diff": 0.02,
+    "recapture": true,
+    "lines": [
+      {
+        "y0": 0.498,
+        "y1": 0.74,
+        "votes": 8,
+        "cy": 0.619
+      }
+    ],
+    "refine": true,
+    "layout_check": 20,
+    "rows": 40,
+    "rows_with_evidence": 40,
+    "hit_rate": 1.0,
+    "gap_rows": 0,
+    "weak_rows": 4,
+    "covered": 40,
+    "replace": 0,
+    "review": 40,
+    "keep": 0,
+    "sim_median": 0.807,
+    "cue_match_median": 0.923,
+    "verdict": "usable",
+    "cue_ops": 1
+  },
+  "correction": {
+    "applied": 1,
+    "skipped": 2,
+    "trailing_period_stripped": 0,
+    "shots_resynced": 0,
+    "latin_cleaned": 0,
+    "swept_extra": 0,
+    "deduped": 0,
+    "ops_total": 3,
+    "min_level": "M",
+    "ops_file": "_audit/llm/ocr_ops.json",
+    "raw_backup": "subtitle.raw.srt"
+  },
+  "ocr_confirmed": {
+    "issues": 2,
+    "ops": 3,
+    "missed": 0,
+    "applied_ops": [
+      {
+        "old": "景洪上园国际",
+        "new": "景洪上源国际",
+        "t": 69.87
+      },
+      {
+        "old": "上园国际酒店",
+        "new": "上源国际酒店",
+        "t": 69.87
+      },
+      {
+        "old": "勐腊河",
+        "new": "勐腊和",
+        "t": 188.22
+      }
+    ]
+  },
+  "llm_usage": {
+    "hotwords": {
+      "calls": 1,
+      "prompt_tokens": 454,
+      "completion_tokens": 221,
+      "total_tokens": 675,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 1,
+      "prompt_tokens": 4292,
+      "completion_tokens": 1608,
+      "total_tokens": 5900,
+      "cost": 0.00153334
+    },
+    "total": {
+      "calls": 2,
+      "prompt_tokens": 4746,
+      "completion_tokens": 1829,
+      "total_tokens": 6575,
+      "cost": 0.00153334
+    }
+  }
+}

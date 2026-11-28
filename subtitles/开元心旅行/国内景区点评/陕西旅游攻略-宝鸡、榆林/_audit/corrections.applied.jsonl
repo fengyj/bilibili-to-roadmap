@@ -1,0 +1,16 @@
+{"op": "replace", "old": "人晚跑", "new": "能把人玩跑", "level": "H", "evidence": "00:14 英文'can drive folks away'，烧录字幕'能把人玩跑'，ASR误听", "line": 2, "t": 14.53, "valid": true, "applied_at": 2, "occurrences": 1}
+{"op": "replace", "old": "法门寺兵马俑", "new": "东线是兵马俑", "level": "H", "evidence": "01:30 上下文东线西线并列，此处漏'东线是'，属漏字", "line": 7, "t": 90.43, "valid": true, "applied_at": 7, "occurrences": 1}
+{"op": "replace", "old": "枪点", "new": "坑点", "level": "H", "evidence": "02:01 坑团下货的坑点，同音误写", "line": 9, "t": 121.79, "valid": true, "applied_at": 9, "occurrences": 1}
+{"op": "replace", "old": "三下", "new": "山下", "level": "M", "evidence": "03:02 陈仓老街就在山下，同音误写", "line": 13, "t": 182.33, "valid": true, "applied_at": 13, "occurrences": 1}
+{"op": "replace", "old": "飞机体验", "new": "非遗体验", "level": "H", "evidence": "03:17 凤翔泥塑木版画属非遗，同音误写", "line": 14, "t": 197.55, "valid": true, "applied_at": 14, "occurrences": 1}
+{"op": "replace", "old": "傲销", "new": "营销", "level": "M", "evidence": "03:52 各种投机倒把的营销，同音误写", "line": 17, "t": 232.79, "valid": true, "applied_at": 17, "occurrences": 1}
+{"op": "replace", "old": "差距化", "new": "差异化", "level": "H", "evidence": "04:10 差异化不大，同音误写", "line": 18, "t": 250.59, "valid": true, "applied_at": 18, "occurrences": 1}
+{"op": "replace", "old": "道洞", "new": "盗洞", "level": "H", "evidence": "04:57 盗洞打得准，同音误写", "line": 21, "t": 297.45, "valid": true, "applied_at": 21, "occurrences": 1}
+{"op": "replace", "old": "九九星", "new": "九成宫", "level": "M", "evidence": "05:27 上下文九成宫，疑为'九成宫'复制的", "line": 23, "t": 327.32, "valid": true, "applied_at": 24, "occurrences": 1}
+{"op": "replace", "old": "清风峡", "new": "青峰峡", "level": "H", "evidence": "05:59 标准写法青峰峡", "line": 25, "t": 359.27, "valid": true, "applied_at": 25, "occurrences": 1}
+{"op": "replace", "old": "暴躁祖宗塘", "new": "左宗棠", "level": "H", "evidence": "06:58 左宗棠的字，ASR误听", "line": 29, "t": 418.75, "valid": true, "applied_at": 29, "occurrences": 1}
+{"op": "replace", "old": "红姐涝", "new": "红碱淖", "level": "H", "evidence": "08:58 标准写法红碱淖", "line": 37, "t": 538.47, "valid": true, "applied_at": 37, "occurrences": 1}
+{"op": "replace", "old": "黄土高高", "new": "黄土高坡", "level": "M", "evidence": "09:13 陕北黄土高坡，多字", "line": 38, "t": 553.71, "valid": true, "applied_at": 38, "occurrences": 1}
+{"op": "replace", "old": "波浪鼓", "new": "波浪谷", "level": "H", "evidence": "09:43 标准写法波浪谷", "line": 40, "t": 583.15, "valid": true, "applied_at": 41, "occurrences": 1}
+{"op": "replace", "old": "赫然勃勃", "new": "赫连勃勃", "level": "H", "evidence": "09:57 统万城为赫连勃勃所建，同音误写", "line": 41, "t": 597.05, "valid": true, "applied_at": 41, "occurrences": 1}
+{"op": "replace", "old": "收购为二郎山", "new": "神木二郎山", "level": "M", "evidence": "10:48 语义断裂，疑为'神木的二郎山'，ASR误听", "line": 44, "t": 648.29, "valid": true, "applied_at": 44, "occurrences": 1}

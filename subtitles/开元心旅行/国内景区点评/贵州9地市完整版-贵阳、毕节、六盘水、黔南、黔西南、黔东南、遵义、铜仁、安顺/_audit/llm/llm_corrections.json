@@ -1,0 +1,894 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "西普陀寺",
+   "new": "西普陀寺",
+   "level": "L",
+   "evidence": "00:24 烧录字幕作西普陀寺，与字幕一致，疑为专名待核",
+   "line": 2,
+   "t": 24.28,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "多彩贵州风景点文创园",
+   "new": "多彩贵州风景眼文创园",
+   "level": "H",
+   "evidence": "00:58 烧录字幕作风景眼文创园",
+   "line": 4,
+   "t": 58.35,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "农场艺做议程",
+   "new": "龙场驿做驿丞",
+   "level": "M",
+   "evidence": "01:32 王阳明贬贵州龙场驿丞，同音误写",
+   "line": 6,
+   "t": 92.5,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "农场悟道",
+   "new": "龙场悟道",
+   "level": "H",
+   "evidence": "01:32 龙场悟道为固定说法",
+   "line": 6,
+   "t": 92.5,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "杨明先生",
+   "new": "阳明先生",
+   "level": "H",
+   "evidence": "01:32 指王阳明",
+   "line": 6,
+   "t": 92.5,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "马尾峪旅游区",
+   "new": "白马峪旅游区",
+   "level": "H",
+   "evidence": "01:53 烧录字幕作白马峪旅游区",
+   "line": 8,
+   "t": 113.12,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "南疆大峡谷",
+   "new": "南江大峡谷",
+   "level": "H",
+   "evidence": "02:55 标准名为南江大峡谷",
+   "line": 13,
+   "t": 175.48,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "麒灵山公园",
+   "new": "黔灵山公园",
+   "level": "H",
+   "evidence": "02:55 贵阳黔灵山公园",
+   "line": 13,
+   "t": 175.48,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "乌当阳仓花画小镇",
+   "new": "乌当羊昌花画小镇",
+   "level": "M",
+   "evidence": "03:16 乌当区羊昌镇花画小镇",
+   "line": 14,
+   "t": 196.84,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "贾秀如",
+   "new": "甲秀楼",
+   "level": "H",
+   "evidence": "03:52 贵阳地标甲秀楼",
+   "line": 16,
+   "t": 232.83,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "麝香古镇",
+   "new": "奢香古镇",
+   "level": "H",
+   "evidence": "05:36 奢香夫人，同音误写",
+   "line": 23,
+   "t": 336.99,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "麝香夫人",
+   "new": "奢香夫人",
+   "level": "H",
+   "evidence": "05:36 明代彝族女政治家奢香夫人",
+   "line": 23,
+   "t": 336.99,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "元末民初",
+   "new": "元末明初",
+   "level": "H",
+   "evidence": "05:36 朝代顺序应为元末明初",
+   "line": 23,
+   "t": 336.99,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "沙普司夫人",
+   "new": "沙普司夫人",
+   "level": "L",
+   "evidence": "05:36 疑为奢香相关称谓，待核",
+   "line": 23,
+   "t": 336.99,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "韭菜瓶",
+   "new": "韭菜坪",
+   "level": "H",
+   "evidence": "05:53 毕节韭菜坪，同音误写",
+   "line": 24,
+   "t": 353.75,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "野生菌菜花",
+   "new": "野生韭菜花",
+   "level": "H",
+   "evidence": "05:53 韭菜坪为野韭菜花带",
+   "line": 24,
+   "t": 353.75,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "古龙坪森林公园",
+   "new": "古牛河森林公园",
+   "level": "L",
+   "evidence": "06:17 疑为森林公园名，待核",
+   "line": 26,
+   "t": 377.37,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "野玉海",
+   "new": "野玉海",
+   "level": "L",
+   "evidence": "06:17 野鸡坪、玉舍、海坪合称，待核",
+   "line": 26,
+   "t": 377.37,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "预指的是预，舍海指的是海平",
+   "new": "玉指的是玉舍，海指的是海坪",
+   "level": "M",
+   "evidence": "06:17 野玉海三地名为野鸡坪、玉舍、海坪",
+   "line": 26,
+   "t": 377.37,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "瀑布园、龙井、布衣景区",
+   "new": "瀑布源、龙井、布依景区",
+   "level": "M",
+   "evidence": "06:56 布依族，瀑布源",
+   "line": 29,
+   "t": 416.33,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "中山韭菜坪",
+   "new": "钟山韭菜坪",
+   "level": "H",
+   "evidence": "07:28 六盘水钟山区韭菜坪",
+   "line": 32,
+   "t": 448.58,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小气孔",
+   "new": "小七孔",
+   "level": "H",
+   "evidence": "07:28 荔波小七孔",
+   "line": 32,
+   "t": 448.58,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "碳水",
+   "new": "看水",
+   "level": "M",
+   "evidence": "07:44 上下文为看瀑布看水",
+   "line": 33,
+   "t": 464.42,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大孔孔",
+   "new": "大七孔",
+   "level": "H",
+   "evidence": "08:00 荔波大七孔",
+   "line": 34,
+   "t": 480.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大气孔",
+   "new": "大七孔",
+   "level": "H",
+   "evidence": "08:00 荔波大七孔",
+   "line": 34,
+   "t": 480.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "湖光三色",
+   "new": "湖光山色",
+   "level": "M",
+   "evidence": "08:15 成语湖光山色",
+   "line": 35,
+   "t": 495.37,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "祖师的官",
+   "new": "主事的官",
+   "level": "M",
+   "evidence": "08:30 疑为当地主事官员，待核",
+   "line": 36,
+   "t": 510.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "长治石景区",
+   "new": "长治石景区",
+   "level": "L",
+   "evidence": "08:49 疑为转石或长碛石，待核",
+   "line": 37,
+   "t": 529.45,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "草堂千年古意",
+   "new": "草塘千年古邑",
+   "level": "M",
+   "evidence": "09:24 瓮安草塘千年古邑",
+   "line": 39,
+   "t": 564.09,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "天文管",
+   "new": "天文馆",
+   "level": "H",
+   "evidence": "09:37 FAST天文馆",
+   "line": 40,
+   "t": 577.83,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "巫山峡谷",
+   "new": "巫山峡谷",
+   "level": "L",
+   "evidence": "10:07 疑为乌当巫山峡谷，待核",
+   "line": 43,
+   "t": 607.69,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "天涯万峰林",
+   "new": "兴义万峰林",
+   "level": "M",
+   "evidence": "10:19 万峰林在兴义",
+   "line": 44,
+   "t": 619.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "喀什特地貌",
+   "new": "喀斯特地貌",
+   "level": "H",
+   "evidence": "10:19 喀斯特为岩溶地貌",
+   "line": 44,
+   "t": 619.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "峡谷屋类",
+   "new": "峡谷瀑布类",
+   "level": "L",
+   "evidence": "10:54 疑为峡谷瀑布类风光",
+   "line": 46,
+   "t": 654.76,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "双玉峰景区",
+   "new": "双乳峰景区",
+   "level": "H",
+   "evidence": "11:19 贞丰双乳峰",
+   "line": 48,
+   "t": 679.83,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "新疆千和苗寨",
+   "new": "西江千户苗寨",
+   "level": "H",
+   "evidence": "12:05 雷山西江千户苗寨",
+   "line": 51,
+   "t": 725.73,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "西疆",
+   "new": "西江",
+   "level": "H",
+   "evidence": "12:05 西江千户苗寨",
+   "line": 51,
+   "t": 725.73,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "西疆",
+   "new": "西江",
+   "level": "H",
+   "evidence": "12:26 西江千户苗寨",
+   "line": 52,
+   "t": 746.8,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "依沙而建",
+   "new": "依山而建",
+   "level": "H",
+   "evidence": "12:26 依山而建",
+   "line": 52,
+   "t": 746.8,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五羊河",
+   "new": "舞阳河",
+   "level": "H",
+   "evidence": "12:49 镇远舞阳河",
+   "line": 53,
+   "t": 769.8,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "施岭县",
+   "new": "施秉县",
+   "level": "M",
+   "evidence": "13:24 云台山在施秉县",
+   "line": 56,
+   "t": 804.42,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三木河漂流",
+   "new": "杉木河漂流",
+   "level": "H",
+   "evidence": "13:55 施秉杉木河漂流",
+   "line": 58,
+   "t": 835.9,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "硬河下斯古镇",
+   "new": "硬核。下司古镇",
+   "level": "M",
+   "evidence": "14:25 下司古镇，硬核为评价词",
+   "line": 60,
+   "t": 865.5,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "压沙苗寨",
+   "new": "岜沙苗寨",
+   "level": "H",
+   "evidence": "14:43 从江岜沙苗寨",
+   "line": 61,
+   "t": 883.58,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "压杀",
+   "new": "岜沙",
+   "level": "H",
+   "evidence": "15:07 岜沙苗寨",
+   "line": 63,
+   "t": 907.95,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "郎德苗寨",
+   "new": "郎德苗寨",
+   "level": "L",
+   "evidence": "15:20 雷山郎德苗寨，待核",
+   "line": 64,
+   "t": 920.24,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "西江清风苗寨",
+   "new": "西江千户苗寨",
+   "level": "H",
+   "evidence": "15:34 西江千户苗寨",
+   "line": 65,
+   "t": 934.92,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "剑河温泉",
+   "new": "剑河温泉",
+   "level": "L",
+   "evidence": "15:50 剑河温泉，待核",
+   "line": 66,
+   "t": 950.66,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "单在万达旅游小镇",
+   "new": "丹寨万达旅游小镇",
+   "level": "H",
+   "evidence": "16:10 丹寨万达小镇",
+   "line": 67,
+   "t": 970.18,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "农里古城",
+   "new": "隆里古城",
+   "level": "M",
+   "evidence": "16:38 锦屏隆里古城",
+   "line": 70,
+   "t": 998.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "3100块平地",
+   "new": "三千一百块平地",
+   "level": "L",
+   "evidence": "16:38 疑为面积数字，待核",
+   "line": 70,
+   "t": 998.55,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "下午洋河景区",
+   "new": "下舞阳河景区",
+   "level": "H",
+   "evidence": "17:23 镇远下舞阳河",
+   "line": 73,
+   "t": 1043.4,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "浮光岩",
+   "new": "佛光岩",
+   "level": "H",
+   "evidence": "17:37 赤水佛光岩",
+   "line": 74,
+   "t": 1057.0,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "风水溪区",
+   "new": "丰水期",
+   "level": "H",
+   "evidence": "18:02 丰水期",
+   "line": 76,
+   "t": 1082.72,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "浮光岩",
+   "new": "佛光岩",
+   "level": "H",
+   "evidence": "18:25 赤水佛光岩",
+   "line": 77,
+   "t": 1105.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "茶海之星",
+   "new": "茶海之心",
+   "level": "M",
+   "evidence": "18:51 湄潭茶海之心",
+   "line": 79,
+   "t": 1131.75,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "前北的吊脚楼",
+   "new": "黔北的吊脚楼",
+   "level": "H",
+   "evidence": "19:26 黔北吊脚楼",
+   "line": 81,
+   "t": 1166.63,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "歌户晚会",
+   "new": "篝火晚会",
+   "level": "H",
+   "evidence": "19:26 篝火晚会",
+   "line": 81,
+   "t": 1166.63,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "亚洲第一场洞",
+   "new": "亚洲第一长洞",
+   "level": "H",
+   "evidence": "20:18 双河洞为亚洲第一长洞",
+   "line": 84,
+   "t": 1218.99,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "世界第五场",
+   "new": "世界第五长",
+   "level": "H",
+   "evidence": "20:18 世界第五长洞",
+   "line": 84,
+   "t": 1218.99,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "阳性土司",
+   "new": "杨氏土司",
+   "level": "H",
+   "evidence": "20:32 海龙屯为杨氏土司",
+   "line": 85,
+   "t": 1232.91,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "金头观",
+   "new": "金头冠",
+   "level": "M",
+   "evidence": "20:49 出土金头冠",
+   "line": 86,
+   "t": 1249.42,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "其水土城古镇",
+   "new": "习水土城古镇",
+   "level": "H",
+   "evidence": "21:09 习水县土城古镇",
+   "line": 87,
+   "t": 1269.92,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "第一栋",
+   "new": "第一渡",
+   "level": "H",
+   "evidence": "21:09 四渡赤水第一渡",
+   "line": 87,
+   "t": 1269.92,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "正南桃花源",
+   "new": "正安桃花源",
+   "level": "H",
+   "evidence": "21:25 正安桃花源",
+   "line": 88,
+   "t": 1285.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "第四个迁徙镇",
+   "new": "第四个千禧镇",
+   "level": "L",
+   "evidence": "21:43 疑为千禧镇，待核",
+   "line": 89,
+   "t": 1303.45,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "第三镇",
+   "new": "第三渡",
+   "level": "H",
+   "evidence": "21:43 四渡赤水第三渡",
+   "line": 89,
+   "t": 1303.45,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "黄金山",
+   "new": "梵净山",
+   "level": "H",
+   "evidence": "22:04 铜仁梵净山",
+   "line": 91,
+   "t": 1324.91,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "武林山脉",
+   "new": "武陵山脉",
+   "level": "M",
+   "evidence": "22:04 武陵山脉",
+   "line": 91,
+   "t": 1324.91,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "红云金鼎",
+   "new": "红云金顶",
+   "level": "H",
+   "evidence": "22:24 梵净山红云金顶",
+   "line": 92,
+   "t": 1344.83,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "南宁山",
+   "new": "梵净山",
+   "level": "H",
+   "evidence": "22:24 梵净山",
+   "line": 92,
+   "t": 1344.83,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "挖拱",
+   "new": "挖汞",
+   "level": "H",
+   "evidence": "22:37 万山朱砂古镇为汞矿",
+   "line": 93,
+   "t": 1357.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "拱产地",
+   "new": "汞产地",
+   "level": "H",
+   "evidence": "22:37 中国最大汞产地",
+   "line": 93,
+   "t": 1357.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "中殿女儿王城",
+   "new": "中殿女儿王城",
+   "level": "L",
+   "evidence": "22:54 疑为某寨名，待核",
+   "line": 94,
+   "t": 1374.77,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "卖仪器",
+   "new": "卖银器",
+   "level": "H",
+   "evidence": "22:54 前文卖银器",
+   "line": 94,
+   "t": 1374.77,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "仰慕沟",
+   "new": "亚木沟",
+   "level": "H",
+   "evidence": "23:13 梵净山亚木沟",
+   "line": 95,
+   "t": 1393.25,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "斗坡堂",
+   "new": "陡坡塘",
+   "level": "H",
+   "evidence": "24:04 黄果树陡坡塘瀑布",
+   "line": 98,
+   "t": 1444.8,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "风水区",
+   "new": "丰水期",
+   "level": "H",
+   "evidence": "24:04 丰水期",
+   "line": 98,
+   "t": 1444.8,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "景趣硬核",
+   "new": "景区。硬核",
+   "level": "M",
+   "evidence": "24:04 景区，硬核为评价词",
+   "line": 98,
+   "t": 1444.8,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "龙工",
+   "new": "龙宫",
+   "level": "H",
+   "evidence": "24:45 安顺龙宫",
+   "line": 101,
+   "t": 1485.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "宋培仁",
+   "new": "宋培伦",
+   "level": "H",
+   "evidence": "24:45 夜郎谷建造者宋培伦",
+   "line": 101,
+   "t": 1485.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "云峰八寨",
+   "new": "云峰八寨",
+   "level": "L",
+   "evidence": "25:12 云峰八寨屯堡，待核",
+   "line": 103,
+   "t": 1512.73,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "格图河景区",
+   "new": "格凸河景区",
+   "level": "H",
+   "evidence": "26:09 紫云格凸河",
+   "line": 107,
+   "t": 1569.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "叮达尔效应",
+   "new": "丁达尔效应",
+   "level": "H",
+   "evidence": "26:09 丁达尔效应",
+   "line": 107,
+   "t": 1569.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "天龙屯宝",
+   "new": "天龙屯堡",
+   "level": "H",
+   "evidence": "26:48 天龙屯堡",
+   "line": 110,
+   "t": 1608.81,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "地系",
+   "new": "地戏",
+   "level": "H",
+   "evidence": "26:48 屯堡地戏",
+   "line": 110,
+   "t": 1608.81,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "千年不依古寨",
+   "new": "千年布依古寨",
+   "level": "H",
+   "evidence": "27:06 布依族古寨",
+   "line": 111,
+   "t": 1626.51,
+   "valid": true
+  }
+ ]
+}

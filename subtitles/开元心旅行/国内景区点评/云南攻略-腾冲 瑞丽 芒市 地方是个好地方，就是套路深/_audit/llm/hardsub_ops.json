@@ -1,0 +1,44 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 12,
+   "t": 173.02,
+   "old": "娃娃",
+   "new": "哇哇",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@173s「尤其是老人家10个有8个哭的哇哇的」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 24,
+   "t": 357.13,
+   "old": "再",
+   "new": "在",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@369s「草排自行车这些都要在花钱」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 35,
+   "t": 512.46,
+   "old": "他",
+   "new": "它",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@523s「发现这个东西和其它水果混在一起」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 41,
+   "t": 605.72,
+   "old": "得",
+   "new": "的",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@608s「离的不远但是单独收费」"
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 10,
+   "t": 132.9,
+   "old": "他",
+   "new": "她",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@142s「这个地方是她的衣冠家」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 34,
+   "t": 466.98,
+   "old": "皮俯",
+   "new": "劈斧",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@469s「跟刀劈斧砍的一样」"
+  }
+ ]
+}

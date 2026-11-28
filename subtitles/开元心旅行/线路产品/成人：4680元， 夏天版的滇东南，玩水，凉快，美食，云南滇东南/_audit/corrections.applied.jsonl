@@ -1,0 +1,4 @@
+{"op": "replace-row-span", "line": 14, "t": 187.42, "old": "做", "new": "坐", "level": "H", "valid": true, "evidence": "hardsub@196s「让阿姨坐边上吃」", "applied_at": 14, "occurrences": 1}
+{"op": "replace-row-span", "line": 16, "t": 217.5, "old": "的", "new": "地", "level": "H", "valid": true, "evidence": "hardsub@225s「也都会明确地告知」", "applied_at": 16, "occurrences": 2}
+{"op": "replace-row-span", "line": 25, "t": 349.99, "old": "再", "new": "在", "level": "H", "valid": true, "evidence": "hardsub@357s「瓢这个东西不在大」", "applied_at": 25, "occurrences": 1}
+{"op": "replace-row-span", "line": 37, "t": 517.58, "old": "牧城", "new": "沐澄", "level": "H", "valid": true, "evidence": "hardsub@518s「是安排在抚仙湖沐澄鱼庄」", "applied_at": 37, "occurrences": 1}

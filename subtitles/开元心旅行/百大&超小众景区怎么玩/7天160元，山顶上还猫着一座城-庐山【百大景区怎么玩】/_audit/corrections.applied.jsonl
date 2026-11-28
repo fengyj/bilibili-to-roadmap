@@ -1,0 +1,4 @@
+{"op": "replace-row-span", "line": 230, "t": 1683.9, "old": "石门泉", "new": "石门涧", "level": "H", "valid": true, "evidence": "C｜全片用法：石门涧×8 / 石门泉×1", "applied_at": 230, "occurrences": 1}
+{"op": "replace-row-span", "line": 225, "t": 1647.42, "old": "D泉", "new": "叠泉", "level": "H", "valid": true, "evidence": "D｜全片用法：叠泉×35 / D泉×1", "applied_at": 225, "occurrences": 1}
+{"op": "replace-row-span", "line": 230, "t": 1683.9, "old": "石花源", "new": "桃花源", "level": "H", "valid": true, "evidence": "C｜全片用法：桃花源×3 / 石花源×1", "applied_at": 230, "occurrences": 1}
+{"op": "replace-row-span", "line": 230, "t": 1683.9, "old": "旧峰", "new": "秀峰", "level": "H", "valid": true, "evidence": "C｜全片用法：秀峰×11 / 旧峰×1", "applied_at": 230, "occurrences": 1}

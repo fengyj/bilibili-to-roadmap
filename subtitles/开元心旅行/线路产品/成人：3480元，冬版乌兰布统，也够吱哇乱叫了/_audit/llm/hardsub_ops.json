@@ -1,0 +1,34 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 3,
+   "t": 22.27,
+   "old": "他",
+   "new": "她",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@26s「冻梨博土刚带她走过一遍这条线」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 7,
+   "t": 75.6,
+   "old": "坐",
+   "new": "做",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@86s「我们做的这些线路也都够哎哇乱叫了」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 20,
+   "t": 277.32,
+   "old": "的",
+   "new": "得",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@289s「开到冻得硬邦邦的野鸭湖湖面」"
+  }
+ ]
+}

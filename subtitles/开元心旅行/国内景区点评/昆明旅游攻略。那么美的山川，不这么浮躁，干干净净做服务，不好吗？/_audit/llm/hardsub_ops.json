@@ -1,0 +1,34 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 13,
+   "t": 192.54,
+   "old": "他",
+   "new": "它",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@207s「金其它时间它们有的去了内蒙」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 18,
+   "t": 261.78,
+   "old": "做",
+   "new": "坐",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@264s「从海公园坐索道上去」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 20,
+   "t": 293.62,
+   "old": "建平",
+   "new": "剑屏",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@294s「小郡主沐剑屏的N代爷爷了」"
+  }
+ ]
+}

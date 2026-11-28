@@ -1,0 +1,12 @@
+{"rule": "year", "from": "二零二三年", "to": "2023年"}
+{"rule": "md", "from": "九月三十号", "to": "9月30号"}
+{"rule": "big", "from": "三千九百八十", "to": "3980"}
+{"rule": "big", "from": "一万", "to": "10000"}
+{"rule": "hundred", "from": "四百二十二", "to": "422"}
+{"rule": "big", "from": "一千九百八一", "to": "1918"}
+{"rule": "hundred", "from": "三百", "to": "300"}
+{"rule": "hundred", "from": "三百", "to": "300"}
+{"rule": "hundred", "from": "一百", "to": "100"}
+{"rule": "time", "from": "六点", "to": "6点"}
+{"rule": "hundred", "from": "一百", "to": "100"}
+{"rule": "big", "from": "三千九百八十", "to": "3980"}

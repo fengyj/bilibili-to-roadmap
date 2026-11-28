@@ -1,0 +1,4 @@
+{"op": "replace-row-span", "line": 1, "t": 0.19, "old": "主要垃圾", "new": "主要景点", "level": "H", "valid": true, "evidence": "A｜hardsub@0s「先说一下河西走廊两边的山中间夹了一个通道兰州又在黄河以西」", "applied_at": 1, "occurrences": 1}
+{"op": "replace-row-span", "line": 14, "t": 196.94, "old": "一甘", "new": "一个", "level": "H", "valid": true, "evidence": "D｜全片用法：一个×22 / 一甘×1", "applied_at": 14, "occurrences": 1}
+{"op": "replace-row-span", "line": 17, "t": 243.86, "old": "憋徐侠客", "new": "逼徐霞客", "level": "H", "valid": true, "evidence": "A｜hardsub@243s「帝陵都是我认为最不该收费的景区之一炎黄子孙察祖还要买门票」", "applied_at": 17, "occurrences": 1}
+{"op": "replace-row-span", "line": 20, "t": 288.9, "old": "玩韵泰越野", "new": "玩硬派越野", "level": "H", "valid": true, "evidence": "A｜hardsub@288s「到民勤县但是但是强调一下要有专业的人带因为要在里面住一晚」", "applied_at": 20, "occurrences": 1}

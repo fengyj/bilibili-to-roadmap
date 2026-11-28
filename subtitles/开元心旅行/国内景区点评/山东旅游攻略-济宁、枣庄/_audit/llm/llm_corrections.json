@@ -1,0 +1,428 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "凤司官",
+   "new": "奉祀官",
+   "level": "H",
+   "evidence": "00:51 烧录字幕作奉祀官，孔府世袭官职",
+   "line": 5,
+   "t": 51.84,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "延伸公",
+   "new": "衍圣公",
+   "level": "H",
+   "evidence": "00:51 烧录字幕作衍圣公",
+   "line": 5,
+   "t": 51.84,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "延生公夫",
+   "new": "衍圣公府",
+   "level": "H",
+   "evidence": "00:51 孔府又称衍圣公府",
+   "line": 5,
+   "t": 51.84,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "庞系",
+   "new": "旁系",
+   "level": "H",
+   "evidence": "01:06 与嫡系相对",
+   "line": 6,
+   "t": 66.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "孔子六季城",
+   "new": "孔子六艺城",
+   "level": "H",
+   "evidence": "01:45 下文六艺，景区名",
+   "line": 9,
+   "t": 105.22,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "泥宫",
+   "new": "尼山",
+   "level": "M",
+   "evidence": "01:45 上下文在曲阜，疑为尼山",
+   "line": 9,
+   "t": 105.22,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "不园",
+   "new": "不远",
+   "level": "M",
+   "evidence": "01:45 离孔府孔庙不远",
+   "line": 9,
+   "t": 105.22,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "六易",
+   "new": "六艺",
+   "level": "H",
+   "evidence": "01:45 周朝贵族六种基本才能",
+   "line": 9,
+   "t": 105.22,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "六义",
+   "new": "六艺",
+   "level": "H",
+   "evidence": "02:01 同上",
+   "line": 10,
+   "t": 121.72,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "骊山",
+   "new": "尼山",
+   "level": "H",
+   "evidence": "02:23 尼山是孔子诞生地",
+   "line": 12,
+   "t": 143.02,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "金生玉镇",
+   "new": "金声玉振",
+   "level": "H",
+   "evidence": "02:43 尼山圣境演出名",
+   "line": 13,
+   "t": 163.16,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "孔苍刃",
+   "new": "孔尚任",
+   "level": "H",
+   "evidence": "02:43 烧录字幕作孔尚任，桃花扇作者",
+   "line": 13,
+   "t": 163.16,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "e三",
+   "new": "峄山",
+   "level": "M",
+   "evidence": "03:04 上下文看怪石，峄山景区",
+   "line": 14,
+   "t": 184.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "孟陵",
+   "new": "孟林",
+   "level": "H",
+   "evidence": "03:33 孟府孟庙孟林",
+   "line": 16,
+   "t": 213.45,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "亚瑟",
+   "new": "亚圣",
+   "level": "H",
+   "evidence": "03:33 孟子称亚圣",
+   "line": 16,
+   "t": 213.45,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "嫡西",
+   "new": "嫡系",
+   "level": "H",
+   "evidence": "03:33 嫡系后裔",
+   "line": 16,
+   "t": 213.45,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "文贸单位",
+   "new": "文保单位",
+   "level": "H",
+   "evidence": "03:33 全国文保单位",
+   "line": 16,
+   "t": 213.45,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三梦",
+   "new": "三孟",
+   "level": "H",
+   "evidence": "04:04 孟府孟庙孟林",
+   "line": 18,
+   "t": 244.93,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "水泊山山山",
+   "new": "水泊梁山",
+   "level": "H",
+   "evidence": "04:19 景区名水泊梁山",
+   "line": 19,
+   "t": 259.34,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "松江起义",
+   "new": "宋江起义",
+   "level": "H",
+   "evidence": "04:19 水浒传宋江",
+   "line": 19,
+   "t": 259.34,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五a",
+   "new": "5A",
+   "level": "H",
+   "evidence": "04:39 景区等级写法",
+   "line": 20,
+   "t": 279.8,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "间格局",
+   "new": "大格局",
+   "level": "L",
+   "evidence": "04:57 疑为‘大格局的淡水湖’",
+   "line": 21,
+   "t": 297.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "南阳古镇",
+   "new": "南阳古镇",
+   "level": "L",
+   "evidence": "05:26 专名待核，字幕作南阳古镇",
+   "line": 24,
+   "t": 326.27,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "太白湖",
+   "new": "太白湖",
+   "level": "L",
+   "evidence": "05:42 专名待核",
+   "line": 25,
+   "t": 342.77,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "次名",
+   "new": "赐名",
+   "level": "M",
+   "evidence": "05:59 清代赐名天下第一庄",
+   "line": 26,
+   "t": 359.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "抱犊部",
+   "new": "抱犊崮",
+   "level": "H",
+   "evidence": "06:54 抱犊崮国家森林公园",
+   "line": 30,
+   "t": 414.23,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "庸脂薯粉",
+   "new": "庸脂俗粉",
+   "level": "M",
+   "evidence": "06:54 成语庸脂俗粉",
+   "line": 30,
+   "t": 414.23,
+   "valid": false,
+   "reject_reason": "old 不在字幕里"
+  },
+  {
+   "op": "replace",
+   "old": "怪石留园",
+   "new": "冠世榴园",
+   "level": "H",
+   "evidence": "06:54 枣庄冠世榴园，中国最大石榴园",
+   "line": 30,
+   "t": 414.23,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "清潭寺",
+   "new": "青檀寺",
+   "level": "H",
+   "evidence": "07:13 青檀树得名",
+   "line": 31,
+   "t": 433.67,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "清檀树",
+   "new": "青檀树",
+   "level": "H",
+   "evidence": "07:13 青檀寺青檀树",
+   "line": 31,
+   "t": 433.67,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "条庄",
+   "new": "枣庄",
+   "level": "H",
+   "evidence": "07:39 枣庄大战纪念馆",
+   "line": 33,
+   "t": 459.42,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "景验",
+   "new": "景点",
+   "level": "M",
+   "evidence": "07:39 没有景点可以说",
+   "line": 33,
+   "t": 459.42,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "搂到家",
+   "new": "娄到家",
+   "level": "L",
+   "evidence": "07:53 疑为地名/品牌，待核",
+   "line": 34,
+   "t": 473.24,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "红河景区",
+   "new": "红荷景区",
+   "level": "H",
+   "evidence": "08:11 微山湖湿地红荷景区",
+   "line": 35,
+   "t": 491.58,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "指宁",
+   "new": "济宁",
+   "level": "H",
+   "evidence": "08:11 前面介绍济宁",
+   "line": 35,
+   "t": 491.58,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "止营",
+   "new": "济宁",
+   "level": "H",
+   "evidence": "08:26 同指济宁",
+   "line": 36,
+   "t": 506.36,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "双龙大力谷",
+   "new": "双龙大裂谷",
+   "level": "H",
+   "evidence": "08:34 熊耳山双龙大裂谷",
+   "line": 37,
+   "t": 514.9,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大力谷",
+   "new": "大裂谷",
+   "level": "H",
+   "evidence": "08:34 同上",
+   "line": 37,
+   "t": 514.9,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "爆竹部",
+   "new": "抱犊崮",
+   "level": "H",
+   "evidence": "09:06 同前抱犊崮",
+   "line": 39,
+   "t": 546.88,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "易云石头部落",
+   "new": "翼云石头部落",
+   "level": "H",
+   "evidence": "09:06 枣庄翼云石头部落",
+   "line": 39,
+   "t": 546.88,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "竹石村",
+   "new": "朱石村",
+   "level": "L",
+   "evidence": "09:22 疑为朱石村，待核",
+   "line": 40,
+   "t": 562.4,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "朱石村",
+   "new": "朱石村",
+   "level": "L",
+   "evidence": "09:25 专名待核",
+   "line": 41,
+   "t": 565.54,
+   "valid": false,
+   "reject_reason": "空或未变"
+  }
+ ]
+}

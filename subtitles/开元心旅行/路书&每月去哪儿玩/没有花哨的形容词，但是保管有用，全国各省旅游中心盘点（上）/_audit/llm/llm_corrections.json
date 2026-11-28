@@ -1,0 +1,540 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "镇面洛",
+   "new": "郑汴洛",
+   "level": "H",
+   "evidence": "00:00 烧录字幕为郑沐洛，指郑州开封洛阳城市带",
+   "line": 1,
+   "t": 0.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "湘菜",
+   "new": "香菜",
+   "level": "M",
+   "evidence": "00:29 烧录字幕为香菜，指外拍小分队成员",
+   "line": 3,
+   "t": 29.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "吕崩约坏",
+   "new": "礼崩乐坏",
+   "level": "H",
+   "evidence": "00:44 成语礼崩乐坏",
+   "line": 4,
+   "t": 44.29,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "迪信",
+   "new": "迪庆",
+   "level": "H",
+   "evidence": "00:44 云南迪庆州，下辖香格里拉",
+   "line": 4,
+   "t": 44.29,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "梅尼雪山",
+   "new": "梅里雪山",
+   "level": "H",
+   "evidence": "00:59 云南德钦梅里雪山",
+   "line": 5,
+   "t": 59.97,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "白巴雪山",
+   "new": "白马雪山",
+   "level": "H",
+   "evidence": "00:59 与梅里、玉龙、哈巴并列的白马雪山",
+   "line": 5,
+   "t": 59.97,
+   "valid": false,
+   "reject_reason": "old 不在字幕里"
+  },
+  {
+   "op": "replace",
+   "old": "风水西去",
+   "new": "丰水期去",
+   "level": "M",
+   "evidence": "01:33 烧录字幕为丰水期，指黄果树最佳观赏期",
+   "line": 7,
+   "t": 93.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小气孔",
+   "new": "小七孔",
+   "level": "H",
+   "evidence": "02:00 荔波小七孔",
+   "line": 9,
+   "t": 120.23,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "超风水区",
+   "new": "超丰水期",
+   "level": "M",
+   "evidence": "02:00 烧录字幕为超丰水期",
+   "line": 9,
+   "t": 120.23,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "新义",
+   "new": "兴义",
+   "level": "H",
+   "evidence": "02:16 黔西南州兴义市万峰林",
+   "line": 11,
+   "t": 136.43,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "万峰岭",
+   "new": "万峰林",
+   "level": "H",
+   "evidence": "02:16 兴义万峰林",
+   "line": 11,
+   "t": 136.43,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "备急增长",
+   "new": "倍级增长",
+   "level": "M",
+   "evidence": "02:16 烧录字幕为倍级增长",
+   "line": 11,
+   "t": 136.43,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "碧棚沟",
+   "new": "毕棚沟",
+   "level": "H",
+   "evidence": "02:24 阿坝理县毕棚沟",
+   "line": 12,
+   "t": 144.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "李小璐",
+   "new": "理小路",
+   "level": "M",
+   "evidence": "02:24 烧录字幕为理小路，指理县到小金公路",
+   "line": 12,
+   "t": 144.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "宽子箱子",
+   "new": "宽窄巷子",
+   "level": "H",
+   "evidence": "02:39 成都宽窄巷子",
+   "line": 13,
+   "t": 159.67,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "快子箱子",
+   "new": "宽窄巷子",
+   "level": "H",
+   "evidence": "02:39 成都宽窄巷子",
+   "line": 13,
+   "t": 159.67,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "考场",
+   "new": "烤肠",
+   "level": "H",
+   "evidence": "02:54 烧录字幕为烤肠都能上热搜",
+   "line": 14,
+   "t": 174.11,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "拍拍站",
+   "new": "拍拍雪山",
+   "level": "L",
+   "evidence": "02:58 上下文为看雪山，疑漏字",
+   "line": 15,
+   "t": 178.57,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "黄岭",
+   "new": "篁岭",
+   "level": "H",
+   "evidence": "03:23 婺源篁岭",
+   "line": 17,
+   "t": 203.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "赛丘五龙园",
+   "new": "晒秋五龙源",
+   "level": "M",
+   "evidence": "03:23 篁岭晒秋、五龙源漂流",
+   "line": 17,
+   "t": 203.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "万仙谷",
+   "new": "望仙谷",
+   "level": "H",
+   "evidence": "03:23 上饶望仙谷",
+   "line": 17,
+   "t": 203.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "甘西",
+   "new": "赣西",
+   "level": "H",
+   "evidence": "03:47 江西简称赣，宜春萍乡属赣西",
+   "line": 19,
+   "t": 227.93,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "西地红村",
+   "new": "西递宏村",
+   "level": "H",
+   "evidence": "04:20 黄山古村西递宏村",
+   "line": 21,
+   "t": 260.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "交通半岛",
+   "new": "胶东半岛",
+   "level": "H",
+   "evidence": "04:20 青岛威海烟台属胶东半岛",
+   "line": 21,
+   "t": 260.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "交通半岛",
+   "new": "胶东半岛",
+   "level": "H",
+   "evidence": "04:35 青岛威海烟台属胶东半岛",
+   "line": 22,
+   "t": 275.73,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "地开",
+   "new": "地摊",
+   "level": "L",
+   "evidence": "04:35 上下文为满街海鲜地摊，疑听错",
+   "line": 22,
+   "t": 275.73,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "世界级产名都",
+   "new": "世界遗产名录",
+   "level": "M",
+   "evidence": "04:50 泉州以城之名列入世界遗产名录",
+   "line": 23,
+   "t": 290.83,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "新洲",
+   "new": "忻州",
+   "level": "H",
+   "evidence": "05:30 山西忻州佛光寺南禅寺",
+   "line": 26,
+   "t": 330.02,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "节的古建",
+   "new": "级的古建",
+   "level": "L",
+   "evidence": "05:30 疑为国家级古建",
+   "line": 26,
+   "t": 330.02,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "文乎",
+   "new": "文绉",
+   "level": "L",
+   "evidence": "05:47 疑为文绉一下",
+   "line": 27,
+   "t": 347.21,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "镇变落",
+   "new": "郑汴洛",
+   "level": "H",
+   "evidence": "06:04 郑州开封洛阳",
+   "line": 28,
+   "t": 364.53,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "呼腾西勒",
+   "new": "辉腾锡勒",
+   "level": "H",
+   "evidence": "06:36 乌兰察布辉腾锡勒草原",
+   "line": 30,
+   "t": 396.18,
+   "valid": false,
+   "reject_reason": "old 不在字幕里"
+  },
+  {
+   "op": "replace",
+   "old": "享沙湾",
+   "new": "响沙湾",
+   "level": "H",
+   "evidence": "06:36 鄂尔多斯响沙湾",
+   "line": 30,
+   "t": 396.18,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "青冈大环线",
+   "new": "青甘大环线",
+   "level": "H",
+   "evidence": "07:06 青海甘肃大环线",
+   "line": 32,
+   "t": 426.04,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "漳邑",
+   "new": "张掖",
+   "level": "H",
+   "evidence": "07:21 河西走廊张掖",
+   "line": 33,
+   "t": 441.84,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "家峪关",
+   "new": "嘉峪关",
+   "level": "H",
+   "evidence": "07:21 河西走廊嘉峪关",
+   "line": 33,
+   "t": 441.84,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "鸣沙滩",
+   "new": "鸣沙山",
+   "level": "H",
+   "evidence": "07:21 敦煌鸣沙山月牙泉",
+   "line": 33,
+   "t": 441.84,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "榆岭窟",
+   "new": "榆林窟",
+   "level": "H",
+   "evidence": "07:21 瓜州榆林窟",
+   "line": 33,
+   "t": 441.84,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "交付中心",
+   "new": "副中心",
+   "level": "M",
+   "evidence": "07:40 上下文为甘肃旅游副中心甘南",
+   "line": 34,
+   "t": 460.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "栏目四",
+   "new": "郎木寺",
+   "level": "M",
+   "evidence": "07:55 甘南郎木寺，与扎尕那并列",
+   "line": 35,
+   "t": 475.52,
+   "valid": false,
+   "reject_reason": "old 不在字幕里"
+  },
+  {
+   "op": "replace",
+   "old": "扎嘎纳",
+   "new": "扎尕那",
+   "level": "H",
+   "evidence": "07:55 甘南扎尕那",
+   "line": 35,
+   "t": 475.52,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "江蝶公路",
+   "new": "江迭公路",
+   "level": "M",
+   "evidence": "07:55 洛克之路现称江迭公路",
+   "line": 35,
+   "t": 475.52,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "沙布头",
+   "new": "沙坡头",
+   "level": "H",
+   "evidence": "08:10 中卫沙坡头",
+   "line": 36,
+   "t": 490.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "腾根里沙漠",
+   "new": "腾格里沙漠",
+   "level": "H",
+   "evidence": "08:10 中卫腾格里沙漠",
+   "line": 36,
+   "t": 490.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "入矿",
+   "new": "入画",
+   "level": "L",
+   "evidence": "08:25 疑为入画的地方",
+   "line": 37,
+   "t": 505.91,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "设计成功",
+   "new": "申遗成功",
+   "level": "M",
+   "evidence": "08:25 西夏陵申遗成功",
+   "line": 37,
+   "t": 505.91,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "运货新疆",
+   "new": "云贵新疆",
+   "level": "L",
+   "evidence": "08:42 疑为接下来是云南新疆",
+   "line": 38,
+   "t": 522.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "印尼",
+   "new": "伊犁",
+   "level": "H",
+   "evidence": "08:42 新疆伊犁",
+   "line": 38,
+   "t": 522.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "包子蛙乱叫",
+   "new": "好得哇哇乱叫",
+   "level": "L",
+   "evidence": "08:42 疑为夸张口语",
+   "line": 38,
+   "t": 522.51,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "秋蚓",
+   "new": "秋景",
+   "level": "L",
+   "evidence": "08:57 喀纳斯秋景",
+   "line": 39,
+   "t": 537.96,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "潜灾后灾",
+   "new": "前栽后栽",
+   "level": "L",
+   "evidence": "09:12 疑为雪地打滚前栽后栽",
+   "line": 40,
+   "t": 552.68,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "冰雪油",
+   "new": "冰雪游",
+   "level": "H",
+   "evidence": "09:12 阿勒泰冰雪游",
+   "line": 40,
+   "t": 552.68,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "美视频",
+   "new": "美视频",
+   "level": "L",
+   "evidence": "09:12 疑为美景视频",
+   "line": 40,
+   "t": 552.68,
+   "valid": false,
+   "reject_reason": "空或未变"
+  }
+ ]
+}

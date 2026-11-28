@@ -1,0 +1,376 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "招人精品团",
+   "new": "12人精品团",
+   "level": "H",
+   "evidence": "00:00 烧录字幕为12人精品团",
+   "line": 1,
+   "t": 0.25,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "清贤街",
+   "new": "亲贤街",
+   "level": "H",
+   "evidence": "00:43 烧录字幕为亲贤街",
+   "line": 4,
+   "t": 43.64,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "携程四转",
+   "new": "携程四钻",
+   "level": "H",
+   "evidence": "00:43 烧录字幕为携程四钻",
+   "line": 4,
+   "t": 43.64,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "同级杯",
+   "new": "同级别",
+   "level": "H",
+   "evidence": "00:43 烧录字幕为同级别",
+   "line": 4,
+   "t": 43.64,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "必达卡",
+   "new": "必打卡",
+   "level": "H",
+   "evidence": "01:03 烧录字幕为必打卡",
+   "line": 6,
+   "t": 63.77,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "一词",
+   "new": "晋祠",
+   "level": "M",
+   "evidence": "01:03 烧录字幕为晋祠有三绝",
+   "line": 6,
+   "t": 63.77,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "堪六代",
+   "new": "祠看六代",
+   "level": "M",
+   "evidence": "01:03 烧录字幕为祠看六代",
+   "line": 6,
+   "t": 63.77,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "南老泉",
+   "new": "难老泉",
+   "level": "H",
+   "evidence": "01:24 晋祠三绝为难老泉",
+   "line": 7,
+   "t": 84.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "婚姻的大花园",
+   "new": "辉映的大花园",
+   "level": "M",
+   "evidence": "01:24 烧录字幕为辉映的大花园",
+   "line": 7,
+   "t": 84.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "携城四段",
+   "new": "携程四钻",
+   "level": "H",
+   "evidence": "01:40 烧录字幕为携程四钻",
+   "line": 8,
+   "t": 100.57,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "花路酒店",
+   "new": "花鹿酒店",
+   "level": "H",
+   "evidence": "01:40 烧录字幕为花鹿酒店",
+   "line": 8,
+   "t": 100.57,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "国贸单位",
+   "new": "文保单位",
+   "level": "H",
+   "evidence": "01:56 烧录字幕为文保单位",
+   "line": 9,
+   "t": 116.69,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "索卯",
+   "new": "榫卯",
+   "level": "H",
+   "evidence": "01:56 木结构术语为榫卯",
+   "line": 9,
+   "t": 116.69,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "路慈菩萨",
+   "new": "露齿菩萨",
+   "level": "H",
+   "evidence": "02:14 烧录字幕为露齿菩萨",
+   "line": 10,
+   "t": 134.17,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "广宝单位",
+   "new": "文保单位",
+   "level": "H",
+   "evidence": "02:37 烧录字幕为文保单位",
+   "line": 12,
+   "t": 157.89,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "开武帝",
+   "new": "太武帝",
+   "level": "H",
+   "evidence": "02:53 上下文为太武帝灭佛",
+   "line": 13,
+   "t": 173.23,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "石膏像",
+   "new": "石造像",
+   "level": "H",
+   "evidence": "02:53 烧录字幕为石造像",
+   "line": 13,
+   "t": 173.23,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "击剑狂魔",
+   "new": "基建狂魔",
+   "level": "H",
+   "evidence": "04:04 网络用语为基建狂魔",
+   "line": 18,
+   "t": 244.23,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "节柱",
+   "new": "建筑",
+   "level": "M",
+   "evidence": "04:04 疑为建筑",
+   "line": 18,
+   "t": 244.23,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "铁山",
+   "new": "铁杉",
+   "level": "H",
+   "evidence": "04:20 悬空寺用当地铁杉木",
+   "line": 19,
+   "t": 260.69,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "铜油",
+   "new": "桐油",
+   "level": "H",
+   "evidence": "04:20 防腐用桐油",
+   "line": 19,
+   "t": 260.69,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "听风岭",
+   "new": "天峰岭",
+   "level": "H",
+   "evidence": "04:20 恒山主峰为天峰岭",
+   "line": 19,
+   "t": 260.69,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "第二种风翠屏风",
+   "new": "第二重峰翠屏峰",
+   "level": "M",
+   "evidence": "04:42 恒山翠屏峰",
+   "line": 20,
+   "t": 282.74,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "登铃",
+   "new": "登临",
+   "level": "H",
+   "evidence": "04:57 登临悬空寺",
+   "line": 21,
+   "t": 297.52,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "盏明灯禅新居",
+   "new": "盏明灯禅心居",
+   "level": "M",
+   "evidence": "05:12 酒店名疑为禅心居",
+   "line": 22,
+   "t": 312.81,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "新城四转",
+   "new": "携程四钻",
+   "level": "H",
+   "evidence": "05:12 烧录字幕为携程四钻",
+   "line": 22,
+   "t": 312.81,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "书香寺",
+   "new": "殊像寺",
+   "level": "H",
+   "evidence": "05:52 五台山名寺为殊像寺",
+   "line": 25,
+   "t": 352.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "杨思成",
+   "new": "梁思成",
+   "level": "H",
+   "evidence": "06:08 发现佛光寺者为梁思成",
+   "line": 26,
+   "t": 368.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小日本",
+   "new": "日本人",
+   "level": "M",
+   "evidence": "06:08 口语贬称，宜规范",
+   "line": 26,
+   "t": 368.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "阮宜山",
+   "new": "阮仪三",
+   "level": "H",
+   "evidence": "07:11 古城保护专家阮仪三",
+   "line": 30,
+   "t": 431.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "七十号游岩巷",
+   "new": "七十条蚰蜒巷",
+   "level": "M",
+   "evidence": "07:11 平遥有蚰蜒巷之说",
+   "line": 30,
+   "t": 431.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "刀下流程",
+   "new": "刀下留城",
+   "level": "H",
+   "evidence": "07:32 阮仪三“刀下留城”",
+   "line": 31,
+   "t": 452.53,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "文化遗究中心",
+   "new": "历史文化名城研究中心",
+   "level": "M",
+   "evidence": "07:49 机构名",
+   "line": 32,
+   "t": 469.04,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "超心经",
+   "new": "抄心经",
+   "level": "H",
+   "evidence": "08:41 前文为抄经",
+   "line": 35,
+   "t": 521.38,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "参艺清修",
+   "new": "禅意清修",
+   "level": "H",
+   "evidence": "08:41 前文为禅意清修",
+   "line": 35,
+   "t": 521.38,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "4982人",
+   "new": "4980元每人",
+   "level": "H",
+   "evidence": "08:41 价格4980元每人",
+   "line": 35,
+   "t": 521.38,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四转",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "08:41 携程四钻",
+   "line": 35,
+   "t": 521.38,
+   "valid": true
+  }
+ ]
+}

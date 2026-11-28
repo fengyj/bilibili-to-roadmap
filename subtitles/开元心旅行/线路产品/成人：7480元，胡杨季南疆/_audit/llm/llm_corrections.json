@@ -1,0 +1,489 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "额济大",
+   "new": "额济纳",
+   "level": "H",
+   "evidence": "00:00 上下文讲胡杨林，标准写法为额济纳",
+   "line": 1,
+   "t": 0.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "喀什战团",
+   "new": "喀什散团",
+   "level": "H",
+   "evidence": "00:15 烧录字幕为喀什散团",
+   "line": 2,
+   "t": 15.18,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "星奋街",
+   "new": "行程即攻略",
+   "level": "M",
+   "evidence": "00:29 烧录字幕为行程即攻略，疑为同音误写",
+   "line": 3,
+   "t": 29.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "行城",
+   "new": "行程",
+   "level": "H",
+   "evidence": "00:29 上下文为行程安排",
+   "line": 3,
+   "t": 29.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "酷车国际酒店",
+   "new": "库车国际酒店",
+   "level": "H",
+   "evidence": "01:39 烧录字幕为库车国际酒店",
+   "line": 8,
+   "t": 99.17,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "自助澡",
+   "new": "自助早",
+   "level": "H",
+   "evidence": "01:39 烧录字幕为用自助早，指自助早餐",
+   "line": 8,
+   "t": 99.17,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "酷车国际酒店",
+   "new": "库车国际酒店",
+   "level": "H",
+   "evidence": "01:55 同上，库车",
+   "line": 9,
+   "t": 115.31,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "酷车大峡谷",
+   "new": "库车大峡谷",
+   "level": "H",
+   "evidence": "02:03 烧录字幕为库车大峡谷",
+   "line": 10,
+   "t": 123.15,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "独库难断",
+   "new": "独库南段",
+   "level": "H",
+   "evidence": "02:03 烧录字幕为独库南段",
+   "line": 10,
+   "t": 123.15,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "国家电影杂志",
+   "new": "国家地理杂志",
+   "level": "H",
+   "evidence": "02:03 烧录字幕为国家地理杂志",
+   "line": 10,
+   "t": 123.15,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "科兹岛千佛洞",
+   "new": "克孜尔千佛洞",
+   "level": "H",
+   "evidence": "02:19 标准写法克孜尔千佛洞",
+   "line": 11,
+   "t": 139.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "环保单位",
+   "new": "文保单位",
+   "level": "H",
+   "evidence": "02:19 烧录字幕为文保单位",
+   "line": 11,
+   "t": 139.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "木瓜窟",
+   "new": "莫高窟",
+   "level": "H",
+   "evidence": "02:19 敦煌莫高窟",
+   "line": 11,
+   "t": 139.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "东湖",
+   "new": "洞窟",
+   "level": "M",
+   "evidence": "02:34 烧录字幕为洞窟有6个",
+   "line": 12,
+   "t": 154.78,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "科兹岛",
+   "new": "克孜尔",
+   "level": "H",
+   "evidence": "02:34 同上，克孜尔",
+   "line": 12,
+   "t": 154.78,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "硬度感",
+   "new": "印度感",
+   "level": "H",
+   "evidence": "02:34 烧录字幕为印度感更强",
+   "line": 12,
+   "t": 154.78,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "劈开了半天",
+   "new": "PK了半天",
+   "level": "M",
+   "evidence": "03:10 烧录字幕为PK了半天",
+   "line": 15,
+   "t": 190.7,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "额济达",
+   "new": "额济纳",
+   "level": "H",
+   "evidence": "03:26 同上，额济纳",
+   "line": 16,
+   "t": 206.52,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "沙堰洲",
+   "new": "沙雁洲",
+   "level": "H",
+   "evidence": "03:26 标准写法沙雁洲",
+   "line": 16,
+   "t": 206.52,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "幺三九胡杨秘境",
+   "new": "139胡杨秘境",
+   "level": "H",
+   "evidence": "03:49 公路全长139公里，标准写法139胡杨秘境",
+   "line": 18,
+   "t": 229.15,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "酷车王府",
+   "new": "库车王府",
+   "level": "H",
+   "evidence": "04:10 库车王府",
+   "line": 19,
+   "t": 250.93,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "古丘斯国",
+   "new": "古龟兹国",
+   "level": "H",
+   "evidence": "04:10 库车为古龟兹国所在地",
+   "line": 19,
+   "t": 250.93,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "秋词文化",
+   "new": "龟兹文化",
+   "level": "H",
+   "evidence": "04:10 龟兹文化发祥地",
+   "line": 19,
+   "t": 250.93,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "最后一带",
+   "new": "最后一代",
+   "level": "H",
+   "evidence": "04:10 最后一代库车王爷",
+   "line": 19,
+   "t": 250.93,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "温大大峡谷",
+   "new": "温宿大峡谷",
+   "level": "H",
+   "evidence": "04:27 标准写法温宿大峡谷",
+   "line": 20,
+   "t": 267.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "托莫尔峡谷",
+   "new": "托木尔峡谷",
+   "level": "H",
+   "evidence": "04:27 温宿大峡谷即托木尔大峡谷",
+   "line": 20,
+   "t": 267.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "阴衬",
+   "new": "映衬",
+   "level": "H",
+   "evidence": "04:27 在雪山的映衬下",
+   "line": 20,
+   "t": 267.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "紧郊车",
+   "new": "区间车",
+   "level": "H",
+   "evidence": "04:48 景区区间车",
+   "line": 21,
+   "t": 288.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "憋导游",
+   "new": "让导游",
+   "level": "M",
+   "evidence": "05:04 疑为让导游去买",
+   "line": 22,
+   "t": 304.46,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "西城四段",
+   "new": "携程四钻",
+   "level": "H",
+   "evidence": "05:18 烧录字幕为携程四钻",
+   "line": 23,
+   "t": 318.96,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "江之大",
+   "new": "疆之大",
+   "level": "H",
+   "evidence": "05:18 感受新疆之大",
+   "line": 23,
+   "t": 318.96,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "潘妙高原",
+   "new": "帕米尔高原",
+   "level": "H",
+   "evidence": "06:33 标准写法帕米尔高原",
+   "line": 28,
+   "t": 393.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "吊站",
+   "new": "第二站",
+   "level": "M",
+   "evidence": "06:37 疑为第二站",
+   "line": 29,
+   "t": 397.68,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "卡拉库里湖",
+   "new": "喀拉库勒湖",
+   "level": "H",
+   "evidence": "06:37 标准写法喀拉库勒湖",
+   "line": 29,
+   "t": 397.68,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "穆塔塔格峰",
+   "new": "慕士塔格峰",
+   "level": "H",
+   "evidence": "06:56 标准写法慕士塔格峰",
+   "line": 30,
+   "t": 416.94,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "潘表高原",
+   "new": "帕米尔高原",
+   "level": "H",
+   "evidence": "07:01 同上",
+   "line": 31,
+   "t": 421.22,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "穆斯塔格冰川公园",
+   "new": "慕士塔格冰川公园",
+   "level": "H",
+   "evidence": "07:01 标准写法慕士塔格",
+   "line": 31,
+   "t": 421.22,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "稻城雅丁",
+   "new": "稻城亚丁",
+   "level": "H",
+   "evidence": "07:18 标准写法稻城亚丁",
+   "line": 32,
+   "t": 438.73,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "歌迷酒店",
+   "new": "格林东方酒店",
+   "level": "L",
+   "evidence": "07:33 前文喀什为格林东方，塔县酒店名存疑",
+   "line": 33,
+   "t": 453.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "供养",
+   "new": "供氧",
+   "level": "H",
+   "evidence": "07:33 房间有供氧",
+   "line": 33,
+   "t": 453.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "潘庙旅游度假区",
+   "new": "帕米尔旅游度假区",
+   "level": "H",
+   "evidence": "07:48 帕米尔旅游度假区",
+   "line": 34,
+   "t": 468.61,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "五座的小车",
+   "new": "五座的小车",
+   "level": "L",
+   "evidence": "08:05 疑为七座或五座，存疑",
+   "line": 35,
+   "t": 485.45,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "行程四转新站",
+   "new": "携程四钻新站",
+   "level": "M",
+   "evidence": "08:42 烧录字幕为携程四钻",
+   "line": 38,
+   "t": 522.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "科兹岛",
+   "new": "克孜尔",
+   "level": "H",
+   "evidence": "08:59 克孜尔千佛洞",
+   "line": 39,
+   "t": 539.66,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "沙雁洲",
+   "new": "沙雁洲",
+   "level": "L",
+   "evidence": "08:59 标准写法沙雁洲，此处疑为沙雅洲",
+   "line": 39,
+   "t": 539.66,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "莫斯塔克",
+   "new": "慕士塔格",
+   "level": "H",
+   "evidence": "08:59 慕士塔格",
+   "line": 39,
+   "t": 539.66,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "滨川公园",
+   "new": "冰川公园",
+   "level": "H",
+   "evidence": "08:59 慕士塔格冰川公园",
+   "line": 39,
+   "t": 539.66,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "成身价格",
+   "new": "成人价格",
+   "level": "H",
+   "evidence": "09:24 成人价格7480元",
+   "line": 41,
+   "t": 564.14,
+   "valid": true
+  }
+ ]
+}

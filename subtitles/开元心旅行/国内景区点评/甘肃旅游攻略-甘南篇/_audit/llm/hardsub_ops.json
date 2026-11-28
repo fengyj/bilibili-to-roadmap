@@ -1,0 +1,34 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 9,
+   "t": 129.0,
+   "old": "乍嘎纳",
+   "new": "扎尕那",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@132s「扎尕那因为扎尕那被洛克之路穿堂而过」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 15,
+   "t": 213.19,
+   "old": "他",
+   "new": "它",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@215s「郭莽湿地又不知道明天会不会再看到它们」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 32,
+   "t": 460.32,
+   "old": "起码",
+   "new": "骑马",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@470s「桑科草原里面也有骑马射箭」"
+  }
+ ]
+}

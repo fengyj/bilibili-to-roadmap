@@ -1,0 +1,24 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 18,
+   "t": 223.6,
+   "old": "它",
+   "new": "他",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@225s「或者说他的位置」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 27,
+   "t": 328.43,
+   "old": "分",
+   "new": "份",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@333s「我和皖北的缘份是从5年前」"
+  }
+ ]
+}

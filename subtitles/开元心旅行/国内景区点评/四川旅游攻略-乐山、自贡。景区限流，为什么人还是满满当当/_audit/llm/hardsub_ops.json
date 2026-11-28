@@ -1,0 +1,24 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 5,
+   "t": 58.02,
+   "old": "做",
+   "new": "坐",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@64s「这个专业都不坐索道」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 6,
+   "t": 74.26,
+   "old": "的",
+   "new": "得",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@75s「云海贡嘎都看得很清楚」"
+  }
+ ]
+}

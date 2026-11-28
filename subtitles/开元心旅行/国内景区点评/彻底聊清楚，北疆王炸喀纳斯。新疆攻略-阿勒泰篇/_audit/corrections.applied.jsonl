@@ -1,0 +1,3 @@
+{"op": "replace-row-span", "line": 1, "t": 0.21, "old": "没有伊犁多少市", "new": "没有伊犁多少事", "level": "H", "valid": true, "evidence": "A｜hardsub@0s「炸喀纳斯也是新疆首批5A我们就从喀纳斯开始聊1万平方公里」", "applied_at": 1, "occurrences": 1}
+{"op": "replace-row-span", "line": 13, "t": 184.93, "old": "人家长再了公鸡尾巴的最高点", "new": "人家长在了公鸡尾巴的最高点", "level": "H", "valid": true, "evidence": "A｜hardsub@184s「公鸡尾巴的最高点我赶紧再夸夸自哈巴吧白哈巴秋天很值得一去」", "applied_at": 13, "occurrences": 1}
+{"op": "replace-row-span", "line": 37, "t": 539.12, "old": "花岗岩石占地貌", "new": "花岗岩石蛋地貌", "level": "H", "valid": true, "evidence": "C｜hardsub@539s「的边上挺大的一个景区主要是看花岗岩石蛋地貌看多了森林草原」", "applied_at": 37, "occurrences": 1}

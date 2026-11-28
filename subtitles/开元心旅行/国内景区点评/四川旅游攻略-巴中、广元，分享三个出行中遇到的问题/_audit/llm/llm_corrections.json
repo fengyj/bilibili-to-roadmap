@@ -1,0 +1,141 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "龙湖、洞中、风洞",
+   "new": "龙湖洞、中峰洞",
+   "level": "H",
+   "evidence": "01:54 烧录字幕作龙湖洞中峰洞狮子洞，顿号误断",
+   "line": 8,
+   "t": 114.6,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "中，风洞",
+   "new": "中峰洞",
+   "level": "H",
+   "evidence": "02:40 烧录字幕作中峰洞",
+   "line": 11,
+   "t": 160.56,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "猿，牢道",
+   "new": "猿猱道",
+   "level": "H",
+   "evidence": "06:14 同段后文及标准名作猿猱道",
+   "line": 24,
+   "t": 374.85,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "豆腐叶",
+   "new": "豆腐宴",
+   "level": "H",
+   "evidence": "06:29 剑门豆腐宴，叶为同音误",
+   "line": 25,
+   "t": 389.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "千里超超",
+   "new": "千里迢迢",
+   "level": "H",
+   "evidence": "06:29 超超为迢迢同音误",
+   "line": 25,
+   "t": 389.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "临陵小道",
+   "new": "先秦小道",
+   "level": "M",
+   "evidence": "06:46 疑为古蜀道早期道路，临陵不通",
+   "line": 26,
+   "t": 406.47,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "存荒纯野",
+   "new": "纯荒纯野",
+   "level": "L",
+   "evidence": "07:04 存荒不通，疑为纯荒",
+   "line": 27,
+   "t": 424.31,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "基地街的",
+   "new": "其他也还行",
+   "level": "L",
+   "evidence": "08:39 语义不通，疑为口语误识",
+   "line": 33,
+   "t": 519.07,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "小凹精致型",
+   "new": "小巧精致型",
+   "level": "M",
+   "evidence": "08:55 凹为巧同音误",
+   "line": 34,
+   "t": 535.43,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "天曌山",
+   "new": "天曌山",
+   "level": "H",
+   "evidence": "09:11 烧录字幕作天曌山，曌为武则天专用字",
+   "line": 36,
+   "t": 551.06,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "喀斯的地貌",
+   "new": "喀斯特地貌",
+   "level": "H",
+   "evidence": "09:57 漏字，喀斯特为术语",
+   "line": 39,
+   "t": 597.7,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "西武当山",
+   "new": "西武当山",
+   "level": "H",
+   "evidence": "10:13 烧录字幕作红军渡西武当山，专名一致",
+   "line": 40,
+   "t": 613.46,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "青溪古城",
+   "new": "青溪古城",
+   "level": "H",
+   "evidence": "10:45 烧录字幕作青溪古城，专名一致",
+   "line": 42,
+   "t": 645.98,
+   "valid": false,
+   "reject_reason": "空或未变"
+  }
+ ]
+}

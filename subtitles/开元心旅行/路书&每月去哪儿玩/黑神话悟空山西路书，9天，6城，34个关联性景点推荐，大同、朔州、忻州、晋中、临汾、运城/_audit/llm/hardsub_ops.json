@@ -1,0 +1,24 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 25,
+   "t": 385.15,
+   "old": "他",
+   "new": "它",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@388s「其它朔州的景点」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 50,
+   "t": 766.38,
+   "old": "减柱",
+   "new": "建筑",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@771s「这些建筑吸收了宋代的营造法式」"
+  }
+ ]
+}

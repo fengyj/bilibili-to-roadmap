@@ -1,0 +1,43 @@
+# 媒体与临时文件永不入库（处理完即删）
+*.mp4
+*.flv
+*.mkv
+*.webm
+*.m4a
+*.mp3
+
+# 运行日志：产物，不入库（每轮 run-*.log + manifest.jsonl）
+logs/
+
+# 若不想把抓好的字幕/截图语料放仓库（通常放外面再用 --out 指过去），取消下一行注释
+# subtitles/
+
+# 运行锁（并发互斥用，不入库）
+subtitles/.run.lock
+
+# 视频元数据缓存（7 天 TTL，可重建，不入库）
+subtitles/.cache/
+
+# Python / 环境
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.DS_Store
+
+# 数据库与向量导出物：不入 Git，放 R2/S3/Releases 或本地重建
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+*.npz
+*.parquet
+export/
+dist/
+# 文章图片是本地缓存/发布物，远程 URL 已在 article_images.jsonl 里
+articles/**/images/
+
+# 视频截图同理：二进制图片放 R2，仓库只留 shots.jsonl / shots.md（含远程 URL）
+subtitles/**/snap/*.jpg
+subtitles/**/snap/*.png

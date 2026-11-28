@@ -1,0 +1,34 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 3,
+   "t": 29.66,
+   "old": "做",
+   "new": "坐",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@42s「再坐景交一站站的去参观」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 5,
+   "t": 65.99,
+   "old": "他",
+   "new": "它",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@66s「没有遮挡比较晒其它季节都可以的」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 27,
+   "t": 392.33,
+   "old": "做做",
+   "new": "坐坐",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@397s「看瀑布还可以坐坐竹」"
+  }
+ ]
+}

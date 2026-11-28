@@ -1,0 +1,166 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "从三亚近",
+   "new": "从三亚进",
+   "level": "M",
+   "evidence": "00:16 与后文“从海口进”对应",
+   "line": 2,
+   "t": 16.7,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "从海口近你海得到三亚去",
+   "new": "从海口进你还得到三亚去",
+   "level": "M",
+   "evidence": "00:30 “近”应为“进”，“海得”疑为“还得”",
+   "line": 3,
+   "t": 30.65,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "祖师也起的",
+   "new": "祖师爷级的",
+   "level": "H",
+   "evidence": "00:45 固定说法“祖师爷级”",
+   "line": 4,
+   "t": 45.36,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "待人争执",
+   "new": "待人真挚",
+   "level": "H",
+   "evidence": "00:45 与“民风淳朴”并列，烧录字幕作“待人真挚”",
+   "line": 4,
+   "t": 45.36,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "摩术艇",
+   "new": "摩托艇",
+   "level": "H",
+   "evidence": "01:27 水上项目摩托艇",
+   "line": 8,
+   "t": 87.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "暗浅",
+   "new": "岸潜",
+   "level": "H",
+   "evidence": "01:59 与深海潜、礁潜并列的潜水类型",
+   "line": 10,
+   "t": 119.08,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "深海浅",
+   "new": "深海潜",
+   "level": "H",
+   "evidence": "01:59 潜水类型，浅为潜",
+   "line": 10,
+   "t": 119.08,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "礁浅",
+   "new": "礁潜",
+   "level": "H",
+   "evidence": "01:59 潜水类型，浅为潜",
+   "line": 10,
+   "t": 119.08,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "硬河",
+   "new": "硬核",
+   "level": "H",
+   "evidence": "02:23 全片反复出现的评价用语“硬核”",
+   "line": 12,
+   "t": 143.66,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "南分界洲",
+   "new": "分界洲",
+   "level": "M",
+   "evidence": "02:23 “南”为衍字，指分界洲岛",
+   "line": 12,
+   "t": 143.66,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "景东店",
+   "new": "景点店",
+   "level": "M",
+   "evidence": "03:39 指名为景点实为购物店",
+   "line": 19,
+   "t": 219.02,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小东江",
+   "new": "大东海",
+   "level": "M",
+   "evidence": "04:18 三亚地名，与三亚湾并列",
+   "line": 21,
+   "t": 258.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大小系统",
+   "new": "大小七孔",
+   "level": "L",
+   "evidence": "05:18 贵州景点，疑为大小七孔",
+   "line": 25,
+   "t": 318.02,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "客水煮电",
+   "new": "客随主便",
+   "level": "L",
+   "evidence": "05:18 疑为客套说法，拿不准",
+   "line": 25,
+   "t": 318.02,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "南山文化苑",
+   "new": "南山文化旅游区",
+   "level": "M",
+   "evidence": "05:58 标准名称",
+   "line": 27,
+   "t": 358.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "骏达车技",
+   "new": "骏达车技",
+   "level": "L",
+   "evidence": "08:13 表演名，写法待核",
+   "line": 37,
+   "t": 493.73,
+   "valid": false,
+   "reject_reason": "空或未变"
+  }
+ ]
+}

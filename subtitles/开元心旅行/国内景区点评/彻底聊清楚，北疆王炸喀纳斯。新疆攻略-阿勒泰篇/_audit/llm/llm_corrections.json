@@ -1,0 +1,154 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "北疆进货",
+   "new": "北疆劲货",
+   "level": "L",
+   "evidence": "00:00 疑为劲货/硬货，但无把握",
+   "line": 1,
+   "t": 0.21,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "没有伊犁多少市",
+   "new": "没有伊犁多少事",
+   "level": "H",
+   "evidence": "00:00 烧录字幕作'没有伊犁多少事'",
+   "line": 1,
+   "t": 0.21,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "三换四换",
+   "new": "三换四换",
+   "level": "L",
+   "evidence": "01:17 烧录字幕作'3换4换'，疑为区间车换乘次数，写法待核",
+   "line": 6,
+   "t": 77.25,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "突击游牧民族",
+   "new": "突厥游牧民族",
+   "level": "M",
+   "evidence": "04:05 上下文讲古代游牧民族刻石丧葬习俗，疑为突厥",
+   "line": 17,
+   "t": 245.42,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "刻石为乡",
+   "new": "刻石为像",
+   "level": "M",
+   "evidence": "04:05 疑为刻石为像/刻石为像的传统",
+   "line": 17,
+   "t": 245.42,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三号矿功勋矿",
+   "new": "三号矿功勋矿",
+   "level": "L",
+   "evidence": "05:19 疑漏'坑'字，应为三号矿坑（功勋矿）",
+   "line": 22,
+   "t": 319.35,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "苏联憋塞",
+   "new": "苏联逼债",
+   "level": "M",
+   "evidence": "05:34 上下文讲中苏交恶还国债，疑为逼债",
+   "line": 23,
+   "t": 334.92,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "几量巨大",
+   "new": "体量巨大",
+   "level": "M",
+   "evidence": "05:34 疑为体量巨大",
+   "line": 23,
+   "t": 334.92,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "阿依果孜矿洞",
+   "new": "阿依果孜矿洞",
+   "level": "L",
+   "evidence": "05:34 矿洞名待核，疑为阿依果孜",
+   "line": 23,
+   "t": 334.92,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "克勒迪人",
+   "new": "克勒迪人",
+   "level": "L",
+   "evidence": "06:17 村名待核，疑为克勒迪/克勒德",
+   "line": 26,
+   "t": 377.81,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "扎紧河",
+   "new": "扎紧河",
+   "level": "L",
+   "evidence": "06:31 地名待核，疑为扎勒木特/扎紧河",
+   "line": 27,
+   "t": 391.25,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "五彩滩",
+   "new": "五彩滩",
+   "level": "L",
+   "evidence": "07:14 疑为五彩滩/五彩湾，待核",
+   "line": 30,
+   "t": 434.77,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "临水给价个0点5分",
+   "new": "临水给价个0.5分",
+   "level": "L",
+   "evidence": "07:35 疑为评分表述，写法待核",
+   "line": 31,
+   "t": 455.7,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "花岗岩石占地貌",
+   "new": "花岗岩石蛋地貌",
+   "level": "M",
+   "evidence": "08:59 疑为石蛋地貌",
+   "line": 37,
+   "t": 539.12,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  }
+ ]
+}

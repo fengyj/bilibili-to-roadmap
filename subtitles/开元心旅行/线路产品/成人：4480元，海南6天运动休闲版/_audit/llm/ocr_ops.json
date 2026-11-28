@@ -1,0 +1,14 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "龙苑咖啡庄园",
+   "new": "隆苑咖啡庄园",
+   "level": "H",
+   "line": 19,
+   "t": 268.67,
+   "evidence": "OCR@272.7s 画面写着「隆苑咖啡庄园」",
+   "valid": true
+  }
+ ]
+}

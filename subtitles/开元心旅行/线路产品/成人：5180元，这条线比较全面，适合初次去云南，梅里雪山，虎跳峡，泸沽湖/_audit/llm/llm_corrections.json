@@ -1,0 +1,411 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "狐跳峡",
+   "new": "虎跳峡",
+   "level": "H",
+   "evidence": "00:16 标准写法虎跳峡",
+   "line": 2,
+   "t": 16.41,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "迷尼雪山",
+   "new": "梅里雪山",
+   "level": "H",
+   "evidence": "00:16 标准写法梅里雪山",
+   "line": 2,
+   "t": 16.41,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "飞莱斯",
+   "new": "飞来寺",
+   "level": "H",
+   "evidence": "00:16 标准写法飞来寺",
+   "line": 2,
+   "t": 16.41,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "松丹",
+   "new": "松赞林寺",
+   "level": "M",
+   "evidence": "00:16 上下文为松赞林寺",
+   "line": 2,
+   "t": 16.41,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "松丹宁四",
+   "new": "松赞林寺",
+   "level": "M",
+   "evidence": "00:31 同音误写，指松赞林寺",
+   "line": 3,
+   "t": 31.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "多克中",
+   "new": "独克宗",
+   "level": "H",
+   "evidence": "00:31 标准写法独克宗古城",
+   "line": 3,
+   "t": 31.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "石钟山",
+   "new": "石宝山",
+   "level": "M",
+   "evidence": "00:31 后文石钟山石窟与石宝山并存，此处疑为石宝山",
+   "line": 3,
+   "t": 31.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "德清",
+   "new": "德钦",
+   "level": "H",
+   "evidence": "00:48 标准写法德钦县",
+   "line": 4,
+   "t": 48.04,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "石喀雪山",
+   "new": "石卡雪山",
+   "level": "H",
+   "evidence": "00:48 标准写法石卡雪山",
+   "line": 4,
+   "t": 48.04,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "德亭花园酒店",
+   "new": "德庭花园酒店",
+   "level": "M",
+   "evidence": "01:03 烧录字幕为德庭花园酒店",
+   "line": 5,
+   "t": 63.7,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "诸巢船",
+   "new": "猪槽船",
+   "level": "H",
+   "evidence": "02:00 标准写法猪槽船",
+   "line": 9,
+   "t": 120.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "礼乌比岛",
+   "new": "里务比岛",
+   "level": "H",
+   "evidence": "02:00 标准写法里务比岛",
+   "line": 9,
+   "t": 120.76,
+   "valid": false,
+   "reject_reason": "old 不在字幕里"
+  },
+  {
+   "op": "replace",
+   "old": "纽比寺",
+   "new": "里务比寺",
+   "level": "M",
+   "evidence": "02:19 岛上小寺庙为里务比寺",
+   "line": 10,
+   "t": 139.88,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "旅神湾",
+   "new": "女神湾",
+   "level": "H",
+   "evidence": "02:35 标准写法女神湾",
+   "line": 11,
+   "t": 155.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "清晨假日",
+   "new": "清晨假日",
+   "level": "L",
+   "evidence": "03:05 酒店名存疑，待画面确认",
+   "line": 13,
+   "t": 185.53,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "青徒步",
+   "new": "轻徒步",
+   "level": "M",
+   "evidence": "04:39 应为轻徒步",
+   "line": 19,
+   "t": 279.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "哈佛外",
+   "new": "哈巴村",
+   "level": "L",
+   "evidence": "04:39 疑为哈巴村，待确认",
+   "line": 19,
+   "t": 279.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "缇纳斯",
+   "new": "缇纳斯",
+   "level": "L",
+   "evidence": "04:56 地名存疑，待画面确认",
+   "line": 20,
+   "t": 296.61,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "飞来斯",
+   "new": "飞来寺",
+   "level": "H",
+   "evidence": "05:12 标准写法飞来寺",
+   "line": 21,
+   "t": 312.07,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "仙城三钻",
+   "new": "县城三钻",
+   "level": "M",
+   "evidence": "05:42 疑为县城三钻",
+   "line": 23,
+   "t": 342.34,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "飞莱寺",
+   "new": "飞来寺",
+   "level": "H",
+   "evidence": "05:58 标准写法飞来寺",
+   "line": 24,
+   "t": 358.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "美女日照金山",
+   "new": "梅里日照金山",
+   "level": "H",
+   "evidence": "05:58 应为梅里日照金山",
+   "line": 24,
+   "t": 358.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "卡瓦哥布峰",
+   "new": "卡瓦格博峰",
+   "level": "H",
+   "evidence": "06:13 标准写法卡瓦格博峰",
+   "line": 25,
+   "t": 373.75,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "观景台堂",
+   "new": "观景天堂",
+   "level": "M",
+   "evidence": "06:29 酒店名观景天堂",
+   "line": 26,
+   "t": 389.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "费莱斯",
+   "new": "飞来寺",
+   "level": "H",
+   "evidence": "06:44 标准写法飞来寺",
+   "line": 27,
+   "t": 404.92,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "费莱斯",
+   "new": "飞来寺",
+   "level": "H",
+   "evidence": "07:06 标准写法飞来寺",
+   "line": 29,
+   "t": 426.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "松代林寺",
+   "new": "松赞林寺",
+   "level": "H",
+   "evidence": "07:21 标准写法松赞林寺",
+   "line": 30,
+   "t": 441.38,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "日龙酒店",
+   "new": "日龙酒店",
+   "level": "L",
+   "evidence": "07:37 酒店名存疑，待画面确认",
+   "line": 31,
+   "t": 457.15,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "独克松",
+   "new": "独克宗",
+   "level": "H",
+   "evidence": "07:37 标准写法独克宗",
+   "line": 31,
+   "t": 457.15,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "独克中",
+   "new": "独克宗",
+   "level": "H",
+   "evidence": "07:37 标准写法独克宗",
+   "line": 31,
+   "t": 457.15,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "转金桶",
+   "new": "转经筒",
+   "level": "H",
+   "evidence": "07:51 标准写法转经筒",
+   "line": 32,
+   "t": 471.17,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "建川",
+   "new": "剑川",
+   "level": "H",
+   "evidence": "08:04 标准写法剑川县",
+   "line": 33,
+   "t": 484.89,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "网猫",
+   "new": "瓦猫",
+   "level": "H",
+   "evidence": "08:04 云南非遗瓦猫",
+   "line": 33,
+   "t": 484.89,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "网猫",
+   "new": "瓦猫",
+   "level": "H",
+   "evidence": "08:18 云南非遗瓦猫",
+   "line": 34,
+   "t": 498.75,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "网猫",
+   "new": "瓦猫",
+   "level": "H",
+   "evidence": "08:34 云南非遗瓦猫",
+   "line": 35,
+   "t": 514.29,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "莱陵格花园酒店",
+   "new": "莱陵格花园酒店",
+   "level": "L",
+   "evidence": "09:19 酒店名存疑，待画面确认",
+   "line": 38,
+   "t": 559.4,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "玉金桥",
+   "new": "玉津桥",
+   "level": "H",
+   "evidence": "09:35 沙溪玉津桥",
+   "line": 39,
+   "t": 575.09,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "石宝山",
+   "new": "石宝山",
+   "level": "L",
+   "evidence": "10:05 石宝山与石钟山石窟并存，待确认",
+   "line": 41,
+   "t": 605.97,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "过告单位",
+   "new": "国保单位",
+   "level": "M",
+   "evidence": "10:21 疑为全国重点文物保护单位",
+   "line": 42,
+   "t": 621.85,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三塔苑苍山花园酒店",
+   "new": "三塔苑苍山花园酒店",
+   "level": "L",
+   "evidence": "11:22 酒店名存疑，待画面确认",
+   "line": 46,
+   "t": 682.07,
+   "valid": false,
+   "reject_reason": "空或未变"
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 2,
+   "t": 16.55,
+   "old": "巴马",
+   "new": "爸妈",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@26s「我们也是为了做爸妈旅居团」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 6,
+   "t": 75.92,
+   "old": "他",
+   "new": "它",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@85s「平均是其它地区的一倍以上」"
+  }
+ ]
+}

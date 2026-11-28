@@ -1,0 +1,64 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 1,
+   "t": 0.19,
+   "old": "的",
+   "new": "得",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@11s「小景点多得很」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 4,
+   "t": 42.05,
+   "old": "西游",
+   "new": "稀有",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@49s「个稀有文化景区」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 5,
+   "t": 57.25,
+   "old": "它",
+   "new": "他",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@60s「关键是他拉了两次口」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 16,
+   "t": 205.85,
+   "old": "取树",
+   "new": "渠竖",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@212s「明渠暗渠竖井蓄水池」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 24,
+   "t": 317.27,
+   "old": "派",
+   "new": "拍",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@329s「高昌就不大容易拍回来了」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 26,
+   "t": 346.37,
+   "old": "像",
+   "new": "向",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@349s「级级丝就是额敏向阿拉表虔诚」"
+  }
+ ]
+}

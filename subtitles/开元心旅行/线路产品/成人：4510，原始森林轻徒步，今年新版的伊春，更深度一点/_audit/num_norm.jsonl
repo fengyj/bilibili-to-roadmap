@@ -1,0 +1,9 @@
+{"rule": "big", "from": "四千两百五", "to": "4250"}
+{"rule": "big", "from": "四千五百一", "to": "4510"}
+{"rule": "pct", "from": "百分之八十三", "to": "83%"}
+{"rule": "pct", "from": "百分之六", "to": "6%"}
+{"rule": "time", "from": "一点", "to": "1点"}
+{"rule": "time", "from": "一点", "to": "1点"}
+{"rule": "approx2", "from": "五六", "to": "5-6"}
+{"rule": "hundred", "from": "两百", "to": "200"}
+{"rule": "big", "from": "三十万", "to": "300000"}

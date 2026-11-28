@@ -1,0 +1,260 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "开元新旅行",
+   "new": "开元心旅行",
+   "level": "H",
+   "evidence": "00:00 烧录字幕与频道名均为开元心旅行",
+   "line": 1,
+   "t": 0.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五a级景",
+   "new": "五A级景区",
+   "level": "H",
+   "evidence": "00:00 漏字，上下文为景区评级",
+   "line": 1,
+   "t": 0.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "外地景区",
+   "new": "五A级景区",
+   "level": "M",
+   "evidence": "00:15 烧录字幕为我们的五A级景区之间的差距",
+   "line": 2,
+   "t": 15.39,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三口镇",
+   "new": "三河古镇",
+   "level": "H",
+   "evidence": "00:30 烧录字幕为合肥的三河古镇也是五A的",
+   "line": 3,
+   "t": 30.17,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "黄山",
+   "new": "黄山",
+   "level": "L",
+   "evidence": "00:30 烧录字幕此处为香格里拉，疑为听错，但不确定",
+   "line": 3,
+   "t": 30.17,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "埃级景区",
+   "new": "A级景区",
+   "level": "H",
+   "evidence": "00:43 A级景区评定标准",
+   "line": 4,
+   "t": 43.0,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "落马湖",
+   "new": "骆马湖",
+   "level": "H",
+   "evidence": "00:59 标准写法骆马湖",
+   "line": 5,
+   "t": 59.84,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "罗马湖",
+   "new": "骆马湖",
+   "level": "H",
+   "evidence": "00:59 同上，中国第七大淡水湖",
+   "line": 5,
+   "t": 59.84,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "鸟汉看徐州",
+   "new": "两汉看徐州",
+   "level": "H",
+   "evidence": "01:23 烧录字幕为两汉看徐州",
+   "line": 6,
+   "t": 83.4,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "鸟汉文化",
+   "new": "两汉文化",
+   "level": "H",
+   "evidence": "01:23 同上",
+   "line": 6,
+   "t": 83.4,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "汉画像是艺术馆",
+   "new": "汉画像石艺术馆",
+   "level": "H",
+   "evidence": "01:53 烧录字幕为汉画像石艺术馆",
+   "line": 8,
+   "t": 113.77,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "艾山九龙景区",
+   "new": "艾山九龙景区",
+   "level": "L",
+   "evidence": "02:09 专名存疑，无法确认标准写法",
+   "line": 9,
+   "t": 129.71,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "征地工程",
+   "new": "政绩工程",
+   "level": "M",
+   "evidence": "02:18 烧录字幕为ZJ工程，语义应为政绩工程",
+   "line": 10,
+   "t": 138.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "和葬墓",
+   "new": "合葬墓",
+   "level": "H",
+   "evidence": "02:31 夫妻合葬墓",
+   "line": 11,
+   "t": 151.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "烂石300多米",
+   "new": "海拔300多米",
+   "level": "H",
+   "evidence": "03:04 烧录字幕为海拔是300",
+   "line": 13,
+   "t": 184.04,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "住于室",
+   "new": "住持室",
+   "level": "L",
+   "evidence": "03:25 疑为住持室，不确定",
+   "line": 14,
+   "t": 205.87,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "杜公山漂流",
+   "new": "督公山漂流",
+   "level": "H",
+   "evidence": "04:14 烧录字幕为督公山漂",
+   "line": 18,
+   "t": 254.99,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "津吉斯记录",
+   "new": "吉尼斯纪录",
+   "level": "H",
+   "evidence": "04:40 吉尼斯纪录",
+   "line": 20,
+   "t": 280.15,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "后店了",
+   "new": "后建的",
+   "level": "M",
+   "evidence": "05:05 项羽遗迹基本为后建",
+   "line": 21,
+   "t": 305.44,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "60024点四米",
+   "new": "624.4米",
+   "level": "H",
+   "evidence": "05:37 玉女峰海拔624.4米",
+   "line": 23,
+   "t": 337.11,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "彭祖园景区",
+   "new": "彭祖园景区",
+   "level": "L",
+   "evidence": "06:48 上下文疑为彭祖，但不确定",
+   "line": 28,
+   "t": 408.01,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "无尘安排立益",
+   "new": "无尘安排立意",
+   "level": "L",
+   "evidence": "07:06 疑为立意，不确定",
+   "line": 29,
+   "t": 426.99,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "石头像经鉴定",
+   "new": "石像经鉴定",
+   "level": "M",
+   "evidence": "07:40 孔望山摩崖石像",
+   "line": 31,
+   "t": 460.7,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大佛山川",
+   "new": "大佛山",
+   "level": "L",
+   "evidence": "08:14 疑为多字，不确定",
+   "line": 34,
+   "t": 494.12,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "云龙剑",
+   "new": "云龙涧",
+   "level": "H",
+   "evidence": "08:28 烧录字幕为云龙涧",
+   "line": 35,
+   "t": 508.58,
+   "valid": true
+  }
+ ]
+}

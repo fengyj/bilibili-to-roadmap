@@ -1,0 +1,16 @@
+{"rule": "year", "from": "二零一九年", "to": "2019年"}
+{"rule": "big", "from": "一千一百一十八", "to": "1118"}
+{"rule": "big", "from": "二十五万", "to": "250000"}
+{"rule": "big", "from": "三万", "to": "30000"}
+{"rule": "big", "from": "四万", "to": "40000"}
+{"rule": "year2", "from": "八零年", "to": "80年"}
+{"rule": "approx_duo", "from": "五百多", "to": "500多"}
+{"rule": "big", "from": "一千五百", "to": "1500"}
+{"rule": "hundred", "from": "五百七十一", "to": "571"}
+{"rule": "big", "from": "一百万", "to": "1000000"}
+{"rule": "big", "from": "四万", "to": "40000"}
+{"rule": "hundred", "from": "九百六十三", "to": "963"}
+{"rule": "big", "from": "五千", "to": "5000"}
+{"rule": "hundred", "from": "六十七十", "to": "130"}
+{"rule": "approx_duo", "from": "一千六百多", "to": "1600多"}
+{"rule": "approx_duo", "from": "九百多", "to": "900多"}

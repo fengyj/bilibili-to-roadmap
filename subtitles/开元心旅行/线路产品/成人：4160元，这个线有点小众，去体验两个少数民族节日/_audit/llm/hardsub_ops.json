@@ -1,0 +1,54 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 3,
+   "t": 29.89,
+   "old": "说是",
+   "new": "硕士",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@33s「这稿是去年入职的央美小硕士番茄写的」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 5,
+   "t": 58.5,
+   "old": "他",
+   "new": "她",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@60s「我已经让她在试着自己去录了」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 5,
+   "t": 58.5,
+   "old": "再",
+   "new": "在",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@62s「也让小波在试」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 7,
+   "t": 89.47,
+   "old": "形成",
+   "new": "行程",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@94s「这个也是这个行程的大重点」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 16,
+   "t": 215.65,
+   "old": "斗鸡岭",
+   "new": "抖机灵",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@221s「番茄一抖机灵查了地图以后」"
+  }
+ ]
+}

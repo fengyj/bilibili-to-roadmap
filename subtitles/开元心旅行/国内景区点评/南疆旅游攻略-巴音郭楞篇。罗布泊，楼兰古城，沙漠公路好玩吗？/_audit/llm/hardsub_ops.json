@@ -1,0 +1,54 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 7,
+   "t": 91.41,
+   "old": "做",
+   "new": "坐",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@92s「缺点就是坐景交的时间太长」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 15,
+   "t": 221.48,
+   "old": "他",
+   "new": "它",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@222s「原因就是它是评出来的人评的」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 19,
+   "t": 281.31,
+   "old": "坐",
+   "new": "做",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@284s「然后再做越野车」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 21,
+   "t": 318.22,
+   "old": "站立",
+   "new": "战栗",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@327s「吓得我战栗颤抖」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 31,
+   "t": 456.27,
+   "old": "河保",
+   "new": "核爆",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@463s「应该就是离当年核爆区比较近了吧」"
+  }
+ ]
+}

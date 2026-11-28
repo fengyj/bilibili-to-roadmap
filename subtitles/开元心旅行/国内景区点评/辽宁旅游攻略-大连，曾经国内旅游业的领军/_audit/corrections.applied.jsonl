@@ -1,0 +1,14 @@
+{"op": "replace", "old": "东北f四", "new": "东北F4", "level": "H", "evidence": "00:15 指东北四个主要城市，F4为网络用语", "line": 2, "t": 15.21, "valid": true, "applied_at": 2, "occurrences": 1}
+{"op": "replace", "old": "压制最大", "new": "亚洲最大", "level": "H", "evidence": "00:31 星海广场是亚洲最大广场，上下文明确", "line": 3, "t": 31.23, "valid": true, "applied_at": 3, "occurrences": 1}
+{"op": "replace", "old": "一般老虎滩", "new": "5A老虎滩", "level": "M", "evidence": "00:46 烧录字幕为'老虎滩海洋公园极地馆5A商'，此处疑为'5A'误识", "line": 4, "t": 46.11, "valid": true, "applied_at": 4, "occurrences": 1}
+{"op": "replace", "old": "是好几年前", "new": "十几年前", "level": "M", "evidence": "01:03 烧录字幕为'十好几年前'，语义更通", "line": 5, "t": 63.35, "valid": true, "applied_at": 5, "occurrences": 1}
+{"op": "replace", "old": "果断打看老虎", "new": "果断答看老虎", "level": "M", "evidence": "01:39 烧录字幕为'果断答看老虎'，'打'为'答'误", "line": 8, "t": 99.29, "valid": true, "applied_at": 8, "occurrences": 1}
+{"op": "replace", "old": "职场三天", "new": "知识三天", "level": "M", "evidence": "02:09 烧录字幕为'知识'，此处'职场'为误", "line": 10, "t": 129.93, "valid": true, "applied_at": 10, "occurrences": 1}
+{"op": "replace", "old": "每隔三年五载", "new": "没个三年五载", "level": "M", "evidence": "02:09 烧录字幕为'没个三年五载'，语义更通", "line": 10, "t": 129.93, "valid": true, "applied_at": 10, "occurrences": 1}
+{"op": "replace", "old": "bos", "new": "BOSS", "level": "H", "evidence": "02:09 指BOSS直聘，英文应大写", "line": 10, "t": 129.93, "valid": true, "applied_at": 10, "occurrences": 1}
+{"op": "replace", "old": "圣亚比老", "new": "圣亚比老虎滩", "level": "M", "evidence": "02:57 漏字，应为'圣亚比老虎滩要小'", "line": 13, "t": 177.64, "valid": true, "applied_at": 13, "occurrences": 1, "swept_extra": 1}
+{"op": "replace", "old": "五a", "new": "5A", "level": "H", "evidence": "03:12 景区等级标准写法", "line": 14, "t": 192.34, "valid": true, "applied_at": 14, "occurrences": 1, "swept_extra": 2}
+{"op": "replace", "old": "喀斯特风林", "new": "喀斯特峰林", "level": "H", "evidence": "04:39 标准地貌术语'峰林'", "line": 20, "t": 279.27, "valid": true, "applied_at": 20, "occurrences": 1}
+{"op": "replace", "old": "棒槌岛", "new": "棒棰岛", "level": "H", "evidence": "05:44 标准写法'棒棰岛'", "line": 25, "t": 344.17, "valid": true, "applied_at": 25, "occurrences": 2}
+{"op": "replace", "old": "零三三型", "new": "033型", "level": "H", "evidence": "07:55 潜艇型号标准写法'033型'", "line": 34, "t": 475.92, "valid": true, "applied_at": 34, "occurrences": 1}
+{"op": "replace", "old": "曾家伙前", "new": "潜艇内部", "level": "M", "evidence": "07:55 上下文'看到潜艇内部前'，'曾家伙'为误", "line": 34, "t": 475.92, "valid": true, "applied_at": 34, "occurrences": 1}

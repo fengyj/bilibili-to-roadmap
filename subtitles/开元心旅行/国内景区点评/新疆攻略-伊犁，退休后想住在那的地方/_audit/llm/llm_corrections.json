@@ -1,0 +1,248 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "延峻的很好",
+   "new": "绿得很好",
+   "level": "M",
+   "evidence": "01:00 上下文讲五月早熟地方草绿",
+   "line": 5,
+   "t": 60.99,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "潮已经开始黄了",
+   "new": "草已经开始黄了",
+   "level": "H",
+   "evidence": "01:00 上下文讲草黄",
+   "line": 5,
+   "t": 60.99,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "天鹰台",
+   "new": "天鹰台",
+   "level": "L",
+   "evidence": "01:17 烧录字幕作天鹰台，存疑",
+   "line": 6,
+   "t": 77.69,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "凑数的点",
+   "new": "凑数的点",
+   "level": "L",
+   "evidence": "01:49 语义可通，存疑",
+   "line": 8,
+   "t": 109.32,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "杏意很浓",
+   "new": "杏意很浓",
+   "level": "L",
+   "evidence": "02:07 疑为杏意/杏韵，存疑",
+   "line": 9,
+   "t": 127.01,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "说梅就美",
+   "new": "说没就没",
+   "level": "H",
+   "evidence": "02:07 与说开就开对仗",
+   "line": 9,
+   "t": 127.01,
+   "valid": false,
+   "reject_reason": "old 不在字幕里"
+  },
+  {
+   "op": "replace",
+   "old": "花溪以外",
+   "new": "花期以外",
+   "level": "H",
+   "evidence": "02:25 上下文讲花期",
+   "line": 10,
+   "t": 145.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "要次一级",
+   "new": "要次一级",
+   "level": "L",
+   "evidence": "02:42 语义可通，存疑",
+   "line": 11,
+   "t": 162.05,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "不怂于",
+   "new": "不逊于",
+   "level": "H",
+   "evidence": "02:59 不逊于北疆顶流景区",
+   "line": 12,
+   "t": 179.77,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "比较废车胎",
+   "new": "比较费车胎",
+   "level": "M",
+   "evidence": "03:57 费车胎更通",
+   "line": 16,
+   "t": 237.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "哈迪克马车",
+   "new": "哈迪克马车",
+   "level": "L",
+   "evidence": "04:31 喀赞其马车名，存疑",
+   "line": 18,
+   "t": 271.39,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "私爱的点",
+   "new": "私爱的点",
+   "level": "L",
+   "evidence": "04:48 疑为私藏的点，存疑",
+   "line": 19,
+   "t": 288.53,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "辣鸡购物店",
+   "new": "垃圾购物店",
+   "level": "H",
+   "evidence": "05:39 辣鸡为垃圾谐音",
+   "line": 22,
+   "t": 339.11,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四s",
+   "new": "4S",
+   "level": "L",
+   "evidence": "05:54 疑指4S景区评级，存疑",
+   "line": 23,
+   "t": 354.53,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "只时可见",
+   "new": "只时可见",
+   "level": "L",
+   "evidence": "07:26 疑为时时可见，存疑",
+   "line": 29,
+   "t": 446.53,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "木扎尔特冰川",
+   "new": "木扎尔特冰川",
+   "level": "L",
+   "evidence": "07:26 夏塔冰川名，存疑",
+   "line": 29,
+   "t": 446.53,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "天马御河",
+   "new": "天马浴河",
+   "level": "H",
+   "evidence": "07:58 下文天马浴河",
+   "line": 31,
+   "t": 478.41,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "勉强改革",
+   "new": "勉强可以",
+   "level": "M",
+   "evidence": "08:14 改革不通，疑为可以",
+   "line": 32,
+   "t": 494.77,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "草原诗人",
+   "new": "草原石人",
+   "level": "H",
+   "evidence": "08:14 烧录字幕作草原石人",
+   "line": 32,
+   "t": 494.77,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "喀拉峻草原课代表",
+   "new": "喀拉峻草原课代表",
+   "level": "L",
+   "evidence": "08:46 课代表为口语，存疑",
+   "line": 34,
+   "t": 526.26,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "木叶村",
+   "new": "木叶村",
+   "level": "L",
+   "evidence": "09:02 疑为木屋村，存疑",
+   "line": 35,
+   "t": 542.62,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "娜拉齐",
+   "new": "那拉提",
+   "level": "H",
+   "evidence": "10:55 独库中段那拉提",
+   "line": 42,
+   "t": 655.61,
+   "valid": false,
+   "reject_reason": "old 不在字幕里"
+  },
+  {
+   "op": "replace",
+   "old": "娜拉",
+   "new": "那拉提",
+   "level": "H",
+   "evidence": "10:55 那拉提简称",
+   "line": 42,
+   "t": 655.61,
+   "valid": true
+  }
+ ]
+}

@@ -1,0 +1,152 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "北个超大景区",
+   "new": "百大景区",
+   "level": "H",
+   "evidence": "00:00 合集名是百大景区怎么玩",
+   "line": 1,
+   "t": 0.05,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "中小灯",
+   "new": "中小登",
+   "level": "L",
+   "evidence": "00:07 疑为网络用语中小登",
+   "line": 2,
+   "t": 7.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "依山鳌根",
+   "new": "依山而建",
+   "level": "M",
+   "evidence": "01:19 鳌根不通，疑为而建",
+   "line": 10,
+   "t": 79.56,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "仅吃的东西",
+   "new": "景吃的东西",
+   "level": "M",
+   "evidence": "01:30 仅吃不通，疑为景吃/尽吃",
+   "line": 12,
+   "t": 90.95,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小灯大娃",
+   "new": "小登大娃",
+   "level": "L",
+   "evidence": "01:52 与中小登一致",
+   "line": 16,
+   "t": 112.63,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "上杨柳",
+   "new": "上杨柳",
+   "level": "L",
+   "evidence": "02:18 地名待核，暂不改",
+   "line": 20,
+   "t": 138.71,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "双洛",
+   "new": "双洛",
+   "level": "L",
+   "evidence": "03:43 地名待核",
+   "line": 41,
+   "t": 223.82,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "九十米洞",
+   "new": "九十米洞",
+   "level": "L",
+   "evidence": "04:02 洞名待核",
+   "line": 43,
+   "t": 242.88,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "民营镇",
+   "new": "鸣音镇",
+   "level": "M",
+   "evidence": "04:58 宝山石头城附近为鸣音镇",
+   "line": 52,
+   "t": 298.59,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "岩可村",
+   "new": "岩可村",
+   "level": "L",
+   "evidence": "05:14 村名待核",
+   "line": 54,
+   "t": 314.7,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "岩口村",
+   "new": "岩可村",
+   "level": "M",
+   "evidence": "05:31 前后应一致为岩可村",
+   "line": 56,
+   "t": 331.8,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "岩可码头",
+   "new": "岩可码头",
+   "level": "L",
+   "evidence": "08:13 码头名待核",
+   "line": 79,
+   "t": 493.79,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "立式环境",
+   "new": "丽世环境",
+   "level": "M",
+   "evidence": "08:49 疑为酒店名丽世",
+   "line": 84,
+   "t": 529.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "不定二三十",
+   "new": "不定二三十",
+   "level": "L",
+   "evidence": "09:05 价格表述待核",
+   "line": 86,
+   "t": 545.05,
+   "valid": false,
+   "reject_reason": "空或未变"
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{"op": "replace-row-span", "line": 1, "t": 0.05, "old": "探望和宁海奇石景区", "new": "汤旺河林海奇石景区", "level": "H", "valid": true, "evidence": "C｜hardsub@0s「奇石景区伊春唯一的一个5A不过有一个5A其实包经很不错了」", "applied_at": 1, "occurrences": 1}
+{"op": "replace-row-span", "line": 4, "t": 43.13, "old": "鸟屎花香", "new": "鸟语花香", "level": "M", "valid": true, "evidence": "A｜语义不通（A，conf 0.95）", "applied_at": 4, "occurrences": 1}
+{"op": "replace-row-span", "line": 5, "t": 58.75, "old": "蜀门", "new": "鼠们", "level": "H", "valid": true, "evidence": "A｜hardsub@58s「点瓜子花生进去喂茅兰沟的鼠们不如前面提到那个汤旺河胆子大」", "applied_at": 5, "occurrences": 1}
+{"op": "replace-row-span", "line": 8, "t": 103.43, "old": "五陵国家森林公园", "new": "五营国家森林公园", "level": "H", "valid": true, "evidence": "C｜hardsub@103s「批化动不动就10层楼以上五营国家森林公园站在树底下拾头看」", "applied_at": 8, "occurrences": 1}
+{"op": "replace-row-span", "line": 8, "t": 103.43, "old": "十层路以上", "new": "十层楼以上", "level": "M", "valid": true, "evidence": "A｜语义不通（A，conf 0.90）", "applied_at": 8, "occurrences": 1}
+{"op": "replace-row-span", "line": 11, "t": 150.37, "old": "有点成就", "new": "有点陈旧", "level": "H", "valid": true, "evidence": "A｜hardsub@150s「设施的维护也不太好最大的意义就是中国第一个恐龙骨架发现地」", "applied_at": 11, "occurrences": 1}
+{"op": "replace-row-span", "line": 12, "t": 164.47, "old": "养溪谷", "new": "养心谷", "level": "H", "valid": true, "evidence": "C｜hardsub@164s「有小动物园海关了点黑熊孔雀之类的十里面还有一些老网红元素」", "applied_at": 12, "occurrences": 1}
+{"op": "replace-row-span", "line": 13, "t": 179.65, "old": "簸泥栈道", "new": "玻璃栈道", "level": "H", "valid": true, "evidence": "A｜hardsub@179s「门票价格不符算是个大型农家乐吧这种类型在全国其实非常的多」", "applied_at": 13, "occurrences": 1}
+{"op": "replace-row-span", "line": 15, "t": 210.59, "old": "前灾后灾", "new": "前栽后栽", "level": "H", "valid": true, "evidence": "A｜hardsub@210s「对付南方菜鸟是绰绰有余国日月峡滑雪这两个滑雪场都算还不错」", "applied_at": 15, "occurrences": 1}
+{"op": "replace-row-span", "line": 21, "t": 302.68, "old": "一寸", "new": "伊春", "level": "H", "valid": true, "evidence": "C｜hardsub@302s「般仙翁山也是森林也是我们上周刚去的伊春的景点相似度比较高」；全片用法：伊春×15 / 一寸×1", "applied_at": 21, "occurrences": 1}
+{"op": "replace-row-span", "line": 21, "t": 302.68, "old": "回龙观国家森林公园", "new": "回龙湾国家森林公园", "level": "H", "valid": true, "evidence": "C｜hardsub@302s「般仙翁山也是森林也是我们上周刚去的伊春的景点相似度比较高」", "applied_at": 21, "occurrences": 1}
+{"op": "replace-row-span", "line": 27, "t": 373.45, "old": "爱好彩", "new": "爱好踩", "level": "H", "valid": true, "evidence": "A｜hardsub@373s「面的建筑比较少这两个的评价都是还不错和是否下决心去错峰了」", "applied_at": 27, "occurrences": 1}
+{"op": "replace-row-span", "line": 31, "t": 436.2, "old": "森公文化", "new": "森工文化", "level": "H", "valid": true, "evidence": "A｜hardsub@436s「验森工文化鄂伦春是中国六小民族之一也是中国最后的狩猎民族」", "applied_at": 31, "occurrences": 1}
+{"op": "replace-row-span", "line": 33, "t": 465.55, "old": "生工文化", "new": "森工文化", "level": "H", "valid": true, "evidence": "A｜hardsub@465s「括森工文化体验以及孩子玩的那种小乐园这个里面有两个小优点」", "applied_at": 33, "occurrences": 1}
+{"op": "replace-row-span", "line": 35, "t": 496.01, "old": "一级密河", "new": "依吉密河", "level": "H", "valid": true, "evidence": "C｜hardsub@496s「小兴安岭的腹地复依吉密河漂流伊春一到9月下到处都是五花山」；全片用法：依吉密河×2 / 一级密河×1", "applied_at": 35, "occurrences": 1}
+{"op": "replace-row-span", "line": 39, "t": 557.32, "old": "菏泽旅游区", "new": "赫哲旅游区", "level": "H", "valid": true, "evidence": "C｜hardsub@557s「津口赫哲旅游区街津口赫哲旅游区叫四排赫哲乡赫哲是鱼猎民族」", "applied_at": 39, "occurrences": 1}

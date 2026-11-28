@@ -1,0 +1,452 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "魏松",
+   "new": "魏松",
+   "level": "L",
+   "evidence": "00:00 UP主自称，无法确认写法",
+   "line": 1,
+   "t": 0.77,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "龙虎齐云",
+   "new": "龙虎、齐云",
+   "level": "H",
+   "evidence": "00:14 四大道教名山为武当、龙虎、齐云、青城，此处应断开",
+   "line": 2,
+   "t": 14.75,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "渐渐的旋律",
+   "new": "渐渐地旋律",
+   "level": "L",
+   "evidence": "00:45 指歌曲旋律，写法存疑",
+   "line": 4,
+   "t": 45.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "景色凑祸",
+   "new": "景色凑合",
+   "level": "M",
+   "evidence": "01:15 凑祸不通，疑为凑合",
+   "line": 6,
+   "t": 75.8,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五幺二地震",
+   "new": "512地震",
+   "level": "H",
+   "evidence": "01:24 汶川地震日期",
+   "line": 7,
+   "t": 84.25,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "第一街子古镇镇",
+   "new": "第一街子古镇",
+   "level": "H",
+   "evidence": "01:38 多一个镇字",
+   "line": 8,
+   "t": 98.57,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "归远",
+   "new": "归远",
+   "level": "L",
+   "evidence": "01:54 客栈名，无法确认",
+   "line": 9,
+   "t": 114.15,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "今天惜字",
+   "new": "敬天惜字",
+   "level": "H",
+   "evidence": "02:08 烧录字幕为敬天惜字",
+   "line": 10,
+   "t": 128.56,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "字址",
+   "new": "字纸",
+   "level": "H",
+   "evidence": "02:08 烧录字幕为字纸",
+   "line": 10,
+   "t": 128.56,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "元通古镇",
+   "new": "元通古镇",
+   "level": "H",
+   "evidence": "02:23 烧录字幕确认",
+   "line": 11,
+   "t": 143.5,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "彩线",
+   "new": "踩线",
+   "level": "H",
+   "evidence": "02:23 踩线季，行业术语",
+   "line": 11,
+   "t": 143.5,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "采采计计划",
+   "new": "踩线计划",
+   "level": "H",
+   "evidence": "02:38 上下文为踩线季",
+   "line": 12,
+   "t": 158.5,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "阿禾公路",
+   "new": "阿禾公路",
+   "level": "L",
+   "evidence": "02:52 新疆公路名，无法确认",
+   "line": 13,
+   "t": 172.25,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "湘菜",
+   "new": "香菜",
+   "level": "H",
+   "evidence": "03:08 前文均作香菜，指同事昵称",
+   "line": 14,
+   "t": 188.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "惠陵",
+   "new": "惠陵",
+   "level": "H",
+   "evidence": "03:26 刘备惠陵，写法正确",
+   "line": 16,
+   "t": 206.64,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "再这",
+   "new": "在这",
+   "level": "H",
+   "evidence": "03:42 再/在误写",
+   "line": 17,
+   "t": 222.46,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "再长大",
+   "new": "再长大",
+   "level": "L",
+   "evidence": "03:42 应为再/在，存疑",
+   "line": 17,
+   "t": 222.46,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "成都体育育学院",
+   "new": "成都体育学院",
+   "level": "H",
+   "evidence": "03:42 多一个育字",
+   "line": 17,
+   "t": 222.46,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "喝喝爸",
+   "new": "喝喝茶",
+   "level": "M",
+   "evidence": "03:56 爸不通，疑为茶",
+   "line": 18,
+   "t": 236.38,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小属属贵",
+   "new": "小吃偏贵",
+   "level": "L",
+   "evidence": "03:56 语义不通，疑为小吃偏贵",
+   "line": 18,
+   "t": 236.38,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "绝望",
+   "new": "绝句",
+   "level": "L",
+   "evidence": "04:11 疑为引杜甫诗句",
+   "line": 19,
+   "t": 251.96,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "世纪园林",
+   "new": "世纪园林",
+   "level": "L",
+   "evidence": "04:11 疑为川西园林",
+   "line": 19,
+   "t": 251.96,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "夏庭",
+   "new": "夏庭",
+   "level": "L",
+   "evidence": "04:26 疑为夏天",
+   "line": 20,
+   "t": 266.04,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "猫谷",
+   "new": "熊猫谷",
+   "level": "H",
+   "evidence": "04:49 漏字",
+   "line": 23,
+   "t": 289.88,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "猫中重器",
+   "new": "猫中顶流",
+   "level": "L",
+   "evidence": "05:06 语义存疑",
+   "line": 24,
+   "t": 306.72,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "草坪村",
+   "new": "草坪",
+   "level": "L",
+   "evidence": "05:38 村字存疑",
+   "line": 26,
+   "t": 338.44,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五a",
+   "new": "5A",
+   "level": "H",
+   "evidence": "05:51 景区等级写法",
+   "line": 27,
+   "t": 351.97,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "政府大观",
+   "new": "政府大官",
+   "level": "L",
+   "evidence": "06:06 语义存疑",
+   "line": 28,
+   "t": 366.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "朱建翔",
+   "new": "朱建翔",
+   "level": "L",
+   "evidence": "06:20 人名无法确认",
+   "line": 29,
+   "t": 380.39,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "长城土留",
+   "new": "长城土楼",
+   "level": "L",
+   "evidence": "06:35 语义不通",
+   "line": 30,
+   "t": 395.04,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "号",
+   "new": "号",
+   "level": "L",
+   "evidence": "07:18 跨行，疑为号称",
+   "line": 34,
+   "t": 438.44,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "秘密的",
+   "new": "密密的",
+   "level": "M",
+   "evidence": "07:34 形容萤火虫密集",
+   "line": 35,
+   "t": 454.52,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "我哎",
+   "new": "我",
+   "level": "L",
+   "evidence": "08:18 语气词，存疑",
+   "line": 38,
+   "t": 498.2,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "黑独山",
+   "new": "黑独山",
+   "level": "L",
+   "evidence": "08:18 青海景区名，无法确认",
+   "line": 38,
+   "t": 498.2,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "川西县",
+   "new": "川西线",
+   "level": "H",
+   "evidence": "08:45 线路，非县",
+   "line": 40,
+   "t": 525.04,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "蹦极桥",
+   "new": "蹦极",
+   "level": "L",
+   "evidence": "08:58 桥字存疑",
+   "line": 41,
+   "t": 538.9,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "加身",
+   "new": "本身",
+   "level": "M",
+   "evidence": "09:16 语义不通",
+   "line": 42,
+   "t": 556.22,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "打挂",
+   "new": "打卦",
+   "level": "H",
+   "evidence": "09:31 算命打卦",
+   "line": 43,
+   "t": 571.82,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "花圃人间",
+   "new": "花舞人间",
+   "level": "H",
+   "evidence": "09:46 景区名，后文有花舞人间",
+   "line": 44,
+   "t": 586.56,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "臭大臭大",
+   "new": "超大超大",
+   "level": "M",
+   "evidence": "10:15 形容规模大",
+   "line": 46,
+   "t": 615.94,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "天彭牡丹",
+   "new": "天彭牡丹",
+   "level": "H",
+   "evidence": "10:31 彭州牡丹名，写法正确",
+   "line": 47,
+   "t": 631.36,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "登离成都",
+   "new": "离成都",
+   "level": "M",
+   "evidence": "11:06 登字多余",
+   "line": 50,
+   "t": 666.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "不拉",
+   "new": "不大",
+   "level": "M",
+   "evidence": "11:21 语义不通",
+   "line": 51,
+   "t": 681.24,
+   "valid": true
+  }
+ ]
+}

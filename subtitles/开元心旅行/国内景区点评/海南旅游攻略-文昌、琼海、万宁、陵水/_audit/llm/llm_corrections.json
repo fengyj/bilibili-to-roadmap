@@ -1,0 +1,215 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "暂停舰",
+   "new": "暂停键",
+   "level": "H",
+   "evidence": "00:01 上下文指遮挡暂停按钮",
+   "line": 1,
+   "t": 1.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "冬线",
+   "new": "东线",
+   "level": "H",
+   "evidence": "00:51 全文讲东线，同音误写",
+   "line": 5,
+   "t": 51.84,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "采线",
+   "new": "踩线",
+   "level": "H",
+   "evidence": "00:51 旅游行业术语，实地考察",
+   "line": 5,
+   "t": 51.84,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "文昌机",
+   "new": "文昌鸡",
+   "level": "H",
+   "evidence": "01:40 文昌鸡为当地名菜",
+   "line": 9,
+   "t": 100.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "无极变凤凰",
+   "new": "乌鸡变凤凰",
+   "level": "H",
+   "evidence": "02:21 成语，乌鸡变凤凰",
+   "line": 13,
+   "t": 141.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "火箭束",
+   "new": "火箭竖",
+   "level": "H",
+   "evidence": "02:21 上下文指火箭竖立",
+   "line": 13,
+   "t": 141.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "科服管",
+   "new": "科普馆",
+   "level": "H",
+   "evidence": "02:36 前文为航天科普馆",
+   "line": 14,
+   "t": 156.08,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "司令团",
+   "new": "私家团",
+   "level": "M",
+   "evidence": "03:48 上下文为私家定制团",
+   "line": 20,
+   "t": 228.08,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "高龙湾",
+   "new": "高隆湾",
+   "level": "H",
+   "evidence": "04:04 标准写法高隆湾",
+   "line": 21,
+   "t": 244.92,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "景宗殿",
+   "new": "景中店",
+   "level": "M",
+   "evidence": "04:26 指景区内购物店",
+   "line": 23,
+   "t": 266.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "池头公园",
+   "new": "石头公园",
+   "level": "H",
+   "evidence": "04:38 文昌石头公园，靠航天城",
+   "line": 24,
+   "t": 278.16,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "会制",
+   "new": "会址",
+   "level": "H",
+   "evidence": "04:52 博鳌论坛会址",
+   "line": 25,
+   "t": 292.68,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "倒直",
+   "new": "倒是值得",
+   "level": "M",
+   "evidence": "04:52 疑为倒是值得去看",
+   "line": 25,
+   "t": 292.68,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "嘉井岛",
+   "new": "加井岛",
+   "level": "H",
+   "evidence": "05:22 石梅湾加井岛",
+   "line": 27,
+   "t": 322.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "磨牙",
+   "new": "摩崖",
+   "level": "H",
+   "evidence": "05:59 摩崖石刻",
+   "line": 29,
+   "t": 359.2,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "红衣人",
+   "new": "红艺人",
+   "level": "H",
+   "evidence": "06:23 泰国红艺人表演",
+   "line": 31,
+   "t": 383.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "巴黎春",
+   "new": "巴厘村",
+   "level": "M",
+   "evidence": "06:49 兴隆巴厘村景点",
+   "line": 32,
+   "t": 409.57,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "被盒子抓",
+   "new": "被猴子抓",
+   "level": "H",
+   "evidence": "07:53 上下文为猴子咬伤保险",
+   "line": 36,
+   "t": 473.82,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "和岛",
+   "new": "猴岛",
+   "level": "H",
+   "evidence": "07:53 呆呆岛与猴岛相连",
+   "line": 36,
+   "t": 473.82,
+   "valid": false,
+   "reject_reason": "old 不在字幕里"
+  },
+  {
+   "op": "replace",
+   "old": "卖淫器",
+   "new": "卖银器",
+   "level": "H",
+   "evidence": "07:53 椰田古寨卖银器",
+   "line": 36,
+   "t": 473.82,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "雅诺达",
+   "new": "呀诺达",
+   "level": "H",
+   "evidence": "08:31 海南呀诺达景区",
+   "line": 38,
+   "t": 511.5,
+   "valid": true
+  }
+ ]
+}

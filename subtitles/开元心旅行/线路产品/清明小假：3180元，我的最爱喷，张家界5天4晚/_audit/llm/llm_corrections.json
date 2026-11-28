@@ -1,0 +1,472 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "满烧民成人封团",
+   "new": "满12人成人封团",
+   "level": "L",
+   "evidence": "00:00 疑为人数与成团说明，画面烧录字幕未给出对应写法",
+   "line": 1,
+   "t": 0.13,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "结合日期",
+   "new": "集合日期",
+   "level": "H",
+   "evidence": "00:00 烧录字幕为集合日期",
+   "line": 1,
+   "t": 0.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "心头号",
+   "new": "心头好",
+   "level": "H",
+   "evidence": "00:13 烧录字幕为心头好",
+   "line": 2,
+   "t": 13.59,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "心里面",
+   "new": "新理念",
+   "level": "H",
+   "evidence": "00:13 烧录字幕为坑人的新理念",
+   "line": 2,
+   "t": 13.59,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "坑位",
+   "new": "坑味",
+   "level": "H",
+   "evidence": "00:27 烧录字幕为一点坑味都没有",
+   "line": 3,
+   "t": 27.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "张家界县",
+   "new": "张家界线",
+   "level": "H",
+   "evidence": "00:27 烧录字幕为张家界线",
+   "line": 3,
+   "t": 27.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "西岸酒店",
+   "new": "希岸酒店",
+   "level": "H",
+   "evidence": "00:42 烧录字幕为希岸酒店",
+   "line": 4,
+   "t": 42.2,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "携程四转",
+   "new": "携程四钻",
+   "level": "H",
+   "evidence": "00:42 酒店星级表述应为四钻",
+   "line": 4,
+   "t": 42.2,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "先境",
+   "new": "仙境",
+   "level": "H",
+   "evidence": "01:28 扩大的盆景缩小的仙境",
+   "line": 7,
+   "t": 88.22,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "坑王",
+   "new": "坑王",
+   "level": "L",
+   "evidence": "01:28 烧录字幕亦作坑王，疑为景区代称，暂不硬改",
+   "line": 7,
+   "t": 88.22,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "经贸特征",
+   "new": "地貌特征",
+   "level": "H",
+   "evidence": "01:41 烧录字幕为地貌特征",
+   "line": 8,
+   "t": 101.84,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "枫林景观",
+   "new": "峰林景观",
+   "level": "H",
+   "evidence": "01:41 上下文均为峰林",
+   "line": 8,
+   "t": 101.84,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "靖边溪",
+   "new": "金鞭溪",
+   "level": "H",
+   "evidence": "01:56 标准景点名金鞭溪",
+   "line": 9,
+   "t": 116.94,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "枫林",
+   "new": "峰林",
+   "level": "H",
+   "evidence": "02:11 上下文均为峰林",
+   "line": 10,
+   "t": 131.82,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "风林",
+   "new": "峰林",
+   "level": "H",
+   "evidence": "02:11 上下文均为峰林",
+   "line": 10,
+   "t": 131.82,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "个体的丑",
+   "new": "个体的美",
+   "level": "L",
+   "evidence": "02:27 与整体壮美对举，疑为美，但烧录字幕亦作丑",
+   "line": 11,
+   "t": 147.46,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "犀牛",
+   "new": "溪流",
+   "level": "H",
+   "evidence": "02:42 以峡谷溪流为主题",
+   "line": 12,
+   "t": 162.24,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "枫林",
+   "new": "峰林",
+   "level": "H",
+   "evidence": "02:42 上下文均为峰林",
+   "line": 12,
+   "t": 162.24,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "崇左",
+   "new": "张家界",
+   "level": "L",
+   "evidence": "02:57 疑为比较对象，画面可能有正确写法",
+   "line": 13,
+   "t": 177.94,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "老师猴",
+   "new": "老猴",
+   "level": "L",
+   "evidence": "03:12 疑为老猴，多字",
+   "line": 14,
+   "t": 192.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "张家村阳光庭院酒店",
+   "new": "张家界阳光庭院酒店",
+   "level": "L",
+   "evidence": "03:26 疑为酒店名，画面可能有正确写法",
+   "line": 15,
+   "t": 206.19,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "我上6点40",
+   "new": "晚上6点40",
+   "level": "H",
+   "evidence": "03:26 时间表述应为晚上",
+   "line": 15,
+   "t": 206.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "天门、红仙",
+   "new": "天门狐仙",
+   "level": "H",
+   "evidence": "03:40 张家界演出名天门狐仙",
+   "line": 16,
+   "t": 220.31,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "超威",
+   "new": "超V",
+   "level": "L",
+   "evidence": "03:54 疑为超级VIP简称",
+   "line": 17,
+   "t": 234.87,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "地贸",
+   "new": "地貌",
+   "level": "H",
+   "evidence": "04:02 上下文为地貌",
+   "line": 18,
+   "t": 242.77,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "风林风墙和风丛",
+   "new": "峰林峰墙和峰丛",
+   "level": "H",
+   "evidence": "04:02 地貌术语为峰林峰墙峰丛",
+   "line": 18,
+   "t": 242.77,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "三所一梯",
+   "new": "三索一梯",
+   "level": "H",
+   "evidence": "04:18 索道与电梯合称",
+   "line": 19,
+   "t": 258.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "自然长城",
+   "new": "自然长城",
+   "level": "L",
+   "evidence": "05:04 烧录字幕亦作自然长城，疑为景点名，暂不硬改",
+   "line": 22,
+   "t": 304.12,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "常规新城",
+   "new": "常规行程",
+   "level": "H",
+   "evidence": "05:04 常规行程不走",
+   "line": 22,
+   "t": 304.12,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "风林之王",
+   "new": "峰林之王",
+   "level": "H",
+   "evidence": "05:36 天子山称峰林之王",
+   "line": 24,
+   "t": 336.5,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "风林群",
+   "new": "峰林群",
+   "level": "H",
+   "evidence": "05:36 上下文为峰林",
+   "line": 24,
+   "t": 336.5,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "神里画廊",
+   "new": "十里画廊",
+   "level": "H",
+   "evidence": "05:52 标准景点名十里画廊",
+   "line": 25,
+   "t": 352.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "金天溪",
+   "new": "金鞭溪",
+   "level": "H",
+   "evidence": "06:06 标准景点名金鞭溪",
+   "line": 26,
+   "t": 366.88,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "犀流",
+   "new": "溪流",
+   "level": "H",
+   "evidence": "06:06 以峡谷溪流为主题",
+   "line": 26,
+   "t": 366.88,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "神经画廊",
+   "new": "十里画廊",
+   "level": "H",
+   "evidence": "06:06 标准景点名十里画廊",
+   "line": 26,
+   "t": 366.88,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "祈伏",
+   "new": "祈福",
+   "level": "H",
+   "evidence": "06:24 算命改运摸乌龟祈福",
+   "line": 27,
+   "t": 384.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "季节先进",
+   "new": "季节限定",
+   "level": "L",
+   "evidence": "06:34 疑为季节限定油菜花",
+   "line": 28,
+   "t": 394.29,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "水洞里们",
+   "new": "水洞里面",
+   "level": "L",
+   "evidence": "06:48 疑为水洞里面",
+   "line": 29,
+   "t": 408.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "洞的一个人工湖",
+   "new": "的一个人工湖",
+   "level": "L",
+   "evidence": "07:02 疑为多字洞",
+   "line": 30,
+   "t": 422.93,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "田世间的景区",
+   "new": "过渡性的景区",
+   "level": "L",
+   "evidence": "07:17 疑为过渡性，画面可能有正确写法",
+   "line": 31,
+   "t": 437.27,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "火刷子",
+   "new": "活刷子",
+   "level": "L",
+   "evidence": "07:17 疑为活刷子，画面可能有正确写法",
+   "line": 31,
+   "t": 437.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "思维体验感",
+   "new": "游玩体验感",
+   "level": "L",
+   "evidence": "07:30 疑为游玩体验感",
+   "line": 32,
+   "t": 450.85,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "七百五十四米",
+   "new": "7454米",
+   "level": "L",
+   "evidence": "07:46 索道长度数字表述疑有误",
+   "line": 33,
+   "t": 466.23,
+   "valid": false,
+   "reject_reason": "old 不在字幕里"
+  },
+  {
+   "op": "replace",
+   "old": "餐票六十元",
+   "new": "餐标六十元",
+   "level": "H",
+   "evidence": "08:34 餐标六十元每人",
+   "line": 36,
+   "t": 514.68,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "景郊",
+   "new": "景交",
+   "level": "H",
+   "evidence": "08:34 景区交通简称景交",
+   "line": 36,
+   "t": 514.68,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "圣地、画廊",
+   "new": "十里画廊",
+   "level": "H",
+   "evidence": "08:34 标准景点名十里画廊",
+   "line": 36,
+   "t": 514.68,
+   "valid": true
+  }
+ ]
+}

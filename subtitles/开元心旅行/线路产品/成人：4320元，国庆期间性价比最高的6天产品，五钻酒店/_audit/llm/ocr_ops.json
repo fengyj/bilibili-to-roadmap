@@ -1,0 +1,24 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "但家",
+   "new": "蛋家",
+   "level": "H",
+   "line": 20,
+   "t": 287.9,
+   "evidence": "OCR@289.4s 画面写着「蛋家鱼排」",
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "疍家",
+   "new": "蛋家",
+   "level": "H",
+   "line": 20,
+   "t": 287.9,
+   "evidence": "OCR@289.4s 画面写着「蛋家鱼排」",
+   "valid": true
+  }
+ ]
+}

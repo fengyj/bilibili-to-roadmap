@@ -1,0 +1,4 @@
+{"op": "replace-row-span", "line": 4, "t": 44.23, "old": "他", "new": "它", "level": "H", "valid": true, "evidence": "hardsub@46s「其它差别不大」", "applied_at": 4, "occurrences": 2}
+{"op": "replace-row-span", "line": 8, "t": 102.24, "old": "坐", "new": "做", "level": "H", "valid": true, "evidence": "hardsub@109s「所以开局我们要先做一个接驳车」", "applied_at": 8, "occurrences": 1}
+{"op": "replace-row-span", "line": 15, "t": 207.49, "old": "善行", "new": "扇形", "level": "H", "valid": true, "evidence": "hardsub@212s「规划的很有特点的一个扇形街区」", "applied_at": 15, "occurrences": 1}
+{"op": "replace-row-span", "line": 31, "t": 444.89, "old": "密经", "new": "秘境", "level": "H", "valid": true, "evidence": "hardsub@455s「我们还安排了一小段秘境公路」", "applied_at": 31, "occurrences": 1}

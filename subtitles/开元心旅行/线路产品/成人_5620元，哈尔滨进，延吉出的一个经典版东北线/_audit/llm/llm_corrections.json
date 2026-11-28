@@ -1,0 +1,511 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "六馆",
+   "new": "六晚",
+   "level": "H",
+   "evidence": "00:00 与七天六晚行程表述一致",
+   "line": 1,
+   "t": 0.07,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "疯团",
+   "new": "封团",
+   "level": "M",
+   "evidence": "00:00 满二十人封团为常见说法",
+   "line": 1,
+   "t": 0.07,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "金、博湖",
+   "new": "镜泊湖",
+   "level": "H",
+   "evidence": "00:12 英文与烧录字幕均为镜泊湖",
+   "line": 2,
+   "t": 12.85,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "冰湖",
+   "new": "冰壶",
+   "level": "H",
+   "evidence": "00:12 上下文为冰壶运动",
+   "line": 2,
+   "t": 12.85,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "马屁沟",
+   "new": "马屁股",
+   "level": "H",
+   "evidence": "00:27 烧录字幕为马屁股后面的爬犁",
+   "line": 3,
+   "t": 27.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "爬笠",
+   "new": "爬犁",
+   "level": "H",
+   "evidence": "00:27 标准写法马拉爬犁",
+   "line": 3,
+   "t": 27.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "奥刷",
+   "new": "二刷",
+   "level": "H",
+   "evidence": "00:27 与初次打卡并列",
+   "line": 3,
+   "t": 27.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "伊尼",
+   "new": "伊犁",
+   "level": "H",
+   "evidence": "00:42 烧录字幕为伊犁",
+   "line": 4,
+   "t": 42.57,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "乌兰木桶",
+   "new": "乌兰布统",
+   "level": "H",
+   "evidence": "00:42 标准写法乌兰布统",
+   "line": 4,
+   "t": 42.57,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "结合",
+   "new": "集合",
+   "level": "H",
+   "evidence": "00:57 第一天集合",
+   "line": 5,
+   "t": 57.83,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "日菲酒店",
+   "new": "艺霏酒店",
+   "level": "H",
+   "evidence": "00:57 烧录字幕为艺霏酒店",
+   "line": 5,
+   "t": 57.83,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "同级杯酒店",
+   "new": "同级别酒店",
+   "level": "H",
+   "evidence": "01:12 烧录字幕为同级别酒店",
+   "line": 6,
+   "t": 72.57,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "造林公园",
+   "new": "兆麟公园",
+   "level": "M",
+   "evidence": "01:12 哈尔滨看冰雕的公园为兆麟公园",
+   "line": 6,
+   "t": 72.57,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "冻钓下巴",
+   "new": "冻掉下巴",
+   "level": "H",
+   "evidence": "01:27 烧录字幕为冻掉下巴",
+   "line": 7,
+   "t": 87.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "静钓下巴",
+   "new": "惊掉下巴",
+   "level": "H",
+   "evidence": "01:27 烧录字幕为惊掉下巴",
+   "line": 7,
+   "t": 87.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "东湖雪谷",
+   "new": "东升雪谷",
+   "level": "H",
+   "evidence": "01:58 后文与烧录字幕均为东升雪谷",
+   "line": 9,
+   "t": 118.56,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "雪山",
+   "new": "雪圈",
+   "level": "H",
+   "evidence": "02:31 前文为玩雪圈",
+   "line": 11,
+   "t": 151.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "着实地不少",
+   "new": "着实低不少",
+   "level": "M",
+   "evidence": "02:47 与雪乡房价对比应为低",
+   "line": 12,
+   "t": 167.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "雪到山顶",
+   "new": "爬到山顶",
+   "level": "M",
+   "evidence": "03:03 烧录字幕为爬到山顶",
+   "line": 13,
+   "t": 183.74,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "马拉爬里",
+   "new": "马拉爬犁",
+   "level": "H",
+   "evidence": "03:19 标准写法马拉爬犁",
+   "line": 14,
+   "t": 199.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "东山雪谷",
+   "new": "东升雪谷",
+   "level": "H",
+   "evidence": "03:19 前文为东升雪谷",
+   "line": 14,
+   "t": 199.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "一耙地",
+   "new": "一耙拉",
+   "level": "L",
+   "evidence": "03:19 疑为一批批/一耙拉接人",
+   "line": 14,
+   "t": 199.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "跟合成一样",
+   "new": "跟禾木一样",
+   "level": "L",
+   "evidence": "03:34 疑为对比其他雪村，拿不准",
+   "line": 15,
+   "t": 214.3,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "包盘里",
+   "new": "包爬犁",
+   "level": "M",
+   "evidence": "03:34 指包马拉爬犁",
+   "line": 15,
+   "t": 214.3,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "最种走法",
+   "new": "这种走法",
+   "level": "M",
+   "evidence": "03:51 指全程徒步走法",
+   "line": 16,
+   "t": 231.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "进滑段",
+   "new": "精华段",
+   "level": "M",
+   "evidence": "03:51 掐头去尾只走中间精华段",
+   "line": 16,
+   "t": 231.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "秃顶子",
+   "new": "大秃顶子山",
+   "level": "M",
+   "evidence": "04:22 标准写法大秃顶子山",
+   "line": 18,
+   "t": 262.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "应何之处",
+   "new": "过人之处",
+   "level": "M",
+   "evidence": "04:53 景色确有可取之处",
+   "line": 20,
+   "t": 293.28,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "抗挺大的",
+   "new": "炕挺大的",
+   "level": "H",
+   "evidence": "05:09 东北火炕",
+   "line": 21,
+   "t": 309.0,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "猫在窝里",
+   "new": "猫在屋里",
+   "level": "M",
+   "evidence": "05:22 指待在屋里",
+   "line": 22,
+   "t": 322.32,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "泼水成冰",
+   "new": "泼水成冰",
+   "level": "L",
+   "evidence": "05:38 通常写作泼水成冰，原字幕可通",
+   "line": 23,
+   "t": 338.7,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "大野比",
+   "new": "大爷比",
+   "level": "M",
+   "evidence": "06:09 指跳水大爷",
+   "line": 25,
+   "t": 369.57,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "东捕",
+   "new": "冬捕",
+   "level": "H",
+   "evidence": "06:09 标准写法冬捕",
+   "line": 25,
+   "t": 369.57,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "镜。瀑湖",
+   "new": "镜泊湖",
+   "level": "H",
+   "evidence": "06:26 断句错误，应为镜泊湖",
+   "line": 26,
+   "t": 386.21,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "南湖",
+   "new": "南湖",
+   "level": "L",
+   "evidence": "06:26 疑为镜泊湖附近南湖头，拿不准",
+   "line": 26,
+   "t": 386.21,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "白玉兰酒店",
+   "new": "白玉兰酒店",
+   "level": "L",
+   "evidence": "06:40 疑为长白山北坡其他酒店名，拿不准",
+   "line": 27,
+   "t": 400.63,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "两晚年住",
+   "new": "两晚连住",
+   "level": "M",
+   "evidence": "06:40 指连住两晚",
+   "line": 27,
+   "t": 400.63,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "雪项",
+   "new": "雪乡",
+   "level": "H",
+   "evidence": "06:57 指雪乡标准团视频",
+   "line": 28,
+   "t": 417.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "点过避就",
+   "new": "天池关闭",
+   "level": "L",
+   "evidence": "07:16 语义断裂，疑为天池关闭就",
+   "line": 30,
+   "t": 436.16,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "苏溪",
+   "new": "溯溪",
+   "level": "H",
+   "evidence": "07:16 标准写法峡谷溯溪",
+   "line": 30,
+   "t": 436.16,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "冬段徒步",
+   "new": "峡谷徒步",
+   "level": "M",
+   "evidence": "07:31 前文为峡谷徒步",
+   "line": 31,
+   "t": 451.36,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "初击雪道",
+   "new": "初级雪道",
+   "level": "H",
+   "evidence": "07:46 滑雪场初级雪道",
+   "line": 32,
+   "t": 466.82,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "携城三段",
+   "new": "携程三钻",
+   "level": "H",
+   "evidence": "08:16 前文为携程三钻",
+   "line": 34,
+   "t": 496.87,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "埃c",
+   "new": "亚朵",
+   "level": "L",
+   "evidence": "08:16 疑为酒店品牌，拿不准",
+   "line": 34,
+   "t": 496.87,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "朝鲜公路",
+   "new": "朝鲜族",
+   "level": "M",
+   "evidence": "08:16 延吉为朝鲜族风情",
+   "line": 34,
+   "t": 496.87,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "去到不续叨",
+   "new": "啰嗦",
+   "level": "L",
+   "evidence": "08:30 语义断裂，疑为啰嗦",
+   "line": 35,
+   "t": 510.87,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "老保姆",
+   "new": "唠叨",
+   "level": "L",
+   "evidence": "08:45 疑为唠叨，拿不准",
+   "line": 36,
+   "t": 525.07,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "节续到的话",
+   "new": "接着说的话",
+   "level": "M",
+   "evidence": "08:45 过渡语",
+   "line": 36,
+   "t": 525.07,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "速溪",
+   "new": "溯溪",
+   "level": "H",
+   "evidence": "08:45 标准写法溯溪",
+   "line": 36,
+   "t": 525.07,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "雾中漂流",
+   "new": "雾凇漂流",
+   "level": "H",
+   "evidence": "08:45 标准写法雾凇漂流",
+   "line": 36,
+   "t": 525.07,
+   "valid": true
+  }
+ ]
+}

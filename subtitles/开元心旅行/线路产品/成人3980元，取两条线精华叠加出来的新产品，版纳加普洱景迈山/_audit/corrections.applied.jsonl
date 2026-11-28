@@ -1,0 +1,5 @@
+{"op": "replace-row-span", "line": 3, "t": 28.01, "old": "他", "new": "她", "level": "H", "valid": true, "evidence": "hardsub@29s「这个是她做的第一个产品」", "applied_at": 3, "occurrences": 1}
+{"op": "replace-row-span", "line": 15, "t": 210.0, "old": "得", "new": "的", "level": "H", "valid": true, "evidence": "hardsub@219s「基本上不太可能全面都兼顾的到」", "applied_at": 15, "occurrences": 1}
+{"op": "replace-row-span", "line": 16, "t": 226.64, "old": "在", "new": "再", "level": "H", "valid": true, "evidence": "hardsub@233s「顺带再摇摇人」", "applied_at": 16, "occurrences": 2}
+{"op": "replace-row-span", "line": 16, "t": 226.64, "old": "新浦", "new": "欣普", "level": "H", "valid": true, "evidence": "hardsub@238s「晚上我们就住在普洱的欣普智慧酒店」", "applied_at": 16, "occurrences": 1}
+{"op": "replace-row-span", "line": 34, "t": 496.43, "old": "幽灵", "new": "幼龄", "level": "H", "valid": true, "evidence": "hardsub@502s「还有幼龄树」", "applied_at": 34, "occurrences": 1}

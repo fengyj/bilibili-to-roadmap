@@ -1,0 +1,506 @@
+{
+ "issues": [
+  {
+   "line": 3,
+   "span": "框一口",
+   "guess": "哐一口",
+   "kind": "A",
+   "why": "拟声词误写，应为「哐」",
+   "conf": 0.9
+  },
+  {
+   "line": 4,
+   "span": "弱智的慈祥",
+   "guess": "睿智的慈祥",
+   "kind": "A",
+   "why": "「弱智」与语境矛盾，应为「睿智」",
+   "conf": 0.95
+  },
+  {
+   "line": 8,
+   "span": "雪暂住了民宿",
+   "guess": "雪站住了",
+   "kind": "A",
+   "why": "「暂住」搭配错误，应为「站住」",
+   "conf": 0.85
+  },
+  {
+   "line": 9,
+   "span": "堰塞湖",
+   "guess": "堰塞湖",
+   "kind": "D",
+   "why": "原文「堰」后断行成「塞湖」，属串行",
+   "conf": 0.6
+  },
+  {
+   "line": 11,
+   "span": "自蛙乱叫",
+   "guess": "青蛙乱叫",
+   "kind": "A",
+   "why": "「自蛙」不成词，应为「青蛙」",
+   "conf": 0.9
+  },
+  {
+   "line": 11,
+   "span": "渔村都有",
+   "guess": "伊春都有",
+   "kind": "C",
+   "why": "地名误写，应为「伊春」",
+   "conf": 0.85
+  },
+  {
+   "line": 11,
+   "span": "前导后灾",
+   "guess": "前导后拖",
+   "kind": "A",
+   "why": "搭配不通，疑为「前导后拖」",
+   "conf": 0.5
+  },
+  {
+   "line": 13,
+   "span": "早冬早北找极光",
+   "guess": "找东找北找极光",
+   "kind": "A",
+   "why": "「早冬早北」不成词，应为「找东找北」",
+   "conf": 0.8
+  },
+  {
+   "line": 17,
+   "span": "王命节",
+   "guess": "王命节",
+   "kind": "A",
+   "why": "疑为「雪道」类术语误写，读不通",
+   "conf": 0.5
+  },
+  {
+   "line": 18,
+   "span": "使馆人手",
+   "guess": "使唤人手",
+   "kind": "A",
+   "why": "「使馆」与语境不符，应为「使唤」",
+   "conf": 0.7
+  },
+  {
+   "line": 20,
+   "span": "劳尼克湖",
+   "guess": "老里克湖",
+   "kind": "C",
+   "why": "地名误写，应为「老里克湖」",
+   "conf": 0.9
+  },
+  {
+   "line": 22,
+   "span": "喜欢女排的",
+   "guess": "喜欢热闹的",
+   "kind": "A",
+   "why": "「女排」与语境无关，疑为误写",
+   "conf": 0.5
+  },
+  {
+   "line": 23,
+   "span": "中国的血都",
+   "guess": "中国的雪都",
+   "kind": "C",
+   "why": "「血都」应为「雪都」",
+   "conf": 0.95
+  },
+  {
+   "line": 25,
+   "span": "马拉爬犁香菜",
+   "guess": "马拉爬犁项目",
+   "kind": "A",
+   "why": "「香菜」与语境无关，疑为误写",
+   "conf": 0.6
+  },
+  {
+   "line": 26,
+   "span": "屁股股冷",
+   "guess": "屁股冷",
+   "kind": "D",
+   "why": "重复吐字「股」",
+   "conf": 0.8
+  },
+  {
+   "line": 31,
+   "span": "不分年龄",
+   "guess": "不分年龄",
+   "kind": "D",
+   "why": "原文「不分年」断行接「龄」，属串行",
+   "conf": 0.5
+  },
+  {
+   "line": 32,
+   "span": "我们我们下雪",
+   "guess": "我们下雪",
+   "kind": "D",
+   "why": "重复「我们」",
+   "conf": 0.9
+  },
+  {
+   "line": 34,
+   "span": "不怕强暴雪",
+   "guess": "不怕强降雪",
+   "kind": "A",
+   "why": "「强暴雪」搭配错误，应为「强降雪」",
+   "conf": 0.7
+  },
+  {
+   "line": 36,
+   "span": "可罩那几年",
+   "guess": "口罩那几年",
+   "kind": "A",
+   "why": "「可罩」应为「口罩」",
+   "conf": 0.85
+  },
+  {
+   "line": 37,
+   "span": "直肠园里",
+   "guess": "直肠子里",
+   "kind": "A",
+   "why": "「直肠园」不成词，应为「直肠子」",
+   "conf": 0.7
+  },
+  {
+   "line": 38,
+   "span": "十1-2月份",
+   "guess": "11-2月份",
+   "kind": "D",
+   "why": "「十1」为串行误写",
+   "conf": 0.6
+  },
+  {
+   "line": 41,
+   "span": "酒酿",
+   "guess": "酒酿",
+   "kind": "A",
+   "why": "此处应为「进度」类词，读不通",
+   "conf": 0.5
+  },
+  {
+   "line": 42,
+   "span": "原阳",
+   "guess": "元阳",
+   "kind": "C",
+   "why": "地名误写，应为「元阳」",
+   "conf": 0.9
+  },
+  {
+   "line": 44,
+   "span": "客在老板娘",
+   "guess": "客栈老板娘",
+   "kind": "A",
+   "why": "「客在」应为「客栈」",
+   "conf": 0.85
+  },
+  {
+   "line": 46,
+   "span": "冬年",
+   "guess": "侗年",
+   "kind": "C",
+   "why": "节日名误写，应为「侗年」",
+   "conf": 0.85
+  },
+  {
+   "line": 48,
+   "span": "压响底",
+   "guess": "压箱底",
+   "kind": "A",
+   "why": "「压响底」应为「压箱底」",
+   "conf": 0.85
+  },
+  {
+   "line": 52,
+   "span": "我们们同事",
+   "guess": "我们同事",
+   "kind": "D",
+   "why": "重复「们」",
+   "conf": 0.9
+  },
+  {
+   "line": 52,
+   "span": "采采现",
+   "guess": "采线",
+   "kind": "D",
+   "why": "重复吐字「采」",
+   "conf": 0.7
+  },
+  {
+   "line": 53,
+   "span": "四觉",
+   "guess": "视觉",
+   "kind": "A",
+   "why": "「四觉」应为「视觉」",
+   "conf": 0.8
+  },
+  {
+   "line": 54,
+   "span": "东景",
+   "guess": "冬景",
+   "kind": "A",
+   "why": "「东景」应为「冬景」",
+   "conf": 0.85
+  },
+  {
+   "line": 59,
+   "span": "除雪条件",
+   "guess": "积雪条件",
+   "kind": "A",
+   "why": "「除雪」应为「积雪」",
+   "conf": 0.7
+  },
+  {
+   "line": 60,
+   "span": "何些山沟沟",
+   "guess": "有些山沟沟",
+   "kind": "A",
+   "why": "「何些」应为「有些」",
+   "conf": 0.8
+  },
+  {
+   "line": 61,
+   "span": "鉴议",
+   "guess": "建议",
+   "kind": "A",
+   "why": "「鉴议」应为「建议」",
+   "conf": 0.9
+  },
+  {
+   "line": 62,
+   "span": "瀑布建出来",
+   "guess": "瀑布溅出来",
+   "kind": "A",
+   "why": "「建出来」应为「溅出来」",
+   "conf": 0.8
+  },
+  {
+   "line": 64,
+   "span": "最标的岛",
+   "guess": "最大的岛",
+   "kind": "A",
+   "why": "「最标」不成词，应为「最大」",
+   "conf": 0.7
+  },
+  {
+   "line": 64,
+   "span": "四年的四月份",
+   "guess": "次年的四月份",
+   "kind": "A",
+   "why": "「四年」应为「次年」",
+   "conf": 0.8
+  },
+  {
+   "line": 64,
+   "span": "斗牛",
+   "guess": "逗留",
+   "kind": "A",
+   "why": "「斗牛」与语境不符",
+   "conf": 0.5
+  },
+  {
+   "line": 66,
+   "span": "红石坝",
+   "guess": "红池坝",
+   "kind": "C",
+   "why": "景区名误写，应为「红池坝」",
+   "conf": 0.7
+  },
+  {
+   "line": 67,
+   "span": "峰峰类",
+   "guess": "峰峰类",
+   "kind": "A",
+   "why": "不成词，读不通",
+   "conf": 0.5
+  },
+  {
+   "line": 10,
+   "span": "天天满园子",
+   "guess": "天天满园子追",
+   "kind": "D",
+   "why": "句子被腰斩，语义不完整",
+   "conf": 0.7
+  },
+  {
+   "line": 11,
+   "span": "每到自蛙乱叫",
+   "guess": "每到夏天蛙乱叫",
+   "kind": "A",
+   "why": "「自蛙乱叫」不成词，应为蛙鸣",
+   "conf": 0.85
+  },
+  {
+   "line": 18,
+   "span": "使馆",
+   "guess": "使唤",
+   "kind": "A",
+   "why": "「使馆人手」不通，应为使唤人手",
+   "conf": 0.75
+  },
+  {
+   "line": 22,
+   "span": "女排",
+   "guess": "女排",
+   "kind": "A",
+   "why": "「喜欢女排的可以去聊冰雪旅游」上下文不通，疑为串词",
+   "conf": 0.5
+  },
+  {
+   "line": 55,
+   "span": "迁徙地",
+   "guess": "天鹅迁徙地",
+   "kind": "A",
+   "why": "「中国最大的迁徙地」缺主语，语义不通",
+   "conf": 0.6
+  },
+  {
+   "line": 61,
+   "span": "朱棣北京故宫难修",
+   "guess": "朱棣北京故宫南修",
+   "kind": "A",
+   "why": "「难修」不通，疑为「南修」",
+   "conf": 0.6
+  }
+ ],
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 3,
+   "t": 28.18,
+   "old": "框一口",
+   "new": "哐一口",
+   "level": "M",
+   "valid": true,
+   "evidence": "A｜语义不通（A，conf 0.90）"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 4,
+   "t": 35.82,
+   "old": "弱智的慈祥",
+   "new": "睿智的慈祥",
+   "level": "M",
+   "valid": true,
+   "evidence": "A｜语义不通（A，conf 0.95）"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 11,
+   "t": 125.74,
+   "old": "自蛙乱叫",
+   "new": "青蛙乱叫",
+   "level": "M",
+   "valid": true,
+   "evidence": "A｜语义不通（A，conf 0.90）"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 23,
+   "t": 305.21,
+   "old": "中国的血都",
+   "new": "中国的雪都",
+   "level": "H",
+   "valid": true,
+   "evidence": "C｜hardsub@305s「就可以尽情的在雪地里打滚新疆勒泰冬季阿勒泰旅游重点在禾木」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 42,
+   "t": 584.17,
+   "old": "原阳",
+   "new": "元阳",
+   "level": "H",
+   "valid": true,
+   "evidence": "C｜hardsub@584s「阳要更壮阔更磅礴但是层次感丰富感不如元阳也好几年没有去了」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 44,
+   "t": 614.12,
+   "old": "客在老板娘",
+   "new": "客栈老板娘",
+   "level": "H",
+   "valid": true,
+   "evidence": "A｜hardsub@614s「还得看你唯唯喝有一点不好感觉有点热情好色内容实在是太多了」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 46,
+   "t": 644.9,
+   "old": "冬年",
+   "new": "侗年",
+   "level": "H",
+   "valid": true,
+   "evidence": "C｜hardsub@644s「天有很多少数民族的节目贵非常建议参与一下贵比春节热闹的多」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 48,
+   "t": 674.97,
+   "old": "压响底",
+   "new": "压箱底",
+   "level": "H",
+   "valid": true,
+   "evidence": "A｜hardsub@674s「方阵堂安何赛然后叮铃眶螂的一起走还有丢猪腿打糍粑各种活动」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 54,
+   "t": 749.84,
+   "old": "东景",
+   "new": "冬景",
+   "level": "H",
+   "valid": true,
+   "evidence": "A｜hardsub@749s「的天鹅湖河南峡这个地方是拍鹅圣地河南门峡中国最大的迁徒地」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 60,
+   "t": 840.15,
+   "old": "何些山沟沟",
+   "new": "有些山沟沟",
+   "level": "H",
+   "valid": true,
+   "evidence": "A｜hardsub@840s「湖北武当山这么好的资源湖北冬天却没有发光发热朱棣北建故宫」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 61,
+   "t": 854.81,
+   "old": "鉴议",
+   "new": "建议",
+   "level": "H",
+   "valid": true,
+   "evidence": "A｜hardsub@854s「家拯救武当就聊一下山西壶口瀑布冬天的冰瀑玉壶是有点看头的」；全片用法：建议×4 / 鉴议×1"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 62,
+   "t": 869.94,
+   "old": "瀑布建出来",
+   "new": "瀑布溅出来",
+   "level": "H",
+   "valid": true,
+   "evidence": "A｜hardsub@869s「都离的不是特别远山西那位清流大姐她今年又邀请我冬天去山西」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 66,
+   "t": 929.96,
+   "old": "红石坝",
+   "new": "红池坝",
+   "level": "H",
+   "valid": true,
+   "evidence": "C｜hardsub@929s「山我比较喜欢有一种特殊的山叫桌山重一般山顶上面都是尖尖的」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 43,
+   "t": 599.99,
+   "old": "原阳",
+   "new": "元阳",
+   "level": "H",
+   "valid": true,
+   "evidence": "同形扩散（原阳×5 → 元阳×2，源自行 42）"
+  }
+ ]
+}

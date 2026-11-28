@@ -1,0 +1,14 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "珠海明珠",
+   "new": "竹海明珠",
+   "level": "H",
+   "line": 7,
+   "t": 71.3,
+   "evidence": "OCR@75.3s 画面写着「竹海明珠 | 神龟」",
+   "valid": true
+  }
+ ]
+}

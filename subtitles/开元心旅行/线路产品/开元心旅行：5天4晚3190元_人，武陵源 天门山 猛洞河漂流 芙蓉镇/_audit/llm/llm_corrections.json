@@ -1,0 +1,328 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "韩国入境",
+   "new": "韩国入境",
+   "level": "L",
+   "evidence": "00:05 烧录字幕同句作韩国入境，疑为韩国游客入境，但属句子层面不改",
+   "line": 2,
+   "t": 5.51,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "疯团",
+   "new": "封团",
+   "level": "H",
+   "evidence": "00:25 烧录字幕作封团",
+   "line": 3,
+   "t": 25.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "云上景豪酒店",
+   "new": "云尚景豪酒店",
+   "level": "H",
+   "evidence": "01:03 烧录字幕作云尚景豪酒店",
+   "line": 5,
+   "t": 63.68,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "七十号七楼",
+   "new": "七十二奇楼",
+   "level": "H",
+   "evidence": "01:03 烧录字幕作七十二奇楼",
+   "line": 5,
+   "t": 63.68,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "云上景豪酒店",
+   "new": "云尚景豪酒店",
+   "level": "H",
+   "evidence": "01:21 烧录字幕作云尚景豪酒店",
+   "line": 6,
+   "t": 81.11,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "鹰头小楷",
+   "new": "蝇头小楷",
+   "level": "H",
+   "evidence": "01:52 烧录字幕作蝇头小楷",
+   "line": 8,
+   "t": 112.53,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "接动了",
+   "new": "激动了",
+   "level": "H",
+   "evidence": "02:07 烧录字幕作激动个几天",
+   "line": 9,
+   "t": 127.53,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "最线是",
+   "new": "最好是",
+   "level": "H",
+   "evidence": "02:25 烧录字幕作最好能提前一些",
+   "line": 11,
+   "t": 145.37,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "越到c线",
+   "new": "约到C线",
+   "level": "H",
+   "evidence": "02:43 烧录字幕作约到线",
+   "line": 12,
+   "t": 163.83,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "顺序的约到",
+   "new": "顺利的约到",
+   "level": "H",
+   "evidence": "02:43 烧录字幕作顺利的约到",
+   "line": 12,
+   "t": 163.83,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "谢晋也拍的",
+   "new": "谢晋拍的",
+   "level": "M",
+   "evidence": "03:04 烧录字幕作谢晋拍的那个电影，也字为多字",
+   "line": 13,
+   "t": 184.94,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "古杖茶西泰酒店",
+   "new": "古丈茶兮泰酒店",
+   "level": "M",
+   "evidence": "03:25 古丈为湘西县名，酒店名疑为茶兮泰",
+   "line": 14,
+   "t": 205.42,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "蒙蒙河漂流",
+   "new": "猛洞河漂流",
+   "level": "H",
+   "evidence": "03:25 标题及烧录字幕作猛洞河",
+   "line": 14,
+   "t": 205.42,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "票流结束",
+   "new": "漂流结束",
+   "level": "H",
+   "evidence": "04:09 上下文为猛洞河漂流",
+   "line": 17,
+   "t": 249.06,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "紫木岗门票站",
+   "new": "梓木岗门票站",
+   "level": "H",
+   "evidence": "04:40 张家界森林公园门票站标准名为梓木岗",
+   "line": 19,
+   "t": 280.4,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "金边溪",
+   "new": "金鞭溪",
+   "level": "H",
+   "evidence": "04:56 标准写法金鞭溪",
+   "line": 20,
+   "t": 296.56,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "升级画廊",
+   "new": "十里画廊",
+   "level": "H",
+   "evidence": "05:17 上下文并列二级景区，标准写法十里画廊",
+   "line": 21,
+   "t": 317.7,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "美虹天梯",
+   "new": "百龙天梯",
+   "level": "H",
+   "evidence": "05:33 张家界世界第一户外天梯为百龙天梯",
+   "line": 22,
+   "t": 333.8,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "奥级景点",
+   "new": "二级景点",
+   "level": "H",
+   "evidence": "05:49 上下文为二级景区",
+   "line": 24,
+   "t": 349.2,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五大奥级净华景区",
+   "new": "五大二级精华景区",
+   "level": "H",
+   "evidence": "05:49 奥级疑为二级，净华疑为精华",
+   "line": 24,
+   "t": 349.2,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "单层留一层",
+   "new": "单程留一程",
+   "level": "M",
+   "evidence": "06:03 小火车单程乘坐、留一程步行",
+   "line": 25,
+   "t": 363.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "庄子会馆",
+   "new": "庄主会馆",
+   "level": "M",
+   "evidence": "06:03 酒店名疑为庄主会馆",
+   "line": 25,
+   "t": 363.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "进行酒店",
+   "new": "精品酒店",
+   "level": "M",
+   "evidence": "06:03 上下文描述酒店档次",
+   "line": 25,
+   "t": 363.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五转",
+   "new": "五钻",
+   "level": "H",
+   "evidence": "06:16 酒店钻级，上下文四钻",
+   "line": 26,
+   "t": 376.82,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四转",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "06:16 烧录字幕作四钻酒店",
+   "line": 26,
+   "t": 376.82,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "属于维护",
+   "new": "疏于维护",
+   "level": "M",
+   "evidence": "06:16 上下文为疫情疏于维护",
+   "line": 26,
+   "t": 376.82,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "仙鹤顺序",
+   "new": "先后顺序",
+   "level": "H",
+   "evidence": "06:16 上下文为调整行程先后顺序",
+   "line": 26,
+   "t": 376.82,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "散长日",
+   "new": "散团日",
+   "level": "H",
+   "evidence": "06:38 第五天为散团日",
+   "line": 27,
+   "t": 398.44,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "丰镇蒙东河漂流",
+   "new": "芙蓉镇猛洞河漂流",
+   "level": "H",
+   "evidence": "07:44 烧录字幕作芙蓉镇、猛洞河",
+   "line": 31,
+   "t": 464.5,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "宝丰湖",
+   "new": "宝峰湖",
+   "level": "H",
+   "evidence": "07:44 标准写法宝峰湖",
+   "line": 31,
+   "t": 464.5,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "疯团",
+   "new": "封团",
+   "level": "H",
+   "evidence": "07:59 烧录字幕作封团",
+   "line": 32,
+   "t": 479.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "县城四转",
+   "new": "全程四钻",
+   "level": "H",
+   "evidence": "08:13 烧录字幕作全程四钻酒店",
+   "line": 33,
+   "t": 493.32,
+   "valid": true
+  }
+ ]
+}

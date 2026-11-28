@@ -1,0 +1,3 @@
+{"op": "replace-row-span", "line": 15, "t": 196.52, "old": "麋鹿", "new": "迷路", "level": "H", "valid": true, "evidence": "hardsub@202s「后来就逐步扩大到收养重伤的迷路的一」", "applied_at": 15, "occurrences": 1}
+{"op": "replace-row-span", "line": 28, "t": 380.7, "old": "它", "new": "他", "level": "H", "valid": true, "evidence": "hardsub@380s「他这个是一个茶山小镇」", "applied_at": 28, "occurrences": 2}
+{"op": "replace-row-span", "line": 34, "t": 465.5, "old": "得", "new": "的", "level": "H", "valid": true, "evidence": "hardsub@473s「往返一个多小时都能够走的下来」", "applied_at": 34, "occurrences": 1}

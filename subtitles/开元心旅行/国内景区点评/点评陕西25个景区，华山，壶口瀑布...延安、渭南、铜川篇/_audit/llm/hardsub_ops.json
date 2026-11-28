@@ -1,0 +1,24 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 33,
+   "t": 484.72,
+   "old": "他",
+   "new": "它",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@489s「其它的季节呢」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 35,
+   "t": 514.88,
+   "old": "它",
+   "new": "他",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@516s「幸好当时没听他的」"
+  }
+ ]
+}

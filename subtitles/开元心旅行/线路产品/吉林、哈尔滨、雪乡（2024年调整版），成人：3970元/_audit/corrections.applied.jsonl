@@ -1,0 +1,4 @@
+{"op": "replace-row-span", "line": 7, "t": 94.73, "old": "做", "new": "坐", "level": "H", "valid": true, "evidence": "hardsub@108s「然后坐个类似游泳圈那样的」", "applied_at": 7, "occurrences": 2}
+{"op": "replace-row-span", "line": 18, "t": 257.79, "old": "绒型", "new": "茸形", "level": "H", "valid": true, "evidence": "hardsub@259s「雾松是那种近看毛茸形的晶花」", "applied_at": 18, "occurrences": 1}
+{"op": "replace-row-span", "line": 20, "t": 288.25, "old": "精精", "new": "晶晶", "level": "H", "valid": true, "evidence": "hardsub@299s「都被晶晶亮亮的晶花覆盖着」", "applied_at": 20, "occurrences": 1}
+{"op": "replace-row-span", "line": 26, "t": 374.61, "old": "在另", "new": "再拎", "level": "H", "valid": true, "evidence": "hardsub@376s「导游会再拎一瓶水跟着大家」", "applied_at": 26, "occurrences": 1}

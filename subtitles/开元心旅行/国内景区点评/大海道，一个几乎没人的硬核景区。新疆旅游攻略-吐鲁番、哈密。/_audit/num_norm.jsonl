@@ -1,0 +1,14 @@
+{"rule": "hundred", "from": "八百", "to": "800"}
+{"rule": "approx_duo", "from": "一百来", "to": "100来"}
+{"rule": "hundred", "from": "五六百", "to": "600"}
+{"rule": "approx_duo", "from": "一千多", "to": "1000多"}
+{"rule": "approx_duo", "from": "五千多", "to": "5000多"}
+{"rule": "big", "from": "两千", "to": "2000"}
+{"rule": "year", "from": "一九三三年", "to": "1933年"}
+{"rule": "approx_duo", "from": "两百多", "to": "200多"}
+{"rule": "hundred", "from": "一百五十四", "to": "154"}
+{"rule": "big", "from": "一千", "to": "1000"}
+{"rule": "big", "from": "三千", "to": "3000"}
+{"rule": "big", "from": "六千", "to": "6000"}
+{"rule": "big", "from": "九千", "to": "9000"}
+{"rule": "big", "from": "三千", "to": "3000"}

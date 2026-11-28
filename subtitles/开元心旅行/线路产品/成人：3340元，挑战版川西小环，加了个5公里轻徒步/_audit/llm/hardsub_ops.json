@@ -1,0 +1,54 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 2,
+   "t": 14.83,
+   "old": "在",
+   "new": "再",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@18s「价格再有一两周左右就能出来」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 3,
+   "t": 30.59,
+   "old": "得",
+   "new": "的",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@40s「青绕雅姆雪山这些都能够看的到」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 4,
+   "t": 46.24,
+   "old": "的",
+   "new": "地",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@52s「尽可能地去缩短车程」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 18,
+   "t": 251.76,
+   "old": "穿稀",
+   "new": "川西",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@255s「景观上又比较川西的地方」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 38,
+   "t": 539.11,
+   "old": "做",
+   "new": "坐",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@542s「能坐一小段电瓶车」"
+  }
+ ]
+}

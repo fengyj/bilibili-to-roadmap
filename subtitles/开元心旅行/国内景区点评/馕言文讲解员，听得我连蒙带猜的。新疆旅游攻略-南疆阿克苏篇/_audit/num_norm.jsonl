@@ -1,0 +1,4 @@
+{"rule": "big", "from": "两千", "to": "2000"}
+{"rule": "big", "from": "四百万", "to": "4000000"}
+{"rule": "hundred", "from": "一百三十九", "to": "139"}
+{"rule": "big", "from": "七千四百四十三", "to": "7443"}

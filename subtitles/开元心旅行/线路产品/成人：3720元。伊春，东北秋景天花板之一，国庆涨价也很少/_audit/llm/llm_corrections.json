@@ -1,0 +1,575 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "蜂团",
+   "new": "蜂团",
+   "level": "L",
+   "evidence": "00:00 疑为“蜂团/疯团”品牌名，字幕原样保留待核",
+   "line": 1,
+   "t": 0.63,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "中国宁度",
+   "new": "中国林都",
+   "level": "M",
+   "evidence": "00:14 伊春别称林都，与森林覆盖率上下文相符",
+   "line": 2,
+   "t": 14.59,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "解。华山",
+   "new": "解压团",
+   "level": "M",
+   "evidence": "00:44 上下文反复出现解压团，此处断句误",
+   "line": 4,
+   "t": 44.91,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "携程三段",
+   "new": "携程三钻",
+   "level": "H",
+   "evidence": "00:58 酒店钻级，后文多次出现三转/四转应为三钻/四钻",
+   "line": 5,
+   "t": 58.64,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "逸飞酒店",
+   "new": "艺霏酒店",
+   "level": "M",
+   "evidence": "00:58 烧录字幕作艺霏酒店",
+   "line": 5,
+   "t": 58.64,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "哈工大殿",
+   "new": "哈工大店",
+   "level": "H",
+   "evidence": "00:58 酒店分店名，烧录字幕作哈工大店",
+   "line": 5,
+   "t": 58.64,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "耀泉景区",
+   "new": "药泉景区",
+   "level": "H",
+   "evidence": "01:29 五大连池药泉景区，烧录字幕作药泉",
+   "line": 7,
+   "t": 89.3,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "白影泉",
+   "new": "北饮泉",
+   "level": "H",
+   "evidence": "01:29 五大连池北饮泉，烧录字幕作北饮泉",
+   "line": 7,
+   "t": 89.3,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "奥龙眼泉",
+   "new": "二龙眼泉",
+   "level": "H",
+   "evidence": "01:29 五大连池二龙眼泉，烧录字幕作二龙眼泉",
+   "line": 7,
+   "t": 89.3,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "奥级小景区",
+   "new": "二级小景区",
+   "level": "M",
+   "evidence": "01:29 烧录字幕作二级小景区",
+   "line": 7,
+   "t": 89.3,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "白饮泉",
+   "new": "北饮泉",
+   "level": "H",
+   "evidence": "01:44 同前，北饮泉",
+   "line": 8,
+   "t": 104.23,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "白饮泉",
+   "new": "北饮泉",
+   "level": "H",
+   "evidence": "01:59 同前，北饮泉",
+   "line": 9,
+   "t": 119.25,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "关井",
+   "new": "观景",
+   "level": "M",
+   "evidence": "01:59 上下文为观景与喝水并列",
+   "line": 9,
+   "t": 119.25,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "奥龙眼泉",
+   "new": "二龙眼泉",
+   "level": "H",
+   "evidence": "02:14 同前，二龙眼泉",
+   "line": 10,
+   "t": 134.11,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "北涌泉",
+   "new": "北饮泉",
+   "level": "H",
+   "evidence": "02:30 同前，北饮泉",
+   "line": 11,
+   "t": 150.82,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "奥龙眼泉",
+   "new": "二龙眼泉",
+   "level": "H",
+   "evidence": "02:30 同前，二龙眼泉",
+   "line": 11,
+   "t": 150.82,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "火山电视博物馆",
+   "new": "火山地质博物馆",
+   "level": "H",
+   "evidence": "02:38 烧录字幕作火山地质博物馆",
+   "line": 12,
+   "t": 158.68,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "温迫景区",
+   "new": "温泊景区",
+   "level": "H",
+   "evidence": "03:37 五大连池温泊景区",
+   "line": 16,
+   "t": 217.0,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "破精",
+   "new": "泡晶",
+   "level": "L",
+   "evidence": "03:37 疑为温泊的泡晶/泊晶，待画面确认",
+   "line": 16,
+   "t": 217.0,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "破壁",
+   "new": "泡壁",
+   "level": "L",
+   "evidence": "03:37 疑为温泊的泡壁，待画面确认",
+   "line": 16,
+   "t": 217.0,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "破利破",
+   "new": "泡利泡",
+   "level": "L",
+   "evidence": "03:53 疑为温泊的泡利泡，待画面确认",
+   "line": 17,
+   "t": 233.0,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "温迫",
+   "new": "温泊",
+   "level": "H",
+   "evidence": "03:53 五大连池温泊景区",
+   "line": 17,
+   "t": 233.0,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "温魄",
+   "new": "温泊",
+   "level": "H",
+   "evidence": "03:53 五大连池温泊景区",
+   "line": 17,
+   "t": 233.0,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "石效三崩",
+   "new": "石啸山崩",
+   "level": "M",
+   "evidence": "04:08 龙门石寨地质遗迹描述，疑为石啸山崩",
+   "line": 18,
+   "t": 248.34,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "规模冷却",
+   "new": "表面冷却",
+   "level": "M",
+   "evidence": "04:08 熔岩表面冷却，与下面流动对应",
+   "line": 18,
+   "t": 248.34,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "春节以后",
+   "new": "冷却以后",
+   "level": "M",
+   "evidence": "04:08 上下文为熔岩冷却后形成石海",
+   "line": 18,
+   "t": 248.34,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "二三静泊湖",
+   "new": "镜泊湖",
+   "level": "H",
+   "evidence": "04:26 东北火山堰塞湖镜泊湖",
+   "line": 19,
+   "t": 266.29,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "乌带公路",
+   "new": "乌带公路",
+   "level": "L",
+   "evidence": "04:41 疑为乌带公路/乌伊岭公路，待核",
+   "line": 20,
+   "t": 281.25,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "雾带",
+   "new": "乌带",
+   "level": "M",
+   "evidence": "04:41 指乌带公路",
+   "line": 20,
+   "t": 281.25,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "怡美酒店",
+   "new": "怡美酒店",
+   "level": "L",
+   "evidence": "04:57 酒店名待核",
+   "line": 21,
+   "t": 297.41,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "携城三转",
+   "new": "携程三钻",
+   "level": "M",
+   "evidence": "04:57 携程三钻，钻级",
+   "line": 21,
+   "t": 297.41,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三转为主",
+   "new": "三钻为主",
+   "level": "H",
+   "evidence": "04:57 钻级",
+   "line": 21,
+   "t": 297.41,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四转为主",
+   "new": "四钻为主",
+   "level": "H",
+   "evidence": "04:57 钻级",
+   "line": 21,
+   "t": 297.41,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "生辉早市",
+   "new": "升辉早市",
+   "level": "M",
+   "evidence": "05:05 伊春升辉早市",
+   "line": 22,
+   "t": 305.46,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "路西牧场",
+   "new": "鹿溪牧场",
+   "level": "M",
+   "evidence": "05:19 疑为鹿溪牧场，与鹿苑对应",
+   "line": 23,
+   "t": 319.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "露西",
+   "new": "鹿溪",
+   "level": "M",
+   "evidence": "05:19 同前，鹿溪牧场",
+   "line": 23,
+   "t": 319.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "怪鹿",
+   "new": "梅花鹿",
+   "level": "L",
+   "evidence": "05:34 疑为梅花鹿，待核",
+   "line": 24,
+   "t": 334.96,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "小路",
+   "new": "小鹿",
+   "level": "M",
+   "evidence": "05:34 敲锣后小鹿跑来",
+   "line": 24,
+   "t": 334.96,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "汤旺河临海奇石",
+   "new": "汤旺河林海奇石",
+   "level": "H",
+   "evidence": "05:49 汤旺河林海奇石景区",
+   "line": 25,
+   "t": 349.16,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "植物院",
+   "new": "植物园",
+   "level": "H",
+   "evidence": "06:05 景区板块植物园",
+   "line": 26,
+   "t": 365.18,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "临海",
+   "new": "林海",
+   "level": "H",
+   "evidence": "06:05 林海观音",
+   "line": 26,
+   "t": 365.18,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "仰巴长廊",
+   "new": "氧吧长廊",
+   "level": "M",
+   "evidence": "06:05 疑为氧吧长廊",
+   "line": 26,
+   "t": 365.18,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五爱景区",
+   "new": "五A景区",
+   "level": "M",
+   "evidence": "06:21 疑为5A景区",
+   "line": 27,
+   "t": 381.02,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "临海观音",
+   "new": "林海观音",
+   "level": "H",
+   "evidence": "06:35 林海观音",
+   "line": 28,
+   "t": 395.52,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "灯塔",
+   "new": "登塔",
+   "level": "M",
+   "evidence": "06:35 登观光塔",
+   "line": 28,
+   "t": 395.52,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "国家经理",
+   "new": "国家地理",
+   "level": "M",
+   "evidence": "06:35 疑为国家地理评语",
+   "line": 28,
+   "t": 395.52,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "亚鹅龙城堡酒店",
+   "new": "亚欧龙城堡酒店",
+   "level": "M",
+   "evidence": "07:16 疑为亚欧龙城堡酒店",
+   "line": 31,
+   "t": 436.98,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "射榴鼠",
+   "new": "松鼠",
+   "level": "M",
+   "evidence": "07:16 上下文为松鼠",
+   "line": 31,
+   "t": 436.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "同级杯酒店",
+   "new": "同级备选酒店",
+   "level": "M",
+   "evidence": "07:32 疑为同级备选酒店",
+   "line": 32,
+   "t": 452.0,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "武营森林公园",
+   "new": "五营森林公园",
+   "level": "H",
+   "evidence": "08:35 五营国家森林公园",
+   "line": 36,
+   "t": 515.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "新安动植物",
+   "new": "兴安动植物",
+   "level": "M",
+   "evidence": "08:35 小兴安岭动植物",
+   "line": 36,
+   "t": 515.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "青园解压团",
+   "new": "青年解压团",
+   "level": "H",
+   "evidence": "09:05 青年解压团",
+   "line": 38,
+   "t": 545.49,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三转为主",
+   "new": "三钻为主",
+   "level": "H",
+   "evidence": "09:05 钻级",
+   "line": 38,
+   "t": 545.49,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四、转",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "09:05 钻级",
+   "line": 38,
+   "t": 545.49,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四转",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "09:20 钻级",
+   "line": 39,
+   "t": 560.06,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "形成主体",
+   "new": "行程主体",
+   "level": "M",
+   "evidence": "09:20 行程主体",
+   "line": 39,
+   "t": 560.06,
+   "valid": true
+  }
+ ]
+}

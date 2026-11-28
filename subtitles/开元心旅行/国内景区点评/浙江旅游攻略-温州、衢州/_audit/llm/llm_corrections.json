@@ -1,0 +1,344 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "林峰",
+   "new": "灵峰",
+   "level": "H",
+   "evidence": "00:00 雁荡三绝为灵峰灵岩大龙湫",
+   "line": 1,
+   "t": 0.67,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "林年",
+   "new": "灵岩",
+   "level": "H",
+   "evidence": "00:16 雁荡三绝之一灵岩",
+   "line": 2,
+   "t": 16.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大龙丘",
+   "new": "大龙湫",
+   "level": "H",
+   "evidence": "00:16 雁荡三绝之一大龙湫",
+   "line": 2,
+   "t": 16.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大龙秋",
+   "new": "大龙湫",
+   "level": "H",
+   "evidence": "00:16 同上，瀑布名",
+   "line": 2,
+   "t": 16.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "林峰",
+   "new": "灵峰",
+   "level": "H",
+   "evidence": "00:16 夜游灵峰为雁荡特色",
+   "line": 2,
+   "t": 16.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "名言",
+   "new": "灵岩",
+   "level": "M",
+   "evidence": "00:31 上下文讲雁荡三绝表演，疑为灵岩",
+   "line": 3,
+   "t": 31.72,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "宴荡",
+   "new": "雁荡",
+   "level": "H",
+   "evidence": "00:46 温州旅游吃雁荡",
+   "line": 4,
+   "t": 46.52,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "宴档",
+   "new": "雁荡",
+   "level": "H",
+   "evidence": "01:02 东南西北中各种雁荡",
+   "line": 5,
+   "t": 62.3,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "北宴荡",
+   "new": "北雁荡",
+   "level": "H",
+   "evidence": "01:02 雁荡山分南北中东西",
+   "line": 5,
+   "t": 62.3,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "惠文书院",
+   "new": "会文书院",
+   "level": "H",
+   "evidence": "01:02 南雁荡景点会文书院",
+   "line": 5,
+   "t": 62.3,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "百丈冀",
+   "new": "百丈漈",
+   "level": "H",
+   "evidence": "01:41 文成百丈漈景区",
+   "line": 8,
+   "t": 101.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "百丈记",
+   "new": "百丈漈",
+   "level": "H",
+   "evidence": "01:41 同上",
+   "line": 8,
+   "t": 101.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "刘记庙",
+   "new": "刘基庙",
+   "level": "H",
+   "evidence": "01:41 纪念刘伯温的刘基庙",
+   "line": 8,
+   "t": 101.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三泽瀑布",
+   "new": "三折瀑布",
+   "level": "H",
+   "evidence": "01:41 百丈漈三折瀑布",
+   "line": 8,
+   "t": 101.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "牛基庙",
+   "new": "刘基庙",
+   "level": "H",
+   "evidence": "01:57 同上",
+   "line": 9,
+   "t": 117.91,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四号",
+   "new": "谥号",
+   "level": "H",
+   "evidence": "01:57 刘伯温谥号文成",
+   "line": 9,
+   "t": 117.91,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "桃村镇",
+   "new": "陶山镇",
+   "level": "L",
+   "evidence": "02:11 瑞安地名，疑为陶山",
+   "line": 10,
+   "t": 131.08,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "赛级景区",
+   "new": "4A级景区",
+   "level": "M",
+   "evidence": "02:18 疑为4A级景区",
+   "line": 11,
+   "t": 138.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "东泉",
+   "new": "氡泉",
+   "level": "H",
+   "evidence": "03:01 泰顺氡泉",
+   "line": 14,
+   "t": 181.8,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "东温泉",
+   "new": "氡温泉",
+   "level": "H",
+   "evidence": "03:01 同上",
+   "line": 14,
+   "t": 181.8,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大东",
+   "new": "氡",
+   "level": "H",
+   "evidence": "03:24 氡是有弱放射性的惰性气体",
+   "line": 15,
+   "t": 204.68,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "屋岩岭",
+   "new": "乌岩岭",
+   "level": "H",
+   "evidence": "03:45 泰顺乌岩岭保护区",
+   "line": 16,
+   "t": 225.97,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "白云间",
+   "new": "白云尖",
+   "level": "H",
+   "evidence": "03:45 温州第一高峰白云尖",
+   "line": 16,
+   "t": 225.97,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "南极地岛",
+   "new": "南麂列岛",
+   "level": "H",
+   "evidence": "04:36 南麂列岛为最美海岛",
+   "line": 20,
+   "t": 276.49,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "江兴市",
+   "new": "江心寺",
+   "level": "H",
+   "evidence": "05:45 江心屿上江心寺为全国重点寺院",
+   "line": 26,
+   "t": 345.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "玉常山",
+   "new": "玉苍山",
+   "level": "H",
+   "evidence": "06:18 苍南玉苍山森林公园",
+   "line": 28,
+   "t": 378.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "唐河夜话",
+   "new": "塘河夜话",
+   "level": "M",
+   "evidence": "06:54 温州塘河夜游项目",
+   "line": 30,
+   "t": 414.68,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "瓦窑",
+   "new": "碗窑",
+   "level": "H",
+   "evidence": "07:06 苍南碗窑古村落",
+   "line": 31,
+   "t": 426.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "捻八都",
+   "new": "廿八都",
+   "level": "H",
+   "evidence": "08:13 江山廿八都古镇",
+   "line": 37,
+   "t": 493.77,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "念八都",
+   "new": "廿八都",
+   "level": "H",
+   "evidence": "08:46 同上",
+   "line": 39,
+   "t": 526.23,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "戴丽",
+   "new": "戴笠",
+   "level": "H",
+   "evidence": "08:46 戴笠故居",
+   "line": 39,
+   "t": 526.23,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "天天龙龙门",
+   "new": "天脊龙门",
+   "level": "H",
+   "evidence": "09:33 衢州天脊龙门景区",
+   "line": 42,
+   "t": 573.21,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "龙游名居苑",
+   "new": "龙游民居苑",
+   "level": "H",
+   "evidence": "09:52 龙游民居苑",
+   "line": 44,
+   "t": 592.89,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "太姆山",
+   "new": "太姥山",
+   "level": "H",
+   "evidence": "09:52 福建太姥山",
+   "line": 44,
+   "t": 592.89,
+   "valid": true
+  }
+ ]
+}

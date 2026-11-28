@@ -1,0 +1,5 @@
+{"op": "replace-row-span", "line": 23, "t": 351.57, "old": "最高等级师还不错", "new": "最高等级是还不错", "level": "H", "valid": true, "evidence": "D｜hardsub@351s「改过十次也有八次什么金陵建邮建康江宁什的一直没有改过名字」", "applied_at": 23, "occurrences": 1}
+{"op": "replace-row-span", "line": 24, "t": 374.16, "old": "城长地", "new": "成长地", "level": "H", "valid": true, "evidence": "A｜hardsub@374s「故事有1584条比如邯郸学步所以邯郸又被称为成语典故之都」", "applied_at": 24, "occurrences": 1}
+{"op": "replace-row-span", "line": 24, "t": 374.16, "old": "城语故事", "new": "成语故事", "level": "H", "valid": true, "evidence": "A｜hardsub@374s「故事有1584条比如邯郸学步所以邯郸又被称为成语典故之都」", "applied_at": 24, "occurrences": 1}
+{"op": "replace-row-span", "line": 26, "t": 400.31, "old": "磨崖", "new": "摩崖", "level": "H", "valid": true, "evidence": "C｜hardsub@400s「年间的一些摩崖石刻和石窟这个景区呢不大玩个2-3个小时吧」", "applied_at": 26, "occurrences": 1}
+{"op": "replace-row-span", "line": 38, "t": 602.1, "old": "北方得山", "new": "北方的山", "level": "H", "valid": true, "evidence": "A｜hardsub@602s「大北方的山难通常都缺少灵气但是这个地方倒是超出我的预期的」", "applied_at": 38, "occurrences": 1}

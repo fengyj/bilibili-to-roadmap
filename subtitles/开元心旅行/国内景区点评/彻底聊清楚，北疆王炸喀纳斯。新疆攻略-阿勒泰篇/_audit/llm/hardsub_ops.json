@@ -1,0 +1,34 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 5,
+   "t": 61.07,
+   "old": "的",
+   "new": "得",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@65s「山景湖光树木都美得超凡如梦」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 13,
+   "t": 184.93,
+   "old": "在",
+   "new": "再",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@190s「我赶紧再夸夸自哈巴吧」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 17,
+   "t": 245.42,
+   "old": "客食",
+   "new": "刻石",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@252s「有死后刻石为像的传统」"
+  }
+ ]
+}

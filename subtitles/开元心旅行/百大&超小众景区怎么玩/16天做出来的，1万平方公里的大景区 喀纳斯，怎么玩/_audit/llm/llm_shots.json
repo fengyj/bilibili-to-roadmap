@@ -1,0 +1,47 @@
+[
+ {
+  "line": 27,
+  "cue": "看一下地图",
+  "expect": "地图",
+  "note": "阿勒泰布尔津北屯中转点",
+  "t": 184.0,
+  "cue_full": "听起来有点烧脑，首先要去喀纳斯，我们得先赶到附近，看一下地图。阿勒泰、布尔津和北屯这三个城市是",
+  "url": "https://www.bilibili.com/video/BV1PjhfzvEXv?t=184"
+ },
+ {
+  "line": 34,
+  "cue": "小数学做了统计，也列出了联系方式",
+  "expect": "表格",
+  "note": "公交通走法统计",
+  "t": 234.91,
+  "cue_full": "运车有没有发票，那种手撕票也行。公交通的走法，小数学做了统计，也列出了联系方式，大家可以参考一",
+  "url": "https://www.bilibili.com/video/BV1PjhfzvEXv?t=234"
+ },
+ {
+  "line": 71,
+  "cue": "湘菜导师发了个价格表",
+  "expect": "价格表",
+  "note": "白哈巴骑马价格",
+  "t": 505.73,
+  "cue_full": "村里面的马队骑大马上山坡，还有更远的骑马的探索方案。湘菜导师发了个价格表，给我希望，我同意他",
+  "url": "https://www.bilibili.com/video/BV1PjhfzvEXv?t=505"
+ },
+ {
+  "line": 121,
+  "cue": "这就是这三个村子的菜单",
+  "expect": "价格表",
+  "note": "三村菜单价格",
+  "t": 834.92,
+  "cue_full": "区，这就是这三个村子的菜单，大家可以参考一下，最后禾木，它是三个村子里面最大的能玩的东西也是",
+  "url": "https://www.bilibili.com/video/BV1PjhfzvEXv?t=834"
+ },
+ {
+  "line": 156,
+  "cue": "一路上还有三十一个观景点",
+  "expect": "路线图",
+  "note": "阿禾公路观景点",
+  "t": 1091.29,
+  "cue_full": "卫生间的休息站，一路上还有三十一个观景点。我们问了当地人，通车到现在都是从阿勒泰方向进去的",
+  "url": "https://www.bilibili.com/video/BV1PjhfzvEXv?t=1091"
+ }
+]

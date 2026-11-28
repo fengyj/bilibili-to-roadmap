@@ -1,0 +1,593 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "大井",
+   "new": "大理",
+   "level": "H",
+   "evidence": "00:00 上下文为滇西北/丽江/香格里拉并列",
+   "line": 1,
+   "t": 0.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "满烧兵",
+   "new": "满12人",
+   "level": "M",
+   "evidence": "00:00 英文为twelve adults，疑为满12成人",
+   "line": 1,
+   "t": 0.05,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "风团",
+   "new": "封团",
+   "level": "H",
+   "evidence": "00:00 英文closes once it hits twelve adults",
+   "line": 1,
+   "t": 0.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "虎条峡",
+   "new": "虎跳峡",
+   "level": "H",
+   "evidence": "00:29 标准景点名",
+   "line": 3,
+   "t": 29.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "罗鼓庆",
+   "new": "罗古箐",
+   "level": "H",
+   "evidence": "00:44 烧录字幕作罗古箐",
+   "line": 4,
+   "t": 44.2,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "青徒步",
+   "new": "轻徒步",
+   "level": "H",
+   "evidence": "00:44 烧录字幕作轻徒步",
+   "line": 4,
+   "t": 44.2,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "捡君子",
+   "new": "捡菌子",
+   "level": "H",
+   "evidence": "00:44 上下文为采菌",
+   "line": 4,
+   "t": 44.2,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "滇津子",
+   "new": "滇金丝猴",
+   "level": "H",
+   "evidence": "00:44 国家公园名",
+   "line": 4,
+   "t": 44.2,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "县城四转",
+   "new": "携程四钻",
+   "level": "H",
+   "evidence": "00:59 烧录字幕作携程四钻",
+   "line": 5,
+   "t": 59.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大理上海花园酒店",
+   "new": "大理圣海花园酒店",
+   "level": "H",
+   "evidence": "00:59 烧录字幕作大理圣海花园酒店",
+   "line": 5,
+   "t": 59.6,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "稀六粉",
+   "new": "稀豆粉",
+   "level": "H",
+   "evidence": "01:27 云南小吃名",
+   "line": 7,
+   "t": 87.66,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "s弯",
+   "new": "S湾",
+   "level": "H",
+   "evidence": "01:43 烧录字幕作S湾",
+   "line": 8,
+   "t": 103.38,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "树木丹青",
+   "new": "素墨丹青",
+   "level": "M",
+   "evidence": "01:58 烧录字幕作素墨丹青",
+   "line": 9,
+   "t": 118.48,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "注车费",
+   "new": "租车费",
+   "level": "H",
+   "evidence": "02:43 上下文为租车",
+   "line": 12,
+   "t": 163.9,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "束喉",
+   "new": "束河",
+   "level": "H",
+   "evidence": "03:13 标准古镇名",
+   "line": 14,
+   "t": 193.3,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "洗州",
+   "new": "喜洲",
+   "level": "H",
+   "evidence": "03:28 标准古镇名",
+   "line": 15,
+   "t": 208.17,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "兰陵阁花园酒店",
+   "new": "兰林阁花园酒店",
+   "level": "M",
+   "evidence": "03:44 沙溪酒店名，疑为兰林阁",
+   "line": 16,
+   "t": 224.29,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "仙城四转",
+   "new": "携程四钻",
+   "level": "H",
+   "evidence": "03:44 烧录字幕作携程四钻",
+   "line": 16,
+   "t": 224.29,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "私人街",
+   "new": "寺登街",
+   "level": "H",
+   "evidence": "03:44 沙溪古街名",
+   "line": 16,
+   "t": 224.29,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "御金桥",
+   "new": "玉津桥",
+   "level": "H",
+   "evidence": "03:44 沙溪古桥名",
+   "line": 16,
+   "t": 224.29,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "飞遗传人",
+   "new": "非遗传人",
+   "level": "H",
+   "evidence": "04:07 上下文为非遗传承人",
+   "line": 18,
+   "t": 247.2,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "图米",
+   "new": "普米",
+   "level": "H",
+   "evidence": "04:07 上下文为普米族",
+   "line": 18,
+   "t": 247.2,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "犀牛",
+   "new": "溪流",
+   "level": "M",
+   "evidence": "04:21 景区地貌并列，疑为溪流",
+   "line": 19,
+   "t": 261.12,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "丹下地貌",
+   "new": "丹霞地貌",
+   "level": "H",
+   "evidence": "04:21 地貌名",
+   "line": 19,
+   "t": 261.12,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "开除之前",
+   "new": "出发之前",
+   "level": "H",
+   "evidence": "04:36 上下文为出发前发背篓",
+   "line": 20,
+   "t": 276.66,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "回田菌师",
+   "new": "回填菌丝",
+   "level": "M",
+   "evidence": "05:06 上下文为采菌后回填",
+   "line": 22,
+   "t": 306.22,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "破壁族",
+   "new": "普米族",
+   "level": "H",
+   "evidence": "05:22 上下文为普米族老乡",
+   "line": 23,
+   "t": 322.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "糖板板",
+   "new": "躺板板",
+   "level": "H",
+   "evidence": "05:22 网络梗，吃菌中毒躺板板",
+   "line": 23,
+   "t": 322.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "起别村",
+   "new": "启别村",
+   "level": "M",
+   "evidence": "05:45 塔城纳西族村名",
+   "line": 25,
+   "t": 345.67,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "南充康巴",
+   "new": "南宗康巴",
+   "level": "M",
+   "evidence": "06:15 塔城酒店名",
+   "line": 27,
+   "t": 375.24,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "青多",
+   "new": "青稞",
+   "level": "M",
+   "evidence": "06:29 形容嘴形，疑为青稞",
+   "line": 28,
+   "t": 389.4,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "电竞之猴",
+   "new": "滇金丝猴",
+   "level": "H",
+   "evidence": "06:42 上下文为滇金丝猴",
+   "line": 29,
+   "t": 402.92,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "观河点",
+   "new": "观猴点",
+   "level": "H",
+   "evidence": "06:42 上下文为观猴",
+   "line": 29,
+   "t": 402.92,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "驻达",
+   "new": "踪迹",
+   "level": "M",
+   "evidence": "06:59 上下文为根据活动确定投食点",
+   "line": 30,
+   "t": 419.55,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "松螺",
+   "new": "松萝",
+   "level": "H",
+   "evidence": "06:59 树胡子即松萝",
+   "line": 30,
+   "t": 419.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "护河园",
+   "new": "护猴员",
+   "level": "H",
+   "evidence": "06:59 上下文为护猴员投喂",
+   "line": 30,
+   "t": 419.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "烈焰红唇",
+   "new": "烈焰红唇",
+   "level": "L",
+   "evidence": "06:59 疑为香肠嘴相关表述，拿不准",
+   "line": 30,
+   "t": 419.55,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "泥溪",
+   "new": "尼西",
+   "level": "H",
+   "evidence": "07:29 香格里拉尼西黑陶",
+   "line": 32,
+   "t": 449.47,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "废遗工作室",
+   "new": "非遗工作室",
+   "level": "H",
+   "evidence": "07:29 上下文为非遗",
+   "line": 32,
+   "t": 449.47,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "黑桃",
+   "new": "黑陶",
+   "level": "H",
+   "evidence": "07:29 尼西黑陶",
+   "line": 32,
+   "t": 449.47,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "嘉悦四季",
+   "new": "嘉悦四季",
+   "level": "L",
+   "evidence": "08:00 酒店名拿不准",
+   "line": 34,
+   "t": 480.51,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "仙城四段",
+   "new": "携程四钻",
+   "level": "H",
+   "evidence": "08:00 烧录字幕作携程四钻",
+   "line": 34,
+   "t": 480.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "同级杯酒店",
+   "new": "同级备选酒店",
+   "level": "M",
+   "evidence": "08:00 上下文为备选",
+   "line": 34,
+   "t": 480.51,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "三江病毒",
+   "new": "三江并流",
+   "level": "H",
+   "evidence": "08:16 世界自然遗产名",
+   "line": 35,
+   "t": 496.74,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "自然资产",
+   "new": "自然遗产",
+   "level": "H",
+   "evidence": "08:16 世界自然遗产",
+   "line": 35,
+   "t": 496.74,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "索都湖",
+   "new": "属都湖",
+   "level": "H",
+   "evidence": "08:24 普达措景点名",
+   "line": 36,
+   "t": 504.38,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大体内的",
+   "new": "大梯田的",
+   "level": "L",
+   "evidence": "08:51 疑为虎跳峡高路徒步相关，拿不准",
+   "line": 38,
+   "t": 531.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "仙城四段",
+   "new": "携程四钻",
+   "level": "H",
+   "evidence": "09:05 烧录字幕作携程四钻",
+   "line": 39,
+   "t": 545.91,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "丽江德亭花园酒店",
+   "new": "丽江德庭花园酒店",
+   "level": "M",
+   "evidence": "09:05 酒店名",
+   "line": 39,
+   "t": 545.91,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "四六八零",
+   "new": "4680",
+   "level": "H",
+   "evidence": "09:27 玉龙雪山4680米碑",
+   "line": 40,
+   "t": 567.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "蓝娃娃",
+   "new": "蓝月谷",
+   "level": "H",
+   "evidence": "10:01 上下文为蓝月谷",
+   "line": 43,
+   "t": 601.88,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "张继谋",
+   "new": "张艺谋",
+   "level": "H",
+   "evidence": "10:16 印象系列导演",
+   "line": 44,
+   "t": 616.88,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "诗景演出",
+   "new": "实景演出",
+   "level": "H",
+   "evidence": "10:16 印象丽江为实景演出",
+   "line": 44,
+   "t": 616.88,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "以山维背景",
+   "new": "以山为背景",
+   "level": "H",
+   "evidence": "10:16 实景演出背景",
+   "line": 44,
+   "t": 616.88,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "张大岛",
+   "new": "张大导",
+   "level": "H",
+   "evidence": "10:16 指张艺谋导演",
+   "line": 44,
+   "t": 616.88,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四转",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "10:31 酒店钻级",
+   "line": 45,
+   "t": 631.52,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "纳西加宴",
+   "new": "纳西家宴",
+   "level": "H",
+   "evidence": "10:46 上下文为纳西族家宴",
+   "line": 46,
+   "t": 646.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "model浆",
+   "new": "磨豆浆",
+   "level": "M",
+   "evidence": "10:46 上下文为打糍粑磨豆浆",
+   "line": 46,
+   "t": 646.79,
+   "valid": true
+  }
+ ]
+}

@@ -1,0 +1,1032 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "唯天香园",
+   "new": "天香园",
+   "level": "M",
+   "evidence": "00:21 南昌景点天香园，'唯'为衍字",
+   "line": 3,
+   "t": 21.51,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "凤凰沟",
+   "new": "凤凰沟",
+   "level": "H",
+   "evidence": "00:55 原文正确，无需改",
+   "line": 6,
+   "t": 55.4,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "珠海明珠",
+   "new": "朱砂明珠",
+   "level": "M",
+   "evidence": "01:11 梅岭景点疑为'朱砂明珠'，同音近音",
+   "line": 7,
+   "t": 71.3,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小母梳",
+   "new": "小某书",
+   "level": "H",
+   "evidence": "01:20 指小红书，同音误写",
+   "line": 8,
+   "t": 80.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三滴泉",
+   "new": "三叠泉",
+   "level": "H",
+   "evidence": "02:34 庐山三叠泉，同音误写",
+   "line": 13,
+   "t": 154.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "石中山记",
+   "new": "石钟山记",
+   "level": "H",
+   "evidence": "03:11 苏轼《石钟山记》",
+   "line": 16,
+   "t": 191.0,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小景景",
+   "new": "小景点",
+   "level": "M",
+   "evidence": "03:11 疑为小景点",
+   "line": 16,
+   "t": 191.0,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "龙宫洞",
+   "new": "龙宫洞",
+   "level": "H",
+   "evidence": "03:29 原文正确",
+   "line": 17,
+   "t": 209.64,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "八里湖",
+   "new": "八里湖",
+   "level": "H",
+   "evidence": "04:06 原文正确",
+   "line": 19,
+   "t": 246.29,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "海运沙滩",
+   "new": "海韵沙滩",
+   "level": "M",
+   "evidence": "04:06 九江八里湖海韵沙滩，同音误写",
+   "line": 19,
+   "t": 246.29,
+   "valid": false,
+   "reject_reason": "old 不在字幕里"
+  },
+  {
+   "op": "replace",
+   "old": "东湖寨",
+   "new": "东浒寨",
+   "level": "M",
+   "evidence": "04:23 修水东浒寨景区，近音误写",
+   "line": 20,
+   "t": 263.99,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "布泥桥",
+   "new": "步云桥",
+   "level": "L",
+   "evidence": "04:23 疑为攀岩设施名，拿不准",
+   "line": 20,
+   "t": 263.99,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "y籍景区",
+   "new": "5A级景区",
+   "level": "M",
+   "evidence": "04:23 疑为5A级景区，ASR误判",
+   "line": 20,
+   "t": 263.99,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "青明栈道",
+   "new": "青云栈道",
+   "level": "M",
+   "evidence": "04:41 明月山青云栈道，近音误写",
+   "line": 21,
+   "t": 281.95,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "浊江溶洞",
+   "new": "酌江溶洞",
+   "level": "M",
+   "evidence": "04:57 宜春酌江溶洞，同音误写",
+   "line": 22,
+   "t": 297.04,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "南惹古村",
+   "new": "南惹古村",
+   "level": "H",
+   "evidence": "04:57 原文正确",
+   "line": 22,
+   "t": 297.04,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "千年老银树",
+   "new": "千年老银杏树",
+   "level": "M",
+   "evidence": "05:14 漏字，应为银杏树",
+   "line": 23,
+   "t": 314.92,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "赛岛人森林公园",
+   "new": "寨下人森林公园",
+   "level": "L",
+   "evidence": "05:14 疑为寨下森林公园，拿不准",
+   "line": 23,
+   "t": 314.92,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "祠塘",
+   "new": "祠堂",
+   "level": "M",
+   "evidence": "05:34 万载古城祠堂古建，同音误写",
+   "line": 24,
+   "t": 334.8,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "千古琴",
+   "new": "千古情",
+   "level": "H",
+   "evidence": "05:34 宋城千古情演出",
+   "line": 24,
+   "t": 334.8,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三清山",
+   "new": "三清山",
+   "level": "H",
+   "evidence": "05:58 原文正确",
+   "line": 26,
+   "t": 358.13,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "里坑",
+   "new": "李坑",
+   "level": "H",
+   "evidence": "06:36 婺源李坑，同音误写",
+   "line": 29,
+   "t": 396.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "泥坑",
+   "new": "李坑",
+   "level": "H",
+   "evidence": "06:36 同上，李坑",
+   "line": 29,
+   "t": 396.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "道立的里",
+   "new": "道理的理",
+   "level": "M",
+   "evidence": "06:36 指理坑的'理'字",
+   "line": 29,
+   "t": 396.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "介绍黄山地区",
+   "new": "接近黄山地区",
+   "level": "L",
+   "evidence": "06:54 疑为'接近'，拿不准",
+   "line": 30,
+   "t": 414.97,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "码头墙",
+   "new": "马头墙",
+   "level": "H",
+   "evidence": "07:22 徽派建筑马头墙",
+   "line": 33,
+   "t": 442.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "挤实也吃不消",
+   "new": "其实也吃不消",
+   "level": "M",
+   "evidence": "08:06 疑为'其实'，同音误写",
+   "line": 36,
+   "t": 486.12,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小起",
+   "new": "晓起",
+   "level": "H",
+   "evidence": "08:06 婺源晓起古村",
+   "line": 36,
+   "t": 486.12,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "上小企和下小起",
+   "new": "上晓起和下晓起",
+   "level": "H",
+   "evidence": "08:06 晓起分上下晓起",
+   "line": 36,
+   "t": 486.12,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "惠州",
+   "new": "徽州",
+   "level": "H",
+   "evidence": "08:06 上下文为徽州古村",
+   "line": 36,
+   "t": 486.12,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小起黄菊",
+   "new": "晓起皇菊",
+   "level": "H",
+   "evidence": "08:30 晓起皇菊菊花茶",
+   "line": 38,
+   "t": 510.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "过渡商业化",
+   "new": "过度商业化",
+   "level": "M",
+   "evidence": "08:30 应为过度",
+   "line": 38,
+   "t": 510.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "思溪岩村",
+   "new": "思溪延村",
+   "level": "H",
+   "evidence": "09:05 婺源思溪延村",
+   "line": 40,
+   "t": 545.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "沿村",
+   "new": "延村",
+   "level": "H",
+   "evidence": "09:05 思溪延村",
+   "line": 40,
+   "t": 545.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "重然家人文类",
+   "new": "纯自然人文类",
+   "level": "L",
+   "evidence": "09:29 疑为纯自然，拿不准",
+   "line": 41,
+   "t": 569.65,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "朱溪",
+   "new": "朱熹",
+   "level": "H",
+   "evidence": "09:29 朱熹祖坟",
+   "line": 41,
+   "t": 569.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "湾口",
+   "new": "汪口",
+   "level": "H",
+   "evidence": "09:29 婺源汪口古村",
+   "line": 41,
+   "t": 569.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "盐田",
+   "new": "严田",
+   "level": "H",
+   "evidence": "10:04 婺源严田古村",
+   "line": 43,
+   "t": 604.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "黄岭赛丘",
+   "new": "篁岭晒秋",
+   "level": "H",
+   "evidence": "10:04 篁岭晒秋",
+   "line": 43,
+   "t": 604.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "黄岭赛秋",
+   "new": "篁岭晒秋",
+   "level": "H",
+   "evidence": "10:22 篁岭晒秋",
+   "line": 44,
+   "t": 622.35,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "但岭",
+   "new": "篁岭",
+   "level": "H",
+   "evidence": "10:22 篁岭",
+   "line": 44,
+   "t": 622.35,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "赛丘",
+   "new": "晒秋",
+   "level": "H",
+   "evidence": "10:41 晒秋习俗",
+   "line": 45,
+   "t": 641.47,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "西园",
+   "new": "熹园",
+   "level": "H",
+   "evidence": "11:06 婺源熹园，与朱熹有关",
+   "line": 47,
+   "t": 666.45,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "12点年票",
+   "new": "12景点年票",
+   "level": "M",
+   "evidence": "11:06 疑为12景点套票",
+   "line": 47,
+   "t": 666.45,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "五龙园",
+   "new": "五龙源",
+   "level": "H",
+   "evidence": "11:25 婺源五龙源漂流",
+   "line": 48,
+   "t": 685.75,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "灵山",
+   "new": "灵山",
+   "level": "H",
+   "evidence": "12:06 原文正确",
+   "line": 50,
+   "t": 726.38,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "望望仙谷",
+   "new": "望仙谷",
+   "level": "M",
+   "evidence": "12:21 重复字，望仙谷",
+   "line": 51,
+   "t": 741.23,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "浔崖民宿",
+   "new": "悬崖民宿",
+   "level": "H",
+   "evidence": "12:35 望仙谷悬崖民宿",
+   "line": 52,
+   "t": 755.43,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "鸳鸯梅岭",
+   "new": "鸳鸯每年",
+   "level": "M",
+   "evidence": "12:51 疑为鸳鸯每年过冬，拿不准",
+   "line": 53,
+   "t": 771.69,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "玉林瀑布",
+   "new": "玉帘瀑布",
+   "level": "M",
+   "evidence": "13:14 三清山玉帘瀑布，近音误写",
+   "line": 54,
+   "t": 794.78,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "铜博山",
+   "new": "铜钹山",
+   "level": "H",
+   "evidence": "13:23 上饶铜钹山",
+   "line": 55,
+   "t": 803.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "森灵山",
+   "new": "森林公园",
+   "level": "L",
+   "evidence": "13:23 疑为森林公园，拿不准",
+   "line": 55,
+   "t": 803.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "濮阳湖",
+   "new": "鄱阳湖",
+   "level": "H",
+   "evidence": "13:41 鄱阳湖，同音误写",
+   "line": 56,
+   "t": 821.85,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "高陵瑶宁",
+   "new": "高岭瑶里",
+   "level": "H",
+   "evidence": "14:53 景德镇高岭瑶里风景区",
+   "line": 62,
+   "t": 893.15,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "黄姚景区",
+   "new": "皇窑景区",
+   "level": "H",
+   "evidence": "15:15 景德镇皇窑景区",
+   "line": 64,
+   "t": 915.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "莲合体",
+   "new": "综合体",
+   "level": "M",
+   "evidence": "15:15 应为综合体",
+   "line": 64,
+   "t": 915.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "羊岐山",
+   "new": "羊狮慕",
+   "level": "L",
+   "evidence": "16:00 疑为羊狮慕，拿不准",
+   "line": 67,
+   "t": 960.27,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "井色",
+   "new": "景色",
+   "level": "M",
+   "evidence": "16:19 红色大于景色",
+   "line": 68,
+   "t": 979.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "比价山",
+   "new": "比井冈山",
+   "level": "L",
+   "evidence": "16:19 疑漏字，拿不准",
+   "line": 68,
+   "t": 979.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "美碑古村",
+   "new": "渼陂古村",
+   "level": "H",
+   "evidence": "16:36 吉安渼陂古村",
+   "line": 69,
+   "t": 996.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "奥期会议",
+   "new": "二七会议",
+   "level": "H",
+   "evidence": "16:36 渼陂二七会议",
+   "line": 69,
+   "t": 996.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "青源山",
+   "new": "青原山",
+   "level": "H",
+   "evidence": "16:59 吉安青原山",
+   "line": 70,
+   "t": 1019.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "调云古村",
+   "new": "钓源古村",
+   "level": "H",
+   "evidence": "16:59 吉安钓源古村",
+   "line": 70,
+   "t": 1019.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "干派",
+   "new": "赣派",
+   "level": "H",
+   "evidence": "16:59 赣派建筑",
+   "line": 70,
+   "t": 1019.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "粉墙带瓦",
+   "new": "粉墙黛瓦",
+   "level": "H",
+   "evidence": "17:29 粉墙黛瓦",
+   "line": 72,
+   "t": 1049.83,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "干派",
+   "new": "赣派",
+   "level": "H",
+   "evidence": "17:29 赣派建筑",
+   "line": 72,
+   "t": 1049.83,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "木叶展",
+   "new": "木叶盏",
+   "level": "H",
+   "evidence": "17:49 吉州窑木叶盏",
+   "line": 74,
+   "t": 1069.47,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "木叶仔",
+   "new": "木叶盏",
+   "level": "H",
+   "evidence": "17:49 木叶盏",
+   "line": 74,
+   "t": 1069.47,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "雁坊古村",
+   "new": "燕坊古村",
+   "level": "H",
+   "evidence": "18:11 吉安燕坊古村",
+   "line": 76,
+   "t": 1091.39,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "调研",
+   "new": "钓源",
+   "level": "H",
+   "evidence": "18:11 钓源古村",
+   "line": 76,
+   "t": 1091.39,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "杨师木",
+   "new": "羊狮慕",
+   "level": "H",
+   "evidence": "18:11 羊狮慕",
+   "line": 76,
+   "t": 1091.39,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "永兴山湾",
+   "new": "永新三湾",
+   "level": "H",
+   "evidence": "18:42 永新三湾改编",
+   "line": 78,
+   "t": 1122.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "龙虎出筏",
+   "new": "龙虎竹筏",
+   "level": "M",
+   "evidence": "18:42 疑为竹筏漂流",
+   "line": 78,
+   "t": 1122.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "杨树",
+   "new": "杨树",
+   "level": "H",
+   "evidence": "18:59 原文正确",
+   "line": 79,
+   "t": 1139.05,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "玉龙河",
+   "new": "玉龙河",
+   "level": "H",
+   "evidence": "18:59 原文正确",
+   "line": 79,
+   "t": 1139.05,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "玄关",
+   "new": "悬棺",
+   "level": "H",
+   "evidence": "18:59 龙虎山悬棺",
+   "line": 79,
+   "t": 1139.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "上饶洞",
+   "new": "上凿洞",
+   "level": "L",
+   "evidence": "18:59 疑为凿洞，拿不准",
+   "line": 79,
+   "t": 1139.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "桑葬",
+   "new": "丧葬",
+   "level": "H",
+   "evidence": "18:59 丧葬方式",
+   "line": 79,
+   "t": 1139.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "玄棺葬",
+   "new": "悬棺葬",
+   "level": "H",
+   "evidence": "19:15 悬棺葬",
+   "line": 80,
+   "t": 1155.84,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "303",
+   "new": "三百山",
+   "level": "H",
+   "evidence": "19:38 赣州三百山景区",
+   "line": 82,
+   "t": 1178.71,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五味级",
+   "new": "5A级",
+   "level": "M",
+   "evidence": "19:38 疑为5A级",
+   "line": 82,
+   "t": 1178.71,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "风中体验",
+   "new": "丰富体验",
+   "level": "L",
+   "evidence": "19:38 疑为丰富体验，拿不准",
+   "line": 82,
+   "t": 1178.71,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "磨牙石刻",
+   "new": "摩崖石刻",
+   "level": "H",
+   "evidence": "19:55 摩崖石刻",
+   "line": 83,
+   "t": 1195.11,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "关系为",
+   "new": "关西围",
+   "level": "H",
+   "evidence": "20:34 赣州关西围屋",
+   "line": 86,
+   "t": 1234.08,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "栏杆市",
+   "new": "吊脚楼",
+   "level": "L",
+   "evidence": "20:34 疑为吊脚楼，拿不准",
+   "line": 86,
+   "t": 1234.08,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "武隆客家风情园",
+   "new": "五龙客家风情园",
+   "level": "H",
+   "evidence": "20:57 赣州五龙客家风情园",
+   "line": 87,
+   "t": 1257.92,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "围物",
+   "new": "围屋",
+   "level": "H",
+   "evidence": "20:57 仿建围屋",
+   "line": 87,
+   "t": 1257.92,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "带霞地貌",
+   "new": "丹霞地貌",
+   "level": "H",
+   "evidence": "21:13 丹霞地貌",
+   "line": 88,
+   "t": 1273.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "画坊",
+   "new": "画舫",
+   "level": "H",
+   "evidence": "21:13 画舫游船",
+   "line": 88,
+   "t": 1273.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "鸭山",
+   "new": "丫山",
+   "level": "H",
+   "evidence": "21:30 赣州丫山",
+   "line": 89,
+   "t": 1290.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大蛇",
+   "new": "大畲",
+   "level": "H",
+   "evidence": "21:51 大畲古村",
+   "line": 91,
+   "t": 1311.34,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "阳明口",
+   "new": "阳明湖",
+   "level": "M",
+   "evidence": "22:29 疑为阳明湖景区",
+   "line": 94,
+   "t": 1349.08,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "坪山",
+   "new": "屏山",
+   "level": "H",
+   "evidence": "22:35 于都屏山",
+   "line": 95,
+   "t": 1355.92,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "平山",
+   "new": "屏山",
+   "level": "H",
+   "evidence": "22:53 屏山牛奶",
+   "line": 96,
+   "t": 1373.74,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五、埃级",
+   "new": "5A级",
+   "level": "M",
+   "evidence": "23:12 疑为5A级",
+   "line": 98,
+   "t": 1392.83,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "洪都",
+   "new": "红都",
+   "level": "H",
+   "evidence": "23:12 瑞金红都",
+   "line": 98,
+   "t": 1392.83,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "丹丹地貌",
+   "new": "丹霞地貌",
+   "level": "M",
+   "evidence": "23:33 疑为丹霞地貌",
+   "line": 99,
+   "t": 1413.81,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "关系围",
+   "new": "关西围",
+   "level": "H",
+   "evidence": "24:03 关西围屋",
+   "line": 101,
+   "t": 1443.83,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "关系围",
+   "new": "关西围",
+   "level": "H",
+   "evidence": "24:21 关西围屋",
+   "line": 102,
+   "t": 1461.97,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "南武当山",
+   "new": "南武当山",
+   "level": "H",
+   "evidence": "24:29 原文正确",
+   "line": 103,
+   "t": 1469.39,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "索到",
+   "new": "索道",
+   "level": "H",
+   "evidence": "24:29 没有索道",
+   "line": 103,
+   "t": 1469.39,
+   "valid": true
+  }
+ ]
+}

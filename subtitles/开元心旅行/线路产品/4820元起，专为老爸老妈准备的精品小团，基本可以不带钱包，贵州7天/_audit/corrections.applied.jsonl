@@ -1,0 +1,2 @@
+{"op": "replace-row-span", "line": 11, "t": 146.6, "old": "得", "new": "的", "level": "H", "valid": true, "evidence": "hardsub@158s「这两个点离的也比较近」", "applied_at": 11, "occurrences": 1}
+{"op": "replace-row-span", "line": 20, "t": 288.28, "old": "形成", "new": "行程", "level": "H", "valid": true, "evidence": "hardsub@296s「小七孔行程做准备」", "applied_at": 20, "occurrences": 1}

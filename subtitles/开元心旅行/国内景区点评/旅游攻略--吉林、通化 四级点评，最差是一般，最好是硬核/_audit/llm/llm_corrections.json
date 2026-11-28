@@ -1,0 +1,99 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "西湖、王子",
+   "new": "喜来登、王子",
+   "level": "L",
+   "evidence": "01:12 酒店群名，疑为品牌名听误",
+   "line": 6,
+   "t": 72.81,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "同一结",
+   "new": "同一级",
+   "level": "H",
+   "evidence": "01:28 上下文为等级对比",
+   "line": 7,
+   "t": 88.89,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "鸣山绿洲",
+   "new": "名山绿洲",
+   "level": "M",
+   "evidence": "03:06 吉林市雪场名，疑为名山绿洲",
+   "line": 13,
+   "t": 186.73,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "高句，离",
+   "new": "高句丽",
+   "level": "H",
+   "evidence": "07:12 高句丽王城遗址，专名断句错误",
+   "line": 28,
+   "t": 432.67,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "长寿王陵",
+   "new": "将军坟",
+   "level": "L",
+   "evidence": "07:28 高句丽王陵俗称将军坟，字幕写法待核",
+   "line": 29,
+   "t": 448.11,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "鸭绿江国门、景区",
+   "new": "鸭绿江国门景区",
+   "level": "H",
+   "evidence": "08:15 景区名断句多顿号",
+   "line": 32,
+   "t": 495.69,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "四十号军",
+   "new": "四十军",
+   "level": "M",
+   "evidence": "08:30 志愿军四十军，疑多字",
+   "line": 33,
+   "t": 510.52,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "吊水壶",
+   "new": "吊水壶",
+   "level": "L",
+   "evidence": "08:46 龙湾景区名待核",
+   "line": 34,
+   "t": 526.77,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "知北村",
+   "new": "知北村",
+   "level": "L",
+   "evidence": "09:36 梅河口村名待核",
+   "line": 37,
+   "t": 576.97,
+   "valid": false,
+   "reject_reason": "空或未变"
+  }
+ ]
+}

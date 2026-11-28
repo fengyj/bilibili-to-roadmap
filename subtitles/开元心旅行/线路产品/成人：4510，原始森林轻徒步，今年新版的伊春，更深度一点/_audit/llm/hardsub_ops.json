@@ -1,0 +1,54 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 9,
+   "t": 118.5,
+   "old": "他",
+   "new": "它",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@128s「你有肉它也不搭理你」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 11,
+   "t": 150.62,
+   "old": "他",
+   "new": "她",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@153s「就是她下辈子投胎的第一志愿」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 13,
+   "t": 181.1,
+   "old": "得",
+   "new": "的",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@190s「这个后面的行程里面我们会用的到」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 22,
+   "t": 327.36,
+   "old": "的",
+   "new": "得",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@329s「因为没有踩得稳从树上面掉下来」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 40,
+   "t": 599.07,
+   "old": "形成",
+   "new": "行程",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@614s「因为整个行程动线的问题」"
+  }
+ ]
+}

@@ -1,0 +1,456 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "满十人风团",
+   "new": "满十人封团",
+   "level": "H",
+   "evidence": "00:00 烧录字幕作\"满10人封团\"",
+   "line": 1,
+   "t": 0.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "亚丁县",
+   "new": "亚丁线",
+   "level": "H",
+   "evidence": "00:15 指亚丁线路，非行政区县",
+   "line": 2,
+   "t": 15.67,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "礼塘",
+   "new": "理塘",
+   "level": "H",
+   "evidence": "00:55 标准地名理塘",
+   "line": 5,
+   "t": 55.59,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "地里的历史博士",
+   "new": "地理的历史博士",
+   "level": "H",
+   "evidence": "01:10 地理与历史并列",
+   "line": 6,
+   "t": 70.01,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "博是在负责",
+   "new": "博士在负责",
+   "level": "H",
+   "evidence": "01:25 烧录字幕作\"博土在负责\"，指博士",
+   "line": 7,
+   "t": 85.25,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "格力酒店",
+   "new": "格丽酒店",
+   "level": "H",
+   "evidence": "01:25 烧录字幕作格丽酒店",
+   "line": 7,
+   "t": 85.25,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "携程三段",
+   "new": "携程三钻",
+   "level": "H",
+   "evidence": "01:39 酒店钻级，非段",
+   "line": 8,
+   "t": 99.63,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "伊拉草原",
+   "new": "依拉草原",
+   "level": "H",
+   "evidence": "01:55 烧录字幕作依拉草原",
+   "line": 9,
+   "t": 115.25,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "封水期",
+   "new": "丰水期",
+   "level": "H",
+   "evidence": "01:55 与枯水期相对",
+   "line": 9,
+   "t": 115.25,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "完全没有必要屁",
+   "new": "完全没有必要",
+   "level": "M",
+   "evidence": "02:09 \"屁\"为衍字，疑ASR误加",
+   "line": 10,
+   "t": 129.23,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "乃至河畔",
+   "new": "奶子河畔",
+   "level": "H",
+   "evidence": "02:55 烧录字幕作奶子河畔",
+   "line": 13,
+   "t": 175.64,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "日光城以及望中",
+   "new": "日光城尼旺宗",
+   "level": "H",
+   "evidence": "02:55 烧录字幕作日光城尼旺宗",
+   "line": 13,
+   "t": 175.64,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "朗吉琳卡酒店",
+   "new": "朗吉岭卡酒店",
+   "level": "M",
+   "evidence": "03:04 藏式酒店名，琳疑为岭",
+   "line": 14,
+   "t": 184.22,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "仙城三段",
+   "new": "携程三钻",
+   "level": "H",
+   "evidence": "03:04 同前，携程三钻",
+   "line": 14,
+   "t": 184.22,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "遇先热身",
+   "new": "预先热身",
+   "level": "H",
+   "evidence": "03:34 预先热身",
+   "line": 16,
+   "t": 214.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "站立转移",
+   "new": "战力转移",
+   "level": "M",
+   "evidence": "03:34 疑为\"战力转移\"口语梗，指转场",
+   "line": 16,
+   "t": 214.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "青徒步",
+   "new": "轻徒步",
+   "level": "H",
+   "evidence": "03:50 轻微拉练对应轻徒步",
+   "line": 17,
+   "t": 230.11,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "入餐",
+   "new": "路餐",
+   "level": "H",
+   "evidence": "03:50 户外自带午餐称路餐",
+   "line": 17,
+   "t": 230.11,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "照地也是仙城三转",
+   "new": "照例也是携程三钻",
+   "level": "H",
+   "evidence": "04:06 照例、携程三钻",
+   "line": 18,
+   "t": 246.3,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "道雅玩一天半",
+   "new": "稻亚玩一天半",
+   "level": "H",
+   "evidence": "04:24 稻城亚丁简称稻亚",
+   "line": 19,
+   "t": 264.02,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "牛南海",
+   "new": "牛奶海",
+   "level": "H",
+   "evidence": "04:39 标准景点牛奶海",
+   "line": 20,
+   "t": 279.64,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "金刚挑战线",
+   "new": "金刚挑战线",
+   "level": "L",
+   "evidence": "04:54 疑为\"金刚线\"全称，暂存疑",
+   "line": 21,
+   "t": 294.95,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "布嘎措",
+   "new": "贡嘎措",
+   "level": "H",
+   "evidence": "05:10 烧录字幕作贡嘎措",
+   "line": 22,
+   "t": 310.87,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "会有一遗憾",
+   "new": "会有一遗憾",
+   "level": "L",
+   "evidence": "05:10 疑漏\"点\"字，属漏字非专名",
+   "line": 22,
+   "t": 310.87,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "观音慈壁县",
+   "new": "观音慈悲线",
+   "level": "H",
+   "evidence": "05:44 短线俗称观音慈悲线",
+   "line": 24,
+   "t": 344.35,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "目的县的额亚大村",
+   "new": "稻城县的俄亚大村",
+   "level": "H",
+   "evidence": "06:19 俄亚大村在稻城县",
+   "line": 26,
+   "t": 379.4,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "卢亚县",
+   "new": "泸亚线",
+   "level": "H",
+   "evidence": "06:35 烧录字幕作泸亚线",
+   "line": 27,
+   "t": 395.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "原始于古朴",
+   "new": "原始与古朴",
+   "level": "H",
+   "evidence": "06:52 并列用\"与\"",
+   "line": 28,
+   "t": 412.18,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大程是值得的",
+   "new": "车程是值得的",
+   "level": "H",
+   "evidence": "07:06 指车程",
+   "line": 29,
+   "t": 426.8,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "先到尽晚入住",
+   "new": "先到今晚入住",
+   "level": "H",
+   "evidence": "07:22 今晚入住",
+   "line": 30,
+   "t": 442.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "携程三转",
+   "new": "携程三钻",
+   "level": "H",
+   "evidence": "07:37 携程三钻",
+   "line": 31,
+   "t": 457.64,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "定的池的",
+   "new": "定的迟的",
+   "level": "H",
+   "evidence": "07:37 定得迟的",
+   "line": 31,
+   "t": 457.64,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "同级杯酒店",
+   "new": "同级别酒店",
+   "level": "H",
+   "evidence": "07:37 同级别酒店",
+   "line": 31,
+   "t": 457.64,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "歌户晚会",
+   "new": "篝火晚会",
+   "level": "H",
+   "evidence": "07:52 摩梭篝火晚会",
+   "line": 32,
+   "t": 472.82,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "漫长的城车旅程",
+   "new": "漫长的乘车旅程",
+   "level": "H",
+   "evidence": "07:52 乘车旅程",
+   "line": 32,
+   "t": 472.82,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "无需欲境的生态大片",
+   "new": "无需滤镜的生态大片",
+   "level": "H",
+   "evidence": "08:09 无需滤镜",
+   "line": 33,
+   "t": 489.53,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "神秘的栏部曲",
+   "new": "神秘的女儿国",
+   "level": "M",
+   "evidence": "08:09 摩梭女儿国，疑ASR误",
+   "line": 33,
+   "t": 489.53,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "沉船游湖",
+   "new": "乘船游湖",
+   "level": "H",
+   "evidence": "08:25 乘船游湖",
+   "line": 34,
+   "t": 505.71,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "珠巢船",
+   "new": "猪槽船",
+   "level": "H",
+   "evidence": "08:25 摩梭猪槽船",
+   "line": 34,
+   "t": 505.71,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "走魂桥",
+   "new": "走婚桥",
+   "level": "H",
+   "evidence": "08:25 泸沽湖走婚桥",
+   "line": 34,
+   "t": 505.71,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "战团行程",
+   "new": "散团行程",
+   "level": "H",
+   "evidence": "08:46 散团",
+   "line": 35,
+   "t": 526.11,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "川天之间",
+   "new": "川滇之间",
+   "level": "H",
+   "evidence": "08:46 产品名川滇之间",
+   "line": 35,
+   "t": 526.11,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "自然于人文兼备",
+   "new": "自然与人文兼备",
+   "level": "H",
+   "evidence": "09:00 并列用与",
+   "line": 36,
+   "t": 540.57,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "六个",
+   "new": "六个",
+   "level": "L",
+   "evidence": "09:16 中餐数量疑与后文不符，存疑",
+   "line": 37,
+   "t": 556.21,
+   "valid": false,
+   "reject_reason": "空或未变"
+  }
+ ]
+}

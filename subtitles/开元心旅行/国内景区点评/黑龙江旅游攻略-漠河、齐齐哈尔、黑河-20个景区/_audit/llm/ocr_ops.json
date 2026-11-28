@@ -1,0 +1,14 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "九曲十八湾",
+   "new": "九曲十八弯",
+   "level": "H",
+   "line": 12,
+   "t": 156.13,
+   "evidence": "OCR@160.1s 画面写着「九曲十八弯」",
+   "valid": true
+  }
+ ]
+}

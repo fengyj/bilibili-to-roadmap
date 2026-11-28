@@ -1,0 +1,438 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "入鸡团",
+   "new": "弱鸡团",
+   "level": "H",
+   "evidence": "00:31 上下文反复出现弱鸡团",
+   "line": 3,
+   "t": 31.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "入击",
+   "new": "弱鸡",
+   "level": "H",
+   "evidence": "00:31 同上，少年弱鸡",
+   "line": 3,
+   "t": 31.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "早站子大赛",
+   "new": "找凳子大赛",
+   "level": "H",
+   "evidence": "00:31 烧录字幕作找凳子大赛",
+   "line": 3,
+   "t": 31.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "自转",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "01:01 住宿四钻，烧录字幕为4钻",
+   "line": 5,
+   "t": 61.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "变相",
+   "new": "变项",
+   "level": "H",
+   "evidence": "01:19 烧录字幕作变项",
+   "line": 6,
+   "t": 79.3,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "专职不服团",
+   "new": "专治不服团",
+   "level": "H",
+   "evidence": "01:35 烧录字幕作专治不服",
+   "line": 7,
+   "t": 95.04,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "只能要求",
+   "new": "体能要求",
+   "level": "H",
+   "evidence": "01:35 烧录字幕作体能要求",
+   "line": 7,
+   "t": 95.04,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "云南县",
+   "new": "云南线",
+   "level": "H",
+   "evidence": "01:58 线路产品，应为云南线",
+   "line": 9,
+   "t": 118.44,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "石南之徒",
+   "new": "食南之途",
+   "level": "H",
+   "evidence": "02:14 烧录字幕作食南之途",
+   "line": 10,
+   "t": 134.5,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "携程四转",
+   "new": "携程四钻",
+   "level": "H",
+   "evidence": "02:14 钻级酒店",
+   "line": 10,
+   "t": 134.5,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "蕲洲古镇",
+   "new": "喜洲古镇",
+   "level": "H",
+   "evidence": "02:45 标准写法喜洲",
+   "line": 12,
+   "t": 165.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "云响山",
+   "new": "云想山",
+   "level": "M",
+   "evidence": "04:02 大理新景点云想山，近音误写",
+   "line": 18,
+   "t": 242.71,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "陆集主题公园",
+   "new": "路极主题公园",
+   "level": "H",
+   "evidence": "04:02 下文陆极即路极",
+   "line": 18,
+   "t": 242.71,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "陆极",
+   "new": "路极",
+   "level": "H",
+   "evidence": "04:18 路极主题公园",
+   "line": 19,
+   "t": 258.21,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "再籍",
+   "new": "再解释",
+   "level": "M",
+   "evidence": "04:18 近音漏字，语义为再解释",
+   "line": 19,
+   "t": 258.21,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "打个蛇",
+   "new": "打个盹",
+   "level": "L",
+   "evidence": "04:18 疑为打个盹，拿不准",
+   "line": 19,
+   "t": 258.21,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "陆基赛道",
+   "new": "路极赛道",
+   "level": "H",
+   "evidence": "04:50 路极赛道",
+   "line": 21,
+   "t": 290.46,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "军锅锅下关念",
+   "new": "菌锅锅下关店",
+   "level": "M",
+   "evidence": "05:22 云南菌子火锅，下关店",
+   "line": 23,
+   "t": 322.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "散山酒店",
+   "new": "三塔苑酒店",
+   "level": "M",
+   "evidence": "05:22 前文三塔苑苍山花园酒店",
+   "line": 23,
+   "t": 322.03,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "采县",
+   "new": "踩线",
+   "level": "H",
+   "evidence": "05:22 旅游踩线",
+   "line": 23,
+   "t": 322.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "白竹第一村",
+   "new": "白族第一村",
+   "level": "H",
+   "evidence": "06:15 周城为白族村",
+   "line": 27,
+   "t": 375.32,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "白竹",
+   "new": "白族",
+   "level": "H",
+   "evidence": "06:15 白族",
+   "line": 27,
+   "t": 375.32,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "渣染",
+   "new": "扎染",
+   "level": "H",
+   "evidence": "06:30 白族扎染",
+   "line": 28,
+   "t": 390.58,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "扎染记忆",
+   "new": "扎染技艺",
+   "level": "H",
+   "evidence": "06:30 非遗技艺",
+   "line": 28,
+   "t": 390.58,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "白竹菜",
+   "new": "白族菜",
+   "level": "H",
+   "evidence": "07:16 白族菜",
+   "line": 31,
+   "t": 436.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "兰陵阁",
+   "new": "兰林阁",
+   "level": "M",
+   "evidence": "07:32 沙溪兰林阁花园酒店",
+   "line": 32,
+   "t": 452.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "携成自转",
+   "new": "携程四钻",
+   "level": "H",
+   "evidence": "07:32 携程四钻",
+   "line": 32,
+   "t": 452.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "私人间",
+   "new": "四方街",
+   "level": "H",
+   "evidence": "07:47 沙溪古镇中心四方街",
+   "line": 33,
+   "t": 467.08,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "新教寺",
+   "new": "兴教寺",
+   "level": "H",
+   "evidence": "07:47 沙溪兴教寺",
+   "line": 33,
+   "t": 467.08,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "私人街",
+   "new": "四方街",
+   "level": "H",
+   "evidence": "08:06 四方街",
+   "line": 34,
+   "t": 486.06,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "郁金桥",
+   "new": "玉津桥",
+   "level": "H",
+   "evidence": "08:06 沙溪玉津桥",
+   "line": 34,
+   "t": 486.06,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "丧道",
+   "new": "商道",
+   "level": "H",
+   "evidence": "08:06 滇藏商道",
+   "line": 34,
+   "t": 486.06,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "马四爷",
+   "new": "马四爷",
+   "level": "L",
+   "evidence": "08:36 疑为马帮博物馆馆长姓氏，拿不准",
+   "line": 36,
+   "t": 516.86,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "福照巷",
+   "new": "佛造像",
+   "level": "M",
+   "evidence": "09:16 石钟山石窟佛造像",
+   "line": 39,
+   "t": 556.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "青徒布",
+   "new": "轻徒步",
+   "level": "H",
+   "evidence": "09:47 轻徒步",
+   "line": 41,
+   "t": 587.23,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "沙登庆",
+   "new": "沙登箐",
+   "level": "H",
+   "evidence": "09:47 沙溪沙登箐",
+   "line": 41,
+   "t": 587.23,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "担薄",
+   "new": "担保",
+   "level": "H",
+   "evidence": "09:47 再三担保",
+   "line": 41,
+   "t": 587.23,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "登山棍",
+   "new": "登山杖",
+   "level": "H",
+   "evidence": "10:01 登山杖",
+   "line": 42,
+   "t": 601.99,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "杰洛夫",
+   "new": "捷洛夫",
+   "level": "L",
+   "evidence": "10:33 束河酒店名，拿不准",
+   "line": 44,
+   "t": 633.29,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五传",
+   "new": "五钻",
+   "level": "H",
+   "evidence": "10:33 五钻酒店",
+   "line": 44,
+   "t": 633.29,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "若鸡团",
+   "new": "弱鸡团",
+   "level": "H",
+   "evidence": "10:48 弱鸡团",
+   "line": 45,
+   "t": 648.69,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四转",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "11:03 四钻",
+   "line": 46,
+   "t": 663.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五段",
+   "new": "五钻",
+   "level": "H",
+   "evidence": "11:03 五钻",
+   "line": 46,
+   "t": 663.51,
+   "valid": true
+  }
+ ]
+}

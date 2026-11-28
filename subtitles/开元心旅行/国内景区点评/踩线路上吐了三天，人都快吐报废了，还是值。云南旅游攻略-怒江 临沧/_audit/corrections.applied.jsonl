@@ -1,0 +1,5 @@
+{"op": "replace", "old": "泉州不收门票", "new": "全州不收门票", "level": "H", "evidence": "02:07 上下文为怒江全州免票，泉州为同音误写", "line": 9, "t": 127.07, "valid": true, "applied_at": 9, "occurrences": 1}
+{"op": "replace", "old": "从周降为村", "new": "从州降为村", "level": "H", "evidence": "02:55 知子罗原为怒江州政府所在地，州误写为周", "line": 12, "t": 175.48, "valid": true, "applied_at": 12, "occurrences": 1}
+{"op": "replace", "old": "露族文化", "new": "怒族文化", "level": "H", "evidence": "06:48 上下文为怒族村子，露族为同音误写", "line": 27, "t": 408.01, "valid": true, "applied_at": 28, "occurrences": 1}
+{"op": "replace", "old": "与世隔局", "new": "与世隔绝", "level": "H", "evidence": "07:19 成语隔绝误写为隔局", "line": 29, "t": 439.63, "valid": true, "applied_at": 29, "occurrences": 1}
+{"op": "replace", "old": "闻面", "new": "纹面", "level": "H", "evidence": "10:03 独龙族纹面女风俗，闻面为同音误写", "line": 41, "t": 603.98, "valid": true, "applied_at": 41, "occurrences": 1}

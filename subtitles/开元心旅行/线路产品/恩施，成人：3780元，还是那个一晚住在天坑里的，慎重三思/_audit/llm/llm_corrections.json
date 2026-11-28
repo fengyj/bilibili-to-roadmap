@@ -1,0 +1,327 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "听洗澡神曲",
+   "new": "听洗脑神曲",
+   "level": "H",
+   "evidence": "00:14 烧录字幕为“听洗脑神曲的地方”",
+   "line": 2,
+   "t": 14.17,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "风团",
+   "new": "封团",
+   "level": "H",
+   "evidence": "00:43 烧录字幕为“满12名成人封团”",
+   "line": 4,
+   "t": 43.73,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四转",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "01:10 烧录字幕为“携程四钻”",
+   "line": 6,
+   "t": 70.93,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四段",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "01:24 上下文指酒店钻级，烧录字幕为“四钻”",
+   "line": 7,
+   "t": 84.82,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "现个半小时",
+   "new": "两个半小时",
+   "level": "M",
+   "evidence": "01:24 车程应为“两个半小时”",
+   "line": 7,
+   "t": 84.82,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "无a",
+   "new": "5A",
+   "level": "H",
+   "evidence": "01:38 烧录字幕为“5A的洞”",
+   "line": 8,
+   "t": 98.72,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "国家电影",
+   "new": "国家地理",
+   "level": "H",
+   "evidence": "02:08 烧录字幕为“中国国家地理”",
+   "line": 10,
+   "t": 128.31,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "饮水立川",
+   "new": "夷水丽川",
+   "level": "H",
+   "evidence": "02:12 烧录字幕为“夷水丽川演出”",
+   "line": 11,
+   "t": 132.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "饮水利川",
+   "new": "夷水丽川",
+   "level": "H",
+   "evidence": "02:28 同上，演出名",
+   "line": 12,
+   "t": 148.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "极光秀",
+   "new": "激光秀",
+   "level": "H",
+   "evidence": "02:28 烧录字幕为“激光秀”",
+   "line": 12,
+   "t": 148.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "人虫众",
+   "new": "人从众",
+   "level": "H",
+   "evidence": "03:08 烧录字幕为“避免人从众”",
+   "line": 15,
+   "t": 188.2,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "井里",
+   "new": "景美",
+   "level": "M",
+   "evidence": "03:08 应为“人少景美”",
+   "line": 15,
+   "t": 188.2,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "流莲民宿",
+   "new": "榴莲民宿",
+   "level": "L",
+   "evidence": "03:43 民宿名，疑为“榴莲民宿”",
+   "line": 18,
+   "t": 223.99,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "抱袱酒",
+   "new": "苞谷酒",
+   "level": "M",
+   "evidence": "04:14 恩施特产苞谷酒",
+   "line": 20,
+   "t": 254.97,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "悬陆地缝",
+   "new": "悬鹿地缝",
+   "level": "L",
+   "evidence": "05:27 鹿院坪地缝名，写法待确认",
+   "line": 25,
+   "t": 327.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三哀",
+   "new": "3A",
+   "level": "H",
+   "evidence": "05:47 景区等级，后文“四哀”即4A",
+   "line": 26,
+   "t": 347.32,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四哀",
+   "new": "4A",
+   "level": "H",
+   "evidence": "05:47 景区等级",
+   "line": 26,
+   "t": 347.32,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "陆院坪",
+   "new": "鹿院坪",
+   "level": "H",
+   "evidence": "06:02 地名统一为鹿院坪",
+   "line": 27,
+   "t": 362.38,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "下行电器",
+   "new": "下行电梯",
+   "level": "H",
+   "evidence": "06:16 上下文为电梯",
+   "line": 28,
+   "t": 376.67,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "轩",
+   "new": "宣恩",
+   "level": "H",
+   "evidence": "06:23 后文宣恩，县名",
+   "line": 29,
+   "t": 383.09,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "测塑",
+   "new": "凑数",
+   "level": "M",
+   "evidence": "06:23 “凑数景点”",
+   "line": 29,
+   "t": 383.09,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "酒泾堂",
+   "new": "九进堂",
+   "level": "M",
+   "evidence": "06:42 土司城核心建筑九进堂",
+   "line": 30,
+   "t": 402.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "纯屯堡",
+   "new": "纯榫卯",
+   "level": "M",
+   "evidence": "06:42 木构建筑应为榫卯",
+   "line": 30,
+   "t": 402.65,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "供水河",
+   "new": "贡水河",
+   "level": "H",
+   "evidence": "06:58 宣恩贡水河",
+   "line": 31,
+   "t": 418.96,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "平山大峡谷",
+   "new": "屏山峡谷",
+   "level": "H",
+   "evidence": "07:12 标准写法屏山峡谷",
+   "line": 32,
+   "t": 432.92,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "坪山市头牌",
+   "new": "屏山是头牌",
+   "level": "M",
+   "evidence": "07:12 屏山峡谷是头牌",
+   "line": 32,
+   "t": 432.92,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "锦胶船",
+   "new": "玻璃船",
+   "level": "M",
+   "evidence": "07:43 屏山悬浮船/玻璃船",
+   "line": 34,
+   "t": 463.17,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "平餐",
+   "new": "屏山",
+   "level": "M",
+   "evidence": "07:43 指屏山行程",
+   "line": 34,
+   "t": 463.17,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "减餐",
+   "new": "简餐",
+   "level": "H",
+   "evidence": "07:57 中餐简餐",
+   "line": 35,
+   "t": 477.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "陆愿坪",
+   "new": "鹿院坪",
+   "level": "H",
+   "evidence": "07:57 地名统一",
+   "line": 35,
+   "t": 477.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "满烧兵",
+   "new": "满12名",
+   "level": "M",
+   "evidence": "07:57 满12名成人封团",
+   "line": 35,
+   "t": 477.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "凤传",
+   "new": "封团",
+   "level": "H",
+   "evidence": "07:57 封团",
+   "line": 35,
+   "t": 477.19,
+   "valid": true
+  }
+ ]
+}

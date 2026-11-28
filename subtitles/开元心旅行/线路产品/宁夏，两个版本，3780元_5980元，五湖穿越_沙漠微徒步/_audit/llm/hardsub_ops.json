@@ -1,0 +1,34 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 14,
+   "t": 177.26,
+   "old": "他",
+   "new": "它",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@186s「其它的还有粉色的黄色的」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 28,
+   "t": 369.36,
+   "old": "导师布",
+   "new": "倒是不",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@381s「快艇这类的倒是不雷同」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 32,
+   "t": 427.45,
+   "old": "在",
+   "new": "再",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@439s「到时候大家再听老师详细介绍」"
+  }
+ ]
+}

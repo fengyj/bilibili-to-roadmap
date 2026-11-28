@@ -1,0 +1,601 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "9180同步",
+   "new": "9180元",
+   "level": "H",
+   "evidence": "00:15 价格单位，烧录字幕为成人价",
+   "line": 2,
+   "t": 15.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "房是增小",
+   "new": "房是真小",
+   "level": "H",
+   "evidence": "00:45 烧录字幕作房是真小",
+   "line": 4,
+   "t": 45.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "动态置理",
+   "new": "动态置顶",
+   "level": "H",
+   "evidence": "00:45 烧录字幕作动态置顶",
+   "line": 4,
+   "t": 45.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "玉堂经智选假日",
+   "new": "御堂筋智选假日",
+   "level": "H",
+   "evidence": "01:14 烧录字幕作御堂筋智选假日酒店",
+   "line": 6,
+   "t": 74.31,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "用阿尔法",
+   "new": "用埃尔法",
+   "level": "H",
+   "evidence": "01:14 烧录字幕作埃尔法",
+   "line": 6,
+   "t": 74.31,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "携程四转",
+   "new": "携程四钻",
+   "level": "H",
+   "evidence": "01:29 酒店星级常用钻",
+   "line": 7,
+   "t": 89.75,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "以小路闻名",
+   "new": "以小鹿闻名",
+   "level": "H",
+   "evidence": "01:46 上下文讲奈良小鹿",
+   "line": 8,
+   "t": 106.3,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "遇到小路",
+   "new": "遇到小鹿",
+   "level": "H",
+   "evidence": "01:46 上下文讲奈良小鹿",
+   "line": 8,
+   "t": 106.3,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "腿上有白毛的路",
+   "new": "腿上有白毛的鹿",
+   "level": "H",
+   "evidence": "02:01 上下文讲鹿",
+   "line": 9,
+   "t": 121.84,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "那都是绳种",
+   "new": "那都是神种",
+   "level": "M",
+   "evidence": "02:01 神鹿之意",
+   "line": 9,
+   "t": 121.84,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "华岩",
+   "new": "华严",
+   "level": "H",
+   "evidence": "02:01 华严宗",
+   "line": 9,
+   "t": 121.84,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大阪山",
+   "new": "大本山",
+   "level": "H",
+   "evidence": "02:17 东大寺为华严宗大本山",
+   "line": 10,
+   "t": 137.32,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "主庭",
+   "new": "祖庭",
+   "level": "H",
+   "evidence": "02:17 烧录字幕作祖庭",
+   "line": 10,
+   "t": 137.32,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "华岩寺",
+   "new": "华严寺",
+   "level": "H",
+   "evidence": "02:17 西安华严寺",
+   "line": 10,
+   "t": 137.32,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "木沟古建",
+   "new": "木构古建",
+   "level": "H",
+   "evidence": "02:17 木构建筑",
+   "line": 10,
+   "t": 137.32,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大福殿",
+   "new": "大佛殿",
+   "level": "H",
+   "evidence": "02:17 东大寺大佛殿",
+   "line": 10,
+   "t": 137.32,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "盛唐饭",
+   "new": "盛唐范",
+   "level": "H",
+   "evidence": "02:31 烧录字幕作盛唐范",
+   "line": 11,
+   "t": 151.69,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "300灯",
+   "new": "300吨",
+   "level": "H",
+   "evidence": "02:31 烧录字幕作300吨",
+   "line": 11,
+   "t": 151.69,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "聚散中心",
+   "new": "集散中心",
+   "level": "H",
+   "evidence": "02:47 烧录字幕作集散中心",
+   "line": 12,
+   "t": 167.09,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "天首阁",
+   "new": "天守阁",
+   "level": "H",
+   "evidence": "03:17 大阪城天守阁",
+   "line": 14,
+   "t": 197.6,
+   "valid": false,
+   "reject_reason": "old 不在字幕里"
+  },
+  {
+   "op": "replace",
+   "old": "道灯窟",
+   "new": "道顿堀",
+   "level": "H",
+   "evidence": "03:32 标准写法道顿堀",
+   "line": 15,
+   "t": 212.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "新斋桥",
+   "new": "心斋桥",
+   "level": "H",
+   "evidence": "03:32 标准写法心斋桥",
+   "line": 15,
+   "t": 212.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "药装店",
+   "new": "药妆店",
+   "level": "H",
+   "evidence": "03:32 药妆店",
+   "line": 15,
+   "t": 212.6,
+   "valid": false,
+   "reject_reason": "old 不在字幕里"
+  },
+  {
+   "op": "replace",
+   "old": "道顿窟",
+   "new": "道顿堀",
+   "level": "H",
+   "evidence": "03:48 标准写法道顿堀",
+   "line": 16,
+   "t": 228.45,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "道顿窟",
+   "new": "道顿堀",
+   "level": "H",
+   "evidence": "04:02 标准写法道顿堀",
+   "line": 17,
+   "t": 242.99,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "首都市",
+   "new": "首都史",
+   "level": "M",
+   "evidence": "04:31 千年首都史",
+   "line": 19,
+   "t": 271.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "巨大力度支撑",
+   "new": "巨大立柱支撑",
+   "level": "M",
+   "evidence": "04:46 清水舞台立柱支撑",
+   "line": 20,
+   "t": 286.34,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "二年版",
+   "new": "二年坂",
+   "level": "H",
+   "evidence": "05:01 京都二年坂",
+   "line": 21,
+   "t": 301.16,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三年版",
+   "new": "三年坂",
+   "level": "H",
+   "evidence": "05:01 京都三年坂",
+   "line": 21,
+   "t": 301.16,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "宇智",
+   "new": "宇治",
+   "level": "H",
+   "evidence": "05:29 抹茶故乡宇治",
+   "line": 23,
+   "t": 329.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "茶到雨季",
+   "new": "茶道体验",
+   "level": "M",
+   "evidence": "05:29 上下文为茶道体验",
+   "line": 23,
+   "t": 329.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "雨智",
+   "new": "宇治",
+   "level": "H",
+   "evidence": "05:29 抹茶故乡宇治",
+   "line": 23,
+   "t": 329.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "原氏物语",
+   "new": "源氏物语",
+   "level": "H",
+   "evidence": "05:45 源氏物语",
+   "line": 24,
+   "t": 345.47,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "雨智",
+   "new": "宇治",
+   "level": "H",
+   "evidence": "05:45 抹茶故乡宇治",
+   "line": 24,
+   "t": 345.47,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "宇智",
+   "new": "宇治",
+   "level": "H",
+   "evidence": "05:45 抹茶故乡宇治",
+   "line": 24,
+   "t": 345.47,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "冰松",
+   "new": "滨松",
+   "level": "H",
+   "evidence": "06:01 静冈滨松",
+   "line": 25,
+   "t": 361.32,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五和木",
+   "new": "五合目",
+   "level": "H",
+   "evidence": "06:01 富士山五合目",
+   "line": 25,
+   "t": 361.32,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "胜月波二山",
+   "new": "圣岳富士山",
+   "level": "M",
+   "evidence": "06:21 富士山别称圣岳",
+   "line": 26,
+   "t": 381.18,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "每点就是一个和木",
+   "new": "每段就是一个合目",
+   "level": "M",
+   "evidence": "06:21 富士山合目分段",
+   "line": 26,
+   "t": 381.18,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "十和木",
+   "new": "十合目",
+   "level": "H",
+   "evidence": "06:21 富士山十合目",
+   "line": 26,
+   "t": 381.18,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五和木",
+   "new": "五合目",
+   "level": "H",
+   "evidence": "06:21 富士山五合目",
+   "line": 26,
+   "t": 381.18,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五河木路",
+   "new": "五合目",
+   "level": "H",
+   "evidence": "06:35 富士山五合目",
+   "line": 27,
+   "t": 395.9,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "一和牧",
+   "new": "一合目",
+   "level": "H",
+   "evidence": "06:51 富士山一合目",
+   "line": 28,
+   "t": 411.06,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三中湖",
+   "new": "山中湖",
+   "level": "H",
+   "evidence": "07:05 富士五湖之一山中湖",
+   "line": 29,
+   "t": 425.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "百鸟号",
+   "new": "白鸟号",
+   "level": "H",
+   "evidence": "07:20 山中湖游船白鸟号",
+   "line": 30,
+   "t": 440.45,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "携程四段",
+   "new": "携程四钻",
+   "level": "H",
+   "evidence": "07:20 酒店星级常用钻",
+   "line": 30,
+   "t": 440.45,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "东极酒店",
+   "new": "东急酒店",
+   "level": "H",
+   "evidence": "07:20 东急酒店",
+   "line": 30,
+   "t": 440.45,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "雷蒙红灯笼",
+   "new": "雷门红灯笼",
+   "level": "H",
+   "evidence": "07:36 浅草寺雷门",
+   "line": 31,
+   "t": 456.21,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "松下新之助",
+   "new": "松下幸之助",
+   "level": "H",
+   "evidence": "07:36 松下幸之助",
+   "line": 31,
+   "t": 456.21,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "通三店街",
+   "new": "仲见世商店街",
+   "level": "M",
+   "evidence": "07:36 浅草寺仲见世商店街",
+   "line": 31,
+   "t": 456.21,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "上造",
+   "new": "上照",
+   "level": "L",
+   "evidence": "07:36 疑为上照",
+   "line": 31,
+   "t": 456.21,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "二必要",
+   "new": "二重桥",
+   "level": "M",
+   "evidence": "08:07 皇居二重桥",
+   "line": 33,
+   "t": 487.34,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "钓望台",
+   "new": "瞭望台",
+   "level": "H",
+   "evidence": "08:36 瞭望台",
+   "line": 35,
+   "t": 516.56,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "平川区",
+   "new": "品川区",
+   "level": "H",
+   "evidence": "08:36 东京品川区",
+   "line": 35,
+   "t": 516.56,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "海滨罗伊斯",
+   "new": "海滨皇家",
+   "level": "L",
+   "evidence": "08:36 酒店名疑为海滨皇家",
+   "line": 35,
+   "t": 516.56,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "五和睦",
+   "new": "五合目",
+   "level": "H",
+   "evidence": "09:11 富士山五合目",
+   "line": 38,
+   "t": 551.46,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "东中湖",
+   "new": "山中湖",
+   "level": "H",
+   "evidence": "09:11 富士五湖之一山中湖",
+   "line": 38,
+   "t": 551.46,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "携程四段",
+   "new": "携程四钻",
+   "level": "H",
+   "evidence": "09:11 酒店星级常用钻",
+   "line": 38,
+   "t": 551.46,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "站床",
+   "new": "占床",
+   "level": "H",
+   "evidence": "09:41 儿童占床",
+   "line": 40,
+   "t": 581.31,
+   "valid": true
+  }
+ ]
+}

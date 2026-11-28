@@ -1,0 +1,520 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "自然光力",
+   "new": "自然风光类",
+   "level": "M",
+   "evidence": "00:00 上下文讲景区类型，应为风光类",
+   "line": 1,
+   "t": 0.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "第一一站",
+   "new": "第一站",
+   "level": "H",
+   "evidence": "00:00 重复字，应为第一站",
+   "line": 1,
+   "t": 0.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "打造成的",
+   "new": "打造成",
+   "level": "H",
+   "evidence": "00:16 多字",
+   "line": 2,
+   "t": 16.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "第一次次",
+   "new": "第一次",
+   "level": "H",
+   "evidence": "00:45 重复字",
+   "line": 4,
+   "t": 45.49,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五块块钱",
+   "new": "五块钱",
+   "level": "H",
+   "evidence": "00:59 重复字",
+   "line": 5,
+   "t": 59.93,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "卖万位",
+   "new": "卖万位",
+   "level": "L",
+   "evidence": "01:14 疑为卖万元/万位，拿不准",
+   "line": 6,
+   "t": 74.67,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "如如一定",
+   "new": "如果一定",
+   "level": "H",
+   "evidence": "01:31 重复字，应为如果",
+   "line": 7,
+   "t": 91.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "红山更更好些",
+   "new": "红山更好些",
+   "level": "H",
+   "evidence": "01:31 重复字",
+   "line": 7,
+   "t": 91.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "登山山顶",
+   "new": "登上山顶",
+   "level": "M",
+   "evidence": "01:31 同音误写",
+   "line": 7,
+   "t": 91.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "俯俯乌鲁木齐",
+   "new": "俯瞰乌鲁木齐",
+   "level": "H",
+   "evidence": "01:31 重复字，应为俯瞰",
+   "line": 7,
+   "t": 91.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "由由没有",
+   "new": "由于没有",
+   "level": "H",
+   "evidence": "01:31 同音误写",
+   "line": 7,
+   "t": 91.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "外地地可以",
+   "new": "外地人可以",
+   "level": "H",
+   "evidence": "01:31 重复字",
+   "line": 7,
+   "t": 91.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "也野野马古生态",
+   "new": "野马古生态园",
+   "level": "H",
+   "evidence": "01:46 重复字，应为野马古生态园",
+   "line": 8,
+   "t": 106.41,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "胡杨树跟",
+   "new": "胡杨树根",
+   "level": "H",
+   "evidence": "02:02 同音误写，上下文是树根",
+   "line": 9,
+   "t": 122.35,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "1544间",
+   "new": "1544间",
+   "level": "L",
+   "evidence": "02:16 数字存疑，可能为154间或544间",
+   "line": 10,
+   "t": 136.31,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "现在我们又在了解过了",
+   "new": "现在我们没有再了解过了",
+   "level": "M",
+   "evidence": "02:16 漏字，应为没有再了解",
+   "line": 10,
+   "t": 136.31,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "一以去看一看",
+   "new": "可以去看一看",
+   "level": "H",
+   "evidence": "02:31 同音误写",
+   "line": 11,
+   "t": 151.15,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "还不错的天花板东西白杨沟",
+   "new": "还不错的天花板。东白杨沟",
+   "level": "H",
+   "evidence": "02:31 断句，应为东白杨沟",
+   "line": 11,
+   "t": 151.15,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "东白杨",
+   "new": "东白杨沟",
+   "level": "H",
+   "evidence": "02:45 漏字，应为东白杨沟",
+   "line": 12,
+   "t": 165.17,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "逝者越千年",
+   "new": "逝者越千年",
+   "level": "L",
+   "evidence": "03:13 疑为逝者越千年干尸馆，拿不准",
+   "line": 14,
+   "t": 193.77,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "昌吉州家",
+   "new": "昌吉州",
+   "level": "H",
+   "evidence": "03:27 多字",
+   "line": 15,
+   "t": 207.71,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "景交天池",
+   "new": "景交，天池",
+   "level": "H",
+   "evidence": "03:42 断句，景交指景区交通",
+   "line": 16,
+   "t": 222.41,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "前面无中生有得搞出",
+   "new": "前面无中生有地搞出",
+   "level": "H",
+   "evidence": "03:58 得/地误用",
+   "line": 17,
+   "t": 238.53,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "奇葩级",
+   "new": "奇葩",
+   "level": "H",
+   "evidence": "04:13 多字",
+   "line": 18,
+   "t": 253.24,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "转了个盆满钵满",
+   "new": "赚了个盆满钵满",
+   "level": "H",
+   "evidence": "04:13 同音误写",
+   "line": 18,
+   "t": 253.24,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "大姑娘山",
+   "new": "大姑娘山",
+   "level": "L",
+   "evidence": "04:29 疑为四姑娘山大峰/二峰，拿不准",
+   "line": 19,
+   "t": 269.18,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "越野车",
+   "new": "越野车",
+   "level": "L",
+   "evidence": "04:43 疑为越野车进，语义存疑",
+   "line": 20,
+   "t": 283.58,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "北庭价值考古价值",
+   "new": "北庭考古价值",
+   "level": "H",
+   "evidence": "04:59 多字",
+   "line": 21,
+   "t": 299.42,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "被保护者",
+   "new": "被保护着",
+   "level": "H",
+   "evidence": "05:14 同音误写",
+   "line": 22,
+   "t": 314.7,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "看不懂心",
+   "new": "看不懂",
+   "level": "H",
+   "evidence": "05:14 多字",
+   "line": 22,
+   "t": 314.7,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "多层景",
+   "new": "多层景",
+   "level": "L",
+   "evidence": "05:29 疑为多层景观，漏字",
+   "line": 23,
+   "t": 329.18,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "200000亩",
+   "new": "20万亩",
+   "level": "M",
+   "evidence": "05:29 数字写法，应为20万亩",
+   "line": 23,
+   "t": 329.18,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "南方小土著",
+   "new": "南方小土著",
+   "level": "L",
+   "evidence": "05:45 疑为南方小土豆，拿不准",
+   "line": 24,
+   "t": 345.68,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "天山，怪坡",
+   "new": "天山怪坡",
+   "level": "H",
+   "evidence": "05:59 断句，应为天山怪坡",
+   "line": 25,
+   "t": 359.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "鸣沙山胡杨林",
+   "new": "鸣沙山胡杨林",
+   "level": "L",
+   "evidence": "06:06 疑为鸣沙山、胡杨林两景区",
+   "line": 26,
+   "t": 366.21,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "大旱胡杨",
+   "new": "旱胡杨",
+   "level": "H",
+   "evidence": "06:20 多字",
+   "line": 27,
+   "t": 380.11,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "野狼谷",
+   "new": "野狼谷",
+   "level": "L",
+   "evidence": "06:36 疑为野狼谷景区名，拿不准",
+   "line": 28,
+   "t": 396.55,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "太背背大包",
+   "new": "太背，背大包",
+   "level": "H",
+   "evidence": "07:21 重复字，断句",
+   "line": 31,
+   "t": 441.23,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "景色方也得要翻翻过山",
+   "new": "景色方面也要翻过山",
+   "level": "M",
+   "evidence": "07:21 多字/漏字",
+   "line": 31,
+   "t": 441.23,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "近向东",
+   "new": "径直向东",
+   "level": "M",
+   "evidence": "07:35 同音误写",
+   "line": 32,
+   "t": 455.99,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "红柳公园",
+   "new": "红柳河公园",
+   "level": "M",
+   "evidence": "07:35 漏字，应为红柳河公园",
+   "line": 32,
+   "t": 455.99,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "一场这个古道",
+   "new": "一趟这个古道",
+   "level": "H",
+   "evidence": "07:35 同音误写",
+   "line": 32,
+   "t": 455.99,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "科水主人意彩线不得已要我自己打死",
+   "new": "",
+   "level": "L",
+   "evidence": "07:53 整句不通，疑为ASR垃圾，需画面确认",
+   "line": 33,
+   "t": 473.79,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "五彩城",
+   "new": "五彩城",
+   "level": "L",
+   "evidence": "07:53 疑为五彩湾/五彩城，拿不准",
+   "line": 33,
+   "t": 473.79,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "S101",
+   "new": "S101",
+   "level": "L",
+   "evidence": "08:07 公路编号存疑",
+   "line": 34,
+   "t": 487.65,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "限七度以下通行",
+   "new": "限七座以下通行",
+   "level": "M",
+   "evidence": "08:22 同音误写，应为七座",
+   "line": 35,
+   "t": 502.94,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "卫生态",
+   "new": "卫生态",
+   "level": "L",
+   "evidence": "08:22 疑为卫生设施/生态，拿不准",
+   "line": 35,
+   "t": 502.94,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "中加马门溪龙",
+   "new": "中加马门溪龙",
+   "level": "L",
+   "evidence": "08:54 疑为镇馆之宝马门溪龙，拿不准",
+   "line": 37,
+   "t": 534.63,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "西龙化石",
+   "new": "恐龙化石",
+   "level": "M",
+   "evidence": "08:54 同音误写",
+   "line": 37,
+   "t": 534.63,
+   "valid": true
+  }
+ ]
+}

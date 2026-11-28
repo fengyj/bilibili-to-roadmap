@@ -1,0 +1,419 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "烧人精品团",
+   "new": "12人精品团",
+   "level": "H",
+   "evidence": "00:00 烧录字幕作12人精品团",
+   "line": 1,
+   "t": 0.11,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "满烧名成人风团",
+   "new": "满12名成人封团",
+   "level": "H",
+   "evidence": "00:00 烧录字幕作满2名成人封团，语音近音误写",
+   "line": 1,
+   "t": 0.11,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "悬术",
+   "new": "悬塑",
+   "level": "H",
+   "evidence": "00:30 与彩塑壁画并列，烧录字幕作悬塑",
+   "line": 3,
+   "t": 30.81,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "哪个送",
+   "new": "哪个宋",
+   "level": "H",
+   "evidence": "00:30 与唐代/明清并列，指宋代",
+   "line": 3,
+   "t": 30.81,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "靖北部",
+   "new": "晋北部",
+   "level": "H",
+   "evidence": "01:04 山西简称晋，烧录字幕作晋北部",
+   "line": 5,
+   "t": 64.05,
+   "valid": false,
+   "reject_reason": "old 不在字幕里"
+  },
+  {
+   "op": "replace",
+   "old": "看不景合",
+   "new": "看不明白",
+   "level": "M",
+   "evidence": "01:20 上下文为看不明白，语音近音误写",
+   "line": 6,
+   "t": 80.82,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "清贤街",
+   "new": "亲贤街",
+   "level": "H",
+   "evidence": "01:35 太原亲贤街，烧录字幕作亲贤街",
+   "line": 7,
+   "t": 95.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "唐叔鱼",
+   "new": "唐叔虞",
+   "level": "H",
+   "evidence": "01:35 晋国开国诸侯唐叔虞",
+   "line": 7,
+   "t": 95.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "县殿",
+   "new": "献殿",
+   "level": "H",
+   "evidence": "02:06 晋祠三宝之一献殿",
+   "line": 9,
+   "t": 126.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "鱼早飞娘",
+   "new": "鱼沼飞梁",
+   "level": "H",
+   "evidence": "02:06 晋祠三宝之一鱼沼飞梁",
+   "line": 9,
+   "t": 126.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "南老泉",
+   "new": "难老泉",
+   "level": "H",
+   "evidence": "02:06 晋祠三绝之一难老泉",
+   "line": 9,
+   "t": 126.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "泥宿彩绘",
+   "new": "泥塑彩绘",
+   "level": "H",
+   "evidence": "02:06 晋祠三绝为泥塑彩绘人像",
+   "line": 9,
+   "t": 126.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "陕电博",
+   "new": "陕历博",
+   "level": "H",
+   "evidence": "02:06 陕西历史博物馆简称陕历博",
+   "line": 9,
+   "t": 126.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "介于唐",
+   "new": "建于唐",
+   "level": "H",
+   "evidence": "02:40 烧录字幕作建于唐宣宗857年",
+   "line": 11,
+   "t": 160.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "福光寺",
+   "new": "佛光寺",
+   "level": "H",
+   "evidence": "02:56 五台山佛光寺",
+   "line": 12,
+   "t": 176.45,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "木古建筑",
+   "new": "木构建筑",
+   "level": "H",
+   "evidence": "02:56 唐代木构建筑",
+   "line": 12,
+   "t": 176.45,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四觉",
+   "new": "四绝",
+   "level": "H",
+   "evidence": "02:56 佛光寺有四绝",
+   "line": 12,
+   "t": 176.45,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "奇迹",
+   "new": "题记",
+   "level": "H",
+   "evidence": "02:56 唐代题记，与建筑雕塑壁画并列",
+   "line": 12,
+   "t": 176.45,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "福光寺",
+   "new": "佛光寺",
+   "level": "H",
+   "evidence": "03:13 同上，佛光寺",
+   "line": 13,
+   "t": 193.39,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "盏明灯禅星居",
+   "new": "一盏明灯禅心居",
+   "level": "M",
+   "evidence": "03:33 酒店名，烧录字幕作盏明灯禅星居，疑为禅心居",
+   "line": 15,
+   "t": 213.75,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "操经室",
+   "new": "抄经室",
+   "level": "H",
+   "evidence": "03:49 上下文为抄心经",
+   "line": 16,
+   "t": 229.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "百魏",
+   "new": "北魏",
+   "level": "H",
+   "evidence": "04:49 悬空寺始建于北魏",
+   "line": 20,
+   "t": 289.52,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "杰筑",
+   "new": "杰作",
+   "level": "M",
+   "evidence": "04:49 基建狂魔的杰作",
+   "line": 20,
+   "t": 289.52,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "幕后建筑",
+   "new": "木构建筑",
+   "level": "H",
+   "evidence": "05:05 指悬空寺木构建筑",
+   "line": 21,
+   "t": 305.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "建国蒲影",
+   "new": "建国璞隐",
+   "level": "M",
+   "evidence": "05:19 大同建国璞隐酒店",
+   "line": 22,
+   "t": 319.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "抄家一批",
+   "new": "超级IP",
+   "level": "H",
+   "evidence": "05:35 上下文为超级IP云冈石窟",
+   "line": 23,
+   "t": 335.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "云冈市",
+   "new": "云冈石窟",
+   "level": "H",
+   "evidence": "05:35 云冈石窟四大石窟之一",
+   "line": 23,
+   "t": 335.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "太武帝灭佛寺件",
+   "new": "太武帝灭佛事件",
+   "level": "H",
+   "evidence": "05:35 北魏太武帝灭佛事件",
+   "line": 23,
+   "t": 335.05,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "云冈寺",
+   "new": "云冈石窟",
+   "level": "H",
+   "evidence": "05:51 上下文均指云冈石窟",
+   "line": 24,
+   "t": 351.37,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "华岩寺",
+   "new": "华严寺",
+   "level": "H",
+   "evidence": "06:06 大同华严寺",
+   "line": 25,
+   "t": 366.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "古剑",
+   "new": "古建",
+   "level": "H",
+   "evidence": "06:06 与彩塑壁画并列，指古建",
+   "line": 25,
+   "t": 366.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "路使菩萨",
+   "new": "露齿菩萨",
+   "level": "M",
+   "evidence": "06:23 华严寺薄伽教藏殿露齿菩萨，被誉东方维纳斯",
+   "line": 26,
+   "t": 383.5,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "正正夺誉",
+   "new": "郑振铎誉",
+   "level": "M",
+   "evidence": "06:23 郑振铎赞誉露齿菩萨为东方维纳斯",
+   "line": 26,
+   "t": 383.5,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "来都来得行",
+   "new": "来都来了型",
+   "level": "M",
+   "evidence": "06:38 口语来都来了型景点",
+   "line": 27,
+   "t": 398.4,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "造壁",
+   "new": "照壁",
+   "level": "H",
+   "evidence": "06:38 明代王府前照壁",
+   "line": 27,
+   "t": 398.4,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "华岩寺",
+   "new": "华严寺",
+   "level": "H",
+   "evidence": "06:54 大同华严寺",
+   "line": 28,
+   "t": 414.04,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "拆真见甲",
+   "new": "拆真建假",
+   "level": "H",
+   "evidence": "07:15 批评大同拆真建假",
+   "line": 29,
+   "t": 435.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "名长城",
+   "new": "明长城",
+   "level": "H",
+   "evidence": "07:15 广武明长城",
+   "line": 29,
+   "t": 435.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "天下九寨",
+   "new": "天下九塞",
+   "level": "H",
+   "evidence": "08:15 天下九塞雁门为首",
+   "line": 33,
+   "t": 495.18,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "一为雁门关半步",
+   "new": "一夫雁门关半步",
+   "level": "M",
+   "evidence": "08:15 疑为一夫当关之意",
+   "line": 33,
+   "t": 495.18,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "满少名成人凤团",
+   "new": "满12名成人封团",
+   "level": "H",
+   "evidence": "08:47 烧录字幕作满2名成人封团",
+   "line": 35,
+   "t": 527.4,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  }
+ ]
+}

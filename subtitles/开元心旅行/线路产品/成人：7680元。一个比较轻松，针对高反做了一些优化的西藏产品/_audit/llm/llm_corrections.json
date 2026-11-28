@@ -1,0 +1,569 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "满烧名",
+   "new": "满12名",
+   "level": "H",
+   "evidence": "00:00 烧录字幕作满12名成人封团",
+   "line": 1,
+   "t": 0.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "疯团",
+   "new": "封团",
+   "level": "H",
+   "evidence": "00:00 烧录字幕作封团",
+   "line": 1,
+   "t": 0.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "结合日期",
+   "new": "集合日期",
+   "level": "H",
+   "evidence": "00:00 烧录字幕作集合日期",
+   "line": 1,
+   "t": 0.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "走肝心脏",
+   "new": "走甘青藏",
+   "level": "H",
+   "evidence": "00:14 烧录字幕作走甘青藏",
+   "line": 2,
+   "t": 14.91,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "身体技能",
+   "new": "身体机能",
+   "level": "H",
+   "evidence": "00:29 烧录字幕作身体机能",
+   "line": 3,
+   "t": 29.43,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "携程四转",
+   "new": "携程四钻",
+   "level": "M",
+   "evidence": "01:14 酒店钻级，后文四转同误",
+   "line": 6,
+   "t": 74.8,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "南欧尚品",
+   "new": "兰欧尚品",
+   "level": "H",
+   "evidence": "01:14 烧录字幕作兰欧尚品酒店",
+   "line": 6,
+   "t": 74.8,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "供养房",
+   "new": "供氧房",
+   "level": "H",
+   "evidence": "01:30 烧录字幕作供养房但语义为供氧",
+   "line": 7,
+   "t": 90.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "湘菜",
+   "new": "香菜",
+   "level": "H",
+   "evidence": "01:30 烧录字幕作香菜，指设计者昵称",
+   "line": 7,
+   "t": 90.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "灵芝",
+   "new": "林芝",
+   "level": "H",
+   "evidence": "01:30 地名林芝",
+   "line": 7,
+   "t": 90.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "新程",
+   "new": "行程",
+   "level": "H",
+   "evidence": "02:01 上下文为行程",
+   "line": 9,
+   "t": 121.31,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "顶加一批",
+   "new": "顶咖一级",
+   "level": "M",
+   "evidence": "02:32 疑为顶级之意，烧录字幕作顶尖",
+   "line": 11,
+   "t": 152.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "亚都",
+   "new": "亚朵",
+   "level": "H",
+   "evidence": "02:56 酒店品牌亚朵",
+   "line": 13,
+   "t": 176.18,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "携程自转",
+   "new": "携程四钻",
+   "level": "H",
+   "evidence": "03:10 钻级误写",
+   "line": 14,
+   "t": 190.44,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "灵芝",
+   "new": "林芝",
+   "level": "H",
+   "evidence": "03:10 地名林芝",
+   "line": 14,
+   "t": 190.44,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "灵芝",
+   "new": "林芝",
+   "level": "H",
+   "evidence": "03:24 地名林芝",
+   "line": 15,
+   "t": 204.96,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "本日神山",
+   "new": "苯日神山",
+   "level": "H",
+   "evidence": "03:40 林芝苯教神山标准写法",
+   "line": 16,
+   "t": 220.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "本日景区",
+   "new": "苯日景区",
+   "level": "H",
+   "evidence": "03:40 同上",
+   "line": 16,
+   "t": 220.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "本教",
+   "new": "苯教",
+   "level": "H",
+   "evidence": "03:40 宗教名苯教",
+   "line": 16,
+   "t": 220.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "南加巴瓦",
+   "new": "南迦巴瓦",
+   "level": "H",
+   "evidence": "04:42 南迦巴瓦峰",
+   "line": 20,
+   "t": 282.88,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三渔景观景民宿",
+   "new": "三渔景景观民宿",
+   "level": "L",
+   "evidence": "05:05 民宿名不确定",
+   "line": 22,
+   "t": 305.3,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "携程山圈",
+   "new": "携程三钻",
+   "level": "M",
+   "evidence": "05:05 钻级误写",
+   "line": 22,
+   "t": 305.3,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "南加巴瓦",
+   "new": "南迦巴瓦",
+   "level": "H",
+   "evidence": "05:05 南迦巴瓦峰",
+   "line": 22,
+   "t": 305.3,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "南嘉八瓦",
+   "new": "南迦巴瓦",
+   "level": "H",
+   "evidence": "05:22 南迦巴瓦峰",
+   "line": 23,
+   "t": 322.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "湘菜",
+   "new": "香菜",
+   "level": "H",
+   "evidence": "05:37 设计者昵称",
+   "line": 24,
+   "t": 337.52,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "必达卡",
+   "new": "必打卡",
+   "level": "H",
+   "evidence": "05:52 打卡误写",
+   "line": 25,
+   "t": 352.35,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "吉巴村",
+   "new": "结巴村",
+   "level": "H",
+   "evidence": "06:07 巴松措结巴村",
+   "line": 26,
+   "t": 367.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "干橘叫",
+   "new": "干脆叫",
+   "level": "M",
+   "evidence": "06:22 口语干脆叫",
+   "line": 27,
+   "t": 382.45,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "新座",
+   "new": "新措",
+   "level": "H",
+   "evidence": "06:22 湖名新措",
+   "line": 27,
+   "t": 382.45,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "先似小车",
+   "new": "先换小车",
+   "level": "H",
+   "evidence": "06:38 换小车进入",
+   "line": 28,
+   "t": 398.35,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "错边",
+   "new": "措边",
+   "level": "H",
+   "evidence": "06:53 湖写作措",
+   "line": 29,
+   "t": 413.43,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "斜程三段",
+   "new": "携程三钻",
+   "level": "M",
+   "evidence": "06:53 钻级误写",
+   "line": 29,
+   "t": 413.43,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "后贵",
+   "new": "后贵",
+   "level": "L",
+   "evidence": "06:53 疑为后贵/后柜，不确定",
+   "line": 29,
+   "t": 413.43,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "嘎米拉山口",
+   "new": "加若拉山口",
+   "level": "L",
+   "evidence": "07:23 羊湖观景山口名不确定",
+   "line": 31,
+   "t": 443.08,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "三大胜湖",
+   "new": "三大圣湖",
+   "level": "H",
+   "evidence": "07:39 圣湖误写",
+   "line": 32,
+   "t": 459.12,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "洋湖",
+   "new": "羊湖",
+   "level": "H",
+   "evidence": "07:39 羊卓雍措简称羊湖",
+   "line": 32,
+   "t": 459.12,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "一进常",
+   "new": "一进藏",
+   "level": "H",
+   "evidence": "07:54 进藏误写",
+   "line": 33,
+   "t": 474.46,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "南约",
+   "new": "难约",
+   "level": "H",
+   "evidence": "08:08 难约误写",
+   "line": 34,
+   "t": 488.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "展客",
+   "new": "散客",
+   "level": "H",
+   "evidence": "08:25 散客误写",
+   "line": 35,
+   "t": 505.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "故宫",
+   "new": "布宫",
+   "level": "H",
+   "evidence": "08:25 布达拉宫简称布宫",
+   "line": 35,
+   "t": 505.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "不公",
+   "new": "布宫",
+   "level": "H",
+   "evidence": "08:56 布达拉宫简称布宫",
+   "line": 37,
+   "t": 536.0,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "故宫",
+   "new": "布宫",
+   "level": "H",
+   "evidence": "09:09 布达拉宫简称布宫",
+   "line": 38,
+   "t": 549.84,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "现灵手巧",
+   "new": "心灵手巧",
+   "level": "H",
+   "evidence": "09:25 成语心灵手巧",
+   "line": 39,
+   "t": 565.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "天工加物",
+   "new": "天工造物",
+   "level": "M",
+   "evidence": "09:25 成语天工造物",
+   "line": 39,
+   "t": 565.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "好字藏种",
+   "new": "好字藏种",
+   "level": "L",
+   "evidence": "09:25 语义不明，不确定",
+   "line": 39,
+   "t": 565.98,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "出完以后",
+   "new": "搓完以后",
+   "level": "H",
+   "evidence": "09:25 上下文搓藏香",
+   "line": 39,
+   "t": 565.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "非逛不可",
+   "new": "非逛不可",
+   "level": "L",
+   "evidence": "09:25 疑为非逛不可/非去不可",
+   "line": 39,
+   "t": 565.98,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "景点盛",
+   "new": "景点胜",
+   "level": "M",
+   "evidence": "09:25 胜似景点",
+   "line": 39,
+   "t": 565.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "出篇",
+   "new": "出片",
+   "level": "H",
+   "evidence": "09:25 拍照出片",
+   "line": 39,
+   "t": 565.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "又喝贵",
+   "new": "又很贵",
+   "level": "H",
+   "evidence": "09:40 很贵误写",
+   "line": 40,
+   "t": 580.88,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "刚进账",
+   "new": "刚进藏",
+   "level": "H",
+   "evidence": "10:03 进藏误写",
+   "line": 41,
+   "t": 603.41,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三转",
+   "new": "三钻",
+   "level": "H",
+   "evidence": "10:19 钻级误写",
+   "line": 42,
+   "t": 619.29,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四转",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "10:19 钻级误写",
+   "line": 42,
+   "t": 619.29,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "洋湖绿盾",
+   "new": "羊湖绿盾",
+   "level": "H",
+   "evidence": "10:32 羊湖误写",
+   "line": 43,
+   "t": 632.97,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "墨脱石锅机",
+   "new": "鲁朗石锅鸡",
+   "level": "H",
+   "evidence": "10:32 鲁朗石锅鸡",
+   "line": 43,
+   "t": 632.97,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "结合日期",
+   "new": "集合日期",
+   "level": "H",
+   "evidence": "10:32 集合日期",
+   "line": 43,
+   "t": 632.97,
+   "valid": true
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "筛景区",
+   "new": "4A景区",
+   "level": "M",
+   "evidence": "00:43 上下文讲门票12元，疑为4A景区",
+   "line": 4,
+   "t": 43.07,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "桑科草原",
+   "new": "桑科草原",
+   "level": "L",
+   "evidence": "00:43 上下文在兰州，桑科草原在甘南，疑为其他草原名",
+   "line": 4,
+   "t": 43.07,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "吐鲁沟",
+   "new": "吐鲁沟",
+   "level": "L",
+   "evidence": "01:27 与烧录字幕一致，保留",
+   "line": 7,
+   "t": 87.35,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "近是",
+   "new": "进士",
+   "level": "M",
+   "evidence": "03:56 明代进士改良水车，疑为进士",
+   "line": 16,
+   "t": 236.23,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "发青",
+   "new": "发青",
+   "level": "L",
+   "evidence": "05:06 疑为发团/发青甘线，语义不清",
+   "line": 21,
+   "t": 306.44,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "宁",
+   "new": "临",
+   "level": "H",
+   "evidence": "05:06 下文讲临夏，此处应为临夏",
+   "line": 21,
+   "t": 306.44,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "严国峡",
+   "new": "炳灵峡",
+   "level": "M",
+   "evidence": "05:53 黄河三峡为炳灵峡、刘家峡、寺沟峡，疑为寺沟峡",
+   "line": 24,
+   "t": 353.69,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "青山县",
+   "new": "渭源县",
+   "level": "M",
+   "evidence": "06:08 渭河源在渭源县，疑为渭源县",
+   "line": 25,
+   "t": 368.93,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "童教",
+   "new": "道教",
+   "level": "M",
+   "evidence": "07:59 崆峒派为道教，疑为道教",
+   "line": 32,
+   "t": 479.46,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "文明",
+   "new": "闻名",
+   "level": "H",
+   "evidence": "07:59 见面不如闻名，成语",
+   "line": 32,
+   "t": 479.46,
+   "valid": true
+  }
+ ]
+}

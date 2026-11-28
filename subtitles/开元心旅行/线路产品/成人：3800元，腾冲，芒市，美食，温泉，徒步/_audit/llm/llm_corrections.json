@@ -1,0 +1,381 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "骚人",
+   "new": "小团",
+   "level": "M",
+   "evidence": "00:00 上下文为精品团，疑为小团",
+   "line": 1,
+   "t": 0.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "干净文坑",
+   "new": "干净无坑",
+   "level": "H",
+   "evidence": "00:00 烧录字幕作干净无坑",
+   "line": 1,
+   "t": 0.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "花质不断四十寸",
+   "new": "花质不断",
+   "level": "L",
+   "evidence": "00:13 后半句不通，疑为听错",
+   "line": 2,
+   "t": 13.59,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "新城青城街攻略",
+   "new": "行程即攻略",
+   "level": "H",
+   "evidence": "00:29 烧录字幕作行程即攻略",
+   "line": 3,
+   "t": 29.21,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "宝山",
+   "new": "保山",
+   "level": "H",
+   "evidence": "00:43 标准写法保山",
+   "line": 4,
+   "t": 43.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四转",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "00:43 携程四钻酒店",
+   "line": 4,
+   "t": 43.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "年住四晚",
+   "new": "连住四晚",
+   "level": "H",
+   "evidence": "00:59 烧录字幕作连住四晚",
+   "line": 5,
+   "t": 59.43,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "形成",
+   "new": "行程",
+   "level": "H",
+   "evidence": "01:05 上下文为行程",
+   "line": 6,
+   "t": 65.96,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "建婉",
+   "new": "温婉",
+   "level": "H",
+   "evidence": "01:05 江南的温婉",
+   "line": 6,
+   "t": 65.96,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "国宝单位",
+   "new": "国保单位",
+   "level": "H",
+   "evidence": "01:20 烧录字幕作国保单位",
+   "line": 7,
+   "t": 80.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "君子",
+   "new": "菌子",
+   "level": "H",
+   "evidence": "01:34 上下文为菌子火锅",
+   "line": 8,
+   "t": 94.7,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "滇西康战纪念馆",
+   "new": "滇西抗战纪念馆",
+   "level": "H",
+   "evidence": "01:49 标准景点名",
+   "line": 9,
+   "t": 109.18,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "洛成",
+   "new": "落成",
+   "level": "H",
+   "evidence": "01:49 1945年落成",
+   "line": 9,
+   "t": 109.18,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "国宝单位",
+   "new": "国保单位",
+   "level": "H",
+   "evidence": "02:09 烧录字幕作国保单位",
+   "line": 10,
+   "t": 129.12,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "高级贡山",
+   "new": "高黎贡山",
+   "level": "H",
+   "evidence": "02:39 标准写法高黎贡山",
+   "line": 12,
+   "t": 159.9,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "上云古镇",
+   "new": "尚云古镇",
+   "level": "L",
+   "evidence": "03:11 疑为地名，拿不准",
+   "line": 14,
+   "t": 191.37,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "风吹八粑",
+   "new": "风吹粑粑",
+   "level": "M",
+   "evidence": "03:42 腾冲特色小吃风吹粑粑",
+   "line": 16,
+   "t": 222.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "送金山",
+   "new": "送进山",
+   "level": "M",
+   "evidence": "03:42 从小路送进山",
+   "line": 16,
+   "t": 222.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "野霸薅茶",
+   "new": "野坝蒿茶",
+   "level": "M",
+   "evidence": "04:00 疑为野坝蒿茶",
+   "line": 17,
+   "t": 240.75,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "当今",
+   "new": "当地",
+   "level": "M",
+   "evidence": "04:00 当地山里的一种草药",
+   "line": 17,
+   "t": 240.75,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "中山",
+   "new": "中午",
+   "level": "M",
+   "evidence": "04:00 中午以后即下半段",
+   "line": 17,
+   "t": 240.75,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "玉谷森林温泉",
+   "new": "浴谷森林温泉",
+   "level": "M",
+   "evidence": "05:03 热海浴谷温泉",
+   "line": 21,
+   "t": 303.07,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "牛磺",
+   "new": "硫磺",
+   "level": "H",
+   "evidence": "05:03 硫磺含量",
+   "line": 21,
+   "t": 303.07,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "斯莫拉瓦族村",
+   "new": "司莫拉佤族村",
+   "level": "H",
+   "evidence": "05:17 标准景点名司莫拉佤族村",
+   "line": 22,
+   "t": 317.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "独树森林",
+   "new": "独树成林",
+   "level": "H",
+   "evidence": "05:56 标准景观名独树成林",
+   "line": 25,
+   "t": 356.88,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "七生根",
+   "new": "气生根",
+   "level": "H",
+   "evidence": "05:56 榕树气生根",
+   "line": 25,
+   "t": 356.88,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "玛巴拉稀珍奇园",
+   "new": "勐巴娜西珍奇园",
+   "level": "H",
+   "evidence": "06:15 标准景点名勐巴娜西珍奇园",
+   "line": 26,
+   "t": 375.08,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "银塔和大金塔",
+   "new": "银塔和大金塔",
+   "level": "L",
+   "evidence": "06:28 芒市地标为勐焕大金塔，此处存疑",
+   "line": 27,
+   "t": 388.69,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "博悦会社酒店",
+   "new": "博悦汇舍酒店",
+   "level": "L",
+   "evidence": "07:14 疑为酒店名，拿不准",
+   "line": 30,
+   "t": 434.72,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四转",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "07:14 携程四钻酒店",
+   "line": 30,
+   "t": 434.72,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "滇西康山纪念馆",
+   "new": "滇西抗战纪念馆",
+   "level": "H",
+   "evidence": "07:30 标准景点名",
+   "line": 31,
+   "t": 450.72,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "国沙墓园",
+   "new": "国殇墓园",
+   "level": "H",
+   "evidence": "07:30 标准景点名",
+   "line": 31,
+   "t": 450.72,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "高级工山",
+   "new": "高黎贡山",
+   "level": "H",
+   "evidence": "07:30 标准写法高黎贡山",
+   "line": 31,
+   "t": 450.72,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "独树丛林",
+   "new": "独树成林",
+   "level": "H",
+   "evidence": "07:30 标准景观名",
+   "line": 31,
+   "t": 450.72,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "蒙巴拉稀真奇园",
+   "new": "勐巴娜西珍奇园",
+   "level": "H",
+   "evidence": "07:30 标准景点名",
+   "line": 31,
+   "t": 450.72,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "四段",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "07:55 全程都是四钻酒店",
+   "line": 32,
+   "t": 475.59,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "君子火锅",
+   "new": "菌子火锅",
+   "level": "H",
+   "evidence": "07:55 上下文为菌子火锅",
+   "line": 32,
+   "t": 475.59,
+   "valid": true
+  }
+ ]
+}

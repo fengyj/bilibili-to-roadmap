@@ -1,0 +1,9 @@
+{"rule": "time", "from": "九点", "to": "9点"}
+{"rule": "time", "from": "十三点", "to": "13点"}
+{"rule": "hundred", "from": "一百", "to": "100"}
+{"rule": "approx_duo", "from": "一万一千多", "to": "11000多"}
+{"rule": "approx_duo", "from": "千几", "to": "1000几"}
+{"rule": "hundred", "from": "一百", "to": "100"}
+{"rule": "big", "from": "三千四", "to": "3400"}
+{"rule": "big", "from": "两千四", "to": "2400"}
+{"rule": "hundred", "from": "一百", "to": "100"}

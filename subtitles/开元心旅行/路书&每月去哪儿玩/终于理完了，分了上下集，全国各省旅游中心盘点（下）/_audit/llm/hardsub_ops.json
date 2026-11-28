@@ -1,0 +1,44 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 4,
+   "t": 43.44,
+   "old": "常驻",
+   "new": "长住",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@44s「暖和的都想长住在里面」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 29,
+   "t": 415.37,
+   "old": "的",
+   "new": "得",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@416s「传承得要更好更强」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 32,
+   "t": 454.37,
+   "old": "是经",
+   "new": "氏鲸",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@459s「那个干饭鲸布氏鲸的捕食场」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 42,
+   "t": 598.24,
+   "old": "的",
+   "new": "地",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@598s「更不是用匆匆地走个2-3个小时来定义」"
+  }
+ ]
+}

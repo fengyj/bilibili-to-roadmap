@@ -1,0 +1,6 @@
+{"op": "replace-row-span", "line": 77, "t": 562.43, "old": "三阶区平面", "new": "三级夷平面", "level": "H", "valid": true, "evidence": "C｜全片用法：三级夷平面×2 / 三阶区平面×1", "applied_at": 77, "occurrences": 1}
+{"op": "replace-row-span", "line": 129, "t": 949.34, "old": "支架", "new": "自驾", "level": "H", "valid": true, "evidence": "A｜全片用法：自驾×21 / 支架×1", "applied_at": 129, "occurrences": 1}
+{"op": "replace-row-span", "line": 132, "t": 972.02, "old": "三七七平面", "new": "三级夷平面", "level": "H", "valid": true, "evidence": "A｜全片用法：三级夷平面×2 / 三七七平面×1", "applied_at": 132, "occurrences": 1}
+{"op": "replace-row-span", "line": 150, "t": 1114.58, "old": "哈萨克家纺", "new": "哈萨克家访", "level": "M", "valid": true, "evidence": "A｜语义不通（A，conf 0.90）", "applied_at": 150, "occurrences": 1}
+{"op": "replace-row-span", "line": 229, "t": 1634.89, "old": "穷库什台", "new": "琼库什台", "level": "H", "valid": true, "evidence": "C｜全片用法：琼库什台×14 / 穷库什台×1", "applied_at": 229, "occurrences": 1}
+{"op": "replace-row-span", "line": 153, "t": 1137.68, "old": "报萨克", "new": "哈萨克", "level": "H", "valid": true, "evidence": "C｜全片用法：哈萨克×4 / 报萨克×1", "applied_at": 153, "occurrences": 1}

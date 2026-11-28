@@ -1,0 +1,54 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 12,
+   "t": 135.2,
+   "old": "行程",
+   "new": "形成",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@135s「第二天我们去本次形成的第一站」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 17,
+   "t": 208.79,
+   "old": "坐",
+   "new": "做",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@224s「上山做的雪地摩托」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 19,
+   "t": 241.31,
+   "old": "的",
+   "new": "得",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@248s「这3年干旅游得衰老10年」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 22,
+   "t": 286.66,
+   "old": "箱避寒",
+   "new": "乡必含",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@300s「都不是雪乡必含的项目」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 28,
+   "t": 383.54,
+   "old": "他",
+   "new": "它",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@395s「提前都给它堵上」"
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 2,
+   "t": 14.95,
+   "old": "他",
+   "new": "它",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@20s「其它都是免费」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 6,
+   "t": 75.74,
+   "old": "得",
+   "new": "的",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@81s「和有一些城市搞的古城古镇古村」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 26,
+   "t": 384.31,
+   "old": "分",
+   "new": "份",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@384s「文化上的份量不必多言清净寺」"
+  }
+ ]
+}

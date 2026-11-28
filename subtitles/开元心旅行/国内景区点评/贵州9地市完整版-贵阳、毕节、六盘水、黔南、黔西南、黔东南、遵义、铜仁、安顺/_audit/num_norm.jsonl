@@ -1,0 +1,14 @@
+{"rule": "approx2", "from": "八九", "to": "8-9"}
+{"rule": "hundred", "from": "八百", "to": "800"}
+{"rule": "big", "from": "两千", "to": "2000"}
+{"rule": "big", "from": "两万", "to": "20000"}
+{"rule": "time", "from": "十点", "to": "10点"}
+{"rule": "approx2", "from": "七八", "to": "7-8"}
+{"rule": "big", "from": "三千一", "to": "3100"}
+{"rule": "hundred", "from": "六百", "to": "600"}
+{"rule": "year", "from": "二零二零年", "to": "2020年"}
+{"rule": "approx2", "from": "六七", "to": "6-7"}
+{"rule": "year", "from": "二零一二年", "to": "2012年"}
+{"rule": "hundred", "from": "二百五十七", "to": "257"}
+{"rule": "year", "from": "二零一五年", "to": "2015年"}
+{"rule": "big", "from": "八万", "to": "80000"}

@@ -1,0 +1,13 @@
+{"op": "replace-row-span", "line": 2, "t": 14.55, "old": "模实实用性", "new": "模块实用性", "level": "H", "valid": true, "evidence": "D｜hardsub@14s「就不涉及了比如推荐合适的酒店这个合适的定义其实差别蛮大的」", "applied_at": 2, "occurrences": 1}
+{"op": "replace-row-span", "line": 17, "t": 235.99, "old": "平均分泌起来", "new": "平均分配起来", "level": "M", "valid": true, "evidence": "A｜语义不通（A，conf 0.90）", "applied_at": 17, "occurrences": 1}
+{"op": "replace-row-span", "line": 17, "t": 235.99, "old": "女人就喜欢", "new": "有人就喜欢", "level": "H", "valid": true, "evidence": "A｜hardsub@235s「大柴了这是一个县一级的行政区它离德令哈也是200公里左右」", "applied_at": 17, "occurrences": 1}
+{"op": "replace-row-span", "line": 26, "t": 367.74, "old": "张掖利器", "new": "张掖那期", "level": "H", "valid": true, "evidence": "D｜hardsub@367s「介绍完了结合住宿地点的选择比如去不去榆林去不去看冰沟丹霞」", "applied_at": 26, "occurrences": 1}
+{"op": "replace-row-span", "line": 28, "t": 398.8, "old": "必达卡", "new": "必打卡", "level": "H", "valid": true, "evidence": "D｜hardsub@398s「回倒一点尔寺卡盐湖接南八仙魔鬼城这个是非常壮观的雅丹地貌」；全片用法：必打卡×2 / 必达卡×1", "applied_at": 28, "occurrences": 1}
+{"op": "replace-row-span", "line": 29, "t": 413.24, "old": "雅江地貌", "new": "雅丹地貌", "level": "H", "valid": true, "evidence": "C｜hardsub@413s「八仙东台吉乃尔广尔寺平盐湖这里还有独一份的水上雅丹乌素特」", "applied_at": 29, "occurrences": 1}
+{"op": "replace-row-span", "line": 31, "t": 443.48, "old": "渔卡", "new": "鱼卡", "level": "H", "valid": true, "evidence": "C｜hardsub@443s「盐湖能够看到一些当年石油基地的遗址网红打卡点黑独山也在这」", "applied_at": 31, "occurrences": 1}
+{"op": "replace-row-span", "line": 36, "t": 522.55, "old": "乐山那区", "new": "乐山那期", "level": "H", "valid": true, "evidence": "D｜hardsub@522s「欢玩硬派越野的人里面有一段几公里的涉水路常规旅游角度来说」", "applied_at": 36, "occurrences": 1}
+{"op": "replace-row-span", "line": 41, "t": 598.64, "old": "君威", "new": "武威", "level": "H", "valid": true, "evidence": "C｜hardsub@598s「为主雷台汉墓鸠摩罗什寺等等详细的可以参考我武威那期的视频」；全片用法：武威×4 / 君威×1", "applied_at": 41, "occurrences": 1}
+{"op": "replace-row-span", "line": 41, "t": 598.64, "old": "人文景典", "new": "人文景点", "level": "H", "valid": true, "evidence": "A｜hardsub@598s「为主雷台汉墓鸠摩罗什寺等等详细的可以参考我武威那期的视频」", "applied_at": 41, "occurrences": 1}
+{"op": "replace-row-span", "line": 50, "t": 741.41, "old": "有岸边", "new": "有暗冰", "level": "H", "valid": true, "evidence": "A｜hardsub@741s「间段去有一些阴面的路就会有暗冰一般就不去了超大环介绍完了」", "applied_at": 50, "occurrences": 1}
+{"op": "replace-row-span", "line": 54, "t": 800.82, "old": "甘个也是", "new": "这个也是", "level": "H", "valid": true, "evidence": "A｜hardsub@800s「的原因逆时针走呢最大的好处就是堵车的概率小各有各的道理吧」", "applied_at": 54, "occurrences": 1}
+{"op": "replace-row-span", "line": 54, "t": 800.82, "old": "走南最大", "new": "走呢最大", "level": "H", "valid": true, "evidence": "D｜hardsub@800s「的原因逆时针走呢最大的好处就是堵车的概率小各有各的道理吧」", "applied_at": 54, "occurrences": 1}

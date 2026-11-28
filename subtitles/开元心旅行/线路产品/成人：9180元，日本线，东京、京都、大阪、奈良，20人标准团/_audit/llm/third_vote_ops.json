@@ -1,0 +1,16 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "的天首",
+   "new": "的天守",
+   "level": "H",
+   "evidence": "第三票：烧录「的天守」全片 3 次 / ASR「的天首」1 次",
+   "line": 14,
+   "t": 210.13,
+   "valid": true
+  }
+ ],
+ "pairs": 8,
+ "asr_confirmed": 0
+}

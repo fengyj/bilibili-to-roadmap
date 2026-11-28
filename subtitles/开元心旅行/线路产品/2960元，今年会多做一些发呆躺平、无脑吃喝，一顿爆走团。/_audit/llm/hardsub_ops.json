@@ -1,0 +1,24 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 15,
+   "t": 204.57,
+   "old": "轻功",
+   "new": "亲工",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@217s「不过他亲工的菜就太贵了」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 25,
+   "t": 354.76,
+   "old": "他",
+   "new": "它",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@362s「最特色的是它的饮料单」"
+  }
+ ]
+}

@@ -1,0 +1,134 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "而店车费",
+   "new": "酒店车费",
+   "level": "H",
+   "evidence": "00:01 上下文谈住宿与车费差价，烧录字幕作“酒店车费”",
+   "line": 1,
+   "t": 1.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "丽江大米",
+   "new": "丽江大理",
+   "level": "H",
+   "evidence": "00:16 标题与全文均为丽江大理，同音误写",
+   "line": 2,
+   "t": 16.95,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "零付团费",
+   "new": "零负团费",
+   "level": "H",
+   "evidence": "00:47 烧录字幕作“零负团费”，行业术语",
+   "line": 4,
+   "t": 47.57,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "付团费",
+   "new": "负团费",
+   "level": "H",
+   "evidence": "00:47 同上，负团费指倒给钱",
+   "line": 4,
+   "t": 47.57,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "秦境王府",
+   "new": "秦晋王府",
+   "level": "H",
+   "evidence": "01:05 烧录字幕作“秦晋王府”，客栈名",
+   "line": 5,
+   "t": 65.21,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "一水金沙",
+   "new": "丽水金沙",
+   "level": "H",
+   "evidence": "02:23 烧录字幕与后文均作“丽水金沙”，演出名",
+   "line": 12,
+   "t": 143.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "映象丽江",
+   "new": "印象丽江",
+   "level": "H",
+   "evidence": "02:38 前文及烧录字幕作“印象丽江”",
+   "line": 13,
+   "t": 158.8,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "矩镇",
+   "new": "集镇",
+   "level": "H",
+   "evidence": "02:53 烧录字幕作“集镇”，茶马古道集镇",
+   "line": 14,
+   "t": 173.72,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "南诏理想帮",
+   "new": "南诏风情岛",
+   "level": "M",
+   "evidence": "03:20 上下文讲南诏风情岛，疑为同音串词",
+   "line": 16,
+   "t": 200.2,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四转",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "03:53 酒店星级/钻级表述，同音误写",
+   "line": 18,
+   "t": 233.36,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "s湾",
+   "new": "S湾",
+   "level": "H",
+   "evidence": "04:31 洱海骑行S湾，专名写法",
+   "line": 20,
+   "t": 271.97,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "新城设计",
+   "new": "行程设计",
+   "level": "H",
+   "evidence": "05:17 上下文为行程总结，同音误写",
+   "line": 23,
+   "t": 317.2,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "机润",
+   "new": "机票",
+   "level": "H",
+   "evidence": "06:07 “定机票”为常用搭配，同音误写",
+   "line": 26,
+   "t": 367.07,
+   "valid": true
+  }
+ ]
+}

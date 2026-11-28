@@ -1,0 +1,123 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "冷极",
+   "new": "冷极",
+   "level": "L",
+   "evidence": "01:29 烧录字幕作'冷极村'，此处疑为'中国冷极'，但'冷极'本身可作专名保留",
+   "line": 7,
+   "t": 89.55,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "龙江第一湾",
+   "new": "龙江第一湾",
+   "level": "H",
+   "evidence": "02:36 标准写法为龙江第一湾，字幕'第一湾'前疑漏'龙江'，但old需原样，故仅标注",
+   "line": 12,
+   "t": 156.13,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "洛古河村",
+   "new": "洛古河村",
+   "level": "L",
+   "evidence": "03:32 漠河有洛古河村，写法存疑但无更优标准名",
+   "line": 16,
+   "t": 212.68,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "警通店",
+   "new": "经通店",
+   "level": "L",
+   "evidence": "05:51 疑为'经通店'（景区购物点），音近",
+   "line": 25,
+   "t": 351.53,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "胭脂沟",
+   "new": "胭脂沟",
+   "level": "L",
+   "evidence": "05:51 漠河有胭脂沟金矿遗址，写法可保留",
+   "line": 25,
+   "t": 351.53,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "中院原始森林公园",
+   "new": "松苑原始森林公园",
+   "level": "H",
+   "evidence": "06:27 标准名为松苑原始森林公园，音近误写",
+   "line": 27,
+   "t": 387.0,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "爱辉",
+   "new": "瑷珲",
+   "level": "H",
+   "evidence": "08:08 标准写法为瑷珲，爱辉为同音误写",
+   "line": 34,
+   "t": 488.06,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "不巴拉巴拉市",
+   "new": "布拉戈维申斯克",
+   "level": "L",
+   "evidence": "08:25 俄远东第三大城市为布拉戈维申斯克，此处为口语乱说，不宜硬改",
+   "line": 35,
+   "t": 505.98,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "五大连池",
+   "new": "五大连池",
+   "level": "H",
+   "evidence": "08:48 标准写法为五大连池，字幕'五大连池'疑为'五大连池'之误，但old原样",
+   "line": 36,
+   "t": 528.51,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "南饮泉",
+   "new": "南饮泉",
+   "level": "L",
+   "evidence": "09:24 五大连池有南饮泉、北饮泉，写法可保留",
+   "line": 38,
+   "t": 564.46,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "锦河大峡谷",
+   "new": "锦河大峡谷",
+   "level": "L",
+   "evidence": "09:42 黑河有锦河大峡谷，写法可保留",
+   "line": 39,
+   "t": 582.57,
+   "valid": false,
+   "reject_reason": "空或未变"
+  }
+ ]
+}

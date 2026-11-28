@@ -1,0 +1,3 @@
+{"op": "replace-row-span", "line": 1, "t": 0.15, "old": "世界只有三大洲", "new": "世界只有三大州", "level": "M", "valid": true, "evidence": "A｜语义不通（A，conf 0.90）", "applied_at": 1, "occurrences": 1}
+{"op": "replace-row-span", "line": 10, "t": 137.17, "old": "蒙蒙族", "new": "蒙古族", "level": "H", "valid": true, "evidence": "C｜hardsub@137s「尔古提神秘峡谷属和静但是从和静过不去得从隔壁的和硕县过去」", "applied_at": 10, "occurrences": 1}
+{"op": "replace-row-span", "line": 13, "t": 190.35, "old": "武汉的墨兰景区", "new": "武汉的木兰景区", "level": "H", "valid": true, "evidence": "C｜hardsub@190s「打包的每家都可以合法使用5A标识什么木兰山木兰古门清凉寨」", "applied_at": 13, "occurrences": 1}

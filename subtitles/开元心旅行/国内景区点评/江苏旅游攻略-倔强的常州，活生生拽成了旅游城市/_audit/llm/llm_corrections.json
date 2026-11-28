@@ -1,0 +1,337 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "三拉硬拽",
+   "new": "生拉硬拽",
+   "level": "H",
+   "evidence": "00:14 烧录字幕为生拉硬拽，固定成语",
+   "line": 2,
+   "t": 14.11,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "长虹",
+   "new": "常恐",
+   "level": "M",
+   "evidence": "01:21 上下文指中华恐龙园，烧录字幕作常恐",
+   "line": 7,
+   "t": 81.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "烟城",
+   "new": "淹城",
+   "level": "H",
+   "evidence": "02:12 标准写法淹城春秋乐园",
+   "line": 11,
+   "t": 132.82,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "行至",
+   "new": "形制",
+   "level": "H",
+   "evidence": "02:28 三城三河形制，烧录字幕亦作形制",
+   "line": 12,
+   "t": 148.94,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "长征",
+   "new": "常州",
+   "level": "H",
+   "evidence": "02:28 上下文指常州，烧录字幕作常州",
+   "line": 12,
+   "t": 148.94,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "打包平",
+   "new": "打包评",
+   "level": "M",
+   "evidence": "02:59 指打包评价，后文同",
+   "line": 14,
+   "t": 179.56,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "观音巷",
+   "new": "观音像",
+   "level": "M",
+   "evidence": "03:14 寺内观音像，非巷",
+   "line": 15,
+   "t": 194.3,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "浴水温泉",
+   "new": "御水温泉",
+   "level": "H",
+   "evidence": "03:29 标准写法御水温泉",
+   "line": 16,
+   "t": 209.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "查岛",
+   "new": "茶岛",
+   "level": "M",
+   "evidence": "03:44 天目湖有茶岛，与龙兴岛并列",
+   "line": 17,
+   "t": 224.99,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五月第一峰",
+   "new": "吴越第一峰",
+   "level": "H",
+   "evidence": "04:00 南山竹海吴越第一峰",
+   "line": 18,
+   "t": 240.0,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "常州果",
+   "new": "常州人",
+   "level": "M",
+   "evidence": "04:15 你是会整活的，指常州人",
+   "line": 19,
+   "t": 255.84,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "景郊",
+   "new": "景交",
+   "level": "H",
+   "evidence": "04:44 景区交通车，景交",
+   "line": 21,
+   "t": 284.31,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "傲霄",
+   "new": "奥妙",
+   "level": "L",
+   "evidence": "04:44 疑为奥妙，拿不准",
+   "line": 21,
+   "t": 284.31,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "含田半山",
+   "new": "涵田半山",
+   "level": "H",
+   "evidence": "04:44 标准写法涵田半山温泉",
+   "line": 21,
+   "t": 284.31,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "寒田半山",
+   "new": "涵田半山",
+   "level": "H",
+   "evidence": "05:14 同上，涵田半山温泉",
+   "line": 23,
+   "t": 314.17,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "珠海",
+   "new": "竹海",
+   "level": "H",
+   "evidence": "05:14 与湖景对应，指竹海",
+   "line": 23,
+   "t": 314.17,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "常州民宿",
+   "new": "常州民俗",
+   "level": "M",
+   "evidence": "05:58 与吃的喝的逛的并列，指民俗",
+   "line": 26,
+   "t": 358.89,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "地质的地",
+   "new": "地质的地",
+   "level": "L",
+   "evidence": "06:56 疑为地质的塔，拿不准",
+   "line": 30,
+   "t": 416.45,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "清丰公园",
+   "new": "青枫公园",
+   "level": "H",
+   "evidence": "07:27 烧录字幕作青枫公园",
+   "line": 32,
+   "t": 447.85,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "稀水",
+   "new": "稀碎",
+   "level": "M",
+   "evidence": "07:43 保护得稀碎，口语",
+   "line": 33,
+   "t": 463.66,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "申花区",
+   "new": "赏花季",
+   "level": "M",
+   "evidence": "08:34 春秋两季赏花季",
+   "line": 36,
+   "t": 514.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "保盛园",
+   "new": "宝盛园",
+   "level": "H",
+   "evidence": "08:55 茅山宝盛园",
+   "line": 37,
+   "t": 535.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "翠园",
+   "new": "萃园",
+   "level": "H",
+   "evidence": "09:11 烧录字幕作萃园",
+   "line": 38,
+   "t": 551.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "灰园",
+   "new": "徽园",
+   "level": "H",
+   "evidence": "09:11 合肥徽园",
+   "line": 38,
+   "t": 551.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "物体园立林",
+   "new": "五座园林",
+   "level": "L",
+   "evidence": "09:29 疑为五座园林，拿不准",
+   "line": 39,
+   "t": 569.66,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "采县",
+   "new": "采线",
+   "level": "M",
+   "evidence": "09:43 指采线踩点",
+   "line": 40,
+   "t": 583.5,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "兴隆生态林",
+   "new": "新龙生态林",
+   "level": "H",
+   "evidence": "09:43 烧录字幕作新龙生态林",
+   "line": 40,
+   "t": 583.5,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "宝灵禅寺",
+   "new": "宝林禅寺",
+   "level": "M",
+   "evidence": "09:59 常州宝林禅寺",
+   "line": 41,
+   "t": 599.4,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "胶西古镇",
+   "new": "焦溪古镇",
+   "level": "H",
+   "evidence": "10:17 常州焦溪古镇",
+   "line": 42,
+   "t": 617.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "顺山小镇",
+   "new": "舜山小镇",
+   "level": "H",
+   "evidence": "10:31 常州舜山小镇",
+   "line": 43,
+   "t": 631.92,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "纪子书院",
+   "new": "季子书院",
+   "level": "H",
+   "evidence": "10:31 季子书院",
+   "line": 43,
+   "t": 631.92,
+   "valid": false,
+   "reject_reason": "old 不在字幕里"
+  },
+  {
+   "op": "replace",
+   "old": "静园",
+   "new": "近园",
+   "level": "H",
+   "evidence": "10:44 常州近园，近乎园林得名",
+   "line": 44,
+   "t": 644.89,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "近乎园林",
+   "new": "近乎园林",
+   "level": "L",
+   "evidence": "10:44 疑为近园之意，拿不准",
+   "line": 44,
+   "t": 644.89,
+   "valid": false,
+   "reject_reason": "空或未变"
+  }
+ ]
+}

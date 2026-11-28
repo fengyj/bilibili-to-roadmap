@@ -1,0 +1,13 @@
+{"op": "replace-row-span", "line": 4, "t": 48.42, "old": "印尼", "new": "伊犁", "level": "H", "valid": true, "evidence": "C｜hardsub@48s「比较集中的地方正昌吉乌鲁木齐伊犁真遇上就是漫山遍野叶片带」", "applied_at": 4, "occurrences": 1}
+{"op": "replace-row-span", "line": 14, "t": 213.99, "old": "印尼", "new": "伊犁", "level": "H", "valid": true, "evidence": "C｜hardsub@213s「疆的政治军事中心博尔赠拉光拉鸭胀塔城伊犁乌鲁木齐昌喆生鲁」", "applied_at": 14, "occurrences": 1}
+{"op": "replace-row-span", "line": 15, "t": 231.47, "old": "印尼", "new": "伊犁", "level": "H", "valid": true, "evidence": "C｜hardsub@231s「看蓝哇哇的天乌鲁木齐伊犁阿物东尊尔塔拉克拉玛依塔城吐鲁番」", "applied_at": 15, "occurrences": 3}
+{"op": "replace-row-span", "line": 16, "t": 248.13, "old": "印尼", "new": "伊犁", "level": "H", "valid": true, "evidence": "C｜hardsub@248s「就不好看了乌鲁木齐克拉玛依塔城阿物泰伊犁昌吉吐鲁番博尔场」", "applied_at": 16, "occurrences": 1}
+{"op": "replace-row-span", "line": 23, "t": 355.16, "old": "印尼", "new": "伊犁", "level": "H", "valid": true, "evidence": "C｜hardsub@355s「塔现在应该挺火的啊伊犁乌鲁木齐博尔塔拉光拉玛依塔城吐鲁番」", "applied_at": 23, "occurrences": 1}
+{"op": "replace-row-span", "line": 104, "t": 1605.46, "old": "印尼", "new": "伊犁", "level": "H", "valid": true, "evidence": "C｜hardsub@1605s「塔城吐鲁番昌博尔业这个不能算是一个成熟景区博尔塔拉阿勒泰」", "applied_at": 104, "occurrences": 1}
+{"op": "replace-row-span", "line": 7, "t": 101.17, "old": "唐拉拉白女画廊", "new": "唐布拉百里画廊", "level": "H", "valid": true, "evidence": "C｜hardsub@101s「廊是指这段型昌喆乌鲁木齐博尔塔拉克拉玛依塔城吐鲁番阿勒泰」", "applied_at": 7, "occurrences": 1}
+{"op": "replace-row-span", "line": 126, "t": 1881.6, "old": "不到玉明", "new": "不到裕民", "level": "H", "valid": true, "evidence": "C｜hardsub@1881s「鲁番野芍药红花什么的尊尔境拉克拉玛依鲁木齐阿勒泰伊犁昌吉」", "applied_at": 126, "occurrences": 1}
+{"op": "replace-row-span", "line": 128, "t": 1906.05, "old": "印尼", "new": "伊犁", "level": "H", "valid": true, "evidence": "C｜hardsub@1906s「太有名了伊犁乌鲁木齐昌吉阿勒泰博尔塔拉克拉玛依塔城吐鲁番」", "applied_at": 128, "occurrences": 2}
+{"op": "replace-row-span", "line": 79, "t": 1222.23, "old": "印尼", "new": "伊犁", "level": "H", "valid": true, "evidence": "C｜hardsub@1222s「死后刻石为像的传统伊犁乌鲁木齐博尔塔拉克拉玛依塔城吐鲁番」", "applied_at": 79, "occurrences": 1}
+{"op": "replace-row-span", "line": 5, "t": 67.0, "old": "玄雪", "new": "玄学", "level": "M", "valid": true, "evidence": "A｜语义不通（A，conf 0.90）", "applied_at": 5, "occurrences": 1}
+{"op": "replace-row-span", "line": 8, "t": 114.65, "old": "白里画廊", "new": "百里画廊", "level": "H", "valid": true, "evidence": "C｜hardsub@114s「没有那么喧嚣昌乌鲁木齐阿物车伊犁你塔拉克拉玛依塔城吐鲁番」；全片用法：百里画廊×2 / 白里画廊×1", "applied_at": 8, "occurrences": 1}
+{"op": "replace-row-span", "line": 132, "t": 1964.3, "old": "冬线设计", "new": "动线设计", "level": "H", "valid": true, "evidence": "C｜hardsub@1964s「昌吉阿勒泰非葡萄季阿勒泰吐鲁番伊犁乌鲁木齐塔城昌吉尊尔塔」", "applied_at": 132, "occurrences": 1}

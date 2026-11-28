@@ -1,0 +1,44 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 5,
+   "t": 60.35,
+   "old": "娃娃",
+   "new": "哇哇",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@70s「也能够体验到内啡肽哇哇分泌的快乐一」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 5,
+   "t": 60.35,
+   "old": "它",
+   "new": "他",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@74s「本质上他拼的不是腿硬」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 26,
+   "t": 380.42,
+   "old": "他",
+   "new": "她",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@386s「也是她的最后一次」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 42,
+   "t": 612.93,
+   "old": "搬位",
+   "new": "班味",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@619s「就不去班味了」"
+  }
+ ]
+}

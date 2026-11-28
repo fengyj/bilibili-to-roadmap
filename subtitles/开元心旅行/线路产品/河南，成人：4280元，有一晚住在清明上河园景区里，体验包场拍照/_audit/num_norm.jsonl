@@ -1,0 +1,13 @@
+{"rule": "md", "from": "六月二十五号", "to": "6月25号"}
+{"rule": "big", "from": "四千两百八", "to": "4280"}
+{"rule": "pct", "from": "百分之六十一", "to": "61%"}
+{"rule": "pct", "from": "百分之六", "to": "6%"}
+{"rule": "year", "from": "二零二三年", "to": "2023年"}
+{"rule": "hundred", "from": "两百四十九", "to": "249"}
+{"rule": "hundred", "from": "一两百", "to": "200"}
+{"rule": "time", "from": "一点", "to": "1点"}
+{"rule": "big", "from": "一千五百", "to": "1500"}
+{"rule": "time", "from": "五点", "to": "5点"}
+{"rule": "approx_duo", "from": "一千四百多", "to": "1400多"}
+{"rule": "time", "from": "八点", "to": "8点"}
+{"rule": "big", "from": "四千两百八", "to": "4280"}

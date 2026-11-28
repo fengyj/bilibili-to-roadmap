@@ -1,0 +1,54 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 2,
+   "t": 15.27,
+   "old": "他",
+   "new": "她",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@20s「理由是她要很辛苦的去云南」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 28,
+   "t": 400.1,
+   "old": "河睦",
+   "new": "禾木",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@402s「我们在喀纳斯禾木和自哈巴的三晚」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 30,
+   "t": 430.64,
+   "old": "在",
+   "new": "再",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@442s「大家可以再逛一逛炊烟袅袅」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 37,
+   "t": 540.94,
+   "old": "他",
+   "new": "它",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@543s「观鱼亭它下午去是顺光」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 51,
+   "t": 761.29,
+   "old": "慢欣",
+   "new": "漫心",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@764s「参考酒店是携程四钻的漫心酒店」"
+  }
+ ]
+}

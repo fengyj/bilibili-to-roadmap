@@ -1,0 +1,14 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "上宝",
+   "new": "上堡",
+   "level": "H",
+   "line": 42,
+   "t": 600.86,
+   "evidence": "OCR@602.4s 画面写着「上堡梯田 | 江西·赣州」",
+   "valid": true
+  }
+ ]
+}

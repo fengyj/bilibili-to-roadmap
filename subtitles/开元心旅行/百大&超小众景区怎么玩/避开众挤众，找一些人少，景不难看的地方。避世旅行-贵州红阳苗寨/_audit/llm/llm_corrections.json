@@ -1,0 +1,145 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "弘扬",
+   "new": "红阳",
+   "level": "H",
+   "evidence": "01:12 上下文为红阳苗寨/红阳万亩草场",
+   "line": 7,
+   "t": 72.44,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "红阳风。电厂",
+   "new": "红阳风电厂",
+   "level": "M",
+   "evidence": "01:33 断句错位，应为红阳风电厂",
+   "line": 10,
+   "t": 93.7,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "写生部落",
+   "new": "写生部落",
+   "level": "L",
+   "evidence": "04:03 疑似专名，暂不确认",
+   "line": 39,
+   "t": 243.89,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "来引",
+   "new": "来引",
+   "level": "L",
+   "evidence": "04:07 疑为某民宿名，无法确定",
+   "line": 40,
+   "t": 247.83,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "纪桥节",
+   "new": "吃新节",
+   "level": "L",
+   "evidence": "04:31 苗年并列节日，疑为吃新节",
+   "line": 43,
+   "t": 271.33,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "瘦生厂",
+   "new": "芦笙场",
+   "level": "H",
+   "evidence": "04:50 上下文反复出现芦笙场",
+   "line": 46,
+   "t": 290.12,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "茸嘎杜",
+   "new": "茸嘎杜",
+   "level": "L",
+   "evidence": "04:53 瀑布名，OCR同形，暂不确认",
+   "line": 47,
+   "t": 293.2,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "石壁流淙",
+   "new": "石壁流淙",
+   "level": "L",
+   "evidence": "05:05 疑为瘦西湖景点名，暂不确认",
+   "line": 49,
+   "t": 305.2,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "包利王",
+   "new": "包利王",
+   "level": "L",
+   "evidence": "05:10 苗民起义领袖名，暂不确认",
+   "line": 51,
+   "t": 310.72,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "天龙塘",
+   "new": "天龙塘",
+   "level": "L",
+   "evidence": "05:35 景点名，暂不确认",
+   "line": 55,
+   "t": 335.28,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "冻米火锅",
+   "new": "冻米火锅",
+   "level": "L",
+   "evidence": "07:53 疑为贵州特色火锅名，暂不确认",
+   "line": 75,
+   "t": 473.32,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "去去斑",
+   "new": "去去斑",
+   "level": "L",
+   "evidence": "08:02 疑为看蝌蚪/找蝌蚪，无法确定",
+   "line": 77,
+   "t": 482.15,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "吞产",
+   "new": "吞产",
+   "level": "L",
+   "evidence": "08:10 疑为蝌蚪，无法确定",
+   "line": 78,
+   "t": 490.23,
+   "valid": false,
+   "reject_reason": "空或未变"
+  }
+ ]
+}

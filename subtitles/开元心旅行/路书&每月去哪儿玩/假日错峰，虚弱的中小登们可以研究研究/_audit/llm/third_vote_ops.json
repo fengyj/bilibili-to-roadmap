@@ -1,0 +1,16 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "麦斯三地公",
+   "new": "麦斯山地公",
+   "level": "H",
+   "evidence": "第三票：烧录「麦斯山地公」全片 3 次 / ASR「麦斯三地公」1 次",
+   "line": 13,
+   "t": 195.87,
+   "valid": true
+  }
+ ],
+ "pairs": 13,
+ "asr_confirmed": 0
+}

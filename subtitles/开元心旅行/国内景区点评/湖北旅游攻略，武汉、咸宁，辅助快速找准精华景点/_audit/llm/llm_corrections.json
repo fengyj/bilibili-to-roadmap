@@ -1,0 +1,132 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "木木兰山",
+   "new": "木兰山",
+   "level": "H",
+   "evidence": "03:10 重复字，标准景点名",
+   "line": 14,
+   "t": 190.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "木兰年华",
+   "new": "木兰年华",
+   "level": "L",
+   "evidence": "03:10 疑为农耕年华，但字幕原样保留待核",
+   "line": 14,
+   "t": 190.79,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "奥次苏菲",
+   "new": "奥茨苏菲",
+   "level": "L",
+   "evidence": "03:29 疑为音译娱乐项目名，拿不准",
+   "line": 15,
+   "t": 209.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "锦里沟",
+   "new": "锦里沟",
+   "level": "L",
+   "evidence": "04:35 疑为锦里沟土家风情谷，待核",
+   "line": 19,
+   "t": 275.7,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "姚家山",
+   "new": "姚家山",
+   "level": "L",
+   "evidence": "06:50 疑为姚家山风景区，待核",
+   "line": 29,
+   "t": 410.74,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "爬真山",
+   "new": "九真山",
+   "level": "M",
+   "evidence": "07:03 上下文后文即九真山，疑ASR误",
+   "line": 30,
+   "t": 423.12,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "观桂园",
+   "new": "观桂园",
+   "level": "L",
+   "evidence": "08:48 疑为观桂园/桂花源，待核",
+   "line": 37,
+   "t": 528.76,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "龙隐山",
+   "new": "龙隐山",
+   "level": "L",
+   "evidence": "09:39 疑为龙隐山，待核",
+   "line": 41,
+   "t": 579.37,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "灵璧小镇",
+   "new": "灵璧小镇",
+   "level": "L",
+   "evidence": "10:20 疑为灵璧小镇，待核",
+   "line": 43,
+   "t": 620.59,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "白牙山",
+   "new": "白崖山",
+   "level": "L",
+   "evidence": "10:20 疑为白崖山，待核",
+   "line": 43,
+   "t": 620.59,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "和龙",
+   "new": "和龙",
+   "level": "L",
+   "evidence": "10:20 疑为和龙影山，待核",
+   "line": 43,
+   "t": 620.59,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "影山",
+   "new": "影山",
+   "level": "L",
+   "evidence": "10:20 疑为龙影山，待核",
+   "line": 43,
+   "t": 620.59,
+   "valid": false,
+   "reject_reason": "空或未变"
+  }
+ ]
+}

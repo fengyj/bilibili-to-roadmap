@@ -1,0 +1,14 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 6,
+   "t": 73.23,
+   "old": "已",
+   "new": "以",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@73s「腾龙洞它是中国以探明溶洞中最大的」"
+  }
+ ]
+}

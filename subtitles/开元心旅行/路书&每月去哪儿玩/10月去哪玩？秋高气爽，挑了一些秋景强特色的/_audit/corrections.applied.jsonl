@@ -1,0 +1,4 @@
+{"op": "replace-row-span", "line": 4, "t": 43.48, "old": "全在迪信", "new": "全在迪庆", "level": "H", "valid": true, "evidence": "C｜hardsub@43s「往后的秋冬季国庆后到十月底看日照金山月照银山的概率会变大」", "applied_at": 4, "occurrences": 1}
+{"op": "replace-row-span", "line": 5, "t": 58.77, "old": "关心也很好", "new": "观星也很好", "level": "H", "valid": true, "evidence": "A｜hardsub@58s「无底湖阿布吉措等等国庆后到月底在10月中旬前后都是强秋景」", "applied_at": 5, "occurrences": 1}
+{"op": "replace-row-span", "line": 11, "t": 156.55, "old": "水泥玻泥房", "new": "水泥玻璃房", "level": "H", "valid": true, "evidence": "A｜hardsub@156s「冲吧中国这类地方越来越少了我总是开头写的时候掌握不好节奏」", "applied_at": 11, "occurrences": 1}
+{"op": "replace-row-span", "line": 4, "t": 43.48, "old": "迪信", "new": "迪庆", "level": "H", "valid": true, "evidence": "C｜hardsub@43s「往后的秋冬季国庆后到十月底看日照金山月照银山的概率会变大」", "applied_at": 5, "occurrences": 1}

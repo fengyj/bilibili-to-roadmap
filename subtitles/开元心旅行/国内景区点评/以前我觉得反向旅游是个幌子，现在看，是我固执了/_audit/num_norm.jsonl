@@ -1,0 +1,11 @@
+{"rule": "hundred", "from": "两三百", "to": "300"}
+{"rule": "hundred", "from": "一百", "to": "100"}
+{"rule": "time", "from": "六点", "to": "6点"}
+{"rule": "approx_duo", "from": "两万多", "to": "20000多"}
+{"rule": "approx_duo", "from": "两万多", "to": "20000多"}
+{"rule": "time", "from": "八点四十", "to": "8点40"}
+{"rule": "time", "from": "九点半", "to": "9点半"}
+{"rule": "md", "from": "十二月一号", "to": "12月1号"}
+{"rule": "hundred", "from": "一百", "to": "100"}
+{"rule": "hundred", "from": "三百六十五", "to": "365"}
+{"rule": "pct", "from": "百分之七十", "to": "70%"}

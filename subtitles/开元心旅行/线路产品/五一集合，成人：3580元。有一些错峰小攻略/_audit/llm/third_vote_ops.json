@@ -1,0 +1,26 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "秦始黄帝陵",
+   "new": "秦始皇帝陵",
+   "level": "H",
+   "evidence": "第三票：烧录「秦始皇帝陵」全片 3 次 / ASR「秦始黄帝陵」1 次",
+   "line": 6,
+   "t": 78.67,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "里营外合",
+   "new": "里应外合",
+   "level": "H",
+   "evidence": "第三票：烧录「里应外合」全片 2 次 / ASR「里营外合」1 次",
+   "line": 27,
+   "t": 376.73,
+   "valid": true
+  }
+ ],
+ "pairs": 7,
+ "asr_confirmed": 0
+}

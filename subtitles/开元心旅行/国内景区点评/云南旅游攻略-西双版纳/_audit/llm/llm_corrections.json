@@ -1,0 +1,110 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "国级景区",
+   "new": "5A级景区",
+   "level": "M",
+   "evidence": "00:27 烧录字幕作'五级景区'，结合'唯一'应为5A级",
+   "line": 4,
+   "t": 27.37,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "滇南冰溪植物林",
+   "new": "滇南濒稀植物林",
+   "level": "H",
+   "evidence": "00:45 烧录字幕作'滇南濒稀植物林'，冰溪为同音误写",
+   "line": 5,
+   "t": 45.12,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "勐泐",
+   "new": "勐泐",
+   "level": "L",
+   "evidence": "00:57 烧录字幕作'勐大佛寺'，标准名为勐泐大佛寺，此处存疑",
+   "line": 6,
+   "t": 57.99,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "会贴球",
+   "new": "会踢球",
+   "level": "M",
+   "evidence": "01:43 大象表演项目，贴球疑为踢球",
+   "line": 9,
+   "t": 103.53,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "在蒙",
+   "new": "勐腊",
+   "level": "L",
+   "evidence": "03:40 上下文为一市两县，疑为勐腊一带边境",
+   "line": 16,
+   "t": 220.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "勐远仙境",
+   "new": "勐远仙境",
+   "level": "L",
+   "evidence": "05:13 专名存疑，烧录字幕未出现，暂标L",
+   "line": 21,
+   "t": 313.81,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "村落塞级景区",
+   "new": "村落4A级景区",
+   "level": "M",
+   "evidence": "05:13 塞级疑为4A级",
+   "line": 21,
+   "t": 313.81,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "区实里",
+   "new": "景区里",
+   "level": "M",
+   "evidence": "05:35 上下文讲景区对导游要求",
+   "line": 23,
+   "t": 335.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "搁乳胶",
+   "new": "割乳胶",
+   "level": "H",
+   "evidence": "06:37 割胶表演，搁为同音误写",
+   "line": 27,
+   "t": 397.96,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "瓶颈盒",
+   "new": "",
+   "level": "L",
+   "evidence": "08:56 疑为广告插入语误识别，无法确定原词",
+   "line": 36,
+   "t": 536.59,
+   "valid": false,
+   "reject_reason": "空或未变"
+  }
+ ]
+}

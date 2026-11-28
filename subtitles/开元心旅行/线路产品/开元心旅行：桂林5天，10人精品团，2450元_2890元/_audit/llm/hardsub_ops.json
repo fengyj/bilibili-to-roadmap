@@ -1,0 +1,14 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 15,
+   "t": 231.25,
+   "old": "陶渊明",
+   "new": "桃园名",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@232s「或者类似桃园名字的景区」"
+  }
+ ]
+}

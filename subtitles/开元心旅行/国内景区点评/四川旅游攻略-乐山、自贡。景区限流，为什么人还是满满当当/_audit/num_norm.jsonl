@@ -1,0 +1,11 @@
+{"rule": "big", "from": "三千零九十九", "to": "3099"}
+{"rule": "big", "from": "两千一百五十五", "to": "2155"}
+{"rule": "approx_duo", "from": "一千三百多", "to": "1300多"}
+{"rule": "approx2", "from": "三四", "to": "3-4"}
+{"rule": "year2", "from": "五一年", "to": "51年"}
+{"rule": "year", "from": "二零二一年", "to": "2021年"}
+{"rule": "big", "from": "五千五百", "to": "5500"}
+{"rule": "year2", "from": "一八年", "to": "18年"}
+{"rule": "year2", "from": "五八年", "to": "58年"}
+{"rule": "year2", "from": "八七年", "to": "87年"}
+{"rule": "big", "from": "一千零一", "to": "1100"}

@@ -1,0 +1,13 @@
+{"rule": "big", "from": "五千九百八", "to": "5980"}
+{"rule": "big", "from": "七千七百八", "to": "7780"}
+{"rule": "hundred", "from": "一百", "to": "100"}
+{"rule": "year", "from": "一九五四年", "to": "1954年"}
+{"rule": "time", "from": "七点", "to": "7点"}
+{"rule": "time", "from": "十点", "to": "10点"}
+{"rule": "time", "from": "三点", "to": "3点"}
+{"rule": "time", "from": "三点", "to": "3点"}
+{"rule": "hundred", "from": "三百六十", "to": "360"}
+{"rule": "approx_duo", "from": "一百多", "to": "100多"}
+{"rule": "time", "from": "十点", "to": "10点"}
+{"rule": "big", "from": "五千九百八", "to": "5980"}
+{"rule": "big", "from": "七千七百八", "to": "7780"}

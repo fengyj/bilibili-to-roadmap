@@ -1,0 +1,190 @@
+{
+ "issues": [
+  {
+   "line": 3,
+   "span": "明笛雪山",
+   "guess": "梅里雪山",
+   "kind": "C",
+   "why": "雪山名写错，应为梅里雪山",
+   "conf": 0.95
+  },
+  {
+   "line": 8,
+   "span": "采卸路",
+   "guess": "踩线路",
+   "kind": "A",
+   "why": "应为踩线（考察线路），采卸不成词",
+   "conf": 0.9
+  },
+  {
+   "line": 9,
+   "span": "巨亮的村民",
+   "guess": "聚拢的村民",
+   "kind": "A",
+   "why": "巨亮不成词，应为聚拢/聚集",
+   "conf": 0.85
+  },
+  {
+   "line": 10,
+   "span": "普达硕",
+   "guess": "普达措",
+   "kind": "C",
+   "why": "景区名写错，应为普达措",
+   "conf": 0.95
+  },
+  {
+   "line": 10,
+   "span": "湖湖泊",
+   "guess": "湖泊",
+   "kind": "D",
+   "why": "重复吐字",
+   "conf": 0.9
+  },
+  {
+   "line": 11,
+   "span": "达达达背面",
+   "guess": "达措背面",
+   "kind": "D",
+   "why": "重复吐字，应为普达措背面",
+   "conf": 0.85
+  },
+  {
+   "line": 12,
+   "span": "阿布奇措",
+   "guess": "阿布吉措",
+   "kind": "C",
+   "why": "湖名写错，后文作阿布吉措",
+   "conf": 0.9
+  },
+  {
+   "line": 12,
+   "span": "广义有一点大",
+   "guess": "距离有一点大",
+   "kind": "A",
+   "why": "此处指路程远，广义不通",
+   "conf": 0.8
+  },
+  {
+   "line": 13,
+   "span": "过渡商业化",
+   "guess": "过度商业化",
+   "kind": "A",
+   "why": "应为过度",
+   "conf": 0.9
+  },
+  {
+   "line": 14,
+   "span": "广义的丽江古城",
+   "guess": "狭义的丽江古城",
+   "kind": "B",
+   "why": "与上句矛盾，此处指大研古城应为狭义",
+   "conf": 0.9
+  },
+  {
+   "line": 7,
+   "span": "哈佛卫",
+   "guess": "哈巴村",
+   "kind": "C",
+   "why": "高路徒步起点常见写法为哈巴村或哈巴雪山，此处专名写错",
+   "conf": 0.7
+  },
+  {
+   "line": 9,
+   "span": "那了白水台",
+   "guess": "到了白水台",
+   "kind": "A",
+   "why": "那了不成词，应为到了",
+   "conf": 0.9
+  },
+  {
+   "line": 12,
+   "span": "交通还算方面",
+   "guess": "交通还算方便",
+   "kind": "A",
+   "why": "方面应为方便",
+   "conf": 0.9
+  }
+ ],
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 3,
+   "t": 30.3,
+   "old": "明笛雪山",
+   "new": "梅里雪山",
+   "level": "H",
+   "valid": true,
+   "evidence": "C｜hardsub@30s「山全在这一片路书板块主要是为自由行自驾的朋友做一些参考的」；全片用法：梅里雪山×3 / 明笛雪山×1"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 8,
+   "t": 106.64,
+   "old": "采卸路",
+   "new": "踩线路",
+   "level": "H",
+   "valid": true,
+   "evidence": "A｜hardsub@106s「下来了然后千辛万苦的到了自水台巨量的村民就围上来追着骑马」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 10,
+   "t": 138.27,
+   "old": "普达硕",
+   "new": "普达措",
+   "level": "H",
+   "valid": true,
+   "evidence": "C｜hardsub@138s「林高山湿地湖泊如果时间宽裕可以转到普达措背面的那个尼汝去」；全片用法：普达措×2 / 普达硕×1"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 12,
+   "t": 168.6,
+   "old": "阿布奇措",
+   "new": "阿布吉措",
+   "level": "H",
+   "valid": true,
+   "evidence": "C｜hardsub@168s「小自有点够呛我们令年同事去踩线感觉阿布吉措也快要景区化了」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 13,
+   "t": 183.7,
+   "old": "过渡商业化",
+   "new": "过度商业化",
+   "level": "H",
+   "valid": true,
+   "evidence": "A｜hardsub@183s「去看看的丽江古城分为广义和狭义广义的世界文化遗产丽江古城」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 14,
+   "t": 197.84,
+   "old": "广义的丽江古城",
+   "new": "狭义的丽江古城",
+   "level": "H",
+   "valid": true,
+   "evidence": "B｜hardsub@197s「是初次去丽江绕不开的那个玉龙山玉龙雪山有三个索道玉龙雪山」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 9,
+   "t": 122.72,
+   "old": "那了白水台",
+   "new": "到了白水台",
+   "level": "M",
+   "valid": true,
+   "evidence": "A｜语义不通（A，conf 0.90）"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 12,
+   "t": 168.6,
+   "old": "交通还算方面",
+   "new": "交通还算方便",
+   "level": "H",
+   "valid": true,
+   "evidence": "A｜hardsub@168s「小自有点够呛我们令年同事去踩线感觉阿布吉措也快要景区化了」"
+  }
+ ]
+}

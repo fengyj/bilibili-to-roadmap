@@ -1,0 +1,399 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "一直下到博士",
+   "new": "一直厦到博士",
+   "level": "M",
+   "evidence": "00:00 烧录字幕为“从本科一直厦到博士”，指在厦大读到博士",
+   "line": 1,
+   "t": 0.07,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "清明微涨2400八",
+   "new": "清明微涨2480",
+   "level": "H",
+   "evidence": "00:15 标题与总结均为2480，烧录字幕“涨了60块钱”对应2420+60=2480",
+   "line": 2,
+   "t": 15.91,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "夏张泉",
+   "new": "厦漳泉",
+   "level": "H",
+   "evidence": "00:30 烧录字幕为“厦漳泉”，厦门漳州泉州",
+   "line": 3,
+   "t": 30.81,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "博岛",
+   "new": "博导",
+   "level": "H",
+   "evidence": "00:30 烧录字幕为“博导的感觉”",
+   "line": 3,
+   "t": 30.81,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三段",
+   "new": "三钻",
+   "level": "H",
+   "evidence": "00:46 烧录字幕为“三钻”，酒店星级",
+   "line": 4,
+   "t": 46.53,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "派的",
+   "new": "拍的",
+   "level": "H",
+   "evidence": "01:02 烧录字幕为“陈坤李冰冰拍的”",
+   "line": 5,
+   "t": 62.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "猴贵楼",
+   "new": "和贵楼",
+   "level": "H",
+   "evidence": "01:48 前文及烧录字幕均为和贵楼",
+   "line": 8,
+   "t": 108.09,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "其大个人",
+   "new": "屁大个人",
+   "level": "M",
+   "evidence": "01:48 烧录字幕为“屁大个人还年轻的时候”",
+   "line": 8,
+   "t": 108.09,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "县城三段",
+   "new": "县城三钻",
+   "level": "M",
+   "evidence": "01:48 烧录字幕为“县城三段”，疑为三钻酒店等级",
+   "line": 8,
+   "t": 108.09,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "风洞石景区",
+   "new": "风动石景区",
+   "level": "H",
+   "evidence": "02:45 烧录字幕为风动石景区",
+   "line": 11,
+   "t": 165.52,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "临海五大水寨",
+   "new": "闽海五大水寨",
+   "level": "H",
+   "evidence": "02:45 烧录字幕为“闽海五大水寨之一”",
+   "line": 11,
+   "t": 165.52,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "文贸单位",
+   "new": "文保单位",
+   "level": "H",
+   "evidence": "03:03 烧录字幕为“全国文保单位”",
+   "line": 12,
+   "t": 183.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "铜三所",
+   "new": "铜山所",
+   "level": "H",
+   "evidence": "03:03 前文为铜山所城",
+   "line": 12,
+   "t": 183.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "海市景观",
+   "new": "海蚀景观",
+   "level": "H",
+   "evidence": "03:16 烧录字幕为“海蚀景观”",
+   "line": 13,
+   "t": 196.93,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "海市经貌",
+   "new": "海蚀地貌",
+   "level": "M",
+   "evidence": "03:16 烧录字幕为“海蚀地貌”，指海蚀地貌",
+   "line": 13,
+   "t": 196.93,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "目在道",
+   "new": "木栈道",
+   "level": "M",
+   "evidence": "03:34 烧录字幕为“回程的目在道上”，疑为木栈道",
+   "line": 14,
+   "t": 214.69,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "花市看海",
+   "new": "海蚀看海",
+   "level": "L",
+   "evidence": "03:34 烧录字幕为“老海港花市看海”，疑为海蚀",
+   "line": 14,
+   "t": 214.69,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "测数点",
+   "new": "凑数点",
+   "level": "H",
+   "evidence": "03:53 后文“测速也凑的有道理”“之所以要凑数”",
+   "line": 15,
+   "t": 233.53,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "消失以后",
+   "new": "午饭以后",
+   "level": "M",
+   "evidence": "04:09 上下文为午饭后坐帆船出海",
+   "line": 16,
+   "t": 249.17,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "骑上苏峰山",
+   "new": "换上电瓶车",
+   "level": "L",
+   "evidence": "04:41 烧录字幕为“换上电瓶车，骑上苏峰山”，疑为骑电瓶车",
+   "line": 18,
+   "t": 281.16,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "切程三段",
+   "new": "全程三钻",
+   "level": "M",
+   "evidence": "04:57 烧录字幕为“切程三段”，疑为全程三钻",
+   "line": 19,
+   "t": 297.29,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "寒的",
+   "new": "含的",
+   "level": "M",
+   "evidence": "04:57 烧录字幕为“最晚的晚餐是寒的”，疑为含的",
+   "line": 19,
+   "t": 297.29,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "金兰湾",
+   "new": "金銮湾",
+   "level": "H",
+   "evidence": "05:12 东山岛看日出地为金銮湾",
+   "line": 20,
+   "t": 312.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四转",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "05:53 烧录字幕为“四转”，指四钻酒店",
+   "line": 23,
+   "t": 353.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "比山洞",
+   "new": "笔山洞",
+   "level": "H",
+   "evidence": "06:08 鼓浪屿笔山洞隧道",
+   "line": 24,
+   "t": 368.18,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "零四喜",
+   "new": "林四喜",
+   "level": "M",
+   "evidence": "06:08 鼓浪屿龙头路餐厅林四喜",
+   "line": 24,
+   "t": 368.18,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "苏庄花园",
+   "new": "菽庄花园",
+   "level": "H",
+   "evidence": "06:25 标准写法菽庄花园",
+   "line": 25,
+   "t": 385.2,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "寓园",
+   "new": "毓园",
+   "level": "H",
+   "evidence": "06:40 鼓浪屿毓园，林巧稚纪念园",
+   "line": 26,
+   "t": 400.42,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "万英之母",
+   "new": "万婴之母",
+   "level": "H",
+   "evidence": "06:40 林巧稚被称为万婴之母",
+   "line": 26,
+   "t": 400.42,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "李庄",
+   "new": "日光岩",
+   "level": "L",
+   "evidence": "06:40 烧录字幕为“下一个点是李庄”，疑为日光岩平替观景点",
+   "line": 26,
+   "t": 400.42,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "硕回新城",
+   "new": "返回新城",
+   "level": "L",
+   "evidence": "06:57 烧录字幕为“爬硕回新城”，语义不通",
+   "line": 27,
+   "t": 417.88,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "富桑",
+   "new": "富商",
+   "level": "H",
+   "evidence": "06:57 烧录字幕为“民国富桑”，指富商",
+   "line": 27,
+   "t": 417.88,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "分补山园",
+   "new": "分补山园",
+   "level": "L",
+   "evidence": "06:57 菽庄花园分补山园与藏海园，字幕“长海园”疑误",
+   "line": 27,
+   "t": 417.88,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "长海园",
+   "new": "藏海园",
+   "level": "H",
+   "evidence": "06:57 菽庄花园分补山园、藏海园两部分",
+   "line": 27,
+   "t": 417.88,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "两栋楼",
+   "new": "两栋楼",
+   "level": "L",
+   "evidence": "07:18 钢琴博物馆收藏钢琴，疑为两栋楼",
+   "line": 28,
+   "t": 438.78,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "六错澳码头",
+   "new": "嵩屿码头",
+   "level": "L",
+   "evidence": "07:35 烧录字幕为“六错澳码头”，疑为嵩屿码头",
+   "line": 29,
+   "t": 455.52,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "一碗体验",
+   "new": "一晚体验",
+   "level": "M",
+   "evidence": "08:37 指岛上住一晚",
+   "line": 33,
+   "t": 517.94,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "红砖错",
+   "new": "红砖厝",
+   "level": "H",
+   "evidence": "08:37 闽南红砖厝",
+   "line": 33,
+   "t": 517.94,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "至5780",
+   "new": "至2480",
+   "level": "H",
+   "evidence": "08:58 标题与总结价格2480，5780疑误",
+   "line": 34,
+   "t": 538.36,
+   "valid": true
+  }
+ ]
+}

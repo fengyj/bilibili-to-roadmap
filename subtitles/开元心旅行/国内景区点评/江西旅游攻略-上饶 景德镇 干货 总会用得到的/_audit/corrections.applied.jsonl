@@ -1,0 +1,3 @@
+{"op": "replace-row-span", "line": 2, "t": 17.51, "old": "的", "new": "得", "level": "H", "valid": true, "evidence": "hardsub@18s「能够生活得好一些」", "applied_at": 2, "occurrences": 2}
+{"op": "replace-row-span", "line": 5, "t": 46.5, "old": "它", "new": "他", "level": "H", "valid": true, "evidence": "hardsub@64s「我说他坑的原因主要是商业化太严重」", "applied_at": 5, "occurrences": 1}
+{"op": "replace-row-span", "line": 27, "t": 367.8, "old": "再", "new": "在", "level": "H", "valid": true, "evidence": "hardsub@378s「也不在12点联票里面」", "applied_at": 27, "occurrences": 1}

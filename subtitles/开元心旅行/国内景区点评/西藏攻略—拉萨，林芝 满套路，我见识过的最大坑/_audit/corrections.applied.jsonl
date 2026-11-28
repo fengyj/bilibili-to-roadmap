@@ -1,0 +1,6 @@
+{"op": "replace", "old": "全国前三南", "new": "全国前三难", "level": "M", "evidence": "00:15 上下文说旺季难约，'南'为'难'近音误写", "line": 2, "t": 15.26, "valid": true, "applied_at": 2, "occurrences": 1}
+{"op": "replace", "old": "顶级r一p", "new": "顶级IP", "level": "H", "evidence": "01:01 英文缩写被拆读，应为IP", "line": 5, "t": 61.31, "valid": true, "applied_at": 5, "occurrences": 1}
+{"op": "replace", "old": "岛游去啊", "new": "导游去啊", "level": "M", "evidence": "03:22 上下文讲氧气罐回收，'岛游'应为'导游'", "line": 16, "t": 202.62, "valid": true, "applied_at": 16, "occurrences": 1}
+{"op": "replace", "old": "经越变越远", "new": "经越辩越明", "level": "M", "evidence": "03:41 辩经语境，'变越远'为'辩越明'近音误写", "line": 17, "t": 221.54, "valid": true, "applied_at": 17, "occurrences": 1}
+{"op": "replace", "old": "八成错", "new": "巴松措", "level": "H", "evidence": "09:09 上下文对比巴松措，近音误写", "line": 41, "t": 549.0, "valid": true, "applied_at": 41, "occurrences": 1}
+{"op": "replace", "old": "苯日神山", "new": "比日神山", "level": "M", "evidence": "10:37 标准写法为比日神山，近音误写", "line": 47, "t": 637.48, "valid": true, "applied_at": 47, "occurrences": 1}

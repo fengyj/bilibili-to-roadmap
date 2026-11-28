@@ -1,0 +1,104 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 3,
+   "t": 36.01,
+   "old": "众物",
+   "new": "中午",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@37s「除了夏天大中午头以外」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 3,
+   "t": 36.01,
+   "old": "做的",
+   "new": "坐得",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@41s「经常能坐得诗性大发」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 6,
+   "t": 66.94,
+   "old": "售前",
+   "new": "收钱",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@68s「等于收钱不办事」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 22,
+   "t": 300.5,
+   "old": "必视",
+   "new": "避世",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@311s「有一种避世感」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 24,
+   "t": 331.72,
+   "old": "他",
+   "new": "它",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@341s「我对它的印象一直很差」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 43,
+   "t": 631.26,
+   "old": "河上",
+   "new": "和尚",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@641s「还有骗子和尚在那赠送开光字画」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 60,
+   "t": 882.07,
+   "old": "的",
+   "new": "地",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@884s「有的却能够不断地抄」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 62,
+   "t": 909.44,
+   "old": "得",
+   "new": "的",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@916s「把到处都弄的紫哇哇的」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 66,
+   "t": 973.55,
+   "old": "作",
+   "new": "做",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@978s「瑶琳仙境做为一个溶洞类的景区」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 74,
+   "t": 1093.05,
+   "old": "在",
+   "new": "再",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@1103s「挣了钱以后再逐步地去完善」"
+  }
+ ]
+}

@@ -1,0 +1,2 @@
+{"op": "replace-row-span", "line": 25, "t": 350.86, "old": "录像", "new": "陆巷", "level": "H", "valid": true, "evidence": "hardsub@357s「什么陆巷之类的」", "applied_at": 25, "occurrences": 1}
+{"op": "replace-row-span", "line": 38, "t": 539.31, "old": "它", "new": "他", "level": "H", "valid": true, "evidence": "hardsub@553s「被他誉为苏州园林的翘楚」", "applied_at": 38, "occurrences": 2}

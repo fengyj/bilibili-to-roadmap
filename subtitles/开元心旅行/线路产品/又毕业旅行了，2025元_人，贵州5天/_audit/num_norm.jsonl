@@ -1,0 +1,11 @@
+{"rule": "md", "from": "六月二十四号", "to": "6月24号"}
+{"rule": "md", "from": "六月二十四号", "to": "6月24号"}
+{"rule": "big", "from": "三万", "to": "30000"}
+{"rule": "time", "from": "十四点", "to": "14点"}
+{"rule": "time", "from": "八点半", "to": "8点半"}
+{"rule": "approx2", "from": "两三", "to": "2-3"}
+{"rule": "time", "from": "八点半", "to": "8点半"}
+{"rule": "time", "from": "七点半", "to": "7点半"}
+{"rule": "time", "from": "八点", "to": "8点"}
+{"rule": "time", "from": "两点", "to": "2点"}
+{"rule": "hundred", "from": "一百一十", "to": "110"}

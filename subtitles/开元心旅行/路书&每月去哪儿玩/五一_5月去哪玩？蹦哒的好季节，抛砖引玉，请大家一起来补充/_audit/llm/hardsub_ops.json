@@ -1,0 +1,44 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 52,
+   "t": 762.37,
+   "old": "它",
+   "new": "他",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@766s「请等明年再让他上山」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 53,
+   "t": 775.95,
+   "old": "通通",
+   "new": "统统",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@781s「这些统统都是因为黄山没了颜色善」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 62,
+   "t": 892.09,
+   "old": "做",
+   "new": "坐",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@903s「还可以坐竹筏到瀑布的下面兰」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 65,
+   "t": 926.17,
+   "old": "福南",
+   "new": "伏那",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@928s「那个叫伏那秘境的景区」"
+  }
+ ]
+}

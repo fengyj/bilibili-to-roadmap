@@ -1,0 +1,114 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "五段",
+   "new": "五星",
+   "level": "H",
+   "evidence": "00:37 上下文反复说五星级酒店",
+   "line": 4,
+   "t": 37.84,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三景城",
+   "new": "三里屯",
+   "level": "M",
+   "evidence": "01:54 前文已提三里屯，同音近音",
+   "line": 9,
+   "t": 114.06,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "鬼街",
+   "new": "簋街",
+   "level": "H",
+   "evidence": "02:43 北京美食第一街为簋街",
+   "line": 12,
+   "t": 163.94,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "故公",
+   "new": "故宫",
+   "level": "H",
+   "evidence": "02:59 上下文讲故宫预约时间",
+   "line": 13,
+   "t": 179.07,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "慕田玉",
+   "new": "慕田峪",
+   "level": "H",
+   "evidence": "03:28 长城慕田峪标准写法",
+   "line": 16,
+   "t": 208.22,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "狄楼",
+   "new": "敌楼",
+   "level": "H",
+   "evidence": "03:28 上下文敌楼/烽火台并列",
+   "line": 16,
+   "t": 208.22,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "继兴",
+   "new": "奕䜣",
+   "level": "M",
+   "evidence": "03:44 恭亲王名奕䜣，近音误写",
+   "line": 17,
+   "t": 224.44,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "半布清朝室",
+   "new": "半部清朝史",
+   "level": "M",
+   "evidence": "03:44 常说一座恭王府半部清朝史",
+   "line": 17,
+   "t": 224.44,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "A县",
+   "new": "A线",
+   "level": "H",
+   "evidence": "04:23 前文分AB线",
+   "line": 19,
+   "t": 263.08,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "慕田玉",
+   "new": "慕田峪",
+   "level": "H",
+   "evidence": "05:31 长城慕田峪标准写法",
+   "line": 24,
+   "t": 331.8,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "仁艺",
+   "new": "人艺",
+   "level": "M",
+   "evidence": "05:14 北京人艺话剧",
+   "line": 23,
+   "t": 314.72,
+   "valid": true
+  }
+ ]
+}

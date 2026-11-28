@@ -1,0 +1,501 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "北大景区",
+   "new": "百大景区",
+   "level": "H",
+   "evidence": "00:00 标题与合集名均为百大景区怎么玩",
+   "line": 1,
+   "t": 0.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "重置",
+   "new": "重走",
+   "level": "M",
+   "evidence": "00:00 英文为revisit，疑为重走",
+   "line": 1,
+   "t": 0.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "清末明初",
+   "new": "清末民初",
+   "level": "H",
+   "evidence": "00:13 固定说法清末民初",
+   "line": 2,
+   "t": 13.75,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "外派小队",
+   "new": "外拍小队",
+   "level": "H",
+   "evidence": "00:13 烧录字幕为外拍小队",
+   "line": 2,
+   "t": 13.75,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "芦清湖",
+   "new": "如琴湖",
+   "level": "H",
+   "evidence": "00:28 庐山景点如琴湖",
+   "line": 3,
+   "t": 28.17,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "花镜",
+   "new": "花径",
+   "level": "H",
+   "evidence": "00:28 庐山景点花径",
+   "line": 3,
+   "t": 28.17,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "正要",
+   "new": "政要",
+   "level": "H",
+   "evidence": "00:28 名人政要",
+   "line": 3,
+   "t": 28.17,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "烂丛",
+   "new": "烂怂",
+   "level": "M",
+   "evidence": "00:50 烧录字幕为烂怂",
+   "line": 5,
+   "t": 50.36,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五海景区",
+   "new": "5A景区",
+   "level": "H",
+   "evidence": "01:03 庐山西海为5A景区",
+   "line": 6,
+   "t": 63.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "南山，含湖北音清月",
+   "new": "南声函胡，北音清越",
+   "level": "H",
+   "evidence": "01:35 石钟山记名句",
+   "line": 8,
+   "t": 95.62,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "苏东地区",
+   "new": "苏中地区",
+   "level": "H",
+   "evidence": "01:52 上下文为江苏中部",
+   "line": 9,
+   "t": 112.78,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "斜山",
+   "new": "鞋山",
+   "level": "H",
+   "evidence": "02:22 鄱阳湖鞋山，形似绣花鞋",
+   "line": 11,
+   "t": 142.9,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "加在斜山",
+   "new": "加鞋山",
+   "level": "M",
+   "evidence": "02:22 航线含鞋山",
+   "line": 11,
+   "t": 142.9,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "西海湾",
+   "new": "庐山西海",
+   "level": "M",
+   "evidence": "02:54 前文称庐山西海",
+   "line": 13,
+   "t": 174.95,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三d泉",
+   "new": "三叠泉",
+   "level": "H",
+   "evidence": "04:00 庐山三叠泉",
+   "line": 18,
+   "t": 240.95,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "太恋人",
+   "new": "太累人",
+   "level": "M",
+   "evidence": "04:24 下行台阶累人",
+   "line": 20,
+   "t": 264.29,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "进心了",
+   "new": "尽兴了",
+   "level": "M",
+   "evidence": "04:24 看完瀑布尽兴",
+   "line": 20,
+   "t": 264.29,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "满腔恨我",
+   "new": "满腔恨意",
+   "level": "M",
+   "evidence": "04:40 恨意",
+   "line": 21,
+   "t": 280.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "黄岩瀑布",
+   "new": "黄崖瀑布",
+   "level": "H",
+   "evidence": "04:56 秀峰黄崖瀑布",
+   "line": 22,
+   "t": 296.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三里泉",
+   "new": "三叠泉",
+   "level": "H",
+   "evidence": "05:27 庐山三叠泉",
+   "line": 24,
+   "t": 327.58,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "桃花潭",
+   "new": "桃花源",
+   "level": "H",
+   "evidence": "05:27 年票景点含桃花源",
+   "line": 24,
+   "t": 327.58,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "茶山路",
+   "new": "茶圣陆羽",
+   "level": "M",
+   "evidence": "05:42 下文陆羽品泉",
+   "line": 25,
+   "t": 342.74,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "天下第一拳",
+   "new": "天下第一泉",
+   "level": "H",
+   "evidence": "05:42 陆羽品泉天下第一泉",
+   "line": 25,
+   "t": 342.74,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "这个惨",
+   "new": "这个点",
+   "level": "M",
+   "evidence": "05:42 口语指这个景点",
+   "line": 25,
+   "t": 342.74,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "公母笋结构",
+   "new": "公母榫结构",
+   "level": "M",
+   "evidence": "06:16 榫卯结构",
+   "line": 27,
+   "t": 376.77,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "陆羽体系平",
+   "new": "陆羽品评",
+   "level": "M",
+   "evidence": "06:33 陆羽品泉",
+   "line": 28,
+   "t": 393.89,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "天下第几？权宗",
+   "new": "天下第几泉？泉宗",
+   "level": "M",
+   "evidence": "06:33 泉宗第六泉",
+   "line": 28,
+   "t": 393.89,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "苏熹",
+   "new": "朱熹",
+   "level": "H",
+   "evidence": "06:50 白鹿洞书院朱熹",
+   "line": 29,
+   "t": 410.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "摩牙石刻",
+   "new": "摩崖石刻",
+   "level": "H",
+   "evidence": "06:50 摩崖石刻",
+   "line": 29,
+   "t": 410.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "高美亭",
+   "new": "高美亭",
+   "level": "L",
+   "evidence": "06:50 疑为亭名，待画面确认",
+   "line": 29,
+   "t": 410.19,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "瑞江大桥",
+   "new": "润扬大桥",
+   "level": "H",
+   "evidence": "07:07 扬州到镇江的润扬大桥",
+   "line": 30,
+   "t": 427.31,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "净土中的主庭",
+   "new": "净土宗的主庭",
+   "level": "H",
+   "evidence": "07:59 东林寺为净土宗祖庭",
+   "line": 34,
+   "t": 479.59,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "东陵大佛",
+   "new": "东林大佛",
+   "level": "H",
+   "evidence": "08:30 东林寺东林大佛",
+   "line": 36,
+   "t": 510.75,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "提西林壁",
+   "new": "题西林壁",
+   "level": "H",
+   "evidence": "08:45 苏轼题西林壁",
+   "line": 37,
+   "t": 525.17,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "西固寺",
+   "new": "西林寺",
+   "level": "M",
+   "evidence": "08:45 前文为西林寺",
+   "line": 37,
+   "t": 525.17,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "从宇游",
+   "new": "从旅游",
+   "level": "M",
+   "evidence": "08:45 从旅游角度",
+   "line": 37,
+   "t": 525.17,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "写反思",
+   "new": "写反诗",
+   "level": "H",
+   "evidence": "09:00 宋江浔阳楼题反诗",
+   "line": 38,
+   "t": 540.69,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "打两尾鱼",
+   "new": "打两尾鱼",
+   "level": "L",
+   "evidence": "09:17 疑为水浒典故，待确认",
+   "line": 39,
+   "t": 557.35,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "公民哥哥",
+   "new": "公明哥哥",
+   "level": "H",
+   "evidence": "09:17 宋江字公明",
+   "line": 39,
+   "t": 557.35,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "地板结",
+   "new": "地板级",
+   "level": "M",
+   "evidence": "10:07 评级口语",
+   "line": 42,
+   "t": 607.71,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "桃木欧姆",
+   "new": "陶母欧母",
+   "level": "H",
+   "evidence": "10:23 四大贤母孟母岳母陶母欧母",
+   "line": 43,
+   "t": 623.09,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "海运、沙滩",
+   "new": "海滨沙滩",
+   "level": "M",
+   "evidence": "10:23 八里湖海滨沙滩",
+   "line": 43,
+   "t": 623.09,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "东虎寨",
+   "new": "东浒寨",
+   "level": "H",
+   "evidence": "10:38 修水东浒寨",
+   "line": 44,
+   "t": 638.97,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "虚云大河上",
+   "new": "虚云大和尚",
+   "level": "H",
+   "evidence": "10:54 虚云大和尚",
+   "line": 45,
+   "t": 654.17,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "海南法师",
+   "new": "海灯法师",
+   "level": "H",
+   "evidence": "10:54 海灯法师",
+   "line": 45,
+   "t": 654.17,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "驻词",
+   "new": "住持",
+   "level": "H",
+   "evidence": "10:54 住持",
+   "line": 45,
+   "t": 654.17,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "佛己圣种",
+   "new": "佛己圣种",
+   "level": "L",
+   "evidence": "10:54 语义不通，待确认",
+   "line": 45,
+   "t": 654.17,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "龙岩峡",
+   "new": "龙源峡",
+   "level": "H",
+   "evidence": "11:10 永修龙源峡",
+   "line": 46,
+   "t": 670.11,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "吴城候鸟旅游去",
+   "new": "吴城候鸟旅游区",
+   "level": "H",
+   "evidence": "11:29 吴城候鸟旅游区",
+   "line": 47,
+   "t": 689.04,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  }
+ ]
+}

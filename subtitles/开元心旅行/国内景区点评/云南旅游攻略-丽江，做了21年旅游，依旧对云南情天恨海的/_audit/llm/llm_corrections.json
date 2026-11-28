@@ -1,0 +1,228 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "卫松",
+   "new": "卫松",
+   "level": "L",
+   "evidence": "00:00 UP主自称，标准名未给，疑为笔误或昵称，暂不硬改",
+   "line": 1,
+   "t": 0.38,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "不是上个月",
+   "new": "博士上个月",
+   "level": "M",
+   "evidence": "00:00 烧录字幕为'博土上个月'，疑为'博士上个月'，语音近音",
+   "line": 1,
+   "t": 0.38,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "列在",
+   "new": "孽债",
+   "level": "M",
+   "evidence": "00:13 烧录字幕'尊债'，指电视剧《孽债》，同音近音",
+   "line": 2,
+   "t": 13.48,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四六八零",
+   "new": "4680",
+   "level": "H",
+   "evidence": "00:28 玉龙雪山冰川公园海拔4680米，数字写法",
+   "line": 3,
+   "t": 28.68,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四六八零",
+   "new": "4680",
+   "level": "H",
+   "evidence": "00:43 同上，海拔数字",
+   "line": 4,
+   "t": 43.99,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "南人",
+   "new": "男人",
+   "level": "H",
+   "evidence": "00:58 烧录字幕'男人'，发际线比喻",
+   "line": 5,
+   "t": 58.43,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "丽桥",
+   "new": "小桥",
+   "level": "M",
+   "evidence": "02:07 '小桥流水'固定搭配，烧录字幕'丽桥'疑误",
+   "line": 10,
+   "t": 127.18,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "枪店",
+   "new": "购物店",
+   "level": "M",
+   "evidence": "02:51 上下文指购物团进店，烧录字幕'枪店'为同音误写",
+   "line": 13,
+   "t": 171.18,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "开片套路",
+   "new": "开片套路",
+   "level": "L",
+   "evidence": "02:51 疑为'开骗套路'，拿不准",
+   "line": 13,
+   "t": 171.18,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "插边",
+   "new": "擦边",
+   "level": "M",
+   "evidence": "03:37 '擦边'指打擦边球，同音误写",
+   "line": 16,
+   "t": 217.99,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "玉水在",
+   "new": "玉水寨",
+   "level": "H",
+   "evidence": "04:14 标准名玉水寨，'在'为'寨'同音误写",
+   "line": 19,
+   "t": 254.97,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "相亲文字",
+   "new": "象形文字",
+   "level": "M",
+   "evidence": "04:30 东巴象形文字，同音近音误写",
+   "line": 20,
+   "t": 270.52,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "古山",
+   "new": "古维费",
+   "level": "M",
+   "evidence": "05:54 上下文为古城维护费，漏字",
+   "line": 26,
+   "t": 354.38,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "喽路",
+   "new": "游乐",
+   "level": "M",
+   "evidence": "06:38 '游乐场'，同音误写",
+   "line": 29,
+   "t": 398.56,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "吼叫拳",
+   "new": "吼叫泉",
+   "level": "L",
+   "evidence": "06:38 疑为景区项目名，拿不准",
+   "line": 29,
+   "t": 398.56,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "乡村派",
+   "new": "乡村派",
+   "level": "L",
+   "evidence": "06:54 疑为'乡村派'或'乡村风'，拿不准",
+   "line": 30,
+   "t": 414.89,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "特别仙",
+   "new": "特别鲜",
+   "level": "M",
+   "evidence": "07:59 土鸡味道鲜，同音误写",
+   "line": 34,
+   "t": 479.69,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "拉市海海个鬼",
+   "new": "拉市海",
+   "level": "M",
+   "evidence": "08:32 '海个鬼'为口语吐槽，非专名，保留原意",
+   "line": 36,
+   "t": 512.84,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "官鸟",
+   "new": "观鸟",
+   "level": "M",
+   "evidence": "08:50 秋冬季观鸟，同音误写",
+   "line": 37,
+   "t": 530.36,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "文笔山山",
+   "new": "文笔山",
+   "level": "M",
+   "evidence": "09:23 多字，专名重复",
+   "line": 39,
+   "t": 563.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "干河坝",
+   "new": "干河坝",
+   "level": "L",
+   "evidence": "09:53 疑为'干河坝'或'干海子'，拿不准",
+   "line": 41,
+   "t": 593.11,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "诗景演出",
+   "new": "实景演出",
+   "level": "H",
+   "evidence": "10:35 印象丽江为实景演出，同音误写",
+   "line": 44,
+   "t": 635.67,
+   "valid": true
+  }
+ ]
+}

@@ -1,0 +1,126 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "祝客站",
+   "new": "住客栈",
+   "level": "H",
+   "evidence": "02:04 上下文讲丽江住宿，烧录字幕为'住客栈'",
+   "line": 9,
+   "t": 124.16,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "行进，王府",
+   "new": "秦晋王府",
+   "level": "H",
+   "evidence": "02:04 烧录字幕为'丽江四方街秦晋王府'，酒店名",
+   "line": 9,
+   "t": 124.16,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "双郎古镇",
+   "new": "双廊古镇",
+   "level": "H",
+   "evidence": "03:36 标准写法双廊",
+   "line": 15,
+   "t": 216.97,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "理想，帮吉普车",
+   "new": "理想邦吉普车",
+   "level": "H",
+   "evidence": "04:02 理想邦为大理打卡点，烧录字幕'理想帮吉普车旅拍'",
+   "line": 17,
+   "t": 242.86,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "多克宗古城",
+   "new": "独克宗古城",
+   "level": "H",
+   "evidence": "04:56 标准写法独克宗",
+   "line": 20,
+   "t": 296.83,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "第五陨石紫薇酒店",
+   "new": "第五颗陨石紫薇酒店",
+   "level": "M",
+   "evidence": "05:08 酒店名，疑为'第五颗陨石'，烧录字幕不清",
+   "line": 22,
+   "t": 308.36,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "双郎古镇",
+   "new": "双廊古镇",
+   "level": "H",
+   "evidence": "06:44 标准写法双廊",
+   "line": 28,
+   "t": 404.88,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "南召风琴岛",
+   "new": "南诏风情岛",
+   "level": "H",
+   "evidence": "06:44 洱海三岛之一，标准写法南诏风情岛",
+   "line": 28,
+   "t": 404.88,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "李想帮吉普车",
+   "new": "理想邦吉普车",
+   "level": "H",
+   "evidence": "06:44 理想邦为大理打卡点",
+   "line": 28,
+   "t": 404.88,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "佛跳峡",
+   "new": "虎跳峡",
+   "level": "H",
+   "evidence": "06:44 上下文为香格里拉虎跳峡",
+   "line": 28,
+   "t": 404.88,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "多克松古城",
+   "new": "独克宗古城",
+   "level": "H",
+   "evidence": "06:44 标准写法独克宗",
+   "line": 28,
+   "t": 404.88,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "织女",
+   "new": "之旅",
+   "level": "M",
+   "evidence": "06:35 '云南之旅'疑被听成织女",
+   "line": 27,
+   "t": 395.54,
+   "valid": true
+  }
+ ]
+}

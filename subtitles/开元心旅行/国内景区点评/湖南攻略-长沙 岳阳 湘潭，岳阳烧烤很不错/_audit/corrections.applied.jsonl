@@ -1,0 +1,4 @@
+{"op": "replace-row-span", "line": 1, "t": 0.21, "old": "四级最差为一班", "new": "四级最差为一星", "level": "M", "valid": true, "evidence": "A｜语义不通（A，conf 0.90）", "applied_at": 1, "occurrences": 1}
+{"op": "replace-row-span", "line": 15, "t": 208.38, "old": "公艺馆", "new": "公益馆", "level": "H", "valid": true, "evidence": "A｜hardsub@208s「息上一进去立马觉得自己上了一个段位走路讲话都跟平常不一样」", "applied_at": 15, "occurrences": 1}
+{"op": "replace-row-span", "line": 24, "t": 345.51, "old": "中国八任佛教学会会长", "new": "中国八任佛教协会会长", "level": "H", "valid": true, "evidence": "A｜hardsub@345s「自密印寺其中有一位是做过两任内墙壁上镶了12988尊佛像」", "applied_at": 24, "occurrences": 1}
+{"op": "replace-row-span", "line": 33, "t": 478.83, "old": "怀古以下", "new": "怀古一下", "level": "H", "valid": true, "evidence": "A｜hardsub@478s「授医业后来在屈原祠的基础上扩建出来的周边朋友去溜溜娃还行」", "applied_at": 33, "occurrences": 1}

@@ -1,0 +1,580 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "满少名",
+   "new": "满12人",
+   "level": "L",
+   "evidence": "00:00 疑为成团人数说明，语音不清",
+   "line": 1,
+   "t": 0.77,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "风团",
+   "new": "成团",
+   "level": "M",
+   "evidence": "00:00 上下文为成团集合日期",
+   "line": 1,
+   "t": 0.77,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "警交",
+   "new": "景交",
+   "level": "H",
+   "evidence": "00:15 烧录字幕作景交还是要收费",
+   "line": 2,
+   "t": 15.45,
+   "valid": false,
+   "reject_reason": "old 不在字幕里"
+  },
+  {
+   "op": "replace",
+   "old": "黄小溪",
+   "new": "黄小西",
+   "level": "H",
+   "evidence": "00:31 烧录字幕作黄小西赤万梵",
+   "line": 3,
+   "t": 31.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "夕阳苗寨",
+   "new": "西江苗寨",
+   "level": "H",
+   "evidence": "00:31 标准写法西江千户苗寨",
+   "line": 3,
+   "t": 31.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "黄和小溪",
+   "new": "黄和小西",
+   "level": "H",
+   "evidence": "00:31 黄果树小七孔简称黄小西",
+   "line": 3,
+   "t": 31.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "新城",
+   "new": "行程",
+   "level": "M",
+   "evidence": "00:31 开始介绍行程吧",
+   "line": 3,
+   "t": 31.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "贾秀",
+   "new": "甲秀",
+   "level": "H",
+   "evidence": "00:48 甲秀楼/甲秀希尔顿",
+   "line": 4,
+   "t": 48.52,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "汇亭",
+   "new": "惠庭",
+   "level": "H",
+   "evidence": "00:48 希尔顿惠庭酒店",
+   "line": 4,
+   "t": 48.52,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "308十多年前",
+   "new": "380多年前",
+   "level": "H",
+   "evidence": "01:02 烧录字幕作380多年前",
+   "line": 5,
+   "t": 62.58,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "斗坡塘",
+   "new": "陡坡塘",
+   "level": "H",
+   "evidence": "01:17 标准景点名陡坡塘",
+   "line": 6,
+   "t": 77.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "技能",
+   "new": "既能",
+   "level": "M",
+   "evidence": "01:17 既能适度错峰",
+   "line": 6,
+   "t": 77.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "迷岛航梅路标",
+   "new": "没导航没路标",
+   "level": "H",
+   "evidence": "01:33 烧录字幕作没导航没路标",
+   "line": 7,
+   "t": 93.22,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "斗坡塘",
+   "new": "陡坡塘",
+   "level": "H",
+   "evidence": "01:33 标准景点名陡坡塘",
+   "line": 7,
+   "t": 93.22,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "人道景观",
+   "new": "人造景观",
+   "level": "H",
+   "evidence": "01:48 烧录字幕作人造景观",
+   "line": 8,
+   "t": 108.08,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "迎面最谈",
+   "new": "银链坠潭",
+   "level": "H",
+   "evidence": "01:48 标准瀑布名银链坠潭",
+   "line": 8,
+   "t": 108.08,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "银恋醉谈",
+   "new": "银链坠潭",
+   "level": "H",
+   "evidence": "02:02 标准瀑布名银链坠潭",
+   "line": 9,
+   "t": 122.78,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "曼格兰仙",
+   "new": "漫格兰",
+   "level": "M",
+   "evidence": "02:19 烧录字幕作黄果树漫格兰",
+   "line": 10,
+   "t": 139.02,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "程似转",
+   "new": "行程四钻",
+   "level": "L",
+   "evidence": "02:19 疑为行程四钻说明",
+   "line": 10,
+   "t": 139.02,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "同级杯",
+   "new": "同级别",
+   "level": "M",
+   "evidence": "02:19 会调到同级别酒店",
+   "line": 10,
+   "t": 139.02,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "银恋醉谈",
+   "new": "银链坠潭",
+   "level": "H",
+   "evidence": "02:33 标准瀑布名银链坠潭",
+   "line": 11,
+   "t": 153.94,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "闭堵",
+   "new": "避堵",
+   "level": "M",
+   "evidence": "03:04 避堵效果",
+   "line": 13,
+   "t": 184.56,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "景郊车",
+   "new": "景交车",
+   "level": "H",
+   "evidence": "03:04 景区交通车",
+   "line": 13,
+   "t": 184.56,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "风水期",
+   "new": "丰水期",
+   "level": "H",
+   "evidence": "03:27 贵州丰水期",
+   "line": 14,
+   "t": 207.22,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "封的",
+   "new": "疯的",
+   "level": "L",
+   "evidence": "03:27 疑为口语疯的",
+   "line": 14,
+   "t": 207.22,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "正山峡",
+   "new": "震山峡",
+   "level": "L",
+   "evidence": "03:41 疑为磅礴到震山峡",
+   "line": 15,
+   "t": 221.56,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "荔埠县城",
+   "new": "荔波县城",
+   "level": "H",
+   "evidence": "03:56 荔波县",
+   "line": 16,
+   "t": 236.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "荔部饭店",
+   "new": "荔波饭店",
+   "level": "H",
+   "evidence": "03:56 荔波饭店",
+   "line": 16,
+   "t": 236.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四段",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "03:56 酒店四钻",
+   "line": 16,
+   "t": 236.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "黄小溪",
+   "new": "黄小西",
+   "level": "H",
+   "evidence": "03:56 黄小西",
+   "line": 16,
+   "t": 236.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小气孔",
+   "new": "小七孔",
+   "level": "H",
+   "evidence": "04:11 标准景点名小七孔",
+   "line": 17,
+   "t": 251.53,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小气孔",
+   "new": "小七孔",
+   "level": "H",
+   "evidence": "04:11 标准景点名小七孔",
+   "line": 17,
+   "t": 251.53,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "七孔古桥",
+   "new": "小七孔古桥",
+   "level": "M",
+   "evidence": "04:26 小七孔古桥",
+   "line": 18,
+   "t": 266.93,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "飞过腿",
+   "new": "废过腿",
+   "level": "M",
+   "evidence": "04:42 走黄果树废过腿",
+   "line": 19,
+   "t": 282.07,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "西门径",
+   "new": "西门进",
+   "level": "H",
+   "evidence": "04:57 选西门进",
+   "line": 20,
+   "t": 297.07,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "洞寨",
+   "new": "侗寨",
+   "level": "H",
+   "evidence": "04:57 苗寨侗寨",
+   "line": 20,
+   "t": 297.07,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "汉室",
+   "new": "汉族",
+   "level": "M",
+   "evidence": "04:57 纯正的汉族",
+   "line": 20,
+   "t": 297.07,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "一分围二",
+   "new": "一分为二",
+   "level": "H",
+   "evidence": "05:13 把古城一分为二",
+   "line": 21,
+   "t": 313.77,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四转的",
+   "new": "四钻的",
+   "level": "H",
+   "evidence": "05:30 四钻酒店",
+   "line": 22,
+   "t": 330.21,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "九龙一品",
+   "new": "九龙壹品",
+   "level": "L",
+   "evidence": "05:30 酒店名写法不确定",
+   "line": 22,
+   "t": 330.21,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大陆",
+   "new": "大路",
+   "level": "M",
+   "evidence": "05:30 古城大路",
+   "line": 22,
+   "t": 330.21,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "安度英年",
+   "new": "安度晚年",
+   "level": "H",
+   "evidence": "06:00 安度晚年",
+   "line": 24,
+   "t": 360.57,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "单级建筑",
+   "new": "单体建筑",
+   "level": "H",
+   "evidence": "06:16 三十多个单体建筑",
+   "line": 25,
+   "t": 376.25,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "邓定人数",
+   "new": "限定人数",
+   "level": "H",
+   "evidence": "06:31 同时限定人数",
+   "line": 26,
+   "t": 391.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三木河",
+   "new": "杉木河",
+   "level": "H",
+   "evidence": "07:01 标准漂流名杉木河",
+   "line": 28,
+   "t": 421.64,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "搭水仗",
+   "new": "打水仗",
+   "level": "H",
+   "evidence": "07:17 打水仗",
+   "line": 29,
+   "t": 437.38,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大水腔",
+   "new": "大水枪",
+   "level": "H",
+   "evidence": "07:17 水枪",
+   "line": 29,
+   "t": 437.38,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小挖",
+   "new": "小娃",
+   "level": "L",
+   "evidence": "07:17 疑为小娃",
+   "line": 29,
+   "t": 437.38,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小水墙",
+   "new": "小水枪",
+   "level": "M",
+   "evidence": "07:17 水枪",
+   "line": 29,
+   "t": 437.38,
+   "valid": false,
+   "reject_reason": "old 不在字幕里"
+  },
+  {
+   "op": "replace",
+   "old": "美船",
+   "new": "每船",
+   "level": "H",
+   "evidence": "07:17 每船都安排了",
+   "line": 29,
+   "t": 437.38,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "以物义物",
+   "new": "以物易物",
+   "level": "H",
+   "evidence": "07:32 以物易物市场",
+   "line": 30,
+   "t": 452.24,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "请为",
+   "new": "行为",
+   "level": "L",
+   "evidence": "07:45 疑为行为都是连环攻击",
+   "line": 31,
+   "t": 465.71,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "节怨",
+   "new": "结怨",
+   "level": "H",
+   "evidence": "08:16 结怨过深",
+   "line": 33,
+   "t": 496.43,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "拖你的塔",
+   "new": "拖你的船",
+   "level": "M",
+   "evidence": "08:16 拖你的船",
+   "line": 33,
+   "t": 496.43,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "漂丸",
+   "new": "漂完",
+   "level": "H",
+   "evidence": "08:32 漂完打完尖叫完",
+   "line": 34,
+   "t": 512.29,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四转",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "08:45 酒店四钻",
+   "line": 35,
+   "t": 525.81,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "经常介绍完了",
+   "new": "行程介绍完了",
+   "level": "H",
+   "evidence": "08:45 行程介绍完了",
+   "line": 35,
+   "t": 525.81,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  }
+ ]
+}

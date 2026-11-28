@@ -1,0 +1,8 @@
+{"rule": "approx_k", "from": "四千三七", "to": "4300多"}
+{"rule": "pct", "from": "百分之十十", "to": "20%"}
+{"rule": "year", "from": "一九五二年", "to": "1952年"}
+{"rule": "approx_duo", "from": "三百多", "to": "300多"}
+{"rule": "approx_duo", "from": "两百多", "to": "200多"}
+{"rule": "pct", "from": "百分之六十", "to": "60%"}
+{"rule": "pct", "from": "百分之百", "to": "100%"}
+{"rule": "big", "from": "四千三百七", "to": "4370"}

@@ -1,0 +1,24 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 26,
+   "t": 358.74,
+   "old": "的",
+   "new": "地",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@364s「漫无目的地散步」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 32,
+   "t": 449.93,
+   "old": "在",
+   "new": "再",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@461s「到时候大家再听专业人士介绍吧」"
+  }
+ ]
+}

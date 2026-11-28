@@ -1,0 +1,64 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 15,
+   "t": 216.38,
+   "old": "在",
+   "new": "再",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@231s「如果再偶遇一场雪会」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 16,
+   "t": 232.96,
+   "old": "的",
+   "new": "地",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@245s「小湖就静静地躺在彩林环抱中持」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 17,
+   "t": 249.18,
+   "old": "剪剪",
+   "new": "捡捡",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@254s「会带大家一起捡捡树叶」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 22,
+   "t": 323.33,
+   "old": "井郊",
+   "new": "景交",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@322s「这些索道景交的费用也都是包含的」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 23,
+   "t": 337.85,
+   "old": "大谷",
+   "new": "达古",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@354s「上午半天就在达古冰川套」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 32,
+   "t": 477.03,
+   "old": "得",
+   "new": "的",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@481s「自己能够衔接的上你的返程交通」"
+  }
+ ]
+}

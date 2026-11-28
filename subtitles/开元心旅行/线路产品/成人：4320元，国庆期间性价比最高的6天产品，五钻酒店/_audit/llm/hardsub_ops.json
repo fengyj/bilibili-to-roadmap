@@ -1,0 +1,34 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 2,
+   "t": 14.05,
+   "old": "的",
+   "new": "得",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@23s「桂林太瞎扯了傲娇得很」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 21,
+   "t": 302.32,
+   "old": "单价",
+   "new": "蛋家",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@315s「中餐呢可以在蛋家鱼排上AA制吃海鲜」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 22,
+   "t": 320.32,
+   "old": "他",
+   "new": "它",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@337s「选择皇后湾是因为它的这个沙床哦比较平」"
+  }
+ ]
+}

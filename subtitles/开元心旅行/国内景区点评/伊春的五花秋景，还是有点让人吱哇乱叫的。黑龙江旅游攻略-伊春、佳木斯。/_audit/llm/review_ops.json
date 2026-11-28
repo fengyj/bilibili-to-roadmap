@@ -1,0 +1,548 @@
+{
+ "issues": [
+  {
+   "line": 1,
+   "span": "探望和宁海奇石景区",
+   "guess": "汤旺河林海奇石景区",
+   "kind": "C",
+   "why": "景区名写错，应为汤旺河林海奇石景区",
+   "conf": 0.95
+  },
+  {
+   "line": 4,
+   "span": "鸟屎花香",
+   "guess": "鸟语花香",
+   "kind": "A",
+   "why": "成语搭配错误，应为鸟语花香",
+   "conf": 0.95
+  },
+  {
+   "line": 5,
+   "span": "蜀门",
+   "guess": "鼠们",
+   "kind": "A",
+   "why": "上下文指花栗鼠，应为鼠们",
+   "conf": 0.85
+  },
+  {
+   "line": 8,
+   "span": "五陵国家森林公园",
+   "guess": "五营国家森林公园",
+   "kind": "C",
+   "why": "伊春景区名应为五营国家森林公园",
+   "conf": 0.9
+  },
+  {
+   "line": 8,
+   "span": "十层路以上",
+   "guess": "十层楼以上",
+   "kind": "A",
+   "why": "应为十层楼以上",
+   "conf": 0.9
+  },
+  {
+   "line": 9,
+   "span": "肉。基带",
+   "guess": "肉鸡带",
+   "kind": "D",
+   "why": "串行断句，应为肉鸡带一包瓜子",
+   "conf": 0.6
+  },
+  {
+   "line": 11,
+   "span": "有点成就",
+   "guess": "有点陈旧",
+   "kind": "A",
+   "why": "指设施维护，应为陈旧",
+   "conf": 0.85
+  },
+  {
+   "line": 12,
+   "span": "小娃的朋友",
+   "guess": "遛娃的朋友",
+   "kind": "A",
+   "why": "应为遛娃",
+   "conf": 0.85
+  },
+  {
+   "line": 12,
+   "span": "养溪谷",
+   "guess": "养心谷",
+   "kind": "C",
+   "why": "九峰山景区名应为养心谷",
+   "conf": 0.7
+  },
+  {
+   "line": 13,
+   "span": "簸泥栈道",
+   "guess": "玻璃栈道",
+   "kind": "A",
+   "why": "网红项目应为玻璃栈道",
+   "conf": 0.8
+  },
+  {
+   "line": 14,
+   "span": "大老院",
+   "guess": "大箐山",
+   "kind": "C",
+   "why": "伊春地名应为大箐山",
+   "conf": 0.6
+  },
+  {
+   "line": 14,
+   "span": "地地冬冬天",
+   "guess": "地方冬天",
+   "kind": "D",
+   "why": "重复吐字",
+   "conf": 0.8
+  },
+  {
+   "line": 15,
+   "span": "前灾后灾",
+   "guess": "前栽后栽",
+   "kind": "A",
+   "why": "指玩雪摔倒，应为前栽后栽",
+   "conf": 0.7
+  },
+  {
+   "line": 15,
+   "span": "雪见大厂算收拾",
+   "guess": "雪见大厂算收拾",
+   "kind": "D",
+   "why": "语句不通疑似串行",
+   "conf": 0.5
+  },
+  {
+   "line": 18,
+   "span": "养丹顶鹤",
+   "guess": "养丹顶鹤",
+   "kind": "D",
+   "why": "疑似串行",
+   "conf": 0.4
+  },
+  {
+   "line": 20,
+   "span": "猩青",
+   "guess": "新青",
+   "kind": "C",
+   "why": "地名应为新青",
+   "conf": 0.85
+  },
+  {
+   "line": 21,
+   "span": "一寸",
+   "guess": "伊春",
+   "kind": "C",
+   "why": "地名应为伊春",
+   "conf": 0.85
+  },
+  {
+   "line": 21,
+   "span": "回龙观国家森林公园",
+   "guess": "回龙湾国家森林公园",
+   "kind": "C",
+   "why": "伊春景区名应为回龙湾",
+   "conf": 0.85
+  },
+  {
+   "line": 21,
+   "span": "骁龙山",
+   "guess": "小兴安岭?",
+   "kind": "C",
+   "why": "景区名疑似写错",
+   "conf": 0.5
+  },
+  {
+   "line": 26,
+   "span": "尤气",
+   "guess": "尤其",
+   "kind": "A",
+   "why": "应为尤其",
+   "conf": 0.85
+  },
+  {
+   "line": 27,
+   "span": "爱好彩",
+   "guess": "爱好踩",
+   "kind": "A",
+   "why": "指踩雪，应为爱好踩",
+   "conf": 0.6
+  },
+  {
+   "line": 28,
+   "span": "离检票口",
+   "guess": "离检票口",
+   "kind": "D",
+   "why": "疑似多字",
+   "conf": 0.4
+  },
+  {
+   "line": 29,
+   "span": "晨面",
+   "guess": "晨雾",
+   "kind": "A",
+   "why": "应为晨雾",
+   "conf": 0.7
+  },
+  {
+   "line": 30,
+   "span": "露露漂流",
+   "guess": "峡谷漂流",
+   "kind": "D",
+   "why": "重复吐字",
+   "conf": 0.6
+  },
+  {
+   "line": 31,
+   "span": "森公文化",
+   "guess": "森工文化",
+   "kind": "A",
+   "why": "应为森工文化",
+   "conf": 0.85
+  },
+  {
+   "line": 31,
+   "span": "森公耗子",
+   "guess": "森工号子",
+   "kind": "A",
+   "why": "应为森工号子",
+   "conf": 0.8
+  },
+  {
+   "line": 32,
+   "span": "制作宫殿",
+   "guess": "制作弓箭",
+   "kind": "A",
+   "why": "鄂伦春文化体验应为弓箭",
+   "conf": 0.8
+  },
+  {
+   "line": 32,
+   "span": "包反态度",
+   "guess": "反而态度",
+   "kind": "A",
+   "why": "应为反而态度",
+   "conf": 0.8
+  },
+  {
+   "line": 33,
+   "span": "小屁景区",
+   "guess": "小景区",
+   "kind": "D",
+   "why": "多字",
+   "conf": 0.6
+  },
+  {
+   "line": 33,
+   "span": "生工文化",
+   "guess": "森工文化",
+   "kind": "A",
+   "why": "应为森工文化",
+   "conf": 0.85
+  },
+  {
+   "line": 35,
+   "span": "一级密河",
+   "guess": "依吉密河",
+   "kind": "C",
+   "why": "河名应为依吉密河",
+   "conf": 0.85
+  },
+  {
+   "line": 36,
+   "span": "一村一到九月下",
+   "guess": "伊春一到九月下",
+   "kind": "C",
+   "why": "地名应为伊春",
+   "conf": 0.7
+  },
+  {
+   "line": 36,
+   "span": "环兰公路",
+   "guess": "环兰公路",
+   "kind": "C",
+   "why": "疑似公路名写错",
+   "conf": 0.4
+  },
+  {
+   "line": 39,
+   "span": "菏泽旅游区",
+   "guess": "赫哲旅游区",
+   "kind": "C",
+   "why": "应为赫哲",
+   "conf": 0.9
+  },
+  {
+   "line": 39,
+   "span": "同江到三亚",
+   "guess": "同江到三亚",
+   "kind": "C",
+   "why": "同三公路指同江至三亚",
+   "conf": 0.5
+  },
+  {
+   "line": 40,
+   "span": "菏泽是渔利民族",
+   "guess": "赫哲是渔猎民族",
+   "kind": "C",
+   "why": "应为赫哲、渔猎",
+   "conf": 0.9
+  },
+  {
+   "line": 41,
+   "span": "富河打最北端",
+   "guess": "漠河是最北端",
+   "kind": "C",
+   "why": "地名应为漠河",
+   "conf": 0.85
+  },
+  {
+   "line": 42,
+   "span": "壮胆给个一般",
+   "guess": "大胆给个一般",
+   "kind": "A",
+   "why": "应为大胆",
+   "conf": 0.7
+  },
+  {
+   "line": 43,
+   "span": "这以现在",
+   "guess": "这里现在",
+   "kind": "A",
+   "why": "应为这里现在",
+   "conf": 0.7
+  },
+  {
+   "line": 5,
+   "span": "瓦兰沟森林公园",
+   "guess": "茅兰沟森林公园",
+   "kind": "C",
+   "why": "景区名写错，后文均作茅兰沟",
+   "conf": 0.95
+  },
+  {
+   "line": 5,
+   "span": "茅兰沟的蜀门",
+   "guess": "茅兰沟的鼠们",
+   "kind": "D",
+   "why": "半句被腰斩且用字错，应为鼠们",
+   "conf": 0.8
+  },
+  {
+   "line": 8,
+   "span": "动不动就十层路以上",
+   "guess": "动不动就十层楼以上",
+   "kind": "A",
+   "why": "层路应为层楼",
+   "conf": 0.9
+  },
+  {
+   "line": 9,
+   "span": "适合吐纳强度也不大肉",
+   "guess": "适合吐纳强度也不大",
+   "kind": "D",
+   "why": "句尾多出“肉”字，串行吐字",
+   "conf": 0.8
+  },
+  {
+   "line": 12,
+   "span": "九峰山养溪谷",
+   "guess": "九峰山养心谷",
+   "kind": "C",
+   "why": "景区名写错，应为养心谷",
+   "conf": 0.9
+  }
+ ],
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 1,
+   "t": 0.05,
+   "old": "探望和宁海奇石景区",
+   "new": "汤旺河林海奇石景区",
+   "level": "H",
+   "valid": true,
+   "evidence": "C｜hardsub@0s「奇石景区伊春唯一的一个5A不过有一个5A其实包经很不错了」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 4,
+   "t": 43.13,
+   "old": "鸟屎花香",
+   "new": "鸟语花香",
+   "level": "M",
+   "valid": true,
+   "evidence": "A｜语义不通（A，conf 0.95）"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 5,
+   "t": 58.75,
+   "old": "蜀门",
+   "new": "鼠们",
+   "level": "H",
+   "valid": true,
+   "evidence": "A｜hardsub@58s「点瓜子花生进去喂茅兰沟的鼠们不如前面提到那个汤旺河胆子大」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 8,
+   "t": 103.43,
+   "old": "五陵国家森林公园",
+   "new": "五营国家森林公园",
+   "level": "H",
+   "valid": true,
+   "evidence": "C｜hardsub@103s「批化动不动就10层楼以上五营国家森林公园站在树底下拾头看」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 8,
+   "t": 103.43,
+   "old": "十层路以上",
+   "new": "十层楼以上",
+   "level": "M",
+   "valid": true,
+   "evidence": "A｜语义不通（A，conf 0.90）"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 11,
+   "t": 150.37,
+   "old": "有点成就",
+   "new": "有点陈旧",
+   "level": "H",
+   "valid": true,
+   "evidence": "A｜hardsub@150s「设施的维护也不太好最大的意义就是中国第一个恐龙骨架发现地」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 12,
+   "t": 164.47,
+   "old": "养溪谷",
+   "new": "养心谷",
+   "level": "H",
+   "valid": true,
+   "evidence": "C｜hardsub@164s「有小动物园海关了点黑熊孔雀之类的十里面还有一些老网红元素」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 13,
+   "t": 179.65,
+   "old": "簸泥栈道",
+   "new": "玻璃栈道",
+   "level": "H",
+   "valid": true,
+   "evidence": "A｜hardsub@179s「门票价格不符算是个大型农家乐吧这种类型在全国其实非常的多」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 15,
+   "t": 210.59,
+   "old": "前灾后灾",
+   "new": "前栽后栽",
+   "level": "H",
+   "valid": true,
+   "evidence": "A｜hardsub@210s「对付南方菜鸟是绰绰有余国日月峡滑雪这两个滑雪场都算还不错」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 21,
+   "t": 302.68,
+   "old": "一寸",
+   "new": "伊春",
+   "level": "H",
+   "valid": true,
+   "evidence": "C｜hardsub@302s「般仙翁山也是森林也是我们上周刚去的伊春的景点相似度比较高」；全片用法：伊春×15 / 一寸×1"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 21,
+   "t": 302.68,
+   "old": "回龙观国家森林公园",
+   "new": "回龙湾国家森林公园",
+   "level": "H",
+   "valid": true,
+   "evidence": "C｜hardsub@302s「般仙翁山也是森林也是我们上周刚去的伊春的景点相似度比较高」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 27,
+   "t": 373.45,
+   "old": "爱好彩",
+   "new": "爱好踩",
+   "level": "H",
+   "valid": true,
+   "evidence": "A｜hardsub@373s「面的建筑比较少这两个的评价都是还不错和是否下决心去错峰了」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 31,
+   "t": 436.2,
+   "old": "森公文化",
+   "new": "森工文化",
+   "level": "H",
+   "valid": true,
+   "evidence": "A｜hardsub@436s「验森工文化鄂伦春是中国六小民族之一也是中国最后的狩猎民族」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 33,
+   "t": 465.55,
+   "old": "生工文化",
+   "new": "森工文化",
+   "level": "H",
+   "valid": true,
+   "evidence": "A｜hardsub@465s「括森工文化体验以及孩子玩的那种小乐园这个里面有两个小优点」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 35,
+   "t": 496.01,
+   "old": "一级密河",
+   "new": "依吉密河",
+   "level": "H",
+   "valid": true,
+   "evidence": "C｜hardsub@496s「小兴安岭的腹地复依吉密河漂流伊春一到9月下到处都是五花山」；全片用法：依吉密河×2 / 一级密河×1"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 39,
+   "t": 557.32,
+   "old": "菏泽旅游区",
+   "new": "赫哲旅游区",
+   "level": "H",
+   "valid": true,
+   "evidence": "C｜hardsub@557s「津口赫哲旅游区街津口赫哲旅游区叫四排赫哲乡赫哲是鱼猎民族」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 5,
+   "t": 58.75,
+   "old": "茅兰沟的蜀门",
+   "new": "茅兰沟的鼠们",
+   "level": "H",
+   "valid": true,
+   "evidence": "D｜hardsub@58s「点瓜子花生进去喂茅兰沟的鼠们不如前面提到那个汤旺河胆子大」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 8,
+   "t": 103.43,
+   "old": "动不动就十层路以上",
+   "new": "动不动就十层楼以上",
+   "level": "M",
+   "valid": true,
+   "evidence": "A｜语义不通（A，conf 0.90）"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 12,
+   "t": 164.47,
+   "old": "九峰山养溪谷",
+   "new": "九峰山养心谷",
+   "level": "H",
+   "valid": true,
+   "evidence": "C｜hardsub@164s「有小动物园海关了点黑熊孔雀之类的十里面还有一些老网红元素」"
+  }
+ ]
+}

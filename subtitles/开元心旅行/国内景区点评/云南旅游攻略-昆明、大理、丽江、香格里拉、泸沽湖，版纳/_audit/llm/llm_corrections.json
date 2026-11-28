@@ -1,0 +1,86 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "青单大环线",
+   "new": "青甘大环线",
+   "level": "H",
+   "evidence": "00:35 烧录字幕为青甘大环线",
+   "line": 3,
+   "t": 35.99,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "美女部",
+   "new": "文旅部",
+   "level": "H",
+   "evidence": "00:53 上下文为文旅部查询",
+   "line": 4,
+   "t": 53.75,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "跨省油",
+   "new": "跨省游",
+   "level": "H",
+   "evidence": "00:53 烧录字幕为跨省游",
+   "line": 4,
+   "t": 53.75,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "学步车",
+   "new": "吉普车",
+   "level": "M",
+   "evidence": "02:20 烧录字幕为JEEP车环海旅拍",
+   "line": 9,
+   "t": 140.22,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "牛坪",
+   "new": "牦牛坪",
+   "level": "H",
+   "evidence": "03:12 玉龙雪山索道名牦牛坪",
+   "line": 13,
+   "t": 192.31,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "里务比岛",
+   "new": "里格半岛",
+   "level": "L",
+   "evidence": "05:00 泸沽湖景点名，字幕读音存疑",
+   "line": 19,
+   "t": 300.66,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "蒙勒",
+   "new": "勐泐",
+   "level": "H",
+   "evidence": "06:23 西双版纳勐泐文化旅游区",
+   "line": 24,
+   "t": 383.09,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "热带植物园",
+   "new": "中科院植物园",
+   "level": "M",
+   "evidence": "06:23 版纳首推中科院植物园",
+   "line": 24,
+   "t": 383.09,
+   "valid": true
+  }
+ ]
+}

@@ -1,0 +1,363 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "青青大环环",
+   "new": "青甘大环线",
+   "level": "H",
+   "evidence": "00:00 上下文与烧录字幕均为青甘大环线",
+   "line": 1,
+   "t": 0.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大财旦",
+   "new": "大柴旦",
+   "level": "H",
+   "evidence": "00:31 标准地名大柴旦",
+   "line": 3,
+   "t": 31.35,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "优新公路",
+   "new": "U型公路",
+   "level": "H",
+   "evidence": "00:31 烧录字幕作u型公路",
+   "line": 3,
+   "t": 31.35,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "南八仙",
+   "new": "南八仙",
+   "level": "L",
+   "evidence": "00:31 南八仙为雅丹地名，此处存疑但保留",
+   "line": 3,
+   "t": 31.35,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "大财量",
+   "new": "大柴旦",
+   "level": "H",
+   "evidence": "00:47 同前大柴旦",
+   "line": 4,
+   "t": 47.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "俄国梁",
+   "new": "俄博梁",
+   "level": "H",
+   "evidence": "00:47 标准地名俄博梁",
+   "line": 4,
+   "t": 47.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "亚丹",
+   "new": "雅丹",
+   "level": "H",
+   "evidence": "00:47 术语雅丹地貌",
+   "line": 4,
+   "t": 47.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "芒崖",
+   "new": "茫崖",
+   "level": "H",
+   "evidence": "01:03 标准地名茫崖",
+   "line": 5,
+   "t": 63.71,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "一魔之亚肯肯泉",
+   "new": "恶魔之眼艾肯泉",
+   "level": "H",
+   "evidence": "01:03 标准景点名恶魔之眼艾肯泉",
+   "line": 5,
+   "t": 63.71,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "塔尔斯",
+   "new": "塔尔寺",
+   "level": "H",
+   "evidence": "01:33 上下文塔尔寺",
+   "line": 7,
+   "t": 93.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "一般单个古城",
+   "new": "丹噶尔古城",
+   "level": "H",
+   "evidence": "02:12 烧录字幕作丹噶尔古城",
+   "line": 10,
+   "t": 132.7,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "卖淫器",
+   "new": "卖银器",
+   "level": "M",
+   "evidence": "02:46 上下文为景区购物，疑为银器",
+   "line": 12,
+   "t": 166.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "钟家沟",
+   "new": "扎麻隆凤凰山",
+   "level": "L",
+   "evidence": "03:01 去青海湖路过的点，写法存疑",
+   "line": 13,
+   "t": 181.57,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "二郎涧",
+   "new": "二郎剑",
+   "level": "H",
+   "evidence": "03:31 标准景点二郎剑",
+   "line": 15,
+   "t": 211.29,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "东格尔",
+   "new": "东格尔",
+   "level": "L",
+   "evidence": "04:44 观景台名存疑",
+   "line": 22,
+   "t": 284.78,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "嘎达拉寺",
+   "new": "尕海寺",
+   "level": "L",
+   "evidence": "04:59 环湖西路藏传寺庙，写法存疑",
+   "line": 23,
+   "t": 299.52,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "龙阳湖",
+   "new": "龙羊湖",
+   "level": "H",
+   "evidence": "05:29 上下文龙羊峡",
+   "line": 25,
+   "t": 329.32,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "土灵",
+   "new": "土林",
+   "level": "M",
+   "evidence": "05:29 地貌术语土林",
+   "line": 25,
+   "t": 329.32,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "阿是贡蜂丛",
+   "new": "阿什贡峰丛",
+   "level": "M",
+   "evidence": "05:45 贵德阿什贡丹霞峰丛",
+   "line": 26,
+   "t": 345.4,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "黄河骑石院",
+   "new": "黄河奇石苑",
+   "level": "H",
+   "evidence": "06:01 贵德黄河奇石苑",
+   "line": 27,
+   "t": 361.56,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "茶卡盐湖",
+   "new": "茶卡盐湖",
+   "level": "L",
+   "evidence": "06:24 标准写法茶卡盐湖，此处存疑",
+   "line": 29,
+   "t": 384.84,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "格鲁克湖托树湖",
+   "new": "可鲁克湖托素湖",
+   "level": "H",
+   "evidence": "07:31 德令哈可鲁克湖、托素湖",
+   "line": 34,
+   "t": 451.62,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "自挖乱尿一通",
+   "new": "自哇乱叫一通",
+   "level": "L",
+   "evidence": "08:05 口语疑为自哇乱叫",
+   "line": 37,
+   "t": 485.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "乌苏特水上雅丹",
+   "new": "乌素特水上雅丹",
+   "level": "H",
+   "evidence": "08:22 标准名乌素特水上雅丹",
+   "line": 38,
+   "t": 502.02,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "节帘",
+   "new": "吉乃尔",
+   "level": "H",
+   "evidence": "09:06 东台吉乃尔湖",
+   "line": 41,
+   "t": 546.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "西台捷联尔",
+   "new": "西台吉乃尔",
+   "level": "H",
+   "evidence": "09:06 西台吉乃尔湖",
+   "line": 41,
+   "t": 546.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "西台检料",
+   "new": "西台吉乃尔",
+   "level": "M",
+   "evidence": "09:06 同前西台吉乃尔",
+   "line": 41,
+   "t": 546.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "俄国梁",
+   "new": "俄博梁",
+   "level": "H",
+   "evidence": "09:38 标准地名俄博梁",
+   "line": 43,
+   "t": 578.66,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "黑庐山",
+   "new": "黑独山",
+   "level": "H",
+   "evidence": "10:40 茫崖网红点黑独山",
+   "line": 47,
+   "t": 640.69,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "莫溪公园",
+   "new": "莫高窟",
+   "level": "L",
+   "evidence": "10:40 甘肃网红点，写法存疑",
+   "line": 47,
+   "t": 640.69,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "琅崖",
+   "new": "茫崖",
+   "level": "H",
+   "evidence": "11:09 标准地名茫崖",
+   "line": 49,
+   "t": 669.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "玛牙翡翠湖",
+   "new": "茫崖翡翠湖",
+   "level": "H",
+   "evidence": "11:09 标准名茫崖翡翠湖",
+   "line": 49,
+   "t": 669.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "查瓦汗",
+   "new": "察尔汗",
+   "level": "H",
+   "evidence": "11:09 察尔汗盐湖",
+   "line": 49,
+   "t": 669.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "玛牙翡翠湖",
+   "new": "茫崖翡翠湖",
+   "level": "H",
+   "evidence": "11:28 同前",
+   "line": 50,
+   "t": 688.81,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "艾肯全",
+   "new": "艾肯泉",
+   "level": "H",
+   "evidence": "11:28 标准名艾肯泉",
+   "line": 50,
+   "t": 688.81,
+   "valid": true
+  }
+ ]
+}

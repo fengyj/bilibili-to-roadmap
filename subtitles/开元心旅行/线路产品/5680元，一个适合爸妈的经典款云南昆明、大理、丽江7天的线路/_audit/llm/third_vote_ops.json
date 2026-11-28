@@ -1,0 +1,16 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "长期站着宣",
+   "new": "长期占着宣",
+   "level": "H",
+   "evidence": "第三票：烧录「长期占着宣」全片 2 次 / ASR「长期站着宣」1 次",
+   "line": 9,
+   "t": 133.73,
+   "valid": true
+  }
+ ],
+ "pairs": 6,
+ "asr_confirmed": 0
+}

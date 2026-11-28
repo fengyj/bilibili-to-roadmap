@@ -1,0 +1,6 @@
+{"rule": "big", "from": "五千三百八", "to": "5380"}
+{"rule": "approx_duo", "from": "四百多", "to": "400多"}
+{"rule": "time", "from": "一点", "to": "1点"}
+{"rule": "time", "from": "一两点", "to": "12点"}
+{"rule": "big", "from": "一千六百", "to": "1600"}
+{"rule": "big", "from": "五千三百八十", "to": "5380"}

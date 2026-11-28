@@ -1,0 +1,16 @@
+{"rule": "big", "from": "两千四百二", "to": "2420"}
+{"rule": "big", "from": "两千四百", "to": "2400"}
+{"rule": "big", "from": "三千三百八", "to": "3380"}
+{"rule": "big", "from": "一千", "to": "1000"}
+{"rule": "approx_duo", "from": "三千多", "to": "3000多"}
+{"rule": "time", "from": "一点", "to": "1点"}
+{"rule": "hundred", "from": "五六百", "to": "600"}
+{"rule": "time", "from": "五点四十", "to": "5点40"}
+{"rule": "time", "from": "一点", "to": "1点"}
+{"rule": "time", "from": "一点", "to": "1点"}
+{"rule": "approx_duo", "from": "一千多", "to": "1000多"}
+{"rule": "time", "from": "一点", "to": "1点"}
+{"rule": "approx2", "from": "一两", "to": "1-2"}
+{"rule": "time", "from": "五点", "to": "5点"}
+{"rule": "big", "from": "两千四百二", "to": "2420"}
+{"rule": "big", "from": "两千四百八五一三千三百八", "to": "5780"}

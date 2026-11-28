@@ -1,0 +1,218 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "淡福收藏院",
+   "new": "淡浮收藏院",
+   "level": "H",
+   "evidence": "00:15 烧录字幕作淡浮收藏院",
+   "line": 2,
+   "t": 15.89,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "子莲森林度假村",
+   "new": "紫莲森林度假村",
+   "level": "H",
+   "evidence": "01:08 烧录字幕作紫莲森林度假村",
+   "line": 5,
+   "t": 68.36,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "涉族",
+   "new": "畲族",
+   "level": "H",
+   "evidence": "02:25 凤凰山为畲族发祥地，烧录字幕作鑫族（畲族）",
+   "line": 10,
+   "t": 145.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "寒山",
+   "new": "韩山",
+   "level": "H",
+   "evidence": "03:03 与韩堤、韩江并列，烧录字幕作韩山",
+   "line": 12,
+   "t": 183.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "肇州桥",
+   "new": "赵州桥",
+   "level": "H",
+   "evidence": "03:21 中国四大古桥之一为赵州桥，烧录字幕作赵州桥",
+   "line": 13,
+   "t": 201.22,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "怪鹫",
+   "new": "怪臼",
+   "level": "M",
+   "evidence": "03:41 后文提冰臼，疑为怪臼谷",
+   "line": 14,
+   "t": 221.74,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "古国家地质公园",
+   "new": "国家地质公园",
+   "level": "M",
+   "evidence": "03:41 多出古字",
+   "line": 14,
+   "t": 221.74,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "寒江",
+   "new": "韩江",
+   "level": "H",
+   "evidence": "03:41 前文已作韩江",
+   "line": 14,
+   "t": 221.74,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "豫东第一古刹",
+   "new": "粤东第一古刹",
+   "level": "H",
+   "evidence": "05:46 潮州属粤东",
+   "line": 23,
+   "t": 346.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "文贸单位",
+   "new": "文保单位",
+   "level": "H",
+   "evidence": "05:57 全国重点文物保护单位",
+   "line": 24,
+   "t": 357.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "十大最米乡",
+   "new": "十大最美乡村",
+   "level": "M",
+   "evidence": "05:57 漏字，疑为最美乡村",
+   "line": 24,
+   "t": 357.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "金明温泉度假村",
+   "new": "京明温泉度假村",
+   "level": "H",
+   "evidence": "06:21 烧录字幕作京明温泉度假村",
+   "line": 25,
+   "t": 381.96,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "赛季景区",
+   "new": "4A级景区",
+   "level": "M",
+   "evidence": "06:21 后文提四a还是五a",
+   "line": 25,
+   "t": 381.96,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "黄坂寨瀑布",
+   "new": "黄满寨瀑布",
+   "level": "H",
+   "evidence": "06:39 揭阳黄满寨瀑布",
+   "line": 26,
+   "t": 399.22,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "雀石景区",
+   "new": "礐石景区",
+   "level": "H",
+   "evidence": "07:16 汕头礐石风景区",
+   "line": 28,
+   "t": 436.46,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "南澳线",
+   "new": "南澳县",
+   "level": "H",
+   "evidence": "07:46 南澳岛即南澳县",
+   "line": 30,
+   "t": 466.31,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "南岛岛",
+   "new": "南澳岛",
+   "level": "H",
+   "evidence": "07:46 上下文均为南澳岛",
+   "line": 30,
+   "t": 466.31,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "宁华乡村旅游区",
+   "new": "莲华乡村旅游区",
+   "level": "H",
+   "evidence": "08:50 烧录字幕作莲华乡村旅游区",
+   "line": 34,
+   "t": 530.54,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "钱梅古村",
+   "new": "前美古村",
+   "level": "H",
+   "evidence": "08:50 汕头前美古村",
+   "line": 34,
+   "t": 530.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "陈慈红故居",
+   "new": "陈慈黉故居",
+   "level": "H",
+   "evidence": "09:06 标准写法陈慈黉故居",
+   "line": 35,
+   "t": 546.74,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "红海滩",
+   "new": "红海湾",
+   "level": "H",
+   "evidence": "10:21 上下文为红海湾",
+   "line": 40,
+   "t": 621.3,
+   "valid": true
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 13,
+   "t": 177.23,
+   "old": "他",
+   "new": "她",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@191s「被她狠狠利用了」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 21,
+   "t": 318.44,
+   "old": "纸壳",
+   "new": "止咳",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@320s「贝就是那种止咳的」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 28,
+   "t": 427.75,
+   "old": "得",
+   "new": "的",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@441s「但是景色没的说」"
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 5,
+   "t": 62.51,
+   "old": "他",
+   "new": "它",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@72s「顺便游览它们之间的古镇部」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 20,
+   "t": 312.65,
+   "old": "得",
+   "new": "的",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@316s「起的早的我们可以去海边看个日出」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 26,
+   "t": 400.42,
+   "old": "它",
+   "new": "他",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@410s「我们到他的露台」"
+  }
+ ]
+}

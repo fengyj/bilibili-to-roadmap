@@ -1,0 +1,24 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 7,
+   "t": 99.33,
+   "old": "的",
+   "new": "得",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@102s「扩得比较大了」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 30,
+   "t": 467.31,
+   "old": "他",
+   "new": "它",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@473s「另外它也几乎是低价坑团必去的地方」"
+  }
+ ]
+}

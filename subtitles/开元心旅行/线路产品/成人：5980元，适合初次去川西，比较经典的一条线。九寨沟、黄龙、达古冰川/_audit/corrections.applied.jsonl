@@ -1,0 +1,6 @@
+{"op": "replace-row-span", "line": 2, "t": 14.55, "old": "的", "new": "地", "level": "H", "valid": true, "evidence": "hardsub@15s「视频最后我再简单地对比一下」", "applied_at": 2, "occurrences": 3}
+{"op": "replace-row-span", "line": 14, "t": 186.63, "old": "的", "new": "得", "level": "H", "valid": true, "evidence": "hardsub@195s「简单得看一下」", "applied_at": 14, "occurrences": 3}
+{"op": "replace-row-span", "line": 18, "t": 242.46, "old": "明镜", "new": "茗境", "level": "H", "valid": true, "evidence": "hardsub@244s「追山茗境汤泉酒店理小路店」", "applied_at": 18, "occurrences": 1}
+{"op": "replace-row-span", "line": 35, "t": 491.45, "old": "汉丰", "new": "瀚峰", "level": "H", "valid": true, "evidence": "hardsub@494s「叫黑水瀚峰湾酒店」", "applied_at": 35, "occurrences": 1}
+{"op": "replace-row-span", "line": 43, "t": 607.9, "old": "派", "new": "拍", "level": "H", "valid": true, "evidence": "hardsub@623s「9月份我们外拍小队」", "applied_at": 43, "occurrences": 1}
+{"op": "replace-row-span", "line": 44, "t": 626.56, "old": "的捡", "new": "地剪", "level": "H", "valid": true, "evidence": "hardsub@630s「这几天我们正在疯狂地剪着」", "applied_at": 44, "occurrences": 1}

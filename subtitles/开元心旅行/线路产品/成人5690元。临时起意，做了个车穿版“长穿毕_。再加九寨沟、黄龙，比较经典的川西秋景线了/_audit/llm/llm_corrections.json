@@ -1,0 +1,480 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "封水期",
+   "new": "丰水期",
+   "level": "H",
+   "evidence": "00:15 与后文平水期对应，烧录字幕作丰水期",
+   "line": 2,
+   "t": 15.88,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "彩铃",
+   "new": "彩林",
+   "level": "H",
+   "evidence": "00:15 九寨秋景为彩林",
+   "line": 2,
+   "t": 15.88,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "彩石",
+   "new": "彩池",
+   "level": "H",
+   "evidence": "00:15 烧录字幕作彩池",
+   "line": 2,
+   "t": 15.88,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "临时洗衣",
+   "new": "临时起意",
+   "level": "H",
+   "evidence": "00:30 标题及烧录字幕均为临时起意",
+   "line": 3,
+   "t": 30.84,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "壁棚沟",
+   "new": "毕棚沟",
+   "level": "H",
+   "evidence": "00:45 标准写法毕棚沟",
+   "line": 4,
+   "t": 45.35,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "长川毕",
+   "new": "长穿毕",
+   "level": "H",
+   "evidence": "00:45 标准写法长穿毕",
+   "line": 4,
+   "t": 45.35,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "警官",
+   "new": "景观",
+   "level": "H",
+   "evidence": "00:45 上下文为景观好到过分",
+   "line": 4,
+   "t": 45.35,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "脆皮座技能",
+   "new": "脆皮弱鸡能",
+   "level": "M",
+   "evidence": "00:45 烧录字幕作脆皮弱鸡",
+   "line": 4,
+   "t": 45.35,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "豪堵",
+   "new": "豪赌",
+   "level": "H",
+   "evidence": "01:00 赌踩线机会",
+   "line": 5,
+   "t": 60.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "牙口",
+   "new": "垭口",
+   "level": "H",
+   "evidence": "01:00 标准写法垭口",
+   "line": 5,
+   "t": 60.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "长穿肠",
+   "new": "长穿长",
+   "level": "H",
+   "evidence": "01:00 烧录字幕作长穿长",
+   "line": 5,
+   "t": 60.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "衙口",
+   "new": "垭口",
+   "level": "H",
+   "evidence": "01:00 同上，标准写法垭口",
+   "line": 5,
+   "t": 60.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "自哇乱叫",
+   "new": "吱哇乱叫",
+   "level": "M",
+   "evidence": "01:15 烧录字幕作岐哇乱叫，口语拟声",
+   "line": 6,
+   "t": 75.57,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "秋景县",
+   "new": "秋景线",
+   "level": "H",
+   "evidence": "01:15 线路产品，应为线",
+   "line": 6,
+   "t": 75.57,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "幻花景城",
+   "new": "浣花锦城",
+   "level": "H",
+   "evidence": "01:46 烧录字幕作浣花锦城",
+   "line": 8,
+   "t": 106.59,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "海之沟",
+   "new": "海子沟",
+   "level": "H",
+   "evidence": "02:06 标准写法海子沟",
+   "line": 9,
+   "t": 126.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "幺姑峰",
+   "new": "幺妹峰",
+   "level": "H",
+   "evidence": "02:06 标准写法幺妹峰",
+   "line": 9,
+   "t": 126.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "占道",
+   "new": "栈道",
+   "level": "H",
+   "evidence": "02:22 烧录字幕作栈道",
+   "line": 10,
+   "t": 142.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "长平沟",
+   "new": "长坪沟",
+   "level": "H",
+   "evidence": "02:53 标准写法长坪沟",
+   "line": 12,
+   "t": 173.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "斯古拉寺",
+   "new": "斯古拉寺",
+   "level": "L",
+   "evidence": "03:09 音近，疑为斯古拉寺或四姑娘山相关寺名，待画面确认",
+   "line": 13,
+   "t": 189.22,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "小金新四姑娘山庄",
+   "new": "小金新四姑娘山庄",
+   "level": "L",
+   "evidence": "03:40 酒店名待画面确认",
+   "line": 15,
+   "t": 220.65,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "李小璐",
+   "new": "理小路",
+   "level": "H",
+   "evidence": "04:12 理县到小金的路，标准写法理小路",
+   "line": 17,
+   "t": 252.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "澧县",
+   "new": "理县",
+   "level": "H",
+   "evidence": "04:12 标准写法理县",
+   "line": 17,
+   "t": 252.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大奥普",
+   "new": "大奥普",
+   "level": "L",
+   "evidence": "04:29 观景台名待画面确认",
+   "line": 18,
+   "t": 269.87,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "杰斯沟",
+   "new": "结斯沟",
+   "level": "M",
+   "evidence": "04:29 理县结斯沟，音近",
+   "line": 18,
+   "t": 269.87,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "中国吊大",
+   "new": "中国第二大",
+   "level": "M",
+   "evidence": "04:45 与海螺沟最大对应，疑为第二大",
+   "line": 19,
+   "t": 285.91,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "彩灵",
+   "new": "彩林",
+   "level": "H",
+   "evidence": "05:28 九寨看彩林",
+   "line": 22,
+   "t": 328.99,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "海之森林",
+   "new": "海子森林",
+   "level": "H",
+   "evidence": "05:45 标准写法海子",
+   "line": 23,
+   "t": 345.57,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "避棚沟",
+   "new": "毕棚沟",
+   "level": "H",
+   "evidence": "06:32 标准写法毕棚沟",
+   "line": 26,
+   "t": 392.07,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "毕鹏沟",
+   "new": "毕棚沟",
+   "level": "H",
+   "evidence": "06:32 标准写法毕棚沟",
+   "line": 26,
+   "t": 392.07,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "上海子",
+   "new": "上海子",
+   "level": "L",
+   "evidence": "06:48 毕棚沟站点名待画面确认",
+   "line": 27,
+   "t": 408.51,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "盘阳湖",
+   "new": "磐羊湖",
+   "level": "H",
+   "evidence": "07:04 毕棚沟标准景点磐羊湖",
+   "line": 28,
+   "t": 424.68,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "燕子燕窝",
+   "new": "燕子岩窝",
+   "level": "M",
+   "evidence": "07:04 毕棚沟终点燕子岩窝",
+   "line": 28,
+   "t": 424.68,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "彩铃",
+   "new": "彩林",
+   "level": "H",
+   "evidence": "07:22 秋季彩林",
+   "line": 29,
+   "t": 442.4,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "碧峰过",
+   "new": "毕棚沟",
+   "level": "H",
+   "evidence": "07:22 标准写法毕棚沟",
+   "line": 29,
+   "t": 442.4,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "明旅雅舍",
+   "new": "明旅雅舍",
+   "level": "L",
+   "evidence": "07:22 茂县酒店名待画面确认",
+   "line": 29,
+   "t": 442.4,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "蝶西海子",
+   "new": "叠溪海子",
+   "level": "H",
+   "evidence": "07:51 茂县叠溪海子",
+   "line": 31,
+   "t": 471.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "中茶沟",
+   "new": "中查沟",
+   "level": "H",
+   "evidence": "07:56 九寨沟附近中查沟",
+   "line": 32,
+   "t": 476.87,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "中茶沟",
+   "new": "中查沟",
+   "level": "H",
+   "evidence": "08:11 同上",
+   "line": 33,
+   "t": 491.75,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "粘巴",
+   "new": "糌粑",
+   "level": "H",
+   "evidence": "08:28 藏区糌粑",
+   "line": 34,
+   "t": 508.29,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "历层别院",
+   "new": "历层别院",
+   "level": "L",
+   "evidence": "09:21 川主寺酒店名待画面确认",
+   "line": 37,
+   "t": 561.2,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "概化池",
+   "new": "钙化池",
+   "level": "H",
+   "evidence": "09:35 黄龙钙化池",
+   "line": 38,
+   "t": 575.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "藏坪沟",
+   "new": "长坪沟",
+   "level": "H",
+   "evidence": "11:08 标准写法长坪沟",
+   "line": 45,
+   "t": 668.11,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "达谷冰川",
+   "new": "达古冰川",
+   "level": "H",
+   "evidence": "11:08 标准写法达古冰川",
+   "line": 45,
+   "t": 668.11,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "达国冰川",
+   "new": "达古冰川",
+   "level": "H",
+   "evidence": "11:22 标准写法达古冰川",
+   "line": 46,
+   "t": 682.29,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "彩铃",
+   "new": "彩林",
+   "level": "H",
+   "evidence": "11:22 彩林景观",
+   "line": 46,
+   "t": 682.29,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "若鸡团",
+   "new": "弱鸡团",
+   "level": "H",
+   "evidence": "11:38 前文弱鸡团",
+   "line": 47,
+   "t": 698.96,
+   "valid": true
+  }
+ ]
+}

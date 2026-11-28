@@ -1,0 +1,329 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "风团",
+   "new": "封团",
+   "level": "M",
+   "evidence": "00:00 上下文为满十二名成人封团",
+   "line": 1,
+   "t": 0.25,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "死定",
+   "new": "死盯",
+   "level": "H",
+   "evidence": "00:43 烧录字幕为死盯细节",
+   "line": 4,
+   "t": 43.35,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "形程",
+   "new": "行程",
+   "level": "H",
+   "evidence": "00:57 集合日无行程",
+   "line": 5,
+   "t": 57.25,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "携程四转",
+   "new": "携程四钻",
+   "level": "M",
+   "evidence": "00:57 酒店星级表述，四钻",
+   "line": 5,
+   "t": 57.25,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "设计成功",
+   "new": "申遗成功",
+   "level": "H",
+   "evidence": "01:23 西夏陵申遗成功，烧录字幕可证",
+   "line": 7,
+   "t": 83.31,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "水晶座",
+   "new": "水经注",
+   "level": "H",
+   "evidence": "01:53 郦道元著水经注",
+   "line": 9,
+   "t": 113.34,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "地道园",
+   "new": "郦道元",
+   "level": "H",
+   "evidence": "01:53 写水经注的郦道元",
+   "line": 9,
+   "t": 113.34,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "壮旧",
+   "new": "壮丽",
+   "level": "H",
+   "evidence": "02:07 壮丽的贺兰山风光",
+   "line": 10,
+   "t": 127.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "陪葬林",
+   "new": "陪葬陵",
+   "level": "H",
+   "evidence": "02:25 西夏陵陪葬陵",
+   "line": 12,
+   "t": 145.34,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大窝窝头",
+   "new": "大窝窝头",
+   "level": "L",
+   "evidence": "02:39 疑为土堆/窝窝头，画面待确认",
+   "line": 13,
+   "t": 159.58,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "石象山",
+   "new": "石像生",
+   "level": "M",
+   "evidence": "03:27 陵前石像生未修复",
+   "line": 16,
+   "t": 207.35,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "捡视",
+   "new": "捡拾",
+   "level": "M",
+   "evidence": "03:43 不要随意捡拾文物",
+   "line": 17,
+   "t": 223.46,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "水岸云天",
+   "new": "水岸云天",
+   "level": "L",
+   "evidence": "03:58 酒店名待画面确认",
+   "line": 18,
+   "t": 238.44,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "迪士尼",
+   "new": "的",
+   "level": "M",
+   "evidence": "03:58 迪士尼沙坡头为误听，应为目的地沙坡头",
+   "line": 18,
+   "t": 238.44,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "景郊",
+   "new": "景交",
+   "level": "H",
+   "evidence": "04:47 景区交通车，景交",
+   "line": 21,
+   "t": 287.8,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "风险游人",
+   "new": "风险游人",
+   "level": "L",
+   "evidence": "04:47 疑为费用/风险由游人自理，待确认",
+   "line": 21,
+   "t": 287.8,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "沙漠驼",
+   "new": "沙漠骆驼",
+   "level": "M",
+   "evidence": "05:16 长线骑骆驼",
+   "line": 23,
+   "t": 316.39,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "北站",
+   "new": "北栈",
+   "level": "L",
+   "evidence": "05:46 疑为营地名称北栈，待画面确认",
+   "line": 25,
+   "t": 346.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "报名池",
+   "new": "报名迟",
+   "level": "M",
+   "evidence": "05:46 报名迟的朋友",
+   "line": 25,
+   "t": 346.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "樱花",
+   "new": "烟花",
+   "level": "H",
+   "evidence": "06:17 篝火晚会烟花",
+   "line": 27,
+   "t": 377.2,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "关系课堂",
+   "new": "观星课堂",
+   "level": "H",
+   "evidence": "06:17 沙漠观星课堂",
+   "line": 27,
+   "t": 377.2,
+   "valid": false,
+   "reject_reason": "old 不在字幕里"
+  },
+  {
+   "op": "replace",
+   "old": "驼铃声生",
+   "new": "驼铃声声",
+   "level": "M",
+   "evidence": "06:48 驼铃声声",
+   "line": 29,
+   "t": 408.38,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "杀手去",
+   "new": "塞回去",
+   "level": "L",
+   "evidence": "07:17 手机塞回去，待确认",
+   "line": 31,
+   "t": 437.18,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "请陀主",
+   "new": "请驼主",
+   "level": "H",
+   "evidence": "07:17 驼主讲养骆驼",
+   "line": 31,
+   "t": 437.18,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "反雏",
+   "new": "反刍",
+   "level": "H",
+   "evidence": "07:37 骆驼是反刍动物",
+   "line": 32,
+   "t": 457.82,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "骑欢骆驼",
+   "new": "骑完骆驼",
+   "level": "M",
+   "evidence": "07:37 骑完骆驼离开",
+   "line": 32,
+   "t": 457.82,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "女友发现",
+   "new": "驴友发现",
+   "level": "M",
+   "evidence": "07:59 五湖穿越最早是驴友发现",
+   "line": 34,
+   "t": 479.87,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "左旗文",
+   "new": "左旗文旅",
+   "level": "M",
+   "evidence": "08:45 左旗文旅想规范",
+   "line": 37,
+   "t": 525.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三圈",
+   "new": "三钻",
+   "level": "M",
+   "evidence": "09:44 沙漠里是三钻民宿",
+   "line": 41,
+   "t": 584.89,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四赚",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "09:44 其他都是四钻酒店",
+   "line": 41,
+   "t": 584.89,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "沙漠力晚",
+   "new": "沙漠里晚",
+   "level": "M",
+   "evidence": "10:00 沙漠里晚餐138",
+   "line": 42,
+   "t": 600.39,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "娃的费用",
+   "new": "娃的费用",
+   "level": "L",
+   "evidence": "10:00 疑为儿童费用，待确认",
+   "line": 42,
+   "t": 600.39,
+   "valid": false,
+   "reject_reason": "空或未变"
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 20,
+   "t": 285.45,
+   "old": "李子",
+   "new": "礼字",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@289s「就在前面提到的那个礼字鼓楼的边上」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 32,
+   "t": 453.93,
+   "old": "形成",
+   "new": "行程",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@466s「把它放在行程的最后一天」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 35,
+   "t": 506.27,
+   "old": "他",
+   "new": "它",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@518s「其它的四个晚上都是携程四钻的酒店」"
+  }
+ ]
+}

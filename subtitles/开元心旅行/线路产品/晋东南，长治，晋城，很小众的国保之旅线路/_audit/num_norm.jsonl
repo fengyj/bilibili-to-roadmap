@@ -1,0 +1,8 @@
+{"rule": "year2", "from": "七八年", "to": "78年"}
+{"rule": "year2", "from": "八八年", "to": "88年"}
+{"rule": "year2", "from": "一四年", "to": "14年"}
+{"rule": "hundred", "from": "五百", "to": "500"}
+{"rule": "md", "from": "九月二十六号", "to": "9月26号"}
+{"rule": "year2", "from": "七八年", "to": "78年"}
+{"rule": "approx_duo", "from": "三百多", "to": "300多"}
+{"rule": "big", "from": "五千", "to": "5000"}

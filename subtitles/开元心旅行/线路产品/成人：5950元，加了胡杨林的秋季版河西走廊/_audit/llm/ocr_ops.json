@@ -1,0 +1,14 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "天马名珠酒店",
+   "new": "天马明珠酒店",
+   "level": "H",
+   "line": 15,
+   "t": 199.8,
+   "evidence": "OCR@203.8s 画面写着「天马明珠酒店」",
+   "valid": true
+  }
+ ]
+}

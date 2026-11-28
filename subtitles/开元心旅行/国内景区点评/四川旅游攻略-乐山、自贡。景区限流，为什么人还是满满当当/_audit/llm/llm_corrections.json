@@ -1,0 +1,262 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "四川川乐山",
+   "new": "四川乐山",
+   "level": "H",
+   "evidence": "00:00 叠字，四川乐山",
+   "line": 1,
+   "t": 0.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "占着九寨沟",
+   "new": "沾了九寨沟",
+   "level": "H",
+   "evidence": "00:15 烧录字幕作沾了",
+   "line": 2,
+   "t": 15.11,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "菲律宾什么世界遗产",
+   "new": "非得评什么世界遗产",
+   "level": "H",
+   "evidence": "01:57 烧录字幕作非得评",
+   "line": 9,
+   "t": 117.31,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "商商气息息",
+   "new": "商业气息",
+   "level": "H",
+   "evidence": "02:27 叠字误识",
+   "line": 11,
+   "t": 147.88,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "横上灶菜花剂",
+   "new": "横上灶菜花季",
+   "level": "M",
+   "evidence": "02:59 菜花季，烧录字幕作菜花季",
+   "line": 13,
+   "t": 179.83,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "猴车下煤矿",
+   "new": "坐猴车下煤矿",
+   "level": "M",
+   "evidence": "03:15 猴车为矿井猴车，疑漏坐字",
+   "line": 14,
+   "t": 195.83,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大同黑竹沟",
+   "new": "大同小异黑竹沟",
+   "level": "M",
+   "evidence": "03:40 疑漏小异，语义断裂",
+   "line": 16,
+   "t": 220.21,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "大西",
+   "new": "大西洋",
+   "level": "H",
+   "evidence": "04:10 横渡大西洋",
+   "line": 18,
+   "t": 250.85,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "蜂巢岩",
+   "new": "峰巢岩",
+   "level": "L",
+   "evidence": "04:25 黑竹沟景点名，写法待核",
+   "line": 19,
+   "t": 265.97,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "马尼岭",
+   "new": "马里冷旧",
+   "level": "L",
+   "evidence": "04:40 黑竹沟高山草甸名，疑音译",
+   "line": 20,
+   "t": 280.41,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "万山集",
+   "new": "万三蹄",
+   "level": "L",
+   "evidence": "05:03 周庄特产，疑听错",
+   "line": 22,
+   "t": 303.06,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "羌点案店",
+   "new": "购物点",
+   "level": "L",
+   "evidence": "05:33 疑为购物点，语义不通",
+   "line": 24,
+   "t": 333.1,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "胃腾一色",
+   "new": "胃疼一宿",
+   "level": "L",
+   "evidence": "05:48 疑听错",
+   "line": 25,
+   "t": 348.3,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "呛点",
+   "new": "购物点",
+   "level": "L",
+   "evidence": "05:48 与羌点案店同指",
+   "line": 25,
+   "t": 348.3,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "经美",
+   "new": "精美",
+   "level": "H",
+   "evidence": "06:09 精美度",
+   "line": 26,
+   "t": 369.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "清华",
+   "new": "清华",
+   "level": "L",
+   "evidence": "06:24 疑为清华，待核",
+   "line": 27,
+   "t": 384.57,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "一般过不如故居",
+   "new": "一般般不如故居",
+   "level": "L",
+   "evidence": "06:40 语义断裂",
+   "line": 28,
+   "t": 400.39,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "霄洞",
+   "new": "硝洞",
+   "level": "L",
+   "evidence": "07:25 丹霞地貌景点名待核",
+   "line": 31,
+   "t": 445.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "飞鸿",
+   "new": "飞虹",
+   "level": "L",
+   "evidence": "07:25 疑为飞虹",
+   "line": 31,
+   "t": 445.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "彩线",
+   "new": "彩灯",
+   "level": "M",
+   "evidence": "07:40 自贡彩灯",
+   "line": 32,
+   "t": 460.58,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "岩业历史博物馆",
+   "new": "盐业历史博物馆",
+   "level": "H",
+   "evidence": "08:09 标准名盐业历史博物馆",
+   "line": 34,
+   "t": 489.22,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "转凿",
+   "new": "钻凿",
+   "level": "H",
+   "evidence": "08:38 人工钻凿",
+   "line": 36,
+   "t": 518.34,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "灯盏",
+   "new": "灯展",
+   "level": "H",
+   "evidence": "09:08 看过不少灯展",
+   "line": 38,
+   "t": 548.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大宗寺九品",
+   "new": "大钟寺九品",
+   "level": "M",
+   "evidence": "09:23 疑听错",
+   "line": 39,
+   "t": 563.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "因营业而兴起",
+   "new": "因盐业而兴起",
+   "level": "M",
+   "evidence": "09:37 仙市古镇因盐业兴起",
+   "line": 40,
+   "t": 577.36,
+   "valid": true
+  }
+ ]
+}

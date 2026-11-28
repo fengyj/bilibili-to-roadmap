@@ -1,0 +1,6 @@
+{"rule": "hundred", "from": "一百八", "to": "108"}
+{"rule": "hundred", "from": "一百四十", "to": "140"}
+{"rule": "approx_duo", "from": "一千三百多", "to": "1300多"}
+{"rule": "time", "from": "一点", "to": "1点"}
+{"rule": "time", "from": "三点", "to": "3点"}
+{"rule": "year2", "from": "三四年", "to": "34年"}

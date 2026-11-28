@@ -1,0 +1,8 @@
+{"op": "replace", "old": "延峻的很好", "new": "绿得很好", "level": "M", "evidence": "01:00 上下文讲五月早熟地方草绿", "line": 5, "t": 60.99, "valid": true, "applied_at": 5, "occurrences": 1}
+{"op": "replace", "old": "花溪以外", "new": "花期以外", "level": "H", "evidence": "02:25 上下文讲花期", "line": 10, "t": 145.27, "valid": true, "applied_at": 10, "occurrences": 1}
+{"op": "replace", "old": "不怂于", "new": "不逊于", "level": "H", "evidence": "02:59 不逊于北疆顶流景区", "line": 12, "t": 179.77, "valid": true, "applied_at": 12, "occurrences": 1}
+{"op": "replace", "old": "比较废车胎", "new": "比较费车胎", "level": "M", "evidence": "03:57 费车胎更通", "line": 16, "t": 237.33, "valid": true, "applied_at": 16, "occurrences": 1}
+{"op": "replace", "old": "辣鸡购物店", "new": "垃圾购物店", "level": "H", "evidence": "05:39 辣鸡为垃圾谐音", "line": 22, "t": 339.11, "valid": true, "applied_at": 22, "occurrences": 1}
+{"op": "replace", "old": "天马御河", "new": "天马浴河", "level": "H", "evidence": "07:58 下文天马浴河", "line": 31, "t": 478.41, "valid": true, "applied_at": 31, "occurrences": 1}
+{"op": "replace", "old": "草原诗人", "new": "草原石人", "level": "H", "evidence": "08:14 烧录字幕作草原石人", "line": 32, "t": 494.77, "valid": true, "applied_at": 32, "occurrences": 1}
+{"op": "replace", "old": "娜拉", "new": "那拉提", "level": "H", "evidence": "10:55 那拉提简称", "line": 42, "t": 655.61, "valid": true, "applied_at": 42, "occurrences": 2}

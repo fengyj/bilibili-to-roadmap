@@ -1,0 +1,14 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 26,
+   "t": 397.35,
+   "old": "惶惶",
+   "new": "慌慌",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@399s「走的人心慌慌的」"
+  }
+ ]
+}

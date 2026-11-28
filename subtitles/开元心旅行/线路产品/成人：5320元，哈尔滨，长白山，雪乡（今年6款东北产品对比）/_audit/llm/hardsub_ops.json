@@ -1,0 +1,34 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 16,
+   "t": 203.1,
+   "old": "做",
+   "new": "坐",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@209s「松花湖滑雪场就是坐着类似游泳圈那样的」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 49,
+   "t": 662.58,
+   "old": "在",
+   "new": "再",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@676s「我把去年的视频那个链接再挂上来」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 51,
+   "t": 696.3,
+   "old": "他",
+   "new": "她",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@706s「因为她说万一有人报名呢」"
+  }
+ ]
+}

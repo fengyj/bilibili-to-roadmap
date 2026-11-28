@@ -1,0 +1,9 @@
+{"rule": "approx_duo", "from": "一百多", "to": "100多"}
+{"rule": "hundred", "from": "两百", "to": "200"}
+{"rule": "time", "from": "一点", "to": "1点"}
+{"rule": "approx_duo", "from": "一千多", "to": "1000多"}
+{"rule": "time", "from": "四点", "to": "4点"}
+{"rule": "approx2", "from": "一两", "to": "1-2"}
+{"rule": "approx_duo", "from": "一百多", "to": "100多"}
+{"rule": "approx_duo", "from": "四百多", "to": "400多"}
+{"rule": "hundred", "from": "一百五十", "to": "150"}

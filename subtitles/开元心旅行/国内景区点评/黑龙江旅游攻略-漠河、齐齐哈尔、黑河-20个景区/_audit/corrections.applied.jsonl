@@ -1,0 +1,4 @@
+{"op": "replace-row-span", "line": 13, "t": 178.27, "old": "有点抖", "new": "有点陡", "level": "H", "valid": true, "evidence": "C｜hardsub@178s「样了不知道现在怎么样了还不错北红村一个原生态的普通村落一」", "applied_at": 13, "occurrences": 1}
+{"op": "replace-row-span", "line": 20, "t": 276.79, "old": "结液", "new": "极夜", "level": "H", "valid": true, "evidence": "C｜hardsub@276s「如夏至前后他的白天可能会长达178个小时但是不会出现极昼」", "applied_at": 20, "occurrences": 1}
+{"op": "replace-row-span", "line": 22, "t": 301.64, "old": "从激光区", "new": "从极光区", "level": "H", "valid": true, "evidence": "C｜hardsub@301s「以极光一般就不要指望了但是在这里观星是很棒的随时去都可以」", "applied_at": 22, "occurrences": 1}
+{"op": "replace-row-span", "line": 22, "t": 301.64, "old": "关心是很棒的", "new": "观星是很棒的", "level": "H", "valid": true, "evidence": "A｜hardsub@301s「以极光一般就不要指望了但是在这里观星是很棒的随时去都可以」", "applied_at": 22, "occurrences": 1}

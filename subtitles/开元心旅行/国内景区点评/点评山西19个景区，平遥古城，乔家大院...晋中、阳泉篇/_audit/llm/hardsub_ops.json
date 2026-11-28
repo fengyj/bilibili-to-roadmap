@@ -1,0 +1,14 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 2,
+   "t": 15.09,
+   "old": "派",
+   "new": "拍",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@24s「中华人民共和国国务院电视剧拍火起来的」"
+  }
+ ]
+}

@@ -1,0 +1,358 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "十二团",
+   "new": "十二人团",
+   "level": "M",
+   "evidence": "00:00 英文与烧录字幕均为12人团，此处疑漏字",
+   "line": 1,
+   "t": 0.19,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "疯团",
+   "new": "封团",
+   "level": "H",
+   "evidence": "00:00 满十二名成人封团，烧录字幕作封",
+   "line": 1,
+   "t": 0.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "东尼博士",
+   "new": "冻梨博士",
+   "level": "H",
+   "evidence": "00:22 烧录字幕作冻梨博土，下文冻尼为昵称",
+   "line": 3,
+   "t": 22.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "采信报告",
+   "new": "踩线报告",
+   "level": "H",
+   "evidence": "00:22 烧录字幕作踩线报告",
+   "line": 3,
+   "t": 22.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "冻尼",
+   "new": "冻梨",
+   "level": "M",
+   "evidence": "00:22 昵称，烧录字幕作冻梨",
+   "line": 3,
+   "t": 22.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "冻迪",
+   "new": "东北",
+   "level": "H",
+   "evidence": "00:36 上下文对比东北线，烧录字幕作东北",
+   "line": 4,
+   "t": 36.57,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "黑龙架",
+   "new": "神农架",
+   "level": "H",
+   "evidence": "01:08 湖北神农架武当山，烧录字幕作神农架",
+   "line": 6,
+   "t": 68.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "元宝山之选假日酒店",
+   "new": "元宝山智选假日酒店",
+   "level": "H",
+   "evidence": "01:58 烧录字幕作元宝山智选假日",
+   "line": 10,
+   "t": 118.84,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "携程四转",
+   "new": "携程四钻",
+   "level": "H",
+   "evidence": "01:58 酒店钻级，下文亦作四钻",
+   "line": 10,
+   "t": 118.84,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "广陵王济公",
+   "new": "广陵王地宫",
+   "level": "H",
+   "evidence": "02:14 烧录字幕作广陵王地宫",
+   "line": 11,
+   "t": 134.46,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "黄塘提塑",
+   "new": "黄肠题凑",
+   "level": "H",
+   "evidence": "02:14 汉代葬制黄肠题凑，烧录字幕作黄肠题凌",
+   "line": 11,
+   "t": 134.46,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "欺君大醉",
+   "new": "欺君大罪",
+   "level": "H",
+   "evidence": "02:47 烧录字幕作欺君大罪",
+   "line": 13,
+   "t": 167.21,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "地理情貌",
+   "new": "地理形貌",
+   "level": "H",
+   "evidence": "02:47 烧录字幕作地理形貌",
+   "line": 13,
+   "t": 167.21,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "塞海坝",
+   "new": "塞罕坝",
+   "level": "H",
+   "evidence": "03:20 标准写法塞罕坝",
+   "line": 15,
+   "t": 200.78,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "德胜酒店",
+   "new": "德盛酒店",
+   "level": "L",
+   "evidence": "03:36 镇上网红酒店名，拿不准",
+   "line": 16,
+   "t": 216.37,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "乌布布桶",
+   "new": "乌兰布统",
+   "level": "H",
+   "evidence": "04:05 同段后文即作乌兰布统",
+   "line": 18,
+   "t": 245.35,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "聚资",
+   "new": "集资",
+   "level": "H",
+   "evidence": "04:05 集资购买",
+   "line": 18,
+   "t": 245.35,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "丘林地雪秋",
+   "new": "丘陵地雪丘",
+   "level": "M",
+   "evidence": "04:22 语义不通，疑为雪丘穿越",
+   "line": 19,
+   "t": 262.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "红松湖",
+   "new": "红山湖",
+   "level": "L",
+   "evidence": "05:24 乌兰布统冰上项目湖名，拿不准",
+   "line": 23,
+   "t": 324.36,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "鲍告白",
+   "new": "包包白",
+   "level": "H",
+   "evidence": "05:24 作者昵称包包白",
+   "line": 23,
+   "t": 324.36,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "观心",
+   "new": "观星",
+   "level": "H",
+   "evidence": "05:24 夏季乌兰布统观星活动",
+   "line": 23,
+   "t": 324.36,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "甘丹沱城",
+   "new": "将军泡子",
+   "level": "L",
+   "evidence": "06:10 康熙征噶尔丹古战场，疑为将军泡子，拿不准",
+   "line": 26,
+   "t": 370.49,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "一六走零年",
+   "new": "一六九零年",
+   "level": "H",
+   "evidence": "06:10 康熙二十九年乌兰布统之战",
+   "line": 26,
+   "t": 370.49,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "打哥尔丹",
+   "new": "打噶尔丹",
+   "level": "H",
+   "evidence": "06:10 噶尔丹标准译名",
+   "line": 26,
+   "t": 370.49,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "乐乐车",
+   "new": "勒勒车",
+   "level": "H",
+   "evidence": "06:10 蒙古族勒勒车",
+   "line": 26,
+   "t": 370.49,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "万历",
+   "new": "万利",
+   "level": "L",
+   "evidence": "06:25 疑为蒙古族名字，拿不准",
+   "line": 27,
+   "t": 385.09,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "骆驼爬地",
+   "new": "骆驼爬犁",
+   "level": "H",
+   "evidence": "06:39 雪地项目骆驼爬犁",
+   "line": 28,
+   "t": 399.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "万年们",
+   "new": "牧民们",
+   "level": "H",
+   "evidence": "06:39 蒙古族牧民邀请点篝火",
+   "line": 28,
+   "t": 399.61,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "三极线",
+   "new": "山脊线",
+   "level": "M",
+   "evidence": "06:55 骆驼在山脊线上走过",
+   "line": 29,
+   "t": 415.25,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "最初偏的",
+   "new": "最出片的",
+   "level": "M",
+   "evidence": "07:27 雪馒头最出片",
+   "line": 31,
+   "t": 447.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "不动河",
+   "new": "不冻河",
+   "level": "H",
+   "evidence": "07:27 冬季不结冰的河",
+   "line": 31,
+   "t": 447.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "动机",
+   "new": "冻梨",
+   "level": "M",
+   "evidence": "07:58 昵称，指冻梨博士",
+   "line": 33,
+   "t": 478.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "菜人饮大",
+   "new": "菜人胆大",
+   "level": "M",
+   "evidence": "08:14 菜人胆大，口语",
+   "line": 34,
+   "t": 494.73,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "鄂温克驯鹿部落",
+   "new": "鄂温克驯鹿部落",
+   "level": "L",
+   "evidence": "08:14 专名存疑，拿不准",
+   "line": 34,
+   "t": 494.73,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "携程四转",
+   "new": "携程四钻",
+   "level": "H",
+   "evidence": "08:45 酒店钻级",
+   "line": 36,
+   "t": 525.69,
+   "valid": true
+  }
+ ]
+}

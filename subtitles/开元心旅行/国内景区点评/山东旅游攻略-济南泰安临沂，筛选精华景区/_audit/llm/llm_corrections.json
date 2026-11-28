@@ -1,0 +1,286 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "交通半岛",
+   "new": "胶东半岛",
+   "level": "H",
+   "evidence": "00:15 上下文讲山东海天风光，标准名为胶东半岛",
+   "line": 2,
+   "t": 15.36,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "万事师表",
+   "new": "万世师表",
+   "level": "H",
+   "evidence": "00:15 孔子故里固定说法",
+   "line": 2,
+   "t": 15.36,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "平心搞论",
+   "new": "平心而论",
+   "level": "H",
+   "evidence": "02:13 固定成语",
+   "line": 11,
+   "t": 133.88,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "个源",
+   "new": "个园",
+   "level": "H",
+   "evidence": "02:35 扬州园林名个园",
+   "line": 12,
+   "t": 155.44,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "世四大捕杀之首",
+   "new": "是四大古刹之首",
+   "level": "H",
+   "evidence": "03:03 四大古刹固定说法",
+   "line": 15,
+   "t": 183.88,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "九鼎塔",
+   "new": "九顶塔",
+   "level": "H",
+   "evidence": "03:20 济南景区名九顶塔",
+   "line": 16,
+   "t": 200.63,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "包山泉",
+   "new": "趵突泉",
+   "level": "H",
+   "evidence": "03:20 上下文对比百脉泉水量",
+   "line": 16,
+   "t": 200.63,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "水连峡",
+   "new": "水帘峡",
+   "level": "H",
+   "evidence": "04:24 济南景区名水帘峡",
+   "line": 19,
+   "t": 264.84,
+   "valid": false,
+   "reject_reason": "old 不在字幕里"
+  },
+  {
+   "op": "replace",
+   "old": "玻泥桥",
+   "new": "玻璃桥",
+   "level": "H",
+   "evidence": "04:24 景区常见项目",
+   "line": 19,
+   "t": 264.84,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "必打塔",
+   "new": "必打卡",
+   "level": "H",
+   "evidence": "04:47 网络用语打卡",
+   "line": 20,
+   "t": 287.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "宝泰龙",
+   "new": "宝泰隆",
+   "level": "H",
+   "evidence": "05:29 泰安地下大峡谷运营方宝泰隆",
+   "line": 23,
+   "t": 329.08,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "暗牛",
+   "new": "暗流",
+   "level": "M",
+   "evidence": "05:49 地下长河暗流",
+   "line": 24,
+   "t": 349.16,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "昆仑山景区",
+   "new": "腊山景区",
+   "level": "L",
+   "evidence": "05:59 泰安水浒相关景区，疑为腊山，拿不准",
+   "line": 25,
+   "t": 359.21,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "楚来山",
+   "new": "徂徕山",
+   "level": "H",
+   "evidence": "05:59 泰安名山徂徕山",
+   "line": 25,
+   "t": 359.21,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "简历山",
+   "new": "徂徕山",
+   "level": "M",
+   "evidence": "05:59 上下文指徂徕山",
+   "line": 25,
+   "t": 359.21,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "新坪上去的",
+   "new": "新评上去的",
+   "level": "H",
+   "evidence": "06:45 评级用语",
+   "line": 27,
+   "t": 405.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "打包屏的",
+   "new": "打包评的",
+   "level": "M",
+   "evidence": "06:45 指两景区打包评级",
+   "line": 27,
+   "t": 405.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "孟良崮固",
+   "new": "孟良崮",
+   "level": "H",
+   "evidence": "07:35 固为崮的误写",
+   "line": 30,
+   "t": 455.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "玻泥桥",
+   "new": "玻璃桥",
+   "level": "H",
+   "evidence": "07:59 景区常见项目",
+   "line": 31,
+   "t": 479.2,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "沂蒙小调",
+   "new": "沂蒙山小调",
+   "level": "H",
+   "evidence": "08:30 著名民歌名",
+   "line": 33,
+   "t": 510.24,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "灰蒙",
+   "new": "龟蒙",
+   "level": "H",
+   "evidence": "08:49 蒙山景区名龟蒙",
+   "line": 34,
+   "t": 529.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "不及宜山",
+   "new": "不及沂山",
+   "level": "H",
+   "evidence": "09:39 沂山为山东景区名",
+   "line": 37,
+   "t": 579.93,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "财蒙",
+   "new": "彩蒙",
+   "level": "H",
+   "evidence": "09:39 蒙山景区名彩蒙",
+   "line": 37,
+   "t": 579.93,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "各种猛",
+   "new": "各种蒙",
+   "level": "H",
+   "evidence": "09:39 指各蒙山景区",
+   "line": 37,
+   "t": 579.93,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "天猛",
+   "new": "天蒙",
+   "level": "H",
+   "evidence": "10:12 蒙山景区名天蒙",
+   "line": 39,
+   "t": 612.97,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "云龙",
+   "new": "云蒙",
+   "level": "H",
+   "evidence": "10:12 蒙山景区名云蒙",
+   "line": 39,
+   "t": 612.97,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "二硝",
+   "new": "二销",
+   "level": "H",
+   "evidence": "10:12 二次消费简称",
+   "line": 39,
+   "t": 612.97,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "财猛",
+   "new": "彩蒙",
+   "level": "H",
+   "evidence": "10:37 蒙山景区名彩蒙",
+   "line": 40,
+   "t": 637.39,
+   "valid": true
+  }
+ ]
+}

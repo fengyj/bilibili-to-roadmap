@@ -1,0 +1,396 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "最稿",
+   "new": "最搞",
+   "level": "M",
+   "evidence": "00:13 上下文为写稿次数多，应为“最搞”",
+   "line": 2,
+   "t": 13.89,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "女党",
+   "new": "旅长",
+   "level": "H",
+   "evidence": "00:13 烧录字幕为“旅长”，指作者本人",
+   "line": 2,
+   "t": 13.89,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "形成",
+   "new": "行程",
+   "level": "H",
+   "evidence": "00:13 上下文为旅游行程",
+   "line": 2,
+   "t": 13.89,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "风团",
+   "new": "封团",
+   "level": "H",
+   "evidence": "00:50 烧录字幕为“封团”",
+   "line": 5,
+   "t": 50.06,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四转",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "00:50 酒店星级用“钻”",
+   "line": 5,
+   "t": 50.06,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "结合日",
+   "new": "集合日",
+   "level": "H",
+   "evidence": "01:04 烧录字幕为“集合日”",
+   "line": 6,
+   "t": 64.7,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四转",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "01:04 酒店星级用“钻”",
+   "line": 6,
+   "t": 64.7,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五坑",
+   "new": "无坑",
+   "level": "H",
+   "evidence": "01:17 烧录字幕为“无坑”",
+   "line": 7,
+   "t": 77.34,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "清户外",
+   "new": "轻户外",
+   "level": "H",
+   "evidence": "01:17 烧录字幕为“轻户外”",
+   "line": 7,
+   "t": 77.34,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "喀斯的地貌",
+   "new": "喀斯特地貌",
+   "level": "H",
+   "evidence": "01:17 标准术语为喀斯特地貌",
+   "line": 7,
+   "t": 77.34,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "新余",
+   "new": "新驴",
+   "level": "H",
+   "evidence": "01:32 户外圈称新手为“新驴”",
+   "line": 8,
+   "t": 92.15,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "跳女",
+   "new": "跳驴",
+   "level": "H",
+   "evidence": "01:32 烧录字幕为“跳驴”",
+   "line": 8,
+   "t": 92.15,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "清江古湖城",
+   "new": "清江古河床",
+   "level": "H",
+   "evidence": "01:46 上下文为清江古河床",
+   "line": 9,
+   "t": 106.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小车镜",
+   "new": "小车进",
+   "level": "H",
+   "evidence": "01:46 烧录字幕为“小车进”",
+   "line": 9,
+   "t": 106.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "印象",
+   "new": "音箱",
+   "level": "H",
+   "evidence": "02:29 烧录字幕为“音箱”",
+   "line": 12,
+   "t": 149.16,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "经验",
+   "new": "惊艳",
+   "level": "H",
+   "evidence": "02:29 烧录字幕为“惊艳”",
+   "line": 12,
+   "t": 149.16,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "洗澡、神曲",
+   "new": "洗脑神曲",
+   "level": "H",
+   "evidence": "02:44 烧录字幕为“洗脑神曲”",
+   "line": 13,
+   "t": 164.0,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "龙团调",
+   "new": "龙船调",
+   "level": "H",
+   "evidence": "02:44 恩施民歌为《龙船调》",
+   "line": 13,
+   "t": 164.0,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "陆艳坪",
+   "new": "鹿院坪",
+   "level": "H",
+   "evidence": "02:59 标准景点名为鹿院坪",
+   "line": 14,
+   "t": 179.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "陆院坪",
+   "new": "鹿院坪",
+   "level": "H",
+   "evidence": "03:20 标准景点名为鹿院坪",
+   "line": 15,
+   "t": 200.63,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四海景区",
+   "new": "4A景区",
+   "level": "M",
+   "evidence": "03:34 景区等级应为4A",
+   "line": 16,
+   "t": 214.75,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "榴莲民宿",
+   "new": "鹿院民宿",
+   "level": "M",
+   "evidence": "03:56 疑为鹿院坪民宿",
+   "line": 18,
+   "t": 236.82,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "清疆古货床",
+   "new": "清江古河床",
+   "level": "H",
+   "evidence": "04:26 标准景点名为清江古河床",
+   "line": 20,
+   "t": 266.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "鲍谷酒",
+   "new": "包谷酒",
+   "level": "H",
+   "evidence": "04:40 当地玉米酒称包谷酒",
+   "line": 21,
+   "t": 280.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "逆川",
+   "new": "利川",
+   "level": "H",
+   "evidence": "05:05 恩施下辖利川市",
+   "line": 23,
+   "t": 305.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "悬露地缝",
+   "new": "悬瀑地缝",
+   "level": "M",
+   "evidence": "06:20 鹿院坪有悬瀑地缝景观",
+   "line": 28,
+   "t": 380.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "录影",
+   "new": "绿荫",
+   "level": "M",
+   "evidence": "06:20 疑为绿荫潭",
+   "line": 28,
+   "t": 380.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "薛恩",
+   "new": "宣恩",
+   "level": "H",
+   "evidence": "06:45 恩施下辖宣恩县",
+   "line": 30,
+   "t": 405.97,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "屏山大峡谷",
+   "new": "恩施大峡谷",
+   "level": "M",
+   "evidence": "06:45 上下文指恩施大峡谷强度大",
+   "line": 30,
+   "t": 405.97,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "薛恩",
+   "new": "宣恩",
+   "level": "H",
+   "evidence": "07:14 恩施下辖宣恩县",
+   "line": 32,
+   "t": 434.12,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四转",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "07:14 酒店星级用“钻”",
+   "line": 32,
+   "t": 434.12,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五段",
+   "new": "五钻",
+   "level": "H",
+   "evidence": "07:14 酒店星级用“钻”",
+   "line": 32,
+   "t": 434.12,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "割露",
+   "new": "勾勒",
+   "level": "M",
+   "evidence": "07:29 疑为勾勒",
+   "line": 33,
+   "t": 449.68,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "平山",
+   "new": "屏山",
+   "level": "H",
+   "evidence": "08:09 景点为屏山大峡谷",
+   "line": 36,
+   "t": 489.89,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "鼓内",
+   "new": "鼓励",
+   "level": "M",
+   "evidence": "08:09 疑为鼓励",
+   "line": 36,
+   "t": 489.89,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "进表情",
+   "new": "进景区",
+   "level": "M",
+   "evidence": "08:23 疑为进景区",
+   "line": 37,
+   "t": 503.59,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "两碗四赚一碗五赚一碗没赚",
+   "new": "两晚四钻一晚五钻一晚没钻",
+   "level": "H",
+   "evidence": "08:53 酒店星级用“钻”，住宿用“晚”",
+   "line": 39,
+   "t": 533.54,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "四个，三个",
+   "new": "四个早餐三个中餐",
+   "level": "M",
+   "evidence": "08:53 疑为四个早餐三个中餐",
+   "line": 39,
+   "t": 533.54,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "2872",
+   "new": "2820",
+   "level": "M",
+   "evidence": "09:08 前文家庭团六月价格为2820",
+   "line": 40,
+   "t": 548.38,
+   "valid": true
+  }
+ ]
+}

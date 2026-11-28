@@ -1,0 +1,1 @@
+{"op": "replace-row-span", "line": 22, "t": 357.2, "old": "大家问自己挣钱和地震后的区别", "new": "大家问九寨沟震前和震后的区别", "level": "M", "valid": true, "evidence": "A｜语义不通（A，conf 0.90）", "applied_at": 22, "occurrences": 1}

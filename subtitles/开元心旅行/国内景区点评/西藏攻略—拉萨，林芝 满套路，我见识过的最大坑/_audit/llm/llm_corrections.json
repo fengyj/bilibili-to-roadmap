@@ -1,0 +1,130 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "硬壳印在前藏",
+   "new": "硬核印在钱上",
+   "level": "M",
+   "evidence": "00:00 烧录字幕作'印在钱上的景点'，语音近音误写",
+   "line": 1,
+   "t": 0.58,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "全国前三南",
+   "new": "全国前三难",
+   "level": "M",
+   "evidence": "00:15 上下文说旺季难约，'南'为'难'近音误写",
+   "line": 2,
+   "t": 15.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "顶级r一p",
+   "new": "顶级IP",
+   "level": "H",
+   "evidence": "01:01 英文缩写被拆读，应为IP",
+   "line": 5,
+   "t": 61.31,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "岛游去啊",
+   "new": "导游去啊",
+   "level": "M",
+   "evidence": "03:22 上下文讲氧气罐回收，'岛游'应为'导游'",
+   "line": 16,
+   "t": 202.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "经越变越远",
+   "new": "经越辩越明",
+   "level": "M",
+   "evidence": "03:41 辩经语境，'变越远'为'辩越明'近音误写",
+   "line": 17,
+   "t": 221.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "硬核罗布林卡",
+   "new": "硬核罗布林卡",
+   "level": "L",
+   "evidence": "04:22 烧录字幕作'硬核罗布林卡'，此处存疑",
+   "line": 20,
+   "t": 262.35,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "叽里咕噜",
+   "new": "吞弥·桑布扎",
+   "level": "L",
+   "evidence": "05:11 藏文创造者名字被口语化误写，拿不准具体写法",
+   "line": 23,
+   "t": 311.11,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "锁松村雅湖当湖",
+   "new": "索松村雅鲁藏布大峡谷",
+   "level": "M",
+   "evidence": "07:51 上下文为雅鲁藏布大峡谷内索松村，近音误写",
+   "line": 36,
+   "t": 471.15,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "八成错",
+   "new": "巴松措",
+   "level": "H",
+   "evidence": "09:09 上下文对比巴松措，近音误写",
+   "line": 41,
+   "t": 549.0,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "普措",
+   "new": "普措",
+   "level": "L",
+   "evidence": "09:09 疑为'普错/普措'，拿不准标准写法",
+   "line": 41,
+   "t": 549.0,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "重错",
+   "new": "重错",
+   "level": "L",
+   "evidence": "09:09 疑为某'错'（湖）名，拿不准",
+   "line": 41,
+   "t": 549.0,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "苯日神山",
+   "new": "比日神山",
+   "level": "M",
+   "evidence": "10:37 标准写法为比日神山，近音误写",
+   "line": 47,
+   "t": 637.48,
+   "valid": true
+  }
+ ]
+}

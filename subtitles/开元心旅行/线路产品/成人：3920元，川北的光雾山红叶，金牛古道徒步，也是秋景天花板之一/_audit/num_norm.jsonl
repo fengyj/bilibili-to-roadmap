@@ -1,0 +1,11 @@
+{"rule": "md", "from": "十月二十五号", "to": "10月25号"}
+{"rule": "md", "from": "十一月一号", "to": "11月1号"}
+{"rule": "big", "from": "三千九百二", "to": "3920"}
+{"rule": "big", "from": "三千", "to": "3000"}
+{"rule": "approx_duo", "from": "一千多", "to": "1000多"}
+{"rule": "pct", "from": "百分之八十", "to": "80%"}
+{"rule": "big", "from": "两千三百", "to": "2300"}
+{"rule": "approx_duo", "from": "两千多", "to": "2000多"}
+{"rule": "md", "from": "十月二十五号", "to": "10月25号"}
+{"rule": "md", "from": "十一月一号", "to": "11月1号"}
+{"rule": "big", "from": "三千九百二", "to": "3920"}

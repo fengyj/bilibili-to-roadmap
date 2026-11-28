@@ -1,0 +1,177 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "撒书",
+   "new": "撒网",
+   "level": "H",
+   "evidence": "01:23 上下文讲撒网摆拍，书为网之误",
+   "line": 7,
+   "t": 83.04,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "龙江",
+   "new": "小东江",
+   "level": "H",
+   "evidence": "01:23 前文一直讲小东江摄影船",
+   "line": 7,
+   "t": 83.04,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "生刻成",
+   "new": "升格成",
+   "level": "H",
+   "evidence": "01:23 烧录字幕作升格成",
+   "line": 7,
+   "t": 83.04,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "苏轼提的拔",
+   "new": "苏轼题的跋",
+   "level": "H",
+   "evidence": "01:44 三绝为词、跋、书，拔为跋之误",
+   "line": 9,
+   "t": 104.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "将军寨",
+   "new": "鬼子寨",
+   "level": "M",
+   "evidence": "02:19 莽山森林公园二级景区标准名为鬼子寨",
+   "line": 11,
+   "t": 139.96,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "天花板接的",
+   "new": "天花板级的",
+   "level": "M",
+   "evidence": "03:10 烧录字幕作天花板级得",
+   "line": 14,
+   "t": 190.07,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "王仙岭",
+   "new": "王仙岭",
+   "level": "L",
+   "evidence": "03:31 标准名王仙岭，字幕同形，仅提示核对",
+   "line": 16,
+   "t": 211.88,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "治胃病",
+   "new": "治未病",
+   "level": "M",
+   "evidence": "04:40 治未病为成语，与旅游治理语境相符",
+   "line": 20,
+   "t": 280.81,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "奥尼斯十三流",
+   "new": "二流三流",
+   "level": "M",
+   "evidence": "04:55 疑为二流三流服务，ASR误判",
+   "line": 21,
+   "t": 295.18,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "十来分到",
+   "new": "十来分钟",
+   "level": "H",
+   "evidence": "05:04 分钟漏字",
+   "line": 22,
+   "t": 304.8,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "九龙江",
+   "new": "九龙江",
+   "level": "L",
+   "evidence": "06:42 标准名九龙江国家森林公园，字幕同形，仅提示核对",
+   "line": 30,
+   "t": 402.83,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "莽山市",
+   "new": "莽山",
+   "level": "M",
+   "evidence": "06:42 多出市字",
+   "line": 30,
+   "t": 402.83,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "也南明清",
+   "new": "一些明清",
+   "level": "M",
+   "evidence": "06:53 也南为一些之误",
+   "line": 31,
+   "t": 413.31,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "东江湖卫平",
+   "new": "东江湖未评",
+   "level": "M",
+   "evidence": "07:29 卫平疑为未评，指未评5A部分",
+   "line": 33,
+   "t": 449.88,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "各户晚会",
+   "new": "篝火晚会",
+   "level": "H",
+   "evidence": "07:48 民宿活动为篝火晚会",
+   "line": 34,
+   "t": 468.9,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "测速",
+   "new": "凑数",
+   "level": "M",
+   "evidence": "08:06 前文有凑数，测速为凑数之误",
+   "line": 35,
+   "t": 486.02,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "球星的",
+   "new": "求新的",
+   "level": "M",
+   "evidence": "08:24 与资深玩家并列，指求新",
+   "line": 36,
+   "t": 504.11,
+   "valid": true
+  }
+ ]
+}

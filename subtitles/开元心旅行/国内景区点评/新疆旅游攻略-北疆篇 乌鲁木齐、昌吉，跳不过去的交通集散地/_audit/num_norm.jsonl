@@ -1,0 +1,9 @@
+{"rule": "hundred", "from": "一百", "to": "100"}
+{"rule": "big", "from": "一千五百四十四", "to": "1544"}
+{"rule": "md", "from": "一月一号", "to": "1月1号"}
+{"rule": "md", "from": "十二月三十一号", "to": "12月31号"}
+{"rule": "big", "from": "五千四百四十五", "to": "5445"}
+{"rule": "big", "from": "二十万", "to": "200000"}
+{"rule": "big", "from": "二十万", "to": "200000"}
+{"rule": "approx_duo", "from": "两千多", "to": "2000多"}
+{"rule": "big", "from": "三千", "to": "3000"}

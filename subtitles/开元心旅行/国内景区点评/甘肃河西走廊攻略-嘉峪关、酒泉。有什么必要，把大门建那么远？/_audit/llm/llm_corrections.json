@@ -1,0 +1,152 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "悬臂",
+   "new": "悬壁",
+   "level": "H",
+   "evidence": "00:30 标准写法为悬壁长城，烧录字幕亦作悬壁",
+   "line": 3,
+   "t": 30.81,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "悬壁长城",
+   "new": "悬壁长城",
+   "level": "H",
+   "evidence": "00:45 与标准写法一致，无需改动",
+   "line": 4,
+   "t": 45.95,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "十公里",
+   "new": "十公里",
+   "level": "H",
+   "evidence": "01:02 与烧录字幕一致",
+   "line": 5,
+   "t": 62.59,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "特库",
+   "new": "特窟",
+   "level": "H",
+   "evidence": "03:04 上下文为莫高窟特窟，烧录字幕作特窟",
+   "line": 14,
+   "t": 184.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "特枯",
+   "new": "特窟",
+   "level": "H",
+   "evidence": "03:34 同音误写，应为特窟",
+   "line": 16,
+   "t": 214.85,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "塔尔寺",
+   "new": "塔尔寺",
+   "level": "M",
+   "evidence": "03:50 锁阳城遗址内确有塔尔寺遗址，写法存疑但暂不改",
+   "line": 17,
+   "t": 230.73,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "博罗转井",
+   "new": "博罗转井",
+   "level": "M",
+   "evidence": "04:38 阿克塞石油小镇标准名为博罗转井，保留",
+   "line": 20,
+   "t": 278.17,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "悬泉置",
+   "new": "悬泉置",
+   "level": "H",
+   "evidence": "04:53 标准写法为悬泉置",
+   "line": 21,
+   "t": 293.89,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "雅丹景报",
+   "new": "雅丹景观",
+   "level": "H",
+   "evidence": "06:03 景报不通，应为景观",
+   "line": 26,
+   "t": 363.59,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "景交",
+   "new": "景交",
+   "level": "M",
+   "evidence": "06:24 景交车为景区交通车简称，保留",
+   "line": 27,
+   "t": 384.21,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "雷音寺",
+   "new": "雷音寺",
+   "level": "M",
+   "evidence": "07:30 敦煌雷音寺写法正确，保留",
+   "line": 32,
+   "t": 450.0,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "玉门赤金峡",
+   "new": "玉门赤金峡",
+   "level": "M",
+   "evidence": "08:30 赤金峡为玉门景点，保留",
+   "line": 36,
+   "t": 510.59,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "月动敦煌",
+   "new": "乐动敦煌",
+   "level": "H",
+   "evidence": "09:23 演出名为《乐动敦煌》，同音误写",
+   "line": 40,
+   "t": 563.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "悦动",
+   "new": "乐动",
+   "level": "H",
+   "evidence": "09:23 同上，演出名应为乐动敦煌",
+   "line": 40,
+   "t": 563.76,
+   "valid": true
+  }
+ ]
+}

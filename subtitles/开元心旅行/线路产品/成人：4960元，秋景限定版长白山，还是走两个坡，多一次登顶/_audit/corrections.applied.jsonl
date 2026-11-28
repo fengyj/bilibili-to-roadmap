@@ -1,0 +1,3 @@
+{"op": "replace-row-span", "line": 17, "t": 239.87, "old": "挖库", "new": "哇酷", "level": "H", "valid": true, "evidence": "hardsub@251s「建议的游玩顺序是先去哇酷游湖」", "applied_at": 17, "occurrences": 1}
+{"op": "replace-row-span", "line": 20, "t": 292.48, "old": "做", "new": "坐", "level": "H", "valid": true, "evidence": "hardsub@298s「景交车坐到半山腰」", "applied_at": 20, "occurrences": 1}
+{"op": "replace-row-span", "line": 26, "t": 402.96, "old": "得", "new": "的", "level": "H", "valid": true, "evidence": "hardsub@407s「或者旺季的门票实在是没有约的上」", "applied_at": 26, "occurrences": 1}

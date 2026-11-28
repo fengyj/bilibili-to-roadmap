@@ -1,0 +1,3 @@
+{"op": "replace-row-span", "line": 19, "t": 270.09, "old": "它", "new": "他", "level": "H", "valid": true, "evidence": "hardsub@270s「可是他明明是个单独的四a级景区」", "applied_at": 19, "occurrences": 1}
+{"op": "replace-row-span", "line": 19, "t": 270.09, "old": "他", "new": "它", "level": "H", "valid": true, "evidence": "hardsub@274s「我也不知道它在哪里怎么玩」", "applied_at": 19, "occurrences": 2}
+{"op": "replace-row-span", "line": 41, "t": 559.63, "old": "的", "new": "得", "level": "H", "valid": true, "evidence": "hardsub@563s「这个大家也能想象得出来啊」", "applied_at": 41, "occurrences": 1}

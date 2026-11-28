@@ -1,0 +1,861 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "路苏",
+   "new": "路书",
+   "level": "H",
+   "evidence": "00:00 标题与合集均为路书",
+   "line": 1,
+   "t": 0.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大型金江",
+   "new": "大理丽江",
+   "level": "H",
+   "evidence": "00:22 滇西北经典组合",
+   "line": 3,
+   "t": 22.25,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "奥沙",
+   "new": "二刷",
+   "level": "H",
+   "evidence": "00:36 英文层二刷云南",
+   "line": 4,
+   "t": 36.39,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "主族",
+   "new": "主轴",
+   "level": "H",
+   "evidence": "01:07 下文多次出现主轴",
+   "line": 6,
+   "t": 67.74,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "哀崂山",
+   "new": "哀牢山",
+   "level": "H",
+   "evidence": "01:07 标准写法哀牢山",
+   "line": 6,
+   "t": 67.74,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "建鸟屎",
+   "new": "捡鸟屎",
+   "level": "H",
+   "evidence": "01:23 喂鸥捡鸟屎",
+   "line": 7,
+   "t": 83.2,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "欧盟",
+   "new": "鸥们",
+   "level": "M",
+   "evidence": "01:38 指红嘴鸥",
+   "line": 8,
+   "t": 98.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "腿吃",
+   "new": "腿翅",
+   "level": "M",
+   "evidence": "01:38 腿翅不方便",
+   "line": 8,
+   "t": 98.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "落奖",
+   "new": "诺奖",
+   "level": "H",
+   "evidence": "02:10 两位诺奖得主",
+   "line": 10,
+   "t": 130.24,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "澄江花湿地",
+   "new": "澄江化石地",
+   "level": "H",
+   "evidence": "02:10 澄江化石地自然博物馆",
+   "line": 10,
+   "t": 130.24,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "陆冲",
+   "new": "禄充",
+   "level": "H",
+   "evidence": "02:41 抚仙湖禄充景区",
+   "line": 12,
+   "t": 161.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小仙区",
+   "new": "小景区",
+   "level": "M",
+   "evidence": "02:41 东南西北岸小景区",
+   "line": 12,
+   "t": 161.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "城江化石纪",
+   "new": "澄江化石地",
+   "level": "H",
+   "evidence": "03:26 澄江化石地自然博物馆",
+   "line": 15,
+   "t": 206.91,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "现身动物",
+   "new": "现生动物",
+   "level": "M",
+   "evidence": "03:26 现生动物门类",
+   "line": 15,
+   "t": 206.91,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "井屏山",
+   "new": "锦屏山",
+   "level": "H",
+   "evidence": "03:41 弥勒锦屏山景区",
+   "line": 16,
+   "t": 221.73,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "阿西七火节",
+   "new": "阿细祭火节",
+   "level": "H",
+   "evidence": "04:10 彝族阿细人祭火节",
+   "line": 18,
+   "t": 250.67,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "阿西人",
+   "new": "阿细人",
+   "level": "H",
+   "evidence": "04:10 彝族支系阿细人",
+   "line": 18,
+   "t": 250.67,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "建首心",
+   "new": "见手青",
+   "level": "M",
+   "evidence": "04:40 菌子致幻联想",
+   "line": 20,
+   "t": 280.31,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "城江",
+   "new": "澄江",
+   "level": "H",
+   "evidence": "05:11 澄江市",
+   "line": 22,
+   "t": 311.63,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大即江",
+   "new": "大理丽江",
+   "level": "H",
+   "evidence": "05:27 与丽江对比",
+   "line": 23,
+   "t": 327.85,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "番",
+   "new": "繁",
+   "level": "L",
+   "evidence": "05:27 旅游味没有丽江那么繁",
+   "line": 23,
+   "t": 327.85,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "大耗死",
+   "new": "大豪宅",
+   "level": "M",
+   "evidence": "05:42 朱家花园为豪宅",
+   "line": 24,
+   "t": 342.48,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "各旧",
+   "new": "个旧",
+   "level": "H",
+   "evidence": "05:42 个旧锡矿",
+   "line": 24,
+   "t": 342.48,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "西矿",
+   "new": "锡矿",
+   "level": "H",
+   "evidence": "05:42 个旧锡矿",
+   "line": 24,
+   "t": 342.48,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "湘会桥",
+   "new": "乡会桥",
+   "level": "H",
+   "evidence": "06:19 建水乡会桥站",
+   "line": 26,
+   "t": 379.99,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "灌物",
+   "new": "逛逛",
+   "level": "L",
+   "evidence": "06:36 可以去逛一逛",
+   "line": 27,
+   "t": 396.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "测速点",
+   "new": "打卡点",
+   "level": "M",
+   "evidence": "06:53 网红打卡点碧色寨",
+   "line": 28,
+   "t": 413.95,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "方法里面",
+   "new": "芳华里面",
+   "level": "M",
+   "evidence": "06:53 电影《芳华》取景",
+   "line": 28,
+   "t": 413.95,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小重点",
+   "new": "小景点",
+   "level": "M",
+   "evidence": "07:10 南湖公园边小景点",
+   "line": 29,
+   "t": 430.31,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "原阳",
+   "new": "元阳",
+   "level": "H",
+   "evidence": "07:41 元阳梯田",
+   "line": 31,
+   "t": 461.67,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "红和哈林基田",
+   "new": "红河哈尼梯田",
+   "level": "H",
+   "evidence": "07:41 世界遗产红河哈尼梯田",
+   "line": 31,
+   "t": 461.67,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "哈林人",
+   "new": "哈尼人",
+   "level": "H",
+   "evidence": "07:58 哈尼族",
+   "line": 32,
+   "t": 478.17,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "多依素",
+   "new": "多依树",
+   "level": "H",
+   "evidence": "07:58 元阳多依树观日出",
+   "line": 32,
+   "t": 478.17,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "巴达",
+   "new": "坝达",
+   "level": "H",
+   "evidence": "07:58 元阳坝达观日落",
+   "line": 32,
+   "t": 478.17,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "烧强",
+   "new": "稍强",
+   "level": "M",
+   "evidence": "08:13 线条感稍强",
+   "line": 33,
+   "t": 493.41,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "阿子科",
+   "new": "阿者科",
+   "level": "H",
+   "evidence": "08:42 元阳阿者科村",
+   "line": 35,
+   "t": 522.9,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大瓦州",
+   "new": "大瓦遮",
+   "level": "M",
+   "evidence": "08:42 元阳大瓦遮",
+   "line": 35,
+   "t": 522.9,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "爱村",
+   "new": "阿者科",
+   "level": "L",
+   "evidence": "08:42 疑为村名，拿不准",
+   "line": 35,
+   "t": 522.9,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "哈兰普",
+   "new": "哈尼普",
+   "level": "L",
+   "evidence": "08:57 观景台名拿不准",
+   "line": 36,
+   "t": 537.3,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "平边",
+   "new": "屏边",
+   "level": "H",
+   "evidence": "09:28 屏边县",
+   "line": 38,
+   "t": 568.25,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五家寨",
+   "new": "五家寨",
+   "level": "L",
+   "evidence": "09:28 人字桥所在五家寨，存疑",
+   "line": 38,
+   "t": 568.25,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "架速",
+   "new": "架设",
+   "level": "M",
+   "evidence": "09:44 技术架设",
+   "line": 39,
+   "t": 584.75,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "钢构建",
+   "new": "钢构件",
+   "level": "H",
+   "evidence": "09:44 钢构件",
+   "line": 39,
+   "t": 584.75,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "人才码头",
+   "new": "人字桥码头",
+   "level": "L",
+   "evidence": "09:44 疑为人力搬运，拿不准",
+   "line": 39,
+   "t": 584.75,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "盐鬼",
+   "new": "沿轨",
+   "level": "L",
+   "evidence": "10:22 沿铁路摆摊，拿不准",
+   "line": 41,
+   "t": 622.43,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "吧唧",
+   "new": "继续",
+   "level": "L",
+   "evidence": "10:22 口语，拿不准",
+   "line": 41,
+   "t": 622.43,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "a牢山",
+   "new": "哀牢山",
+   "level": "H",
+   "evidence": "10:22 哀牢山",
+   "line": 41,
+   "t": 622.43,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "萨玛坝",
+   "new": "撒玛坝",
+   "level": "H",
+   "evidence": "10:38 红河县撒玛坝梯田",
+   "line": 42,
+   "t": 638.9,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "街中连片",
+   "new": "集中连片",
+   "level": "M",
+   "evidence": "10:38 集中连片梯田",
+   "line": 42,
+   "t": 638.9,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "质酿",
+   "new": "自酿",
+   "level": "M",
+   "evidence": "10:55 自酿葡萄酒",
+   "line": 43,
+   "t": 655.96,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "撒玛坝",
+   "new": "撒玛坝",
+   "level": "L",
+   "evidence": "11:10 与标准写法撒玛坝不一致，存疑",
+   "line": 44,
+   "t": 670.54,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "L山",
+   "new": "哀牢山",
+   "level": "M",
+   "evidence": "11:42 哀牢山分三种玩法",
+   "line": 46,
+   "t": 702.67,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "花山徒步线",
+   "new": "哀牢山徒步线",
+   "level": "L",
+   "evidence": "11:57 疑为哀牢山，拿不准",
+   "line": 47,
+   "t": 717.61,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "丘比县",
+   "new": "丘北县",
+   "level": "H",
+   "evidence": "12:13 普者黑在丘北县",
+   "line": 48,
+   "t": 733.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "兴建",
+   "new": "兴义",
+   "level": "H",
+   "evidence": "12:13 贵州兴义万峰林",
+   "line": 48,
+   "t": 733.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "水上风林",
+   "new": "水上峰林",
+   "level": "H",
+   "evidence": "12:13 水上峰林",
+   "line": 48,
+   "t": 733.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "另区",
+   "new": "景区",
+   "level": "M",
+   "evidence": "12:13 景区由三个村子组成",
+   "line": 48,
+   "t": 733.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "白点山",
+   "new": "白脸山",
+   "level": "H",
+   "evidence": "12:30 普者黑白脸山村",
+   "line": 49,
+   "t": 750.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "度数",
+   "new": "住宿",
+   "level": "M",
+   "evidence": "12:30 住宿配套",
+   "line": 49,
+   "t": 750.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "做柳叶船",
+   "new": "坐柳叶船",
+   "level": "M",
+   "evidence": "12:30 坐船打水仗",
+   "line": 49,
+   "t": 750.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "枫林",
+   "new": "峰林",
+   "level": "H",
+   "evidence": "12:46 峰林与村落",
+   "line": 50,
+   "t": 766.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "喀色的蜂虫",
+   "new": "喀斯特的峰丛",
+   "level": "M",
+   "evidence": "12:46 喀斯特峰丛",
+   "line": 50,
+   "t": 766.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "疗伤",
+   "new": "疗伤",
+   "level": "L",
+   "evidence": "13:03 语义存疑，拿不准",
+   "line": 51,
+   "t": 783.49,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "取景记",
+   "new": "取景地",
+   "level": "H",
+   "evidence": "13:09 三生三世取景地",
+   "line": 52,
+   "t": 789.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "祖族加罗",
+   "new": "主轴加罗平",
+   "level": "M",
+   "evidence": "13:25 主轴加罗平",
+   "line": 53,
+   "t": 805.49,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "坑多",
+   "new": "坑团多",
+   "level": "L",
+   "evidence": "13:25 下文坑团，拿不准",
+   "line": 53,
+   "t": 805.49,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "曲经",
+   "new": "曲靖",
+   "level": "H",
+   "evidence": "13:41 曲靖市",
+   "line": 54,
+   "t": 821.87,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "喀什的地貌",
+   "new": "喀斯特地貌",
+   "level": "H",
+   "evidence": "13:55 喀斯特地貌",
+   "line": 55,
+   "t": 835.71,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "醉行",
+   "new": "锥形",
+   "level": "M",
+   "evidence": "13:55 锥形小山",
+   "line": 55,
+   "t": 835.71,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "金鸡蜂虫",
+   "new": "金鸡峰丛",
+   "level": "H",
+   "evidence": "14:10 罗平金鸡峰丛",
+   "line": 56,
+   "t": 850.49,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "蜂虫式点缀",
+   "new": "峰丛式点缀",
+   "level": "H",
+   "evidence": "14:10 峰丛式点缀",
+   "line": 56,
+   "t": 850.49,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "总树",
+   "new": "总之",
+   "level": "L",
+   "evidence": "14:42 总之也很暴力，拿不准",
+   "line": 58,
+   "t": 882.82,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "国家电警",
+   "new": "国家电影",
+   "level": "L",
+   "evidence": "14:51 疑为国家地理，拿不准",
+   "line": 59,
+   "t": 891.38,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "种大",
+   "new": "肿大",
+   "level": "L",
+   "evidence": "14:51 口语，拿不准",
+   "line": 59,
+   "t": 891.38,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "市中县",
+   "new": "师宗县",
+   "level": "H",
+   "evidence": "15:05 师宗县凤凰谷",
+   "line": 60,
+   "t": 905.22,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "风水期",
+   "new": "丰水期",
+   "level": "H",
+   "evidence": "15:05 丰水期",
+   "line": 60,
+   "t": 905.22,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "圣植崇拜",
+   "new": "生殖崇拜",
+   "level": "H",
+   "evidence": "15:20 生殖崇拜",
+   "line": 61,
+   "t": 920.68,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "广南线",
+   "new": "广南县",
+   "level": "H",
+   "evidence": "15:51 广南县坝美",
+   "line": 63,
+   "t": 951.92,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "冲洞",
+   "new": "冲动",
+   "level": "M",
+   "evidence": "16:22 落地成盒的冲动",
+   "line": 65,
+   "t": 982.71,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "爱崂山",
+   "new": "哀牢山",
+   "level": "H",
+   "evidence": "16:22 哀牢山",
+   "line": 65,
+   "t": 982.71,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "咸龙方板",
+   "new": "先弄方案",
+   "level": "L",
+   "evidence": "16:37 口语，拿不准",
+   "line": 66,
+   "t": 997.24,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "草草",
+   "new": "草稿",
+   "level": "M",
+   "evidence": "16:37 排过草稿",
+   "line": 66,
+   "t": 997.24,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "惠泽",
+   "new": "会泽",
+   "level": "H",
+   "evidence": "16:37 曲靖会泽县",
+   "line": 66,
+   "t": 997.24,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "农作窝",
+   "new": "农作物",
+   "level": "M",
+   "evidence": "16:58 农作物收掉",
+   "line": 68,
+   "t": 1018.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "轿子雪山",
+   "new": "轿子雪山",
+   "level": "L",
+   "evidence": "17:15 标准写法轿子雪山，存疑",
+   "line": 69,
+   "t": 1035.28,
+   "valid": false,
+   "reject_reason": "空或未变"
+  }
+ ]
+}

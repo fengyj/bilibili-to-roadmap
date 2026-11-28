@@ -1,0 +1,337 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "建水原阳",
+   "new": "建水元阳",
+   "level": "H",
+   "evidence": "00:00 上下文与英文均为Yuanyang County元阳",
+   "line": 1,
+   "t": 0.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "发坛",
+   "new": "发团",
+   "level": "H",
+   "evidence": "00:00 发团日期为旅游术语",
+   "line": 1,
+   "t": 0.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "城江化石地",
+   "new": "澄江化石地",
+   "level": "H",
+   "evidence": "00:13 英文与烧录字幕均为澄江化石地",
+   "line": 2,
+   "t": 13.75,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "城江化湿地",
+   "new": "澄江化石地",
+   "level": "H",
+   "evidence": "00:45 同上，澄江化石地自然博物馆",
+   "line": 4,
+   "t": 45.84,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "风度酒店",
+   "new": "枫渡酒店",
+   "level": "H",
+   "evidence": "00:45 烧录字幕为万象城枫渡酒店",
+   "line": 4,
+   "t": 45.84,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "茂天山",
+   "new": "帽天山",
+   "level": "H",
+   "evidence": "00:45 澄江帽天山世界自然遗产区",
+   "line": 4,
+   "t": 45.84,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "城乡化湿纪",
+   "new": "澄江化石地",
+   "level": "H",
+   "evidence": "01:15 同一博物馆名称，ASR误写",
+   "line": 6,
+   "t": 75.18,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "风中体验",
+   "new": "峰终体验",
+   "level": "H",
+   "evidence": "01:29 峰终体验为服务设计术语",
+   "line": 7,
+   "t": 89.85,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "电动南",
+   "new": "滇东南",
+   "level": "H",
+   "evidence": "01:29 上下文为滇东南产品",
+   "line": 7,
+   "t": 89.85,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "城乡化湿地",
+   "new": "澄江化石地",
+   "level": "H",
+   "evidence": "01:45 同一博物馆名称",
+   "line": 8,
+   "t": 105.41,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "城乡化湿地",
+   "new": "澄江化石地",
+   "level": "H",
+   "evidence": "02:01 同一博物馆名称",
+   "line": 9,
+   "t": 121.29,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "稀矿",
+   "new": "锡矿",
+   "level": "H",
+   "evidence": "02:50 个旧锡矿，英文与常识一致",
+   "line": 12,
+   "t": 170.07,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "汉遗融合",
+   "new": "汉彝融合",
+   "level": "H",
+   "evidence": "02:50 烧录字幕为汉彝融合",
+   "line": 12,
+   "t": 170.07,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "湘会桥",
+   "new": "乡会桥",
+   "level": "H",
+   "evidence": "03:23 建水乡会桥车站为知名景点",
+   "line": 14,
+   "t": 203.44,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "法师车站",
+   "new": "法式车站",
+   "level": "H",
+   "evidence": "03:23 乡会桥为法式车站",
+   "line": 14,
+   "t": 203.44,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "供销旅社",
+   "new": "供销旅社",
+   "level": "L",
+   "evidence": "03:52 酒店名存疑，暂保留",
+   "line": 16,
+   "t": 232.82,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "大板井",
+   "new": "大板井",
+   "level": "L",
+   "evidence": "04:12 建水名井写法待核",
+   "line": 18,
+   "t": 252.08,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "西矿",
+   "new": "锡矿",
+   "level": "H",
+   "evidence": "04:50 个旧锡矿",
+   "line": 21,
+   "t": 290.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "巴达",
+   "new": "坝达",
+   "level": "H",
+   "evidence": "05:36 元阳梯田坝达观景台",
+   "line": 24,
+   "t": 336.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "多艺素",
+   "new": "多依树",
+   "level": "H",
+   "evidence": "05:36 元阳梯田多依树日出",
+   "line": 24,
+   "t": 336.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "汉尼道",
+   "new": "哈尼稻",
+   "level": "M",
+   "evidence": "05:51 上下文为哈尼人开垦梯田",
+   "line": 25,
+   "t": 351.38,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "多伊树",
+   "new": "多依树",
+   "level": "H",
+   "evidence": "06:36 标准写法多依树",
+   "line": 28,
+   "t": 396.24,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "二科科村",
+   "new": "阿者科村",
+   "level": "H",
+   "evidence": "07:38 烧录字幕为阿者科村",
+   "line": 32,
+   "t": 458.16,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "爱村蓝梯田",
+   "new": "爱春蓝梯田",
+   "level": "H",
+   "evidence": "07:52 元阳爱春蓝梯田为知名景点",
+   "line": 33,
+   "t": 472.64,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "哈丹浦",
+   "new": "哈单普",
+   "level": "M",
+   "evidence": "08:08 元阳新观景台名，疑为哈单普",
+   "line": 34,
+   "t": 488.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "云柱",
+   "new": "云筑",
+   "level": "M",
+   "evidence": "08:25 酒店名疑为云筑铂境半山酒店",
+   "line": 35,
+   "t": 505.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "l牢山",
+   "new": "哀牢山",
+   "level": "H",
+   "evidence": "08:41 英文Ailao Mountains，上下文一致",
+   "line": 36,
+   "t": 521.57,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "l三",
+   "new": "哀牢山",
+   "level": "H",
+   "evidence": "09:08 同上，哀牢山原始森林",
+   "line": 38,
+   "t": 548.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "金山原始森林公园",
+   "new": "哀牢山原始森林公园",
+   "level": "H",
+   "evidence": "09:21 烧录字幕为哀牢山原始森林公园",
+   "line": 39,
+   "t": 561.87,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "树冠羞辟",
+   "new": "树冠羞避",
+   "level": "H",
+   "evidence": "09:51 树冠羞避为生态学术语",
+   "line": 41,
+   "t": 591.74,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "树冠修壁",
+   "new": "树冠羞避",
+   "level": "H",
+   "evidence": "09:51 同上",
+   "line": 41,
+   "t": 591.74,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "携程四转",
+   "new": "携程四钻",
+   "level": "H",
+   "evidence": "10:07 酒店星级术语四钻",
+   "line": 42,
+   "t": 607.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四转",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "10:21 同上",
+   "line": 43,
+   "t": 621.96,
+   "valid": true
+  }
+ ]
+}

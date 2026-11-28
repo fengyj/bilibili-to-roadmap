@@ -1,0 +1,179 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "一晚三下",
+   "new": "一晚山下",
+   "level": "H",
+   "evidence": "00:00 与后文\"一晚山上\"对举，烧录字幕作\"一晚山下\"",
+   "line": 1,
+   "t": 0.95,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "洪村",
+   "new": "宏村",
+   "level": "H",
+   "evidence": "00:40 烧录字幕及标准写法为宏村",
+   "line": 3,
+   "t": 40.36,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五埃级",
+   "new": "5A级",
+   "level": "H",
+   "evidence": "00:56 景区等级，烧录字幕作五a级",
+   "line": 4,
+   "t": 56.76,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "西地红村",
+   "new": "西递宏村",
+   "level": "H",
+   "evidence": "00:56 烧录字幕作西递宏村",
+   "line": 4,
+   "t": 56.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "红村",
+   "new": "宏村",
+   "level": "H",
+   "evidence": "00:56 同上，宏村",
+   "line": 4,
+   "t": 56.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "翡翠湖",
+   "new": "翡翠谷",
+   "level": "H",
+   "evidence": "02:32 前文均作翡翠谷，同一景点",
+   "line": 11,
+   "t": 152.74,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "所到费用",
+   "new": "索道费用",
+   "level": "H",
+   "evidence": "02:57 烧录字幕作往返索道费用",
+   "line": 12,
+   "t": 177.46,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "黄山县",
+   "new": "黄山线",
+   "level": "H",
+   "evidence": "03:12 烧录字幕作黄山线，指线路产品",
+   "line": 13,
+   "t": 192.24,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "温多姆",
+   "new": "温德姆",
+   "level": "H",
+   "evidence": "03:12 前文作温德姆酒店",
+   "line": 13,
+   "t": 192.24,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四碗年中包装",
+   "new": "四晚连住",
+   "level": "L",
+   "evidence": "03:57 疑为住宿描述，语音识别错乱",
+   "line": 16,
+   "t": 237.18,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "思味秋",
+   "new": "",
+   "level": "L",
+   "evidence": "03:57 疑为酒店名，无法确定标准写法",
+   "line": 16,
+   "t": 237.18,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "安纳泰莱",
+   "new": "",
+   "level": "L",
+   "evidence": "03:57 疑为酒店名，无法确定标准写法",
+   "line": 16,
+   "t": 237.18,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "四转酒店",
+   "new": "",
+   "level": "L",
+   "evidence": "03:57 疑为酒店名或星级描述，无法确定",
+   "line": 16,
+   "t": 237.18,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "亚洲影像",
+   "new": "亚洲象",
+   "level": "H",
+   "evidence": "05:51 上下文讲野象谷看象",
+   "line": 24,
+   "t": 351.16,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "可纸手工贝业经",
+   "new": "",
+   "level": "L",
+   "evidence": "06:13 疑为非遗手工项目名，无法确定写法",
+   "line": 26,
+   "t": 373.97,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "大佛寺",
+   "new": "勐泐大佛寺",
+   "level": "M",
+   "evidence": "07:04 标准写法为勐泐大佛寺",
+   "line": 29,
+   "t": 424.43,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "漫听公园",
+   "new": "曼听公园",
+   "level": "H",
+   "evidence": "08:01 前文及标准写法为曼听公园",
+   "line": 33,
+   "t": 481.55,
+   "valid": true
+  }
+ ]
+}

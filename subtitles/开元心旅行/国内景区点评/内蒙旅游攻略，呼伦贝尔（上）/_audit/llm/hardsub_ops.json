@@ -1,0 +1,14 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 22,
+   "t": 296.23,
+   "old": "和园",
+   "new": "河源",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@301s「根河源国家湿地公园驾室」"
+  }
+ ]
+}

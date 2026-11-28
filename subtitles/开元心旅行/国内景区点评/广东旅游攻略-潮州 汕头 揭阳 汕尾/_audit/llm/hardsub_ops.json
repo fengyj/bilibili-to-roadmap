@@ -1,0 +1,24 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 19,
+   "t": 281.18,
+   "old": "的",
+   "new": "得",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@291s「当地人也不太说得清楚」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 29,
+   "t": 449.01,
+   "old": "磨牙时",
+   "new": "摩崖石",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@457s「也有一些摩崖石刻」"
+  }
+ ]
+}

@@ -1,0 +1,330 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "宁蒗县",
+   "new": "宁蒗县",
+   "level": "H",
+   "evidence": "01:27 标准写法为宁蒗县，字幕正确，无需修改",
+   "line": 9,
+   "t": 87.79,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "博尔塔拉州",
+   "new": "博尔塔拉州",
+   "level": "H",
+   "evidence": "01:42 标准写法为博尔塔拉州，字幕正确，无需修改",
+   "line": 11,
+   "t": 102.55,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "甲码",
+   "new": "机场",
+   "level": "H",
+   "evidence": "02:57 上下文为小机场，同音误写",
+   "line": 21,
+   "t": 177.07,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "凉山点评",
+   "new": "凉山州",
+   "level": "M",
+   "evidence": "03:11 疑为凉山州，但不确定",
+   "line": 23,
+   "t": 191.61,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "日尊寺",
+   "new": "日尊寺",
+   "level": "H",
+   "evidence": "03:57 标准写法为日尊寺，字幕正确，无需修改",
+   "line": 29,
+   "t": 237.48,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "德庆林寺",
+   "new": "德庆林寺",
+   "level": "H",
+   "evidence": "03:57 标准写法为德庆林寺，字幕正确，无需修改",
+   "line": 29,
+   "t": 237.48,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "不景",
+   "new": "不景",
+   "level": "L",
+   "evidence": "04:14 疑为不景，但不确定",
+   "line": 31,
+   "t": 254.14,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "浪放",
+   "new": "浪放",
+   "level": "H",
+   "evidence": "06:21 标准写法为浪放，字幕正确，无需修改",
+   "line": 46,
+   "t": 381.95,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "四转酒店",
+   "new": "四转酒店",
+   "level": "L",
+   "evidence": "06:55 疑为四转酒店，但不确定",
+   "line": 51,
+   "t": 415.24,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "小楼水",
+   "new": "小落水",
+   "level": "H",
+   "evidence": "07:10 上下文为小落水村，同音误写",
+   "line": 53,
+   "t": 430.9,
+   "valid": false,
+   "reject_reason": "old 不在字幕里"
+  },
+  {
+   "op": "replace",
+   "old": "隐奢意境",
+   "new": "隐奢意境",
+   "level": "H",
+   "evidence": "07:27 标准写法为隐奢意境，字幕正确，无需修改",
+   "line": 55,
+   "t": 447.4,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "洛阿北",
+   "new": "洛阿北",
+   "level": "H",
+   "evidence": "07:35 标准写法为洛阿北，字幕正确，无需修改",
+   "line": 56,
+   "t": 455.5,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "媳娃娥岛",
+   "new": "媳娃娥岛",
+   "level": "H",
+   "evidence": "07:56 标准写法为媳娃娥岛，字幕正确，无需修改",
+   "line": 59,
+   "t": 476.14,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "黑娃舞岛",
+   "new": "黑娃舞岛",
+   "level": "L",
+   "evidence": "08:03 疑为黑娃舞岛，但不确定",
+   "line": 60,
+   "t": 483.66,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "安娜俄岛",
+   "new": "安娜俄岛",
+   "level": "H",
+   "evidence": "08:11 标准写法为安娜俄岛，字幕正确，无需修改",
+   "line": 61,
+   "t": 491.77,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "灯你雾必岛",
+   "new": "登里务比岛",
+   "level": "H",
+   "evidence": "09:54 上下文为登岛，同音误写",
+   "line": 76,
+   "t": 594.74,
+   "valid": false,
+   "reject_reason": "old 不在字幕里"
+  },
+  {
+   "op": "replace",
+   "old": "爱情关帝",
+   "new": "爱情关帝",
+   "level": "L",
+   "evidence": "10:26 疑为爱情关帝，但不确定",
+   "line": 80,
+   "t": 626.23,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "洛洛阿北",
+   "new": "洛洛阿北",
+   "level": "L",
+   "evidence": "11:00 疑为洛洛阿北，但不确定",
+   "line": 84,
+   "t": 660.82,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "关帝爱情码头",
+   "new": "关帝爱情码头",
+   "level": "L",
+   "evidence": "11:21 疑为关帝爱情码头，但不确定",
+   "line": 87,
+   "t": 681.8,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "大鱼坝",
+   "new": "大鱼坝",
+   "level": "H",
+   "evidence": "11:55 标准写法为大鱼坝，字幕正确，无需修改",
+   "line": 91,
+   "t": 715.09,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "尼塞大陆水",
+   "new": "尼塞大洛水",
+   "level": "H",
+   "evidence": "12:31 上下文为大洛水村，同音误写",
+   "line": 96,
+   "t": 751.88,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "洛安北码头",
+   "new": "洛阿北码头",
+   "level": "H",
+   "evidence": "13:40 上下文为洛阿北，同音误写",
+   "line": 106,
+   "t": 820.9,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四川青城丹",
+   "new": "四川情人滩",
+   "level": "H",
+   "evidence": "14:49 上下文为情人滩，同音误写",
+   "line": 116,
+   "t": 889.42,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "四川行侦探",
+   "new": "四川情人滩",
+   "level": "H",
+   "evidence": "15:13 上下文为情人滩，同音误写",
+   "line": 119,
+   "t": 913.36,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "永东林寺",
+   "new": "永东林寺",
+   "level": "H",
+   "evidence": "16:07 标准写法为永东林寺，字幕正确，无需修改",
+   "line": 126,
+   "t": 967.27,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "扎美寺",
+   "new": "扎美寺",
+   "level": "H",
+   "evidence": "16:22 标准写法为扎美寺，字幕正确，无需修改",
+   "line": 128,
+   "t": 982.88,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "整婚文化",
+   "new": "走婚文化",
+   "level": "H",
+   "evidence": "17:37 上下文为走婚文化，同音误写",
+   "line": 137,
+   "t": 1057.59,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "瓦拉毕村",
+   "new": "瓦拉毕村",
+   "level": "H",
+   "evidence": "19:36 标准写法为瓦拉毕村，字幕正确，无需修改",
+   "line": 153,
+   "t": 1176.25,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "多多舍村",
+   "new": "多舍村",
+   "level": "H",
+   "evidence": "19:55 上下文为多舍村，多字",
+   "line": 156,
+   "t": 1195.07,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "刘勋",
+   "new": "流星",
+   "level": "M",
+   "evidence": "20:06 上下文为邂逅流星，同音误写",
+   "line": 158,
+   "t": 1206.69,
+   "valid": true
+  }
+ ]
+}

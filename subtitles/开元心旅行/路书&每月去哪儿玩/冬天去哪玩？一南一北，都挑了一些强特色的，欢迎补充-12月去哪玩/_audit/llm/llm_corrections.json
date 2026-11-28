@@ -1,0 +1,607 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "麦迪",
+   "new": "卖梨的",
+   "level": "M",
+   "evidence": "00:35 上下文是卖冻梨的东北大姨",
+   "line": 4,
+   "t": 35.82,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "肇林公园",
+   "new": "兆麟公园",
+   "level": "H",
+   "evidence": "00:51 哈尔滨冰灯游园会举办地",
+   "line": 5,
+   "t": 51.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "迎迁徙",
+   "new": "迎千禧",
+   "level": "H",
+   "evidence": "00:51 99年为迎千禧年办冰雪节",
+   "line": 5,
+   "t": 51.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "东北虎陵园",
+   "new": "东北虎林园",
+   "level": "H",
+   "evidence": "01:13 哈尔滨东北虎林园",
+   "line": 7,
+   "t": 73.11,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "旧博湖",
+   "new": "镜泊湖",
+   "level": "H",
+   "evidence": "01:27 牡丹江镜泊湖，吊水楼瀑布所在",
+   "line": 8,
+   "t": 87.87,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "北洪村",
+   "new": "北红村",
+   "level": "H",
+   "evidence": "02:23 漠河北红村",
+   "line": 12,
+   "t": 143.45,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "阿斯卡达长廊",
+   "new": "阿什哈达长廊",
+   "level": "M",
+   "evidence": "03:54 吉林市雾凇长廊",
+   "line": 18,
+   "t": 234.2,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "不冻和漂流",
+   "new": "不冻河漂流",
+   "level": "M",
+   "evidence": "04:08 长白山不冻河漂流",
+   "line": 19,
+   "t": 248.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "水色",
+   "new": "水色雾凇岛",
+   "level": "L",
+   "evidence": "04:08 长白山漂流点，疑为水色雾凇岛",
+   "line": 19,
+   "t": 248.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "老几克湖",
+   "new": "老里克湖",
+   "level": "H",
+   "evidence": "04:08 延边老里克湖",
+   "line": 19,
+   "t": 248.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "劳尼克湖",
+   "new": "老里克湖",
+   "level": "H",
+   "evidence": "04:23 同上，延边老里克湖",
+   "line": 20,
+   "t": 263.96,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "劳尼克湖",
+   "new": "老里克湖",
+   "level": "H",
+   "evidence": "04:38 同上",
+   "line": 21,
+   "t": 278.87,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "朝朝鲜公主",
+   "new": "朝鲜公主",
+   "level": "M",
+   "evidence": "04:50 多字，朝鲜民俗园",
+   "line": 22,
+   "t": 290.37,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "和睦",
+   "new": "禾木",
+   "level": "H",
+   "evidence": "05:21 阿勒泰禾木村",
+   "line": 25,
+   "t": 321.84,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "马辣扒鸡",
+   "new": "马拉爬犁",
+   "level": "H",
+   "evidence": "05:21 雪地马拉爬犁项目",
+   "line": 25,
+   "t": 321.84,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "乘物居然",
+   "new": "晨雾居然",
+   "level": "M",
+   "evidence": "05:51 喀纳斯晨雾",
+   "line": 27,
+   "t": 351.08,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "观音台",
+   "new": "观鱼台",
+   "level": "H",
+   "evidence": "05:51 喀纳斯观鱼台",
+   "line": 27,
+   "t": 351.08,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "景礁",
+   "new": "景交",
+   "level": "M",
+   "evidence": "05:51 景区交通车",
+   "line": 27,
+   "t": 351.08,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "警郊车",
+   "new": "景交车",
+   "level": "M",
+   "evidence": "06:06 景区交通车",
+   "line": 28,
+   "t": 366.47,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四区",
+   "new": "四驱",
+   "level": "H",
+   "evidence": "06:06 四驱雪地胎",
+   "line": 28,
+   "t": 366.47,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "杰克普林",
+   "new": "吉克普林",
+   "level": "H",
+   "evidence": "06:20 禾木吉克普林滑雪场",
+   "line": 29,
+   "t": 380.93,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "野卡峡",
+   "new": "野卡峡",
+   "level": "L",
+   "evidence": "06:43 滑雪场名，存疑",
+   "line": 31,
+   "t": 403.63,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "印尼",
+   "new": "伊犁",
+   "level": "H",
+   "evidence": "06:43 新疆伊犁，上下文雪景",
+   "line": 31,
+   "t": 403.63,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "库尔德林",
+   "new": "库尔德宁",
+   "level": "H",
+   "evidence": "07:15 伊犁库尔德宁",
+   "line": 33,
+   "t": 435.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "海根大坝",
+   "new": "海埂大坝",
+   "level": "H",
+   "evidence": "07:47 昆明滇池海埂大坝",
+   "line": 35,
+   "t": 467.09,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "煎鸟屎",
+   "new": "见鸟屎",
+   "level": "M",
+   "evidence": "07:47 喂红嘴鸥见鸟屎",
+   "line": 35,
+   "t": 467.09,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "东川红土地",
+   "new": "东川红土地",
+   "level": "L",
+   "evidence": "08:30 地名，存疑",
+   "line": 38,
+   "t": 510.86,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "哀崂山",
+   "new": "哀牢山",
+   "level": "H",
+   "evidence": "08:50 云南哀牢山",
+   "line": 39,
+   "t": 530.81,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "德清",
+   "new": "德钦",
+   "level": "H",
+   "evidence": "09:11 云南德钦，梅里雪山",
+   "line": 40,
+   "t": 551.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "奔子蓝",
+   "new": "奔子栏",
+   "level": "H",
+   "evidence": "09:11 滇藏线奔子栏",
+   "line": 40,
+   "t": 551.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "日照金滩",
+   "new": "日照金山",
+   "level": "H",
+   "evidence": "09:11 梅里日照金山",
+   "line": 40,
+   "t": 551.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "萨玛坝",
+   "new": "撒玛坝",
+   "level": "H",
+   "evidence": "09:44 红河撒玛坝梯田",
+   "line": 42,
+   "t": 584.17,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "景白山",
+   "new": "景迈山",
+   "level": "H",
+   "evidence": "10:29 云南景迈山",
+   "line": 45,
+   "t": 629.88,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "各个洞寨",
+   "new": "各个侗寨",
+   "level": "H",
+   "evidence": "10:44 贵州侗寨",
+   "line": 46,
+   "t": 644.9,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "斗族大哥",
+   "new": "侗族大歌",
+   "level": "H",
+   "evidence": "11:00 侗族大歌",
+   "line": 47,
+   "t": 660.45,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "洞族大哥",
+   "new": "侗族大歌",
+   "level": "H",
+   "evidence": "11:00 侗族大歌",
+   "line": 47,
+   "t": 660.45,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小气孔",
+   "new": "小七孔",
+   "level": "H",
+   "evidence": "11:29 贵州荔波小七孔",
+   "line": 49,
+   "t": 689.09,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "切割孔",
+   "new": "七孔",
+   "level": "M",
+   "evidence": "11:29 小七孔的孔",
+   "line": 49,
+   "t": 689.09,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四姑梁山",
+   "new": "四姑娘山",
+   "level": "H",
+   "evidence": "12:00 四川四姑娘山",
+   "line": 52,
+   "t": 720.85,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "海螺沟22年",
+   "new": "海螺沟22年",
+   "level": "L",
+   "evidence": "12:00 地名，存疑",
+   "line": 52,
+   "t": 720.85,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "稻山亚丁",
+   "new": "稻城亚丁",
+   "level": "H",
+   "evidence": "12:15 四川稻城亚丁",
+   "line": 53,
+   "t": 735.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "贡嘎四觉",
+   "new": "贡嘎寺",
+   "level": "L",
+   "evidence": "12:15 贡嘎寺，存疑",
+   "line": 53,
+   "t": 735.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "西伯尼亚",
+   "new": "西伯利亚",
+   "level": "H",
+   "evidence": "12:44 西伯利亚天鹅",
+   "line": 55,
+   "t": 764.18,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "护啄屁股",
+   "new": "互啄屁股",
+   "level": "M",
+   "evidence": "12:44 天鹅互啄",
+   "line": 55,
+   "t": 764.18,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "雪缘",
+   "new": "雪原",
+   "level": "M",
+   "evidence": "13:29 乌兰布统雪原",
+   "line": 58,
+   "t": 809.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "血墩墩",
+   "new": "雪墩墩",
+   "level": "H",
+   "evidence": "13:29 雪堆成雪墩墩",
+   "line": 58,
+   "t": 809.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "神武县",
+   "new": "神农架",
+   "level": "H",
+   "evidence": "13:44 湖北神农架加武当山",
+   "line": 59,
+   "t": 824.93,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三农架",
+   "new": "神农架",
+   "level": "H",
+   "evidence": "13:44 湖北神农架",
+   "line": 59,
+   "t": 824.93,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "河壁",
+   "new": "河北",
+   "level": "H",
+   "evidence": "13:44 河北张家口",
+   "line": 59,
+   "t": 824.93,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三农架",
+   "new": "神农架",
+   "level": "H",
+   "evidence": "14:00 湖北神农架",
+   "line": 60,
+   "t": 840.15,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "古剑",
+   "new": "古建",
+   "level": "M",
+   "evidence": "14:14 古建筑",
+   "line": 61,
+   "t": 854.81,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "湖瀑瀑布",
+   "new": "壶口瀑布",
+   "level": "H",
+   "evidence": "14:14 山西壶口瀑布",
+   "line": 61,
+   "t": 854.81,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "广深寺",
+   "new": "广胜寺",
+   "level": "H",
+   "evidence": "14:29 山西广胜寺",
+   "line": 62,
+   "t": 869.94,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "潍洲岛",
+   "new": "涠洲岛",
+   "level": "H",
+   "evidence": "15:00 广西北海涠洲岛",
+   "line": 64,
+   "t": 900.32,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "潍洲岛",
+   "new": "涠洲岛",
+   "level": "H",
+   "evidence": "15:14 同上",
+   "line": 65,
+   "t": 914.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "老岛游",
+   "new": "老导游",
+   "level": "M",
+   "evidence": "15:14 黄山老导游",
+   "line": 65,
+   "t": 914.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "红石坝",
+   "new": "红池坝",
+   "level": "L",
+   "evidence": "15:29 重庆红池坝，存疑",
+   "line": 66,
+   "t": 929.96,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "罗莱马山",
+   "new": "罗赖马山",
+   "level": "H",
+   "evidence": "15:46 巴西罗赖马山",
+   "line": 67,
+   "t": 946.16,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "座山",
+   "new": "桌山",
+   "level": "M",
+   "evidence": "15:46 桌山",
+   "line": 67,
+   "t": 946.16,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "峰峰类",
+   "new": "峰峰",
+   "level": "L",
+   "evidence": "15:46 存疑",
+   "line": 67,
+   "t": 946.16,
+   "valid": true
+  }
+ ]
+}

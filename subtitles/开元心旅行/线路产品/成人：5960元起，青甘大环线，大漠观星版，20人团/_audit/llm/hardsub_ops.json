@@ -1,0 +1,14 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 36,
+   "t": 526.52,
+   "old": "你定",
+   "new": "拟订",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@542s「这晚拟订的酒店是恒达丽景」"
+  }
+ ]
+}

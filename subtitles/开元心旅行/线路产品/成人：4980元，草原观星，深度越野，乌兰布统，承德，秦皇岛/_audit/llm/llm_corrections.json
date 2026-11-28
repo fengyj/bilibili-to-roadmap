@@ -1,0 +1,337 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "境路过",
+   "new": "进路过",
+   "level": "M",
+   "evidence": "00:00 烧录字幕为“从河北秦皇岛进”，疑为“进”误识",
+   "line": 1,
+   "t": 0.31,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "测户的关心",
+   "new": "策户的观星",
+   "level": "M",
+   "evidence": "00:16 烧录字幕为“一个合的观星”，上下文是观星项目",
+   "line": 2,
+   "t": 16.07,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "君域酒店",
+   "new": "君御酒店",
+   "level": "H",
+   "evidence": "00:30 烧录字幕为“秦皇岛君御酒店”",
+   "line": 3,
+   "t": 30.07,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五装酒店",
+   "new": "五钻酒店",
+   "level": "H",
+   "evidence": "00:30 烧录字幕为“老牌的五钻酒店”",
+   "line": 3,
+   "t": 30.07,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五爱",
+   "new": "5A",
+   "level": "H",
+   "evidence": "00:44 上下文为景区等级5A",
+   "line": 4,
+   "t": 44.35,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "建楼",
+   "new": "箭楼",
+   "level": "H",
+   "evidence": "00:59 烧录字幕为“就是那个箭楼”",
+   "line": 5,
+   "t": 59.77,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "稀水",
+   "new": "稀碎",
+   "level": "H",
+   "evidence": "01:14 烧录字幕为“产品介绍的稀碎”",
+   "line": 6,
+   "t": 74.93,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三d长城",
+   "new": "山地长城",
+   "level": "M",
+   "evidence": "01:30 与平原/沙漠/滨海长城并列，应为山地长城",
+   "line": 7,
+   "t": 90.4,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "值得跳一下",
+   "new": "值得眺一下",
+   "level": "H",
+   "evidence": "01:45 烧录字幕为“值得眺一下”",
+   "line": 8,
+   "t": 105.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "冲林",
+   "new": "冲淋",
+   "level": "H",
+   "evidence": "02:23 烧录字幕为“冲淋的费用”",
+   "line": 11,
+   "t": 143.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "西城四段",
+   "new": "携程四钻",
+   "level": "H",
+   "evidence": "02:37 烧录字幕为“携程四钻”",
+   "line": 12,
+   "t": 157.39,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "元宝间",
+   "new": "元宝街",
+   "level": "H",
+   "evidence": "02:37 烧录字幕为“网红的元宝街”",
+   "line": 12,
+   "t": 157.39,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "接成四转",
+   "new": "携程四钻",
+   "level": "H",
+   "evidence": "03:26 上下文为酒店钻级",
+   "line": 15,
+   "t": 206.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "年度",
+   "new": "连住",
+   "level": "M",
+   "evidence": "03:26 上下文为连住两晚",
+   "line": 15,
+   "t": 206.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "同级杯酒店",
+   "new": "同级备酒店",
+   "level": "M",
+   "evidence": "03:41 疑为“备选酒店”",
+   "line": 16,
+   "t": 221.06,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "去关心",
+   "new": "去观星",
+   "level": "H",
+   "evidence": "03:54 上下文为观星项目",
+   "line": 17,
+   "t": 234.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大气的劳动",
+   "new": "大气的流动",
+   "level": "M",
+   "evidence": "03:54 疑为“大气流动”",
+   "line": 17,
+   "t": 234.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "路标星路标星座",
+   "new": "路标星、路标星座",
+   "level": "L",
+   "evidence": "04:09 疑为断句问题",
+   "line": 18,
+   "t": 249.84,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "影视城市",
+   "new": "影视城",
+   "level": "M",
+   "evidence": "04:42 “横店款的那种影视城”",
+   "line": 20,
+   "t": 282.02,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "在闹修",
+   "new": "再造修",
+   "level": "L",
+   "evidence": "04:57 语义不通，疑为“再造修”",
+   "line": 21,
+   "t": 297.82,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "马的习识",
+   "new": "马的习性",
+   "level": "H",
+   "evidence": "05:26 后接“马的习性”重复，前为误识",
+   "line": 23,
+   "t": 326.09,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "进下马酒",
+   "new": "敬下马酒",
+   "level": "H",
+   "evidence": "05:57 蒙古族仪式为敬下马酒",
+   "line": 25,
+   "t": 357.09,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "下车酒",
+   "new": "下马酒",
+   "level": "M",
+   "evidence": "05:57 上下文对比下马酒",
+   "line": 25,
+   "t": 357.09,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "歌壶晚会",
+   "new": "篝火晚会",
+   "level": "H",
+   "evidence": "06:30 上下文为篝火晚会",
+   "line": 27,
+   "t": 390.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "歌户晚会",
+   "new": "篝火晚会",
+   "level": "H",
+   "evidence": "06:30 同上",
+   "line": 27,
+   "t": 390.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "百汽勇士",
+   "new": "北汽勇士",
+   "level": "H",
+   "evidence": "07:05 车型为北汽勇士",
+   "line": 29,
+   "t": 425.96,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大红车",
+   "new": "大红色",
+   "level": "L",
+   "evidence": "07:05 疑为“大红色”",
+   "line": 29,
+   "t": 425.96,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "切位",
+   "new": "切位",
+   "level": "L",
+   "evidence": "07:21 疑为“切位/拆位”术语，拿不准",
+   "line": 30,
+   "t": 441.71,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "b线",
+   "new": "B线",
+   "level": "M",
+   "evidence": "07:50 线路编号",
+   "line": 32,
+   "t": 470.69,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五转",
+   "new": "五钻",
+   "level": "H",
+   "evidence": "08:37 酒店钻级",
+   "line": 35,
+   "t": 517.11,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四转",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "08:37 酒店钻级",
+   "line": 35,
+   "t": 517.11,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "有关心有各户晚会",
+   "new": "有观星有篝火晚会",
+   "level": "M",
+   "evidence": "08:52 上下文为观星和篝火晚会",
+   "line": 36,
+   "t": 532.46,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "成餐",
+   "new": "成团",
+   "level": "H",
+   "evidence": "09:08 上下文为每周六成团",
+   "line": 37,
+   "t": 548.16,
+   "valid": true
+  }
+ ]
+}

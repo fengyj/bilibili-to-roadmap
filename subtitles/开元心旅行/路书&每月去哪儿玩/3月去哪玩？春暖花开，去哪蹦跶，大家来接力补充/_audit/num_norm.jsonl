@@ -1,0 +1,13 @@
+{"rule": "time", "from": "一点", "to": "1点"}
+{"rule": "approx_duo", "from": "六千多", "to": "6000多"}
+{"rule": "year", "from": "二零二一年", "to": "2021年"}
+{"rule": "big", "from": "五千五百", "to": "5500"}
+{"rule": "time", "from": "一点", "to": "1点"}
+{"rule": "time", "from": "二点", "to": "2点"}
+{"rule": "time", "from": "一点", "to": "1点"}
+{"rule": "year", "from": "二零二零年", "to": "2020年"}
+{"rule": "big", "from": "两三万", "to": "30000"}
+{"rule": "time", "from": "一点", "to": "1点"}
+{"rule": "approx_duo", "from": "一百来", "to": "100来"}
+{"rule": "hundred", "from": "五六百", "to": "600"}
+{"rule": "approx_duo", "from": "一百多", "to": "100多"}

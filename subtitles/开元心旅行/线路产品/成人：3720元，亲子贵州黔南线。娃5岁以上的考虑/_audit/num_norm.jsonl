@@ -1,0 +1,9 @@
+{"rule": "approx2", "from": "两三", "to": "2-3"}
+{"rule": "md", "from": "五月一号", "to": "5月1号"}
+{"rule": "big", "from": "三千七百二十", "to": "3720"}
+{"rule": "time", "from": "一点", "to": "1点"}
+{"rule": "time", "from": "一点", "to": "1点"}
+{"rule": "hundred", "from": "五百", "to": "500"}
+{"rule": "hundred", "from": "六百", "to": "600"}
+{"rule": "hundred", "from": "一百四十", "to": "140"}
+{"rule": "big", "from": "三千七百二十", "to": "3720"}

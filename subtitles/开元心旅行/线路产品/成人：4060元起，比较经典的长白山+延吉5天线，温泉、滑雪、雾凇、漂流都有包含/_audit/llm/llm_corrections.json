@@ -1,0 +1,371 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "满烧兵",
+   "new": "满烧冰",
+   "level": "L",
+   "evidence": "00:00 疑为满烧冰/满烧饼，团型名称不确定",
+   "line": 1,
+   "t": 0.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "风团",
+   "new": "封团",
+   "level": "M",
+   "evidence": "00:00 上下文为成团/封团说法",
+   "line": 1,
+   "t": 0.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "捞到",
+   "new": "唠叨",
+   "level": "H",
+   "evidence": "00:00 烧录字幕作唠叨",
+   "line": 1,
+   "t": 0.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "温度假",
+   "new": "微度假",
+   "level": "H",
+   "evidence": "00:15 烧录字幕作微度假",
+   "line": 2,
+   "t": 15.37,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "第一般",
+   "new": "第一批",
+   "level": "M",
+   "evidence": "00:30 上下文为团期批次",
+   "line": 3,
+   "t": 30.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "动力线",
+   "new": "东三省",
+   "level": "L",
+   "evidence": "00:45 疑为东三省线路，不确定",
+   "line": 4,
+   "t": 45.62,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "民族园",
+   "new": "民俗园",
+   "level": "H",
+   "evidence": "01:14 标准写法朝鲜族民俗园",
+   "line": 6,
+   "t": 74.92,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "女拍记",
+   "new": "旅拍地",
+   "level": "H",
+   "evidence": "01:14 烧录字幕作旅拍地",
+   "line": 6,
+   "t": 74.92,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "感集",
+   "new": "赶集",
+   "level": "H",
+   "evidence": "01:56 上下文为赶集",
+   "line": 9,
+   "t": 116.53,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "几点时间",
+   "new": "挤点时间",
+   "level": "H",
+   "evidence": "01:56 烧录字幕作挤点时间",
+   "line": 9,
+   "t": 116.53,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "打高",
+   "new": "打糕",
+   "level": "H",
+   "evidence": "02:26 标准写法打糕",
+   "line": 11,
+   "t": 146.89,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "降雪，封面",
+   "new": "降雪锋面",
+   "level": "H",
+   "evidence": "02:57 烧录字幕作降雪锋面",
+   "line": 13,
+   "t": 177.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "血质",
+   "new": "雪质",
+   "level": "H",
+   "evidence": "02:57 上下文为雪质",
+   "line": 13,
+   "t": 177.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "老李客户",
+   "new": "老里克湖",
+   "level": "H",
+   "evidence": "03:12 上下文主景区老里克湖",
+   "line": 14,
+   "t": 192.82,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "血缘驿站",
+   "new": "雪原驿站",
+   "level": "H",
+   "evidence": "03:28 上下文为雪原驿站",
+   "line": 15,
+   "t": 208.96,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "血供",
+   "new": "雪供",
+   "level": "M",
+   "evidence": "03:28 上下文为雪",
+   "line": 15,
+   "t": 208.96,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "自哇乱叫",
+   "new": "吱哇乱叫",
+   "level": "M",
+   "evidence": "03:46 口语拟声",
+   "line": 16,
+   "t": 226.68,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "报早",
+   "new": "抱紧",
+   "level": "L",
+   "evidence": "03:46 疑为抱紧，不确定",
+   "line": 16,
+   "t": 226.68,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "两晚年住巴拉星",
+   "new": "两晚连住",
+   "level": "L",
+   "evidence": "04:17 疑为两晚连住，巴拉星不确定",
+   "line": 18,
+   "t": 257.74,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "携程四段",
+   "new": "携程四钻",
+   "level": "H",
+   "evidence": "04:17 酒店等级四钻",
+   "line": 18,
+   "t": 257.74,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "长白大厦",
+   "new": "长白大厦",
+   "level": "L",
+   "evidence": "04:17 与白山大厦名称不一致，存疑",
+   "line": 18,
+   "t": 257.74,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "到着过池",
+   "new": "到长白山天池",
+   "level": "L",
+   "evidence": "04:32 疑为到天池距离，不确定",
+   "line": 19,
+   "t": 272.74,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "雾淞",
+   "new": "雾凇",
+   "level": "H",
+   "evidence": "04:47 标准写法雾凇",
+   "line": 20,
+   "t": 287.4,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "法治",
+   "new": "筏子",
+   "level": "M",
+   "evidence": "05:03 漂流坐筏子",
+   "line": 21,
+   "t": 303.31,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "清泉",
+   "new": "魔界",
+   "level": "L",
+   "evidence": "05:18 疑为名字魔界，不确定",
+   "line": 22,
+   "t": 318.21,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "这个板块",
+   "new": "这个板块",
+   "level": "L",
+   "evidence": "05:51 疑为这个板块/这个版块，存疑",
+   "line": 24,
+   "t": 351.09,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "玉渊潭",
+   "new": "绿渊潭",
+   "level": "H",
+   "evidence": "06:06 标准写法绿渊潭",
+   "line": 25,
+   "t": 366.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "浮士林",
+   "new": "浮石林",
+   "level": "H",
+   "evidence": "06:57 火山峡谷浮石林",
+   "line": 28,
+   "t": 417.77,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "SUV体验",
+   "new": "徒步体验",
+   "level": "L",
+   "evidence": "06:57 疑为徒步体验，不确定",
+   "line": 28,
+   "t": 417.77,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "倒餐车",
+   "new": "倒站车",
+   "level": "H",
+   "evidence": "07:15 长白山倒站车",
+   "line": 29,
+   "t": 435.09,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "焚雪基地",
+   "new": "粉雪基地",
+   "level": "H",
+   "evidence": "07:51 世界三大粉雪基地",
+   "line": 32,
+   "t": 471.99,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "爬力漂移",
+   "new": "爬犁漂移",
+   "level": "H",
+   "evidence": "08:50 标准写法马拉爬犁",
+   "line": 35,
+   "t": 530.83,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "汉拿山",
+   "new": "汉拿山",
+   "level": "L",
+   "evidence": "09:07 温泉名存疑，不确定",
+   "line": 36,
+   "t": 547.04,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "待定待安排",
+   "new": "代订代安排",
+   "level": "M",
+   "evidence": "09:41 上下文为代订",
+   "line": 38,
+   "t": 581.31,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四转",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "09:56 酒店等级四钻",
+   "line": 39,
+   "t": 596.81,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "含不起来",
+   "new": "含起来了",
+   "level": "L",
+   "evidence": "10:13 语义不通，存疑",
+   "line": 40,
+   "t": 613.17,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  }
+ ]
+}

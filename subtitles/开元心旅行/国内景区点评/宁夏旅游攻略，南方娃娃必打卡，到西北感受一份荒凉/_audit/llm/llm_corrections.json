@@ -1,0 +1,397 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "戒毒液",
+   "new": "节假日",
+   "level": "M",
+   "evidence": "00:40 上下文谈五一出游人少，应为节假日",
+   "line": 4,
+   "t": 40.97,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "湘菜",
+   "new": "香菜",
+   "level": "H",
+   "evidence": "01:01 烧录字幕作香菜同学",
+   "line": 6,
+   "t": 61.69,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "湘菜",
+   "new": "香菜",
+   "level": "H",
+   "evidence": "01:09 烧录字幕作香菜",
+   "line": 7,
+   "t": 69.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "抄负荷",
+   "new": "超负荷",
+   "level": "H",
+   "evidence": "01:09 烧录字幕作超负荷",
+   "line": 7,
+   "t": 69.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "纽约",
+   "new": "旅游",
+   "level": "H",
+   "evidence": "01:28 烧录字幕作旅游业旺季",
+   "line": 8,
+   "t": 88.84,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "魔错",
+   "new": "不错",
+   "level": "M",
+   "evidence": "02:03 上下文为不错的酒店客栈",
+   "line": 10,
+   "t": 123.78,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "关心活动",
+   "new": "观星活动",
+   "level": "H",
+   "evidence": "02:03 前文观星星，烧录字幕作观星活动",
+   "line": 10,
+   "t": 123.78,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "有多饱的",
+   "new": "有读bao的",
+   "level": "M",
+   "evidence": "02:19 多音字读音，烧录字幕作读bao",
+   "line": 11,
+   "t": 139.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "有多朴的",
+   "new": "有读pu的",
+   "level": "M",
+   "evidence": "02:19 多音字读音",
+   "line": 11,
+   "t": 139.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "有多古的",
+   "new": "有读bu的",
+   "level": "M",
+   "evidence": "02:19 多音字读音",
+   "line": 11,
+   "t": 139.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "藏、冰洞",
+   "new": "藏兵洞",
+   "level": "H",
+   "evidence": "03:19 烧录字幕作地下藏兵洞",
+   "line": 15,
+   "t": 199.59,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "明堂城",
+   "new": "明长城",
+   "level": "H",
+   "evidence": "03:24 前文作明长城",
+   "line": 16,
+   "t": 204.32,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "毛乌树沙漠",
+   "new": "毛乌素沙漠",
+   "level": "H",
+   "evidence": "03:30 标准写法毛乌素沙漠",
+   "line": 17,
+   "t": 210.18,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "就发了",
+   "new": "就花了",
+   "level": "M",
+   "evidence": "03:50 上下文为花钱",
+   "line": 19,
+   "t": 230.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四a道",
+   "new": "4A的",
+   "level": "M",
+   "evidence": "04:09 景区等级表述",
+   "line": 21,
+   "t": 249.74,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "父琴山",
+   "new": "父亲山",
+   "level": "H",
+   "evidence": "04:26 号称宁夏父亲山",
+   "line": 22,
+   "t": 266.47,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "锅头",
+   "new": "过头",
+   "level": "M",
+   "evidence": "04:43 保护得过头",
+   "line": 23,
+   "t": 283.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "净化",
+   "new": "进化",
+   "level": "M",
+   "evidence": "04:43 毛色进化得类似",
+   "line": 23,
+   "t": 283.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "岩阳",
+   "new": "岩羊",
+   "level": "H",
+   "evidence": "04:58 前文作岩羊",
+   "line": 24,
+   "t": 298.81,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "踏片",
+   "new": "拓片",
+   "level": "H",
+   "evidence": "05:24 手作拓片",
+   "line": 26,
+   "t": 324.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "明翠湖",
+   "new": "鸣翠湖",
+   "level": "H",
+   "evidence": "06:02 银川鸣翠湖国家湿地公园",
+   "line": 29,
+   "t": 362.57,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "绿费",
+   "new": "绿肺",
+   "level": "M",
+   "evidence": "06:02 银川的绿肺",
+   "line": 29,
+   "t": 362.57,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "测速",
+   "new": "凑数",
+   "level": "M",
+   "evidence": "06:02 填补空余时间凑数",
+   "line": 29,
+   "t": 362.57,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "低朗",
+   "new": "低档",
+   "level": "M",
+   "evidence": "06:02 低档景区",
+   "line": 29,
+   "t": 362.57,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "看马站",
+   "new": "看马战",
+   "level": "M",
+   "evidence": "06:02 演马战",
+   "line": 29,
+   "t": 362.57,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "腾格宁沙漠",
+   "new": "腾格里沙漠",
+   "level": "H",
+   "evidence": "06:25 标准写法腾格里沙漠",
+   "line": 30,
+   "t": 385.59,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "落日雨言",
+   "new": "落日圆",
+   "level": "M",
+   "evidence": "06:25 大漠孤烟直长河落日圆",
+   "line": 30,
+   "t": 385.59,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "溪很细",
+   "new": "沙很细",
+   "level": "M",
+   "evidence": "07:02 描述沙子",
+   "line": 32,
+   "t": 422.66,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四口子",
+   "new": "寺口子",
+   "level": "H",
+   "evidence": "07:23 中卫寺口子景区",
+   "line": 34,
+   "t": 443.77,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "黄沙古都",
+   "new": "黄沙古渡",
+   "level": "H",
+   "evidence": "08:12 前文作黄沙古渡",
+   "line": 37,
+   "t": 492.37,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "北武当",
+   "new": "北武当",
+   "level": "L",
+   "evidence": "08:12 存疑，石嘴山有北武当庙",
+   "line": 37,
+   "t": 492.37,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "黄鹤楼",
+   "new": "黄河楼",
+   "level": "H",
+   "evidence": "08:41 吴忠黄河楼，与黄鹤楼名字类似",
+   "line": 39,
+   "t": 521.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四新",
+   "new": "4A",
+   "level": "M",
+   "evidence": "09:04 被摘牌等级表述",
+   "line": 40,
+   "t": 544.11,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "哈巴湖",
+   "new": "哈巴湖",
+   "level": "L",
+   "evidence": "09:04 存疑，盐池哈巴湖",
+   "line": 40,
+   "t": 544.11,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "清平乐乐盘山",
+   "new": "清平乐·六盘山",
+   "level": "H",
+   "evidence": "09:19 毛主席词作清平乐·六盘山",
+   "line": 41,
+   "t": 559.95,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "不绕长城",
+   "new": "不到长城",
+   "level": "H",
+   "evidence": "09:19 不到长城非好汉",
+   "line": 41,
+   "t": 559.95,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "屈指形成二湾",
+   "new": "屈指行程二万",
+   "level": "H",
+   "evidence": "09:19 词句屈指行程二万",
+   "line": 41,
+   "t": 559.95,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "避暑旱养团",
+   "new": "避暑康养团",
+   "level": "M",
+   "evidence": "09:37 康养团",
+   "line": 42,
+   "t": 577.43,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "浮照像",
+   "new": "佛造像",
+   "level": "M",
+   "evidence": "10:15 山上有佛造像",
+   "line": 45,
+   "t": 615.78,
+   "valid": true
+  }
+ ]
+}

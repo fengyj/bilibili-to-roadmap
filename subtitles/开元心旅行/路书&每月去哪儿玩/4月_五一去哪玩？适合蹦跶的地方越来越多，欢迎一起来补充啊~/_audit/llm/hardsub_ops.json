@@ -1,0 +1,54 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 4,
+   "t": 46.23,
+   "old": "他",
+   "new": "它",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@55s「跟其它景区是一个德性」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 14,
+   "t": 208.63,
+   "old": "经验",
+   "new": "惊艳",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@209s「也是有一点小惊艳的」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 24,
+   "t": 363.16,
+   "old": "的",
+   "new": "得",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@366s「所以开得很好」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 44,
+   "t": 657.13,
+   "old": "蒙东",
+   "new": "猛洞",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@669s「在猛洞河那边漂流」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 45,
+   "t": 673.84,
+   "old": "做",
+   "new": "坐",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@676s「要分坐两个子」"
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "小气孔",
+   "new": "小七孔",
+   "level": "H",
+   "line": 3,
+   "t": 27.43,
+   "evidence": "OCR@31.4s 画面写着「小七孔」",
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "草堂千年古",
+   "new": "草塘千年古",
+   "level": "H",
+   "line": 12,
+   "t": 152.49,
+   "evidence": "OCR@154.0s 画面写着「草塘千年古邑」",
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "双峪",
+   "new": "双玉",
+   "level": "H",
+   "line": 22,
+   "t": 275.91,
+   "evidence": "OCR@277.4s 画面写着「双玉峰景区」",
+   "valid": true
+  }
+ ]
+}

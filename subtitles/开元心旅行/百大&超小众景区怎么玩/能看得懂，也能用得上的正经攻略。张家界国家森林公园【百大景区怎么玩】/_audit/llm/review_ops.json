@@ -1,0 +1,460 @@
+{
+ "issues": [
+  {
+   "line": 1,
+   "span": "喷坑王",
+   "guess": "坑王",
+   "kind": "D",
+   "why": "多出「喷」字，疑似口误重复",
+   "conf": 0.6
+  },
+  {
+   "line": 1,
+   "span": "造哇乱叫",
+   "guess": "哇哇乱叫",
+   "kind": "A",
+   "why": "「造哇」不成词，应为「哇哇乱叫」",
+   "conf": 0.75
+  },
+  {
+   "line": 8,
+   "span": "据体",
+   "guess": "具体",
+   "kind": "C",
+   "why": "「据体」为错别字，应为「具体」",
+   "conf": 0.9
+  },
+  {
+   "line": 18,
+   "span": "风丛风林",
+   "guess": "峰丛峰林",
+   "kind": "C",
+   "why": "前文均作「峰丛峰林」，此处「风」为错字",
+   "conf": 0.85
+  },
+  {
+   "line": 27,
+   "span": "玉比峰",
+   "guess": "御笔峰",
+   "kind": "C",
+   "why": "景区名应为「御笔峰」",
+   "conf": 0.9
+  },
+  {
+   "line": 34,
+   "span": "看房张家界",
+   "guess": "看房",
+   "kind": "A",
+   "why": "「看房」与语境不符，疑为「看这」或口误",
+   "conf": 0.5
+  },
+  {
+   "line": 54,
+   "span": "苦不会白痴",
+   "guess": "苦不会白吃",
+   "kind": "A",
+   "why": "「白痴」应为「白吃」，指辛苦不会白费",
+   "conf": 0.8
+  },
+  {
+   "line": 69,
+   "span": "十三观",
+   "guess": "十三分钟",
+   "kind": "D",
+   "why": "半句被腰斩，应为「十三分钟」",
+   "conf": 0.7
+  },
+  {
+   "line": 74,
+   "span": "神鸡啄食",
+   "guess": "神鸡啄食",
+   "kind": "C",
+   "why": "前文作「神迹竹石」，此处名称不一致，疑有一处写错",
+   "conf": 0.5
+  },
+  {
+   "line": 85,
+   "span": "出太阳阳",
+   "guess": "出太阳",
+   "kind": "D",
+   "why": "「阳」字重复吐字",
+   "conf": 0.8
+  },
+  {
+   "line": 91,
+   "span": "刺留",
+   "guess": "刺溜",
+   "kind": "A",
+   "why": "拟声词应为「刺溜」",
+   "conf": 0.6
+  },
+  {
+   "line": 103,
+   "span": "形象环色",
+   "guess": "形象全无",
+   "kind": "A",
+   "why": "「形象环色」不成词，疑为「形象全无」",
+   "conf": 0.5
+  },
+  {
+   "line": 111,
+   "span": "台藓",
+   "guess": "苔藓",
+   "kind": "C",
+   "why": "应为「苔藓」",
+   "conf": 0.9
+  },
+  {
+   "line": 112,
+   "span": "天子御比峰",
+   "guess": "天子御笔峰",
+   "kind": "C",
+   "why": "「御比峰」应为「御笔峰」",
+   "conf": 0.85
+  },
+  {
+   "line": 112,
+   "span": "天水山花",
+   "guess": "天女散花",
+   "kind": "C",
+   "why": "观景台名应为「天女散花」",
+   "conf": 0.85
+  },
+  {
+   "line": 119,
+   "span": "金边西市",
+   "guess": "金鞭溪是",
+   "kind": "C",
+   "why": "「金边西市」应为「金鞭溪是」",
+   "conf": 0.8
+  },
+  {
+   "line": 111,
+   "span": "四点二道里",
+   "guess": "四点二公里",
+   "kind": "C",
+   "why": "里程单位应为公里，道里是错字",
+   "conf": 0.95
+  },
+  {
+   "line": 112,
+   "span": "必达卡点",
+   "guess": "必打卡点",
+   "kind": "A",
+   "why": "应为必打卡点，达是错字",
+   "conf": 0.9
+  },
+  {
+   "line": 119,
+   "span": "金边西市峡谷残林",
+   "guess": "金鞭溪是峡谷森林",
+   "kind": "C",
+   "why": "金鞭溪写错，残林应为森林",
+   "conf": 0.85
+  },
+  {
+   "line": 132,
+   "span": "窝囊飞们",
+   "guess": "窝囊废们",
+   "kind": "C",
+   "why": "窝囊废写错字",
+   "conf": 0.9
+  },
+  {
+   "line": 147,
+   "span": "桑溪地",
+   "guess": "索溪峪",
+   "kind": "C",
+   "why": "慈利县索溪峪是地名",
+   "conf": 0.85
+  },
+  {
+   "line": 152,
+   "span": "从CVV推下来",
+   "guess": "从C位退下来",
+   "kind": "A",
+   "why": "应为从C位退下来，CVV是误写",
+   "conf": 0.85
+  },
+  {
+   "line": 165,
+   "span": "千山草草",
+   "guess": "千山叠翠",
+   "kind": "C",
+   "why": "景点名应为千山叠翠",
+   "conf": 0.8
+  },
+  {
+   "line": 222,
+   "span": "都们",
+   "guess": "我们",
+   "kind": "D",
+   "why": "应为「我们」，疑似口误或识别错误",
+   "conf": 0.9
+  },
+  {
+   "line": 226,
+   "span": "警交车",
+   "guess": "景交车",
+   "kind": "C",
+   "why": "景区交通车应为「景交车」",
+   "conf": 0.9
+  },
+  {
+   "line": 229,
+   "span": "三百龙天梯",
+   "guess": "三百龙天梯",
+   "kind": "D",
+   "why": "应为「百龙天梯」，多出「三」字",
+   "conf": 0.9
+  },
+  {
+   "line": 233,
+   "span": "景郊",
+   "guess": "景交",
+   "kind": "C",
+   "why": "景区交通车应为「景交」",
+   "conf": 0.9
+  },
+  {
+   "line": 237,
+   "span": "鹤龙公园",
+   "guess": "贺龙公园",
+   "kind": "C",
+   "why": "景区名应为「贺龙公园」",
+   "conf": 0.9
+  },
+  {
+   "line": 245,
+   "span": "凑候",
+   "guess": "凑合",
+   "kind": "A",
+   "why": "应为「凑合」，表示将就",
+   "conf": 0.9
+  },
+  {
+   "line": 249,
+   "span": "五圈四圈",
+   "guess": "五圈四圈",
+   "kind": "A",
+   "why": "疑似「五星四星」或「五圈四圈」指民宿星级，但「圈」搭配不当",
+   "conf": 0.7
+  },
+  {
+   "line": 255,
+   "span": "错风",
+   "guess": "错峰",
+   "kind": "A",
+   "why": "应为「错峰」，指避开高峰",
+   "conf": 0.9
+  },
+  {
+   "line": 260,
+   "span": "三中小城",
+   "guess": "山中新城",
+   "kind": "A",
+   "why": "疑似「山中新城」或「三中小城」为误写，语义不通",
+   "conf": 0.7
+  },
+  {
+   "line": 262,
+   "span": "宾马",
+   "guess": "宾馆",
+   "kind": "A",
+   "why": "应为「宾馆」，指住宿设施",
+   "conf": 0.9
+  },
+  {
+   "line": 112,
+   "span": "天子御比峰和天水山花",
+   "guess": "天子观景台、御笔峰和天女散花",
+   "kind": "C",
+   "why": "「御比峰」「天水山花」均为景点名错字，应为「御笔峰」「天女散花」",
+   "conf": 0.85
+  },
+  {
+   "line": 123,
+   "span": "苦大了",
+   "guess": "苦大了",
+   "kind": "A",
+   "why": "疑为「苦大了」搭配不当，应为「就苦大了」或「就惨了」",
+   "conf": 0.5
+  },
+  {
+   "line": 132,
+   "span": "主果走全程",
+   "guess": "如果走全程",
+   "kind": "A",
+   "why": "主果应为如果",
+   "conf": 0.85
+  },
+  {
+   "line": 149,
+   "span": "传到了一起",
+   "guess": "撮到了一起",
+   "kind": "A",
+   "why": "传应为撮，指合并",
+   "conf": 0.7
+  },
+  {
+   "line": 268,
+   "span": "来加放咆啸鸟叫",
+   "guess": "来加放咆哮鸟叫",
+   "kind": "A",
+   "why": "「咆啸」应为「咆哮」，且整句语义混乱",
+   "conf": 0.6
+  }
+ ],
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 8,
+   "t": 32.37,
+   "old": "据体",
+   "new": "具体",
+   "level": "H",
+   "valid": true,
+   "evidence": "C｜hardsub@32s「能错峰的冷门景点哎小心小心这些会在视频里面具体介绍好玩吗」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 27,
+   "t": 168.74,
+   "old": "玉比峰",
+   "new": "御笔峰",
+   "level": "H",
+   "valid": true,
+   "evidence": "C｜hardsub@168s「笔峰从贺龙公园景交停靠站走过来时长3分钟它是看细细的峰林」；全片用法：御笔峰×7 / 玉比峰×1"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 111,
+   "t": 740.63,
+   "old": "台藓",
+   "new": "苔藓",
+   "level": "H",
+   "valid": true,
+   "evidence": "C｜hardsub@740s「果从这里下山全程大概要走42公里而且上面苔藓很多有一点滑」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 112,
+   "t": 746.33,
+   "old": "天子御比峰",
+   "new": "天子御笔峰",
+   "level": "H",
+   "valid": true,
+   "evidence": "C｜hardsub@746s「有一点滑这里推荐天子御笔峰和建议再加上空中田园」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 112,
+   "t": 746.33,
+   "old": "天水山花",
+   "new": "天女散花",
+   "level": "H",
+   "valid": true,
+   "evidence": "C｜全片用法：天女散花×6 / 天水山花×1"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 119,
+   "t": 793.88,
+   "old": "金边西市",
+   "new": "金鞭溪是",
+   "level": "H",
+   "valid": true,
+   "evidence": "C｜hardsub@793s「主要看峰林金鞭溪是峡谷残林继续这把要换一个山头到杨家界了」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 112,
+   "t": 746.33,
+   "old": "必达卡点",
+   "new": "必打卡点",
+   "level": "M",
+   "valid": true,
+   "evidence": "A｜语义不通（A，conf 0.90）"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 132,
+   "t": 915.28,
+   "old": "窝囊飞们",
+   "new": "窝囊废们",
+   "level": "H",
+   "valid": true,
+   "evidence": "C｜hardsub@915s「果走全程杨家界就成了整个森林公园里面最费腿的适合带仇人去」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 222,
+   "t": 1504.17,
+   "old": "都们",
+   "new": "我们",
+   "level": "H",
+   "valid": true,
+   "evidence": "D｜hardsub@1504s「统计的天子山索道其实也是一个大堵点又是阿哥阿妹在那蹦唱的」；全片用法：我们×45 / 都们×1"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 226,
+   "t": 1528.45,
+   "old": "警交车",
+   "new": "景交车",
+   "level": "H",
+   "valid": true,
+   "evidence": "C｜全片用法：景交车×12 / 警交车×1"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 233,
+   "t": 1565.98,
+   "old": "景郊",
+   "new": "景交",
+   "level": "H",
+   "valid": true,
+   "evidence": "C｜全片用法：景交×22 / 景郊×1"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 245,
+   "t": 1655.21,
+   "old": "凑候",
+   "new": "凑合",
+   "level": "M",
+   "valid": true,
+   "evidence": "A｜语义不通（A，conf 0.90）"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 255,
+   "t": 1732.65,
+   "old": "错风",
+   "new": "错峰",
+   "level": "H",
+   "valid": true,
+   "evidence": "A｜全片用法：错峰×5 / 错风×1"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 262,
+   "t": 1785.0,
+   "old": "宾马",
+   "new": "宾馆",
+   "level": "H",
+   "valid": true,
+   "evidence": "A｜hardsub@1785s「看到不少老房子的空架子就是这个山上这个宾馆太多了」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 132,
+   "t": 915.28,
+   "old": "主果走全程",
+   "new": "如果走全程",
+   "level": "H",
+   "valid": true,
+   "evidence": "A｜hardsub@915s「果走全程杨家界就成了整个森林公园里面最费腿的适合带仇人去」"
+  }
+ ]
+}

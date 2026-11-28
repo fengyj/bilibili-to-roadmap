@@ -1,0 +1,222 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "岳岳麓山",
+   "new": "岳麓山",
+   "level": "H",
+   "evidence": "00:15 叠字误写，标准景点名",
+   "line": 2,
+   "t": 15.75,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "见面，不如闻明",
+   "new": "见面不如闻名",
+   "level": "H",
+   "evidence": "00:49 成语误写",
+   "line": 4,
+   "t": 49.24,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "另有种乎",
+   "new": "宁有种乎",
+   "level": "H",
+   "evidence": "01:15 陈胜名言误写",
+   "line": 6,
+   "t": 75.68,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "文夕大火",
+   "new": "文夕大火",
+   "level": "H",
+   "evidence": "01:35 1938年长沙文夕大火，写法正确无需改",
+   "line": 7,
+   "t": 95.26,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "凑速",
+   "new": "凑数",
+   "level": "H",
+   "evidence": "01:46 上下文为填充时间凑数",
+   "line": 8,
+   "t": 106.88,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "测速",
+   "new": "凑数",
+   "level": "H",
+   "evidence": "01:46 同上，凑数填充时间",
+   "line": 8,
+   "t": 106.88,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "写过情人",
+   "new": "写过秦论",
+   "level": "H",
+   "evidence": "02:29 贾谊著《过秦论》",
+   "line": 11,
+   "t": 149.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "铜官窑",
+   "new": "铜官窑",
+   "level": "H",
+   "evidence": "04:09 标准写法一致",
+   "line": 18,
+   "t": 249.1,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "霁红郎红",
+   "new": "霁红郎红",
+   "level": "H",
+   "evidence": "04:26 瓷器釉色名，写法正确",
+   "line": 19,
+   "t": 266.48,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "密印寺",
+   "new": "密印寺",
+   "level": "H",
+   "evidence": "05:45 沩仰宗祖庭，写法正确",
+   "line": 24,
+   "t": 345.51,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "万福殿",
+   "new": "万佛殿",
+   "level": "M",
+   "evidence": "06:07 殿内镶万尊佛像，疑为万佛殿",
+   "line": 25,
+   "t": 367.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "炭河古镇",
+   "new": "炭河古镇",
+   "level": "H",
+   "evidence": "06:07 炭河里遗址主题公园",
+   "line": 25,
+   "t": 367.05,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "碳和里遗址",
+   "new": "炭河里遗址",
+   "level": "H",
+   "evidence": "06:22 标准写法炭河里",
+   "line": 26,
+   "t": 382.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "壮胆平歌",
+   "new": "壮胆平哥",
+   "level": "L",
+   "evidence": "06:56 疑为口语评价词，拿不准",
+   "line": 29,
+   "t": 416.77,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "于故居",
+   "new": "距故居",
+   "level": "M",
+   "evidence": "07:14 半小时车程，应为距故居",
+   "line": 30,
+   "t": 434.08,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "东山书院",
+   "new": "东山书院",
+   "level": "H",
+   "evidence": "07:26 标准写法一致",
+   "line": 31,
+   "t": 446.71,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "小乔木",
+   "new": "小乔墓",
+   "level": "H",
+   "evidence": "07:58 岳阳楼旁小乔墓，首批国保",
+   "line": 33,
+   "t": 478.83,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "踏杯",
+   "new": "踏青",
+   "level": "M",
+   "evidence": "08:20 体验踏青参加祭祀",
+   "line": 34,
+   "t": 500.32,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "寄区仪式",
+   "new": "祭祀仪式",
+   "level": "M",
+   "evidence": "08:20 屈子文化园祭祀仪式",
+   "line": 34,
+   "t": 500.32,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "纯溪小镇",
+   "new": "纯溪小镇",
+   "level": "H",
+   "evidence": "09:10 平江纯溪小镇，写法正确",
+   "line": 38,
+   "t": 550.02,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "宿溪",
+   "new": "溯溪",
+   "level": "M",
+   "evidence": "09:10 夏季溯溪活动",
+   "line": 38,
+   "t": 550.02,
+   "valid": true
+  }
+ ]
+}

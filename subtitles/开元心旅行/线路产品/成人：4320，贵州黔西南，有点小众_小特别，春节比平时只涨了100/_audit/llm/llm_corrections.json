@@ -1,0 +1,287 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "风团",
+   "new": "封团",
+   "level": "H",
+   "evidence": "00:00 烧录字幕为满12名成人封团",
+   "line": 1,
+   "t": 0.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "新意",
+   "new": "兴义",
+   "level": "H",
+   "evidence": "01:03 上下文为兴义油菜花季",
+   "line": 5,
+   "t": 63.06,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "湿化",
+   "new": "诗画",
+   "level": "H",
+   "evidence": "01:03 烧录字幕为每一步都很诗画",
+   "line": 5,
+   "t": 63.06,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "南约",
+   "new": "南岳",
+   "level": "H",
+   "evidence": "01:19 烧录字幕为南岳假日酒店",
+   "line": 6,
+   "t": 79.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四转",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "01:19 酒店星级表述，钻级",
+   "line": 6,
+   "t": 79.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "清云市集",
+   "new": "青云市集",
+   "level": "H",
+   "evidence": "01:34 烧录字幕为青云市集",
+   "line": 7,
+   "t": 94.21,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "云峰屯宝",
+   "new": "云峰屯堡",
+   "level": "H",
+   "evidence": "01:34 屯堡文化，烧录字幕为云峰屯堡",
+   "line": 7,
+   "t": 94.21,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "战南大军",
+   "new": "征南大军",
+   "level": "H",
+   "evidence": "01:52 烧录字幕为征南大军",
+   "line": 9,
+   "t": 112.67,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "国宝单位",
+   "new": "国保单位",
+   "level": "H",
+   "evidence": "02:07 烧录字幕为国保单位",
+   "line": 10,
+   "t": 127.93,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "马龙梅",
+   "new": "马冬梅",
+   "level": "H",
+   "evidence": "02:50 烧录字幕为马冬梅",
+   "line": 13,
+   "t": 170.46,
+   "valid": false,
+   "reject_reason": "old 不在字幕里"
+  },
+  {
+   "op": "replace",
+   "old": "钢横梁",
+   "new": "钢桁梁",
+   "level": "H",
+   "evidence": "02:50 烧录字幕为钢桁梁",
+   "line": 13,
+   "t": 170.46,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "枫林月山",
+   "new": "峰林悦山",
+   "level": "M",
+   "evidence": "03:26 万峰林旁度假酒店名，疑为峰林悦山",
+   "line": 16,
+   "t": 206.84,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四段",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "03:26 酒店钻级",
+   "line": 16,
+   "t": 206.84,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "虎区大震",
+   "new": "虎躯大震",
+   "level": "H",
+   "evidence": "03:44 成语虎躯一震",
+   "line": 18,
+   "t": 224.21,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "风城林",
+   "new": "峰成林",
+   "level": "H",
+   "evidence": "03:44 徐霞客句天下山峰何其多唯有此处峰成林",
+   "line": 18,
+   "t": 224.21,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "修画石",
+   "new": "修化石",
+   "level": "H",
+   "evidence": "04:35 上下文为修复化石",
+   "line": 21,
+   "t": 275.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "简叠纪",
+   "new": "三叠纪",
+   "level": "H",
+   "evidence": "04:57 地质年代三叠纪",
+   "line": 22,
+   "t": 297.42,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "海参爬行动物",
+   "new": "海生爬行动物",
+   "level": "H",
+   "evidence": "05:11 三叠纪海生爬行动物",
+   "line": 23,
+   "t": 311.32,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "镇馆之堡",
+   "new": "镇馆之宝",
+   "level": "H",
+   "evidence": "05:11 镇馆之宝",
+   "line": 23,
+   "t": 311.32,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "原味保护馆",
+   "new": "原位保护馆",
+   "level": "H",
+   "evidence": "05:42 化石原位保护馆",
+   "line": 25,
+   "t": 342.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "镇管之宝",
+   "new": "镇馆之宝",
+   "level": "H",
+   "evidence": "05:42 镇馆之宝",
+   "line": 25,
+   "t": 342.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "白云仓狗",
+   "new": "白云苍狗",
+   "level": "H",
+   "evidence": "06:13 成语白云苍狗",
+   "line": 27,
+   "t": 373.8,
+   "valid": false,
+   "reject_reason": "old 不在字幕里"
+  },
+  {
+   "op": "replace",
+   "old": "万飘",
+   "new": "万漂",
+   "level": "M",
+   "evidence": "06:35 仿北漂，指长住万峰林的人",
+   "line": 29,
+   "t": 395.15,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "下纳辉村",
+   "new": "下纳灰村",
+   "level": "H",
+   "evidence": "06:50 万峰林下纳灰村",
+   "line": 30,
+   "t": 410.23,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "天骄度假酒店",
+   "new": "天骄度假酒店",
+   "level": "L",
+   "evidence": "07:56 酒店名待核，疑为天骄",
+   "line": 34,
+   "t": 476.36,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "西成四转",
+   "new": "携程四钻",
+   "level": "H",
+   "evidence": "07:56 携程四钻酒店",
+   "line": 34,
+   "t": 476.36,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "棕乳石",
+   "new": "钟乳石",
+   "level": "H",
+   "evidence": "08:34 溶洞钟乳石",
+   "line": 36,
+   "t": 514.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "南月假日",
+   "new": "南岳假日",
+   "level": "H",
+   "evidence": "10:00 南岳假日酒店",
+   "line": 42,
+   "t": 600.03,
+   "valid": true
+  }
+ ]
+}

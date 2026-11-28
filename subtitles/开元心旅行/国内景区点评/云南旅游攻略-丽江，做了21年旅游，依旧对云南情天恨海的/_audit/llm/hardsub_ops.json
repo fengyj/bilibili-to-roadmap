@@ -1,0 +1,24 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 34,
+   "t": 479.69,
+   "old": "立式",
+   "new": "丽世",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@492s「有几间房子的那个丽世酒店」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 38,
+   "t": 548.61,
+   "old": "他",
+   "new": "她",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@553s「然后她想拍照一」"
+  }
+ ]
+}

@@ -1,0 +1,1240 @@
+1
+00:00:00,040 --> 00:00:01,178
+Hi all! Last time, for Hulunbuir,
+
+2
+00:00:01,178 --> 00:00:02,090
+Tomato did the pitching;
+
+3
+00:00:02,090 --> 00:00:04,292
+this time, for Guilin, it’s Xiao Bo’s turn to introduce it!
+
+4
+00:00:04,292 --> 00:00:05,051
+Ever since last year,
+
+5
+00:00:05,051 --> 00:00:05,668
+when we added in
+
+6
+00:00:05,668 --> 00:00:07,519
+how to tour over a hundred massive scenic spots,
+
+7
+00:00:07,730 --> 00:00:09,751
+I feel like time’s getting tighter and tighter;
+
+8
+00:00:09,751 --> 00:00:12,288
+I want to spend more time on research and quality assurance,
+
+9
+00:00:12,288 --> 00:00:13,331
+and for the product side,
+
+10
+00:00:13,331 --> 00:00:14,345
+I’d like the Xiao Dengs
+
+11
+00:00:14,345 --> 00:00:16,329
+to pitch in with one or two episodes a month.
+
+12
+00:00:16,680 --> 00:00:17,400
+True, I was anxious—
+
+13
+00:00:17,400 --> 00:00:19,294
+their initial recordings might not have been great,
+
+14
+00:00:19,294 --> 00:00:20,924
+sounding unnatural and lacking confidence.
+
+15
+00:00:20,924 --> 00:00:22,326
+But the products themselves are fine;
+
+16
+00:00:22,326 --> 00:00:23,652
+they come from multiple site visits
+
+17
+00:00:23,652 --> 00:00:24,268
+and get polished
+
+18
+00:00:24,268 --> 00:00:26,039
+through rounds and rounds of product meetings.
+
+19
+00:00:26,320 --> 00:00:27,327
+When crafting our products,
+
+20
+00:00:27,327 --> 00:00:29,305
+we always operate with four key questions in mind:
+
+21
+00:00:29,305 --> 00:00:31,011
+why are we taking folks to this destination?
+
+22
+00:00:31,011 --> 00:00:32,523
+Why did we design the product this way?
+
+23
+00:00:32,523 --> 00:00:33,763
+And why should folks join a tour
+
+24
+00:00:33,763 --> 00:00:35,198
+versus traveling freely on their own?
+
+25
+00:00:35,530 --> 00:00:37,693
+And for group tours, why pick Kaiyuan Xin over others?
+
+26
+00:00:37,693 --> 00:00:38,998
+I feel that by tackling products
+
+27
+00:00:38,998 --> 00:00:40,386
+with these four questions in mind,
+
+28
+00:00:40,386 --> 00:00:41,856
+the experience will never be subpar,
+
+29
+00:00:41,856 --> 00:00:43,449
+and that’s how we can stand our ground.
+
+30
+00:00:43,640 --> 00:00:45,435
+Now, let Xiao Bo introduce Guilin—
+
+31
+00:00:45,435 --> 00:00:47,680
+please do offer your suggestions, thanks!
+
+32
+00:00:47,840 --> 00:00:48,908
+Hi all, I’m Xiao Bo!
+
+33
+00:00:48,908 --> 00:00:49,470
+Today, I’m
+
+34
+00:00:49,470 --> 00:00:51,213
+introducing the Guilin Yangshuo
+
+35
+00:00:51,213 --> 00:00:53,498
+five day, four night standard tour—groups
+
+36
+00:00:53,498 --> 00:00:54,699
+cap at twelve adults.
+
+37
+00:00:55,260 --> 00:00:57,650
+Starting in July, tours run every Saturday;
+
+38
+00:00:57,650 --> 00:01:01,007
+adult pricing is three thousand four hundred and eighty RMB,
+
+39
+00:01:01,007 --> 00:01:03,569
+and kids’ costs vary based on height and age—
+
+40
+00:01:03,569 --> 00:01:05,959
+those keen can just tap the pinned comment!
+
+41
+00:01:06,910 --> 00:01:09,891
+Guilin involves no mountain climbing, has short drives,
+
+42
+00:01:09,891 --> 00:01:10,917
+boasts world class
+
+43
+00:01:10,917 --> 00:01:14,110
+karst landform, and ranks among China’s must visit spots!
+
+44
+00:01:14,470 --> 00:01:16,829
+This year’s offering has seen some upgrades from
+
+45
+00:01:16,829 --> 00:01:17,469
+last year’s—
+
+46
+00:01:17,469 --> 00:01:19,288
+there are two routes for summer break:
+
+47
+00:01:19,288 --> 00:01:20,880
+a five day one and a six day one,
+
+48
+00:01:20,880 --> 00:01:23,369
+with the five day version being more kid friendly.
+
+49
+00:01:23,770 --> 00:01:25,658
+Besides the core summer Guilin spots
+
+50
+00:01:25,658 --> 00:01:27,587
+like the full length Li River cruise,
+
+51
+00:01:27,587 --> 00:01:28,230
+Silver Cave,
+
+52
+00:01:28,230 --> 00:01:30,435
+Yulong River Rafting, and Gudong Waterfall,
+
+53
+00:01:30,435 --> 00:01:33,585
+we’ve added creek tracing at Yuanheping for the first time;
+
+54
+00:01:33,585 --> 00:01:35,159
+the six day version skips that
+
+55
+00:01:35,159 --> 00:01:36,891
+but adds in Longji Rice Terraces,
+
+56
+00:01:36,891 --> 00:01:38,519
+great for those with more time.
+
+57
+00:01:39,120 --> 00:01:42,642
+Now, for the detailed itinerary: Day one is meet up day—
+
+58
+00:01:42,642 --> 00:01:44,533
+everyone departs on their own,
+
+59
+00:01:44,533 --> 00:01:47,600
+and we gather at the Guilin Meihao Lizhi Hotel .
+
+60
+00:01:48,240 --> 00:01:51,409
+Day two kicks off with a full length Li River cruise—
+
+61
+00:01:51,409 --> 00:01:54,458
+Guilin boasts the world’s most classic and stunning
+
+62
+00:01:54,458 --> 00:01:55,594
+karst peak forest;
+
+63
+00:01:55,594 --> 00:01:57,925
+that is, those graceful, standalone hills
+
+64
+00:01:57,925 --> 00:01:59,779
+lining both banks of the river.
+
+65
+00:02:00,310 --> 00:02:02,467
+For the Li River boat tours starting from Guilin,
+
+66
+00:02:02,467 --> 00:02:03,501
+there are three docks:
+
+67
+00:02:03,501 --> 00:02:05,208
+Mopanshan serves as the boarding point
+
+68
+00:02:05,208 --> 00:02:06,556
+for three and five star boats,
+
+69
+00:02:06,556 --> 00:02:08,669
+while Zhujiang Dock handles the four star ones.
+
+70
+00:02:09,009 --> 00:02:11,182
+These two piers lie about thousand meters apart,
+
+71
+00:02:11,182 --> 00:02:13,799
+and the scenery you see along the way is identical—spots
+
+72
+00:02:13,799 --> 00:02:15,249
+like Nine horse Painting Hill,
+
+73
+00:02:15,249 --> 00:02:15,988
+the Yellow Cloth
+
+74
+00:02:15,988 --> 00:02:18,160
+Reflection on the back of the twenty yuan bill,
+
+75
+00:02:18,160 --> 00:02:20,147
+and Xingping’s Fine Views are all visible;
+
+76
+00:02:20,147 --> 00:02:21,810
+you disembark in Yangshuo in the end.
+
+77
+00:02:21,810 --> 00:02:24,398
+There’s also the Caoping Pier, for four star cruises, too.
+
+78
+00:02:24,760 --> 00:02:27,273
+But those boats only go as far as Yangdi Dock—
+
+79
+00:02:27,273 --> 00:02:28,502
+about a one hour ride—
+
+80
+00:02:28,502 --> 00:02:30,290
+so it’s more of a quick glimpse,
+
+81
+00:02:30,290 --> 00:02:32,246
+and not even of the prime section,
+
+82
+00:02:32,246 --> 00:02:34,089
+thus, we don’t really recommend it.
+
+83
+00:02:34,610 --> 00:02:37,615
+The Li River is the very heart of the Guilin landscape;
+
+84
+00:02:37,615 --> 00:02:39,090
+since you're here just once,
+
+85
+00:02:39,090 --> 00:02:41,744
+you MUST opt for the full length Li River cruise
+
+86
+00:02:41,744 --> 00:02:43,570
+that covers ALL the prime spots!
+
+87
+00:02:43,570 --> 00:02:45,099
+We take the four star cruise,
+
+88
+00:02:45,099 --> 00:02:47,417
+which sails at nine thirty and ten o'clock
+
+89
+00:02:47,417 --> 00:02:50,399
+each morning—we'll aim for that ten o'clock one first.
+
+90
+00:02:51,190 --> 00:02:53,294
+During peak season, Li River boat tickets are tight,
+
+91
+00:02:53,294 --> 00:02:54,696
+so if we snag the nine thirty slot,
+
+92
+00:02:54,696 --> 00:02:56,099
+you’ll have to rise a bit earlier.
+
+93
+00:02:56,380 --> 00:02:57,651
+if four star boats are sold out,
+
+94
+00:02:57,651 --> 00:02:59,726
+we can only refund the one hundred yuan difference
+
+95
+00:02:59,726 --> 00:03:01,180
+and switch you to a three star one.
+
+96
+00:03:01,690 --> 00:03:04,050
+The only diffs: buffet swaps for boxed lunches,
+
+97
+00:03:04,050 --> 00:03:06,410
+and one more person crammed per square meter!
+
+98
+00:03:07,060 --> 00:03:09,239
+After disembarking, we head to Silver Cave
+
+99
+00:03:09,239 --> 00:03:10,940
+to see all sorts of stalactites.
+
+100
+00:03:11,620 --> 00:03:14,640
+Cave systems are another hallmark of the karst landform—
+
+101
+00:03:14,640 --> 00:03:16,419
+vast underground limestone strata,
+
+102
+00:03:16,419 --> 00:03:18,685
+eroded over years by rain and groundwater,
+
+103
+00:03:18,685 --> 00:03:20,048
+causing fissures to widen,
+
+104
+00:03:20,048 --> 00:03:22,873
+which eventually form those underground passageways
+
+105
+00:03:22,873 --> 00:03:23,649
+we call caves.
+
+106
+00:03:24,150 --> 00:03:26,296
+Water constantly seeps into the cave;
+
+107
+00:03:26,296 --> 00:03:28,732
+from the ceiling, stalactites grow downward,
+
+108
+00:03:28,732 --> 00:03:31,286
+and from the floor, stalagmites grow upward—
+
+109
+00:03:31,286 --> 00:03:33,548
+when they join, they form a stone pillar.
+
+110
+00:03:33,970 --> 00:03:36,591
+Silver Cave boasts all types of karst speleothems—
+
+111
+00:03:36,591 --> 00:03:39,211
+besides stalagmites, stalactites, and stone pillar s,
+
+112
+00:03:39,211 --> 00:03:41,118
+you can also spot sheet like drapery,
+
+113
+00:03:41,118 --> 00:03:44,139
+flower like formations, and even grape like clusters here!
+
+114
+00:03:44,710 --> 00:03:47,527
+Facts might not stick, but Silver Cave sure does!
+
+115
+00:03:47,527 --> 00:03:50,696
+I visited Guilin back in fourth grade—fifteen years on,
+
+116
+00:03:50,696 --> 00:03:52,868
+and I STILL recall: “Visit Silver Cave,
+
+117
+00:03:52,868 --> 00:03:54,690
+and you’ll never lack for cash!”
+
+118
+00:03:55,310 --> 00:03:57,468
+Back then, my weekly allowance was five yuan;
+
+119
+00:03:57,468 --> 00:03:59,694
+driven by that simple wish to get rich quick,
+
+120
+00:03:59,694 --> 00:04:01,061
+upon returning from Guilin,
+
+121
+00:04:01,061 --> 00:04:03,390
+my essay was all about my trip to Silver Cave!
+
+122
+00:04:04,230 --> 00:04:06,314
+Tonight, we’re staying at the New West Street
+
+123
+00:04:06,314 --> 00:04:07,783
+Grand Rezen Hotel in Yangshuo;
+
+124
+00:04:07,783 --> 00:04:09,488
+this hotel is surrounded by eateries
+
+125
+00:04:09,488 --> 00:04:10,909
+and lies close to West Street,
+
+126
+00:04:10,909 --> 00:04:12,709
+so you can wander freely come evening.
+
+127
+00:04:13,620 --> 00:04:17,060
+Day three is the main event—a full day of water based fun!
+
+128
+00:04:17,740 --> 00:04:20,870
+First up is the Yulong River Rafting— it’s super gentle,
+
+129
+00:04:20,870 --> 00:04:23,480
+with lush mountains and crystal clear waters.
+
+130
+00:04:23,840 --> 00:04:24,729
+They call it rafting,
+
+131
+00:04:24,729 --> 00:04:27,206
+but I think it’s not much different from the boat rides
+
+132
+00:04:27,206 --> 00:04:28,153
+at Slender West Lake—
+
+133
+00:04:28,153 --> 00:04:30,600
+provided they let you splash water at each other there!
+
+134
+00:04:31,230 --> 00:04:32,487
+Back when I went rafting,
+
+135
+00:04:32,487 --> 00:04:34,060
+there were six folks per boat,
+
+136
+00:04:34,060 --> 00:04:36,209
+and two boats were having a water fight—
+
+137
+00:04:36,209 --> 00:04:37,152
+we got hit so hard
+
+138
+00:04:37,152 --> 00:04:39,459
+we had to use umbrellas to shield ourselves!
+
+139
+00:04:39,780 --> 00:04:42,748
+until our boatman whipped out his homemade water gun—
+
+140
+00:04:42,748 --> 00:04:44,175
+more like a water cannon,
+
+141
+00:04:44,175 --> 00:04:46,940
+one that could spray some five or six meters out—
+
+142
+00:04:46,940 --> 00:04:50,340
+and made the little dude on the next boat burst into tears!
+
+143
+00:04:50,710 --> 00:04:53,161
+Back then, we just felt sweet revenge had been served—
+
+144
+00:04:53,161 --> 00:04:54,409
+our boatman was a total gem,
+
+145
+00:04:54,409 --> 00:04:55,254
+there to avenge us
+
+146
+00:04:55,254 --> 00:04:57,509
+and, hey, toss in a sales pitch for his water gun!
+
+147
+00:04:57,990 --> 00:05:00,398
+Oh, and those umbrellas—he was hawking those, too—
+
+148
+00:05:00,398 --> 00:05:01,652
+the big, yellow paper ones
+
+149
+00:05:01,652 --> 00:05:03,509
+like what Xu Xian or Fahai would use!
+
+150
+00:05:04,380 --> 00:05:05,176
+Now, thinking back,
+
+151
+00:05:05,176 --> 00:05:07,377
+it seems we didn’t even raft the prime stretch,
+
+152
+00:05:07,377 --> 00:05:09,860
+and our water guns got taken back after we used them.
+
+153
+00:05:10,460 --> 00:05:12,392
+I only found out after some research
+
+154
+00:05:12,392 --> 00:05:14,623
+that there are genuine versus non genuine
+
+155
+00:05:14,623 --> 00:05:16,256
+Yulong River Rafting options;
+
+156
+00:05:16,256 --> 00:05:18,510
+right now, on the *actual* Yulong River alone,
+
+157
+00:05:18,510 --> 00:05:20,413
+there are twenty one rafting routes—
+
+158
+00:05:20,413 --> 00:05:22,589
+seven more than there were last May Day!
+
+159
+00:05:23,110 --> 00:05:24,645
+Ranging from two to six kilometers,
+
+160
+00:05:24,645 --> 00:05:25,790
+and costing anywhere from
+
+161
+00:05:25,790 --> 00:05:27,670
+forty five to one hundred and sixty yuan.
+
+162
+00:05:28,320 --> 00:05:30,322
+Our top picks are the two person bamboo raft
+
+163
+00:05:30,322 --> 00:05:32,098
+on the Jinlong Bridge to Jiuxian route
+
+164
+00:05:32,098 --> 00:05:33,965
+and the Jima–Comprehensive Pier section—
+
+165
+00:05:33,965 --> 00:05:35,194
+both feature nine dam drops,
+
+166
+00:05:35,194 --> 00:05:36,759
+and the overall experience is over
+
+167
+00:05:36,759 --> 00:05:39,201
+FOUR times better than the eight person bamboo raft!
+
+168
+00:05:39,201 --> 00:05:40,840
+Plus, the boatmen are more courteous.
+
+169
+00:05:40,840 --> 00:05:42,479
+Those are the two we arrange for you!
+
+170
+00:05:43,320 --> 00:05:45,374
+As for getting ripped off, I’m no expert—
+
+171
+00:05:45,374 --> 00:05:47,839
+best to have the tour leader fill you in on that!
+
+172
+00:05:48,420 --> 00:05:50,522
+Honestly, I hen xiang to just copy paste a bit—
+
+173
+00:05:50,522 --> 00:05:51,738
+could pad the word count—
+
+174
+00:05:51,738 --> 00:05:53,560
+but since I've been busted once already,
+
+175
+00:05:53,560 --> 00:05:54,682
+I dare not do it again,
+
+176
+00:05:54,682 --> 00:05:57,299
+so I'll have to ask him to step up himself for this part.
+
+177
+00:05:57,610 --> 00:05:59,636
+So many of my life’s “firsts” happened in Guilin:
+
+178
+00:05:59,636 --> 00:06:01,533
+my first flight, my first time on a big ship,
+
+179
+00:06:01,533 --> 00:06:03,818
+the first time strangers dragged me off to a wedding,
+
+180
+00:06:03,818 --> 00:06:05,068
+my first time getting scammed—
+
+181
+00:06:05,068 --> 00:06:06,146
+buying a huge Bloodstone,
+
+182
+00:06:06,146 --> 00:06:08,511
+even bigger than Emperor Qianlong’s—all happened there
+
+183
+00:06:08,511 --> 00:06:08,949
+in Guilin!
+
+184
+00:06:09,410 --> 00:06:11,842
+Going to Guilin was my first ever flight, too—
+
+185
+00:06:11,842 --> 00:06:13,778
+on Spring Airlines’ red eye flight!
+
+186
+00:06:13,778 --> 00:06:15,436
+No wonder our tour leader said
+
+187
+00:06:15,436 --> 00:06:17,869
+Guilin is a must read for all Chinese folks!
+
+188
+00:06:18,150 --> 00:06:21,221
+But I asked around—only two of us in our product department,
+
+189
+00:06:21,221 --> 00:06:23,044
+Bohe and Baobaobai, have been there,
+
+190
+00:06:23,044 --> 00:06:24,555
+which is just forty percent!
+
+191
+00:06:24,555 --> 00:06:26,377
+So that makes it an elective course,
+
+192
+00:06:26,377 --> 00:06:28,379
+though all sorts of fruits and veggies
+
+193
+00:06:28,379 --> 00:06:30,699
+say they're eager to make it a required one!
+
+194
+00:06:31,730 --> 00:06:34,770
+After rafting, we’ll grab lunch together—Da Shi Fu Beer Fish!
+
+195
+00:06:35,410 --> 00:06:38,001
+Guilin cuisine leans sour and spicy—fairly bold flavored—
+
+196
+00:06:38,001 --> 00:06:39,728
+but for those who don’t eat spicy food,
+
+197
+00:06:39,728 --> 00:06:41,705
+don’t worry—our included meals will feature
+
+198
+00:06:41,705 --> 00:06:42,993
+at least half of the dishes
+
+199
+00:06:42,993 --> 00:06:43,729
+being non spicy.
+
+200
+00:06:44,240 --> 00:06:47,024
+Since summer break brings many kids,
+
+201
+00:06:47,024 --> 00:06:49,032
+we’ve fine tuned our menu—
+
+202
+00:06:49,032 --> 00:06:53,021
+based on who’s in the group, we’ll add more dishes
+
+203
+00:06:53,021 --> 00:06:55,220
+that kids and elders adore.
+
+204
+00:06:55,820 --> 00:06:57,869
+After lunch, we head to Yuanheping for creek
+
+205
+00:06:57,869 --> 00:06:59,946
+tracing—a two thousand meter water crossing
+
+206
+00:06:59,946 --> 00:07:01,300
+feat involving body rafting,
+
+207
+00:07:01,300 --> 00:07:03,540
+sliding down waterfalls, and leaping into pools!
+
+208
+00:07:03,920 --> 00:07:05,474
+As for how thrilling this is:
+
+209
+00:07:05,474 --> 00:07:07,473
+timid kids might timidly slide down,
+
+210
+00:07:07,473 --> 00:07:10,289
+while the brave ones can have a blast sliding down
+
+211
+00:07:10,289 --> 00:07:11,360
+four or five times!
+
+212
+00:07:11,910 --> 00:07:14,414
+The entire stream trekking trip is led by pro coaches;
+
+213
+00:07:14,414 --> 00:07:15,666
+if we have over seven folks,
+
+214
+00:07:15,666 --> 00:07:17,429
+we’ll assign two coaches to the group.
+
+215
+00:07:17,860 --> 00:07:18,865
+Before you head out,
+
+216
+00:07:18,865 --> 00:07:21,565
+you must put on a life vest, helmet, and creek shoes—
+
+217
+00:07:21,565 --> 00:07:24,000
+all of which are provided right there on site.
+
+218
+00:07:24,400 --> 00:07:25,836
+But note, the shoes are shared,
+
+219
+00:07:25,836 --> 00:07:27,421
+so you can bring your own pair—
+
+220
+00:07:27,421 --> 00:07:29,996
+since we’re playing in water both today and tomorrow,
+
+221
+00:07:29,996 --> 00:07:30,839
+you’ll need them!
+
+222
+00:07:31,570 --> 00:07:34,076
+Once we finish the trek, we’ll take a hot shower,
+
+223
+00:07:34,076 --> 00:07:35,890
+and then afternoon tea is planned!
+
+224
+00:07:36,580 --> 00:07:39,765
+The stream trekking activity is for ages five to fifty,
+
+225
+00:07:39,765 --> 00:07:41,380
+and for the morning rafting,
+
+226
+00:07:41,380 --> 00:07:44,013
+you need to be over one meter tall to join—
+
+227
+00:07:44,013 --> 00:07:47,139
+thus, we don’t recommend this trip for very young kids.
+
+228
+00:07:47,470 --> 00:07:48,989
+For seniors who are over the age limit,
+
+229
+00:07:48,989 --> 00:07:50,855
+they’ll need to be assessed by a coach on site
+
+230
+00:07:50,855 --> 00:07:51,830
+to see if they can join.
+
+231
+00:07:52,130 --> 00:07:54,400
+If you skip it, you can just chill by the creek—
+
+232
+00:07:54,400 --> 00:07:55,655
+there are rest spots there—
+
+233
+00:07:55,655 --> 00:07:58,409
+and the guide will refund the creek trekking fee for you.
+
+234
+00:07:58,930 --> 00:08:01,147
+Tonight, we head back to the Guilin Meihao Lizhi Hotel
+
+235
+00:08:01,147 --> 00:08:01,692
+to check in;
+
+236
+00:08:01,692 --> 00:08:04,119
+we’ll be staying here for both tonight and tomorrow night—
+
+237
+00:08:04,119 --> 00:08:06,002
+and the hotel has washing machines and dryers,
+
+238
+00:08:06,002 --> 00:08:08,388
+so you won’t have to lug those wet clothes back with you!
+
+239
+00:08:09,080 --> 00:08:09,648
+On day four,
+
+240
+00:08:09,648 --> 00:08:12,800
+we head to Dongli Ancient Village to experience village life.
+
+241
+00:08:13,400 --> 00:08:15,041
+Dongli Ancient Village
+
+242
+00:08:15,041 --> 00:08:17,084
+preserves the most pristine
+
+243
+00:08:17,084 --> 00:08:20,264
+traditional dwellings in northern Guangxi,
+
+244
+00:08:20,264 --> 00:08:24,253
+plus tons of intangible cultural heritage experiences—
+
+245
+00:08:24,253 --> 00:08:26,812
+like the village’s pottery studio,
+
+246
+00:08:26,812 --> 00:08:28,770
+dye workshop, and oil mill!
+
+247
+00:08:29,630 --> 00:08:31,446
+Here, we’ve booked an exclusive butler
+
+248
+00:08:31,446 --> 00:08:33,753
+to lead the kids through shows and activities
+
+249
+00:08:33,753 --> 00:08:34,440
+the whole time;
+
+250
+00:08:34,440 --> 00:08:36,207
+parents can explore with their kids,
+
+251
+00:08:36,207 --> 00:08:38,269
+or just wander freely and sip some coffee.
+
+252
+00:08:38,809 --> 00:08:41,482
+This noon, we'll freely grab a bite in the village
+
+253
+00:08:41,482 --> 00:08:42,738
+for some local snacks.
+
+254
+00:08:42,738 --> 00:08:45,793
+Then, in the afternoon, we head to the Gudong Scenic Area—
+
+255
+00:08:45,793 --> 00:08:48,903
+unlike regular waterfalls you can only gaze at from afar,
+
+256
+00:08:48,903 --> 00:08:51,740
+here, you can grab onto iron chains on the cliff face
+
+257
+00:08:51,740 --> 00:08:53,759
+and climb *upstream* against the falls!
+
+258
+00:08:54,230 --> 00:08:56,208
+There are six climbable waterfalls in total;
+
+259
+00:08:56,208 --> 00:08:57,736
+the first one has the biggest drop
+
+260
+00:08:57,736 --> 00:09:00,201
+and requires you to be over one point four meters tall
+
+261
+00:09:00,201 --> 00:09:00,749
+to climb it.
+
+262
+00:09:01,150 --> 00:09:02,313
+If you don’t meet that, you’d
+
+263
+00:09:02,313 --> 00:09:04,390
+have to take the mountain side plank road instead.
+
+264
+00:09:05,270 --> 00:09:06,488
+As a kid, I couldn’t climb it—
+
+265
+00:09:06,488 --> 00:09:08,774
+my height didn’t make the cut!—so I’ve always thought, “
+
+266
+00:09:08,774 --> 00:09:10,710
+Once I grow up, I’ll come back and try again.”
+
+267
+00:09:11,070 --> 00:09:13,272
+Recently, while scouting spots in Guilin—
+
+268
+00:09:13,272 --> 00:09:16,604
+since these were all new spots—I failed to climb up again!
+
+269
+00:09:16,604 --> 00:09:18,636
+For that, I gotta learn from Xiangcai:
+
+270
+00:09:18,636 --> 00:09:21,629
+apply for do overs and always brush up on old things!
+
+271
+00:09:22,410 --> 00:09:25,132
+The latter few tiers of the falls have no height limits—
+
+272
+00:09:25,132 --> 00:09:28,049
+they’re quite gentle, so both seniors and kids can climb them.
+
+273
+00:09:28,340 --> 00:09:30,760
+Here, we’ve also arranged for water play kits:
+
+274
+00:09:30,760 --> 00:09:32,740
+raincoats, helmets, and straw sandals.
+
+275
+00:09:33,120 --> 00:09:34,699
+Once you’re done climbing the falls,
+
+276
+00:09:34,699 --> 00:09:36,731
+swap out those straw shoes on your way down,
+
+277
+00:09:36,731 --> 00:09:38,039
+or they might chafe your feet.
+
+278
+00:09:38,930 --> 00:09:41,198
+Wearing a raincoat or not doesn’t matter much—
+
+279
+00:09:41,198 --> 00:09:42,529
+either way, you’ll cool down!
+
+280
+00:09:43,350 --> 00:09:45,455
+There are changing rooms within the scenic area,
+
+281
+00:09:45,455 --> 00:09:47,560
+and it’s about a one hour drive back to Guilin,
+
+282
+00:09:47,560 --> 00:09:49,710
+so do bring a dry set of clothes to change into.
+
+283
+00:09:50,650 --> 00:09:54,586
+Day five is breakup day— and that wraps up our itinerary!
+
+284
+00:09:54,586 --> 00:09:55,429
+To sum it up:
+
+285
+00:09:55,429 --> 00:09:58,211
+this is a five day Guilin Yangshuo tour
+
+286
+00:09:58,211 --> 00:10:00,209
+packed with water based fun!
+
+287
+00:10:00,510 --> 00:10:03,047
+For hotels: three nights in Guilin, one in Yangshuo—
+
+288
+00:10:03,047 --> 00:10:04,550
+all CTRIP four diamond rated.
+
+289
+00:10:04,910 --> 00:10:07,356
+For meals, it covers one buffet aboard a boat
+
+290
+00:10:07,356 --> 00:10:09,581
+and one lunch, at sixty yuan per person;
+
+291
+00:10:09,581 --> 00:10:11,137
+departures are each Saturday,
+
+292
+00:10:11,137 --> 00:10:13,171
+with adult pricing at three thousand
+
+293
+00:10:13,171 --> 00:10:14,641
+four hundred eighty yuan.
+
+294
+00:10:14,641 --> 00:10:17,476
+Plus, there’s a six day itinerary where, on day three,
+
+295
+00:10:17,476 --> 00:10:18,826
+instead of creek tracing,
+
+296
+00:10:18,826 --> 00:10:22,148
+you’d do a light Li River hike and watch cormorant fishing.
+
+297
+00:10:22,610 --> 00:10:24,515
+On Day Four, after we climb Gudong Waterfall,
+
+298
+00:10:24,515 --> 00:10:26,156
+we head to Longji to stay the night—
+
+299
+00:10:26,156 --> 00:10:27,839
+during summer, the Longji Rice Terraces
+
+300
+00:10:27,839 --> 00:10:29,258
+showcase lush, green rice shoots,
+
+301
+00:10:29,258 --> 00:10:31,209
+and it’s quite cool up in the mountains, too!
+
+302
+00:10:31,750 --> 00:10:33,496
+Day five takes us to a lesser known,
+
+303
+00:10:33,496 --> 00:10:35,093
+pristine ancient Zhuang village,
+
+304
+00:10:35,093 --> 00:10:37,389
+so the whole day feels more relaxed and chill.
+
+305
+00:10:37,960 --> 00:10:40,126
+The six day route runs every Tue. and Sat.;
+
+306
+00:10:40,126 --> 00:10:43,190
+adult price is four thousand three hundred and eighty yuan,
+
+307
+00:10:43,190 --> 00:10:45,199
+and kids’ costs vary by height and age.
+
+308
+00:10:45,480 --> 00:10:48,570
+If you’re keen, just tap the pinned comment below the video,
+
+309
+00:10:48,570 --> 00:10:50,756
+and that’ll lead you to our tour leader!
+
+310
+00:10:50,756 --> 00:10:51,289
+Thanks, all!
+

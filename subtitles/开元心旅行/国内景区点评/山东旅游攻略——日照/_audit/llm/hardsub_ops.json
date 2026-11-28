@@ -1,0 +1,44 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 18,
+   "t": 273.91,
+   "old": "作",
+   "new": "做",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@276s「这种弄虚做假想想挺可笑的啊」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 24,
+   "t": 337.29,
+   "old": "得",
+   "new": "的",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@344s「绝对会吐的你七荤八素」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 29,
+   "t": 408.26,
+   "old": "木极",
+   "new": "幕激",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@411s「室外的那种水幕激光秀烟花秀的那种」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 34,
+   "t": 495.78,
+   "old": "他",
+   "new": "它",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@496s「其它的没什么印象」"
+  }
+ ]
+}

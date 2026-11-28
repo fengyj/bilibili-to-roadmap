@@ -1,0 +1,467 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "云龙地凤",
+   "new": "云龙地缝",
+   "level": "H",
+   "evidence": "00:52 标准景点名",
+   "line": 5,
+   "t": 52.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "厅寨",
+   "new": "七星寨",
+   "level": "H",
+   "evidence": "01:07 上下文与烧录字幕均为七星寨",
+   "line": 6,
+   "t": 67.71,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "费气概",
+   "new": "费膝盖",
+   "level": "H",
+   "evidence": "01:07 烧录字幕作费膝盖",
+   "line": 6,
+   "t": 67.71,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "国字图",
+   "new": "国字头",
+   "level": "H",
+   "evidence": "01:23 烧录字幕作国字头",
+   "line": 7,
+   "t": 83.47,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "云龙地凤",
+   "new": "云龙地缝",
+   "level": "H",
+   "evidence": "01:31 标准景点名",
+   "line": 8,
+   "t": 91.82,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小经验",
+   "new": "小景点",
+   "level": "M",
+   "evidence": "01:31 疑为小景点",
+   "line": 8,
+   "t": 91.82,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "七星在",
+   "new": "七星寨",
+   "level": "H",
+   "evidence": "01:31 景点名",
+   "line": 8,
+   "t": 91.82,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "平山大峡谷",
+   "new": "屏山大峡谷",
+   "level": "H",
+   "evidence": "01:58 标准景点名屏山峡谷",
+   "line": 10,
+   "t": 118.58,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "平山",
+   "new": "屏山",
+   "level": "H",
+   "evidence": "02:03 标准景点名",
+   "line": 11,
+   "t": 123.92,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "狮子乖",
+   "new": "狮子关",
+   "level": "H",
+   "evidence": "02:20 标准景点名",
+   "line": 12,
+   "t": 140.06,
+   "valid": false,
+   "reject_reason": "old 不在字幕里"
+  },
+  {
+   "op": "replace",
+   "old": "管理不散",
+   "new": "管理不善",
+   "level": "H",
+   "evidence": "02:55 烧录字幕作管理不善",
+   "line": 14,
+   "t": 175.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "人物",
+   "new": "人祸",
+   "level": "H",
+   "evidence": "02:55 烧录字幕作人祸",
+   "line": 14,
+   "t": 175.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "仙山供水",
+   "new": "仙山贡水",
+   "level": "H",
+   "evidence": "03:57 宣恩景点仙山贡水",
+   "line": 17,
+   "t": 237.39,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "狮子观",
+   "new": "狮子关",
+   "level": "H",
+   "evidence": "03:57 标准景点名",
+   "line": 17,
+   "t": 237.39,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "在宣",
+   "new": "在宣恩",
+   "level": "M",
+   "evidence": "03:57 漏字，宣恩县",
+   "line": 17,
+   "t": 237.39,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "神龙溪",
+   "new": "神农溪",
+   "level": "H",
+   "evidence": "03:57 标准景点名",
+   "line": 17,
+   "t": 237.39,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "千夫",
+   "new": "纤夫",
+   "level": "H",
+   "evidence": "03:57 纤夫文化",
+   "line": 17,
+   "t": 237.39,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "千夫",
+   "new": "纤夫",
+   "level": "H",
+   "evidence": "04:18 纤夫文化",
+   "line": 18,
+   "t": 258.15,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "吐司文化",
+   "new": "土司文化",
+   "level": "H",
+   "evidence": "04:34 土司文化",
+   "line": 19,
+   "t": 274.52,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "仿恐商业间",
+   "new": "仿古商业街",
+   "level": "M",
+   "evidence": "04:34 疑为仿古商业街",
+   "line": 19,
+   "t": 274.52,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "地心股",
+   "new": "地心谷",
+   "level": "H",
+   "evidence": "05:11 标准景点名",
+   "line": 22,
+   "t": 311.32,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "傲销",
+   "new": "奥销",
+   "level": "M",
+   "evidence": "05:26 疑为奥销/二次消费",
+   "line": 23,
+   "t": 326.24,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "玻尼栈道",
+   "new": "玻璃栈道",
+   "level": "H",
+   "evidence": "05:26 玻璃栈道",
+   "line": 23,
+   "t": 326.24,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "肠子",
+   "new": "花样",
+   "level": "L",
+   "evidence": "05:40 疑为花样",
+   "line": 24,
+   "t": 340.96,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "腾龙洞",
+   "new": "腾龙洞",
+   "level": "H",
+   "evidence": "07:24 标准写法一致，无需改",
+   "line": 32,
+   "t": 444.18,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "做警郊",
+   "new": "坐景交",
+   "level": "M",
+   "evidence": "07:53 景交车",
+   "line": 33,
+   "t": 473.94,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "天山寺桥",
+   "new": "天生石桥",
+   "level": "M",
+   "evidence": "08:15 喀斯特天生桥",
+   "line": 35,
+   "t": 495.3,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四四洞峡",
+   "new": "四洞峡",
+   "level": "M",
+   "evidence": "08:15 景点名四洞峡",
+   "line": 35,
+   "t": 495.3,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "陆雁坪",
+   "new": "鹿院坪",
+   "level": "H",
+   "evidence": "08:42 标准景点名",
+   "line": 37,
+   "t": 522.94,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "不同公路",
+   "new": "不通公路",
+   "level": "H",
+   "evidence": "08:42 不通公路",
+   "line": 37,
+   "t": 522.94,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "滞销",
+   "new": "制造",
+   "level": "L",
+   "evidence": "09:03 疑为制造",
+   "line": 38,
+   "t": 543.2,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "唐牙吐司城",
+   "new": "唐崖土司城",
+   "level": "H",
+   "evidence": "09:15 标准景点名",
+   "line": 39,
+   "t": 555.38,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "升遗",
+   "new": "申遗",
+   "level": "H",
+   "evidence": "09:15 申遗",
+   "line": 39,
+   "t": 555.38,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "内溪贵州",
+   "new": "恩施贵州",
+   "level": "L",
+   "evidence": "09:30 疑为恩施",
+   "line": 40,
+   "t": 570.52,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "黄鹤林枫桥",
+   "new": "黄鹤峰林",
+   "level": "M",
+   "evidence": "09:40 景点名黄鹤峰林",
+   "line": 41,
+   "t": 580.69,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "风林景观",
+   "new": "峰林景观",
+   "level": "H",
+   "evidence": "09:40 峰林景观",
+   "line": 41,
+   "t": 580.69,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "蝴蝶，岩",
+   "new": "蝴蝶崖",
+   "level": "H",
+   "evidence": "09:57 标准景点名",
+   "line": 42,
+   "t": 597.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "苏布雅",
+   "new": "梭布垭",
+   "level": "H",
+   "evidence": "10:07 标准景点名",
+   "line": 44,
+   "t": 607.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "是林苏",
+   "new": "是林",
+   "level": "L",
+   "evidence": "10:07 疑为梭布垭石林",
+   "line": 44,
+   "t": 607.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "龙船钓",
+   "new": "龙船调",
+   "level": "H",
+   "evidence": "10:21 龙船调发源地",
+   "line": 45,
+   "t": 621.07,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "腾溶洞",
+   "new": "腾龙洞",
+   "level": "H",
+   "evidence": "10:36 标准景点名",
+   "line": 46,
+   "t": 636.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "巴仁河",
+   "new": "巴人河",
+   "level": "H",
+   "evidence": "10:41 标准景点名",
+   "line": 47,
+   "t": 641.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "全城下坡",
+   "new": "全程下坡",
+   "level": "H",
+   "evidence": "10:41 全程下坡",
+   "line": 47,
+   "t": 641.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "李氏瓷茶",
+   "new": "李氏祠堂",
+   "level": "M",
+   "evidence": "10:41 疑为祠堂",
+   "line": 47,
+   "t": 641.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "梅茶",
+   "new": "莓茶",
+   "level": "M",
+   "evidence": "11:02 张家界莓茶",
+   "line": 48,
+   "t": 662.37,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "仙佛寺",
+   "new": "仙佛寺",
+   "level": "H",
+   "evidence": "11:21 标准写法一致",
+   "line": 49,
+   "t": 681.33,
+   "valid": false,
+   "reject_reason": "空或未变"
+  }
+ ]
+}

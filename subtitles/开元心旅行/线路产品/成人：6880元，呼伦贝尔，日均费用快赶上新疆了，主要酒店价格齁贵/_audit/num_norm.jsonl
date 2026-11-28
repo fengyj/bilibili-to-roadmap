@@ -1,0 +1,8 @@
+{"rule": "big", "from": "六千八百八", "to": "6880"}
+{"rule": "approx_duo", "from": "一千多", "to": "1000多"}
+{"rule": "hundred", "from": "八百", "to": "800"}
+{"rule": "time", "from": "四点", "to": "4点"}
+{"rule": "hundred", "from": "一百五十", "to": "150"}
+{"rule": "pct", "from": "百分之六十", "to": "60%"}
+{"rule": "approx_duo", "from": "一千多", "to": "1000多"}
+{"rule": "hundred", "from": "一百五十", "to": "150"}

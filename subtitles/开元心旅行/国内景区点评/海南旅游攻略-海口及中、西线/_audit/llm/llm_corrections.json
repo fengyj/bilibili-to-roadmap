@@ -1,0 +1,248 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "齐鲁老街",
+   "new": "骑楼老街",
+   "level": "H",
+   "evidence": "01:18 烧录字幕作骑楼老街，海口景点",
+   "line": 6,
+   "t": 78.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五宫祠",
+   "new": "五公祠",
+   "level": "H",
+   "evidence": "01:36 烧录字幕作五公祠，海口景点",
+   "line": 7,
+   "t": 96.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "室内公园",
+   "new": "市内公园",
+   "level": "H",
+   "evidence": "01:36 烧录字幕作市内公园",
+   "line": 7,
+   "t": 96.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "丹州",
+   "new": "儋州",
+   "level": "H",
+   "evidence": "03:18 烧录字幕作儋州，海花岛所在地",
+   "line": 12,
+   "t": 198.04,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "恒达集团",
+   "new": "恒大集团",
+   "level": "H",
+   "evidence": "03:37 许家印旗下为恒大集团",
+   "line": 13,
+   "t": 217.34,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "欧宝酒店",
+   "new": "欧堡酒店",
+   "level": "M",
+   "evidence": "03:46 海花岛酒店名为欧堡酒店",
+   "line": 14,
+   "t": 226.38,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "荷花岛",
+   "new": "海花岛",
+   "level": "H",
+   "evidence": "03:46 上下文均指海花岛",
+   "line": 14,
+   "t": 226.38,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "石花水洞",
+   "new": "石花水洞",
+   "level": "L",
+   "evidence": "04:24 儋州溶洞名，疑为石花水洞，待画面确认",
+   "line": 17,
+   "t": 264.35,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "三地雨林",
+   "new": "热带雨林",
+   "level": "M",
+   "evidence": "05:14 疑为热带雨林",
+   "line": 22,
+   "t": 314.96,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "荔滩",
+   "new": "砾滩",
+   "level": "M",
+   "evidence": "05:34 各种颜色小石头的滩为砾滩",
+   "line": 23,
+   "t": 334.06,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "十泥画廊",
+   "new": "十里画廊",
+   "level": "H",
+   "evidence": "05:54 桂林十里画廊",
+   "line": 24,
+   "t": 354.43,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "匆匆亚马逊",
+   "new": "中国亚马逊",
+   "level": "M",
+   "evidence": "06:12 尖峰岭号称中国亚马逊",
+   "line": 25,
+   "t": 372.2,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "英格海",
+   "new": "莺歌海",
+   "level": "H",
+   "evidence": "06:29 乐东莺歌海盐场",
+   "line": 27,
+   "t": 389.3,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "赛海盐",
+   "new": "晒海盐",
+   "level": "H",
+   "evidence": "06:29 盐场晒盐",
+   "line": 27,
+   "t": 389.3,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "赛盐",
+   "new": "晒盐",
+   "level": "H",
+   "evidence": "06:45 体验晒盐",
+   "line": 28,
+   "t": 405.71,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "老闫",
+   "new": "老盐",
+   "level": "H",
+   "evidence": "07:03 上下文为老盐",
+   "line": 29,
+   "t": 423.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "老严",
+   "new": "老盐",
+   "level": "H",
+   "evidence": "07:03 上下文为老盐",
+   "line": 29,
+   "t": 423.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "英哥海",
+   "new": "莺歌海",
+   "level": "H",
+   "evidence": "07:03 莺歌海盐场",
+   "line": 29,
+   "t": 423.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "鹅贤岭",
+   "new": "俄贤岭",
+   "level": "H",
+   "evidence": "07:03 昌江俄贤岭，号称小桂林",
+   "line": 29,
+   "t": 423.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "杂寒春",
+   "new": "洪水村",
+   "level": "L",
+   "evidence": "07:25 疑为村名，待画面确认",
+   "line": 30,
+   "t": 445.71,
+   "valid": false,
+   "reject_reason": "old 不在字幕里"
+  },
+  {
+   "op": "replace",
+   "old": "杂发调声",
+   "new": "儋州调声",
+   "level": "M",
+   "evidence": "07:25 儋州调声为非遗",
+   "line": 30,
+   "t": 445.71,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "扎罕村",
+   "new": "洪水村",
+   "level": "L",
+   "evidence": "07:46 疑为村名，待画面确认",
+   "line": 31,
+   "t": 466.16,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "雨峰",
+   "new": "雨崩",
+   "level": "M",
+   "evidence": "07:58 云南雨崩徒步线路",
+   "line": 32,
+   "t": 478.42,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "围结",
+   "new": "围合",
+   "level": "L",
+   "evidence": "09:18 疑为围合式景区",
+   "line": 38,
+   "t": 558.61,
+   "valid": true
+  }
+ ]
+}

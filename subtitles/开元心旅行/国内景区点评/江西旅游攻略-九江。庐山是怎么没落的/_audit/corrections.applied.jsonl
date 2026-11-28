@@ -1,0 +1,2 @@
+{"op": "replace-row-span", "line": 6, "t": 63.76, "old": "得", "new": "的", "level": "H", "valid": true, "evidence": "hardsub@71s「其实这两个地方离的挺远的」", "applied_at": 6, "occurrences": 2}
+{"op": "replace-row-span", "line": 10, "t": 127.3, "old": "它", "new": "他", "level": "H", "valid": true, "evidence": "hardsub@127s「我们那会都管他叫住山上的那家」", "applied_at": 10, "occurrences": 1}

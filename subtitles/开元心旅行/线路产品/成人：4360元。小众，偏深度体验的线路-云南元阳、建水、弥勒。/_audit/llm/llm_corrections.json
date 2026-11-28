@@ -1,0 +1,415 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "鸳阳",
+   "new": "元阳",
+   "level": "H",
+   "evidence": "00:00 上下文并列建水/弥勒，标准写法元阳",
+   "line": 1,
+   "t": 0.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "米勒",
+   "new": "弥勒",
+   "level": "H",
+   "evidence": "00:00 标准地名弥勒",
+   "line": 1,
+   "t": 0.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "城市风团",
+   "new": "成人封团",
+   "level": "M",
+   "evidence": "00:00 烧录字幕为满12名成人封团",
+   "line": 1,
+   "t": 0.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "杀心化",
+   "new": "商业化",
+   "level": "M",
+   "evidence": "00:31 上下文对比过度商业化",
+   "line": 3,
+   "t": 31.11,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大宁丽江",
+   "new": "大理丽江",
+   "level": "H",
+   "evidence": "00:31 与丽江并列的应为大理",
+   "line": 3,
+   "t": 31.11,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "雅朵",
+   "new": "亚朵",
+   "level": "H",
+   "evidence": "00:45 烧录字幕为亚朵酒店",
+   "line": 4,
+   "t": 45.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "集成自传",
+   "new": "携程四钻",
+   "level": "M",
+   "evidence": "00:45 烧录字幕为携程四钻",
+   "line": 4,
+   "t": 45.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "牛虎",
+   "new": "牛虎",
+   "level": "L",
+   "evidence": "01:00 疑为牛虎铜案，跨行未完整",
+   "line": 5,
+   "t": 60.83,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "同案",
+   "new": "铜案",
+   "level": "H",
+   "evidence": "01:16 镇馆之宝牛虎铜案",
+   "line": 6,
+   "t": 76.23,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "杀人祭住",
+   "new": "杀人祭柱",
+   "level": "H",
+   "evidence": "01:16 标准器名杀人祭柱场面铜贮贝器",
+   "line": 6,
+   "t": 76.23,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "铜铸备器",
+   "new": "铜贮贝器",
+   "level": "H",
+   "evidence": "01:16 标准器名贮贝器",
+   "line": 6,
+   "t": 76.23,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "老爹山寨",
+   "new": "老滇山寨",
+   "level": "H",
+   "evidence": "01:31 烧录字幕为老滇山寨",
+   "line": 7,
+   "t": 91.83,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "见茅",
+   "new": "思茅",
+   "level": "H",
+   "evidence": "01:31 思茅酸汤片片鱼",
+   "line": 7,
+   "t": 91.83,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大镇",
+   "new": "大理",
+   "level": "H",
+   "evidence": "01:31 与丽江并列应为大理",
+   "line": 7,
+   "t": 91.83,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大半井",
+   "new": "大板井",
+   "level": "H",
+   "evidence": "02:05 烧录字幕为大板井",
+   "line": 9,
+   "t": 125.43,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "土伯泉",
+   "new": "溥博泉",
+   "level": "H",
+   "evidence": "02:05 烧录字幕为大板井又名溥博泉",
+   "line": 9,
+   "t": 125.43,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "让她去吃",
+   "new": "让她去教",
+   "level": "L",
+   "evidence": "02:50 疑为让阿姨教做豆腐",
+   "line": 12,
+   "t": 170.84,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四转",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "04:13 携程四钻",
+   "line": 17,
+   "t": 253.43,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "村轨",
+   "new": "寸轨",
+   "level": "H",
+   "evidence": "04:27 个旧寸轨铁路，与米轨对应",
+   "line": 18,
+   "t": 267.91,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "湘会桥",
+   "new": "乡会桥",
+   "level": "H",
+   "evidence": "05:00 建水乡会桥站",
+   "line": 20,
+   "t": 300.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "湘会桥",
+   "new": "乡会桥",
+   "level": "H",
+   "evidence": "05:29 建水乡会桥",
+   "line": 22,
+   "t": 329.97,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "汉遗融合",
+   "new": "汉彝融合",
+   "level": "M",
+   "evidence": "05:29 团山古村汉族与彝族融合风格",
+   "line": 22,
+   "t": 329.97,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "絮导",
+   "new": "絮叨",
+   "level": "L",
+   "evidence": "06:01 疑为絮叨讲解",
+   "line": 24,
+   "t": 361.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "七锅鸡",
+   "new": "汽锅鸡",
+   "level": "H",
+   "evidence": "06:33 建水名菜汽锅鸡",
+   "line": 26,
+   "t": 393.95,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "喜院",
+   "new": "禧院",
+   "level": "L",
+   "evidence": "06:33 建水餐厅名，拿不准",
+   "line": 26,
+   "t": 393.95,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "流璃",
+   "new": "琉璃",
+   "level": "M",
+   "evidence": "06:48 震撼到像琉璃的地方",
+   "line": 27,
+   "t": 408.83,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "哈林人",
+   "new": "哈尼人",
+   "level": "H",
+   "evidence": "06:48 哈尼梯田",
+   "line": 27,
+   "t": 408.83,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "巴达",
+   "new": "坝达",
+   "level": "H",
+   "evidence": "06:48 元阳梯田观景点坝达",
+   "line": 27,
+   "t": 408.83,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "多西素",
+   "new": "多依树",
+   "level": "H",
+   "evidence": "06:48 元阳梯田多依树",
+   "line": 27,
+   "t": 408.83,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "星辰四转",
+   "new": "携程四钻",
+   "level": "H",
+   "evidence": "07:19 携程四钻",
+   "line": 29,
+   "t": 439.97,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "电动燃",
+   "new": "滇东南",
+   "level": "L",
+   "evidence": "08:05 疑为滇东南气候稳定",
+   "line": 32,
+   "t": 485.39,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "新磊温泉",
+   "new": "鑫磊温泉",
+   "level": "L",
+   "evidence": "08:49 弥勒酒店名，拿不准",
+   "line": 35,
+   "t": 529.31,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "阿基们",
+   "new": "阿者科",
+   "level": "M",
+   "evidence": "08:49 上下文指阿者科村民",
+   "line": 35,
+   "t": 529.31,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "怪材",
+   "new": "怪才",
+   "level": "M",
+   "evidence": "09:03 罗旭为当地怪才",
+   "line": 36,
+   "t": 543.81,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "鲜气花",
+   "new": "鲜花",
+   "level": "H",
+   "evidence": "09:22 鲜花交易市场",
+   "line": 37,
+   "t": 562.12,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "斗兰花市",
+   "new": "斗南花市",
+   "level": "H",
+   "evidence": "09:22 昆明斗南花市",
+   "line": 37,
+   "t": 562.12,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "七层",
+   "new": "七成",
+   "level": "M",
+   "evidence": "09:22 七成鲜花出自这里",
+   "line": 37,
+   "t": 562.12,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "河南市",
+   "new": "荷兰式",
+   "level": "H",
+   "evidence": "09:37 荷兰式降价拍卖",
+   "line": 38,
+   "t": 577.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "斗兰花市",
+   "new": "斗南花市",
+   "level": "H",
+   "evidence": "09:54 昆明斗南花市",
+   "line": 39,
+   "t": 594.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "雅朵",
+   "new": "亚朵",
+   "level": "H",
+   "evidence": "10:08 亚朵大观楼店",
+   "line": 40,
+   "t": 608.7,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四转",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "10:08 携程四钻",
+   "line": 40,
+   "t": 608.7,
+   "valid": true
+  }
+ ]
+}

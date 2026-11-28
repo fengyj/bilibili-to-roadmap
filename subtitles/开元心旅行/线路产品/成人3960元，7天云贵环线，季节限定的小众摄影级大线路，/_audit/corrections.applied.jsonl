@@ -1,0 +1,4 @@
+{"op": "replace-row-span", "line": 3, "t": 29.63, "old": "在", "new": "再", "level": "H", "valid": true, "evidence": "hardsub@40s「具体的原因我再结合行程介绍」", "applied_at": 3, "occurrences": 2}
+{"op": "replace-row-span", "line": 12, "t": 180.65, "old": "的", "new": "得", "level": "H", "valid": true, "evidence": "hardsub@190s「在菜花季贵得离谱」", "applied_at": 12, "occurrences": 7}
+{"op": "replace-row-span", "line": 14, "t": 212.02, "old": "追撞", "new": "锥状", "level": "H", "valid": true, "evidence": "hardsub@219s「我们去锥状喀斯特的代表作万峰林」", "applied_at": 14, "occurrences": 1}
+{"op": "replace-row-span", "line": 25, "t": 386.24, "old": "的", "new": "地", "level": "H", "valid": true, "evidence": "hardsub@398s「就那么一点一点地劳作」", "applied_at": 25, "occurrences": 5}

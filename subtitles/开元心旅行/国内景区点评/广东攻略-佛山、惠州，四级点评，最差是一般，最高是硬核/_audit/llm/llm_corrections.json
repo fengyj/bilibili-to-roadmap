@@ -1,0 +1,321 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "新桥山",
+   "new": "西樵山",
+   "level": "H",
+   "evidence": "00:14 上下文与烧录字幕均为西樵山",
+   "line": 2,
+   "t": 14.25,
+   "valid": false,
+   "reject_reason": "old 不在字幕里"
+  },
+  {
+   "op": "replace",
+   "old": "新桥",
+   "new": "西樵",
+   "level": "H",
+   "evidence": "00:31 同上，西樵山",
+   "line": 3,
+   "t": 31.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "黄飞鸿诗集馆",
+   "new": "黄飞鸿狮艺馆",
+   "level": "H",
+   "evidence": "01:00 烧录字幕为狮艺馆",
+   "line": 5,
+   "t": 60.16,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "西桥山",
+   "new": "西樵山",
+   "level": "H",
+   "evidence": "01:00 同音误写",
+   "line": 5,
+   "t": 60.16,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "西桥山",
+   "new": "西樵山",
+   "level": "H",
+   "evidence": "01:15 同音误写",
+   "line": 6,
+   "t": 75.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "诗桥馆",
+   "new": "狮艺馆",
+   "level": "M",
+   "evidence": "01:15 指黄飞鸿狮艺馆",
+   "line": 6,
+   "t": 75.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "鸿世纪馆",
+   "new": "鸿狮艺馆",
+   "level": "M",
+   "evidence": "01:31 指黄飞鸿狮艺馆",
+   "line": 7,
+   "t": 91.48,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "主庙",
+   "new": "祖庙",
+   "level": "H",
+   "evidence": "01:51 岭南天地挨着祖庙",
+   "line": 8,
+   "t": 111.82,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "南风古灶",
+   "new": "南风古灶",
+   "level": "H",
+   "evidence": "02:26 标准写法为南风古灶",
+   "line": 11,
+   "t": 146.86,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "无影角",
+   "new": "无影脚",
+   "level": "H",
+   "evidence": "02:26 佛山无影脚",
+   "line": 11,
+   "t": 146.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "阳园",
+   "new": "梁园",
+   "level": "M",
+   "evidence": "02:43 下文讲梁园",
+   "line": 12,
+   "t": 163.66,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "石泊林园",
+   "new": "石不能言",
+   "level": "L",
+   "evidence": "03:02 疑为石不能言最可人",
+   "line": 13,
+   "t": 182.0,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "清晖园",
+   "new": "清晖园",
+   "level": "H",
+   "evidence": "03:17 标准写法清晖园",
+   "line": 14,
+   "t": 197.93,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "华盖路",
+   "new": "华盖路",
+   "level": "H",
+   "evidence": "03:34 标准写法华盖路",
+   "line": 15,
+   "t": 214.53,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "逢简水乡",
+   "new": "逢简水乡",
+   "level": "H",
+   "evidence": "03:58 标准写法逢简水乡",
+   "line": 17,
+   "t": 238.73,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "冯简",
+   "new": "逢简",
+   "level": "H",
+   "evidence": "05:19 指逢简水乡",
+   "line": 22,
+   "t": 319.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三水区",
+   "new": "三水区",
+   "level": "H",
+   "evidence": "05:19 标准写法三水区",
+   "line": 22,
+   "t": 319.86,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "南海湾森林生态园",
+   "new": "南海湾森林生态园",
+   "level": "H",
+   "evidence": "06:18 标准写法",
+   "line": 26,
+   "t": 378.09,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "侍窃",
+   "new": "侍妾",
+   "level": "M",
+   "evidence": "06:34 指王朝云为侍妾",
+   "line": 27,
+   "t": 394.17,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "王昭云",
+   "new": "王朝云",
+   "level": "H",
+   "evidence": "06:34 苏东坡侍妾王朝云",
+   "line": 27,
+   "t": 394.17,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "赣州",
+   "new": "儋州",
+   "level": "H",
+   "evidence": "07:16 苏东坡贬海南儋州",
+   "line": 30,
+   "t": 436.0,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "朝经门",
+   "new": "朝京门",
+   "level": "H",
+   "evidence": "08:18 惠州朝京门",
+   "line": 34,
+   "t": 498.99,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "东桥",
+   "new": "罗浮",
+   "level": "L",
+   "evidence": "08:35 疑为罗浮山",
+   "line": 35,
+   "t": 515.41,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "驯寮湾",
+   "new": "巽寮湾",
+   "level": "H",
+   "evidence": "09:08 标准写法巽寮湾",
+   "line": 37,
+   "t": 548.71,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "驯寮湾",
+   "new": "巽寮湾",
+   "level": "H",
+   "evidence": "09:29 标准写法巽寮湾",
+   "line": 38,
+   "t": 569.3,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小金湾",
+   "new": "小径湾",
+   "level": "H",
+   "evidence": "10:01 标准写法小径湾",
+   "line": 40,
+   "t": 601.73,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "驯寮湾",
+   "new": "巽寮湾",
+   "level": "H",
+   "evidence": "10:01 标准写法巽寮湾",
+   "line": 40,
+   "t": 601.73,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "匈寮湾",
+   "new": "巽寮湾",
+   "level": "H",
+   "evidence": "10:36 标准写法巽寮湾",
+   "line": 42,
+   "t": 636.41,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "木子石公园",
+   "new": "磨子石公园",
+   "level": "H",
+   "evidence": "10:36 巽寮湾磨子石公园",
+   "line": 42,
+   "t": 636.41,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "天河宫",
+   "new": "天后宫",
+   "level": "H",
+   "evidence": "10:52 妈祖庙即天后宫",
+   "line": 43,
+   "t": 652.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "汛寮湾",
+   "new": "巽寮湾",
+   "level": "H",
+   "evidence": "10:52 标准写法巽寮湾",
+   "line": 43,
+   "t": 652.33,
+   "valid": true
+  }
+ ]
+}

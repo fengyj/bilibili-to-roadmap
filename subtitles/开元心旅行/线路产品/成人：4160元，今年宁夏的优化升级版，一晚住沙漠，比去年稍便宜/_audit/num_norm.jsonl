@@ -1,0 +1,16 @@
+{"rule": "md", "from": "四月三十号", "to": "4月30号"}
+{"rule": "big", "from": "四千一百六", "to": "4160"}
+{"rule": "big", "from": "四千五百八", "to": "4580"}
+{"rule": "big", "from": "七百二十八万", "to": "7280000"}
+{"rule": "hundred", "from": "三百", "to": "300"}
+{"rule": "time", "from": "八点", "to": "8点"}
+{"rule": "hundred", "from": "两百", "to": "200"}
+{"rule": "hundred", "from": "四百六十七", "to": "467"}
+{"rule": "time", "from": "两点", "to": "2点"}
+{"rule": "pct", "from": "百分之一", "to": "1%"}
+{"rule": "time", "from": "六点", "to": "6点"}
+{"rule": "approx_duo", "from": "两百多", "to": "200多"}
+{"rule": "big", "from": "一万", "to": "10000"}
+{"rule": "md", "from": "四月三十号", "to": "4月30号"}
+{"rule": "hundred", "from": "一百三十八", "to": "138"}
+{"rule": "big", "from": "四千一百六十", "to": "4160"}

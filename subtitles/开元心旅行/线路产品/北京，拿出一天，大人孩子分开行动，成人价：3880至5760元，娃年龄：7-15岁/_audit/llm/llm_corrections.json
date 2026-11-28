@@ -1,0 +1,255 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "烧人精品团",
+   "new": "精品团",
+   "level": "L",
+   "evidence": "00:13 疑为口语冗余，非专名，暂不硬改",
+   "line": 2,
+   "t": 13.89,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "疯团",
+   "new": "封团",
+   "level": "H",
+   "evidence": "00:13 烧录字幕作封团",
+   "line": 2,
+   "t": 13.89,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "布近酒店",
+   "new": "璞邸酒店",
+   "level": "H",
+   "evidence": "01:46 烧录字幕作北京璞邸酒店",
+   "line": 9,
+   "t": 106.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四转",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "01:46 烧录字幕作携程四钻",
+   "line": 9,
+   "t": 106.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "奇古祭天",
+   "new": "祈谷祭天",
+   "level": "H",
+   "evidence": "01:59 烧录字幕作祈谷祭天",
+   "line": 10,
+   "t": 119.8,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "记忆及大成者",
+   "new": "技艺集大成者",
+   "level": "H",
+   "evidence": "02:13 烧录字幕作建筑技艺集大成者",
+   "line": 11,
+   "t": 133.9,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "云秋坛",
+   "new": "圜丘坛",
+   "level": "H",
+   "evidence": "02:13 天坛三大建筑为圜丘坛、回音壁、祈年殿",
+   "line": 11,
+   "t": 133.9,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "祁连店",
+   "new": "祈年殿",
+   "level": "H",
+   "evidence": "02:29 上下文为天坛祈年殿",
+   "line": 12,
+   "t": 149.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "东华门下侧",
+   "new": "东华门",
+   "level": "M",
+   "evidence": "02:59 疑为东华门进/下侧冗余",
+   "line": 14,
+   "t": 179.15,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五门",
+   "new": "午门",
+   "level": "H",
+   "evidence": "02:59 故宫正门为午门",
+   "line": 14,
+   "t": 179.15,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "北京县",
+   "new": "北京线",
+   "level": "M",
+   "evidence": "03:13 上下文指北京线路",
+   "line": 15,
+   "t": 193.43,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "慕田玉",
+   "new": "慕田峪",
+   "level": "H",
+   "evidence": "04:11 标准写法慕田峪长城",
+   "line": 19,
+   "t": 251.21,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "西门庆",
+   "new": "西门进",
+   "level": "M",
+   "evidence": "05:08 参观路线从西门进",
+   "line": 23,
+   "t": 308.83,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三峡石",
+   "new": "二校门",
+   "level": "L",
+   "evidence": "05:08 疑为清华景点名，拿不准",
+   "line": 23,
+   "t": 308.83,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "升学",
+   "new": "声学",
+   "level": "M",
+   "evidence": "06:32 上下文为声光电实验",
+   "line": 29,
+   "t": 392.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "图兰",
+   "new": "图灵",
+   "level": "M",
+   "evidence": "06:47 机器人比图灵测试",
+   "line": 30,
+   "t": 407.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "返回仓",
+   "new": "返回舱",
+   "level": "H",
+   "evidence": "07:01 航天器返回舱",
+   "line": 31,
+   "t": 421.91,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "核心仓",
+   "new": "核心舱",
+   "level": "H",
+   "evidence": "07:01 空间站核心舱",
+   "line": 31,
+   "t": 421.91,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "CT work",
+   "new": "citywalk",
+   "level": "M",
+   "evidence": "07:17 英文误写，指城市徒步",
+   "line": 32,
+   "t": 437.37,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "西查案件",
+   "new": "西长安街",
+   "level": "M",
+   "evidence": "07:37 上下文为西长安街citywalk",
+   "line": 33,
+   "t": 457.63,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "恭清王继兴",
+   "new": "恭亲王奕訢",
+   "level": "H",
+   "evidence": "07:53 恭王府最后主人为恭亲王奕訢",
+   "line": 34,
+   "t": 473.71,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "一兴时期",
+   "new": "奕訢时期",
+   "level": "M",
+   "evidence": "08:04 同上，奕訢时期",
+   "line": 35,
+   "t": 484.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "新津冀鸟巢店",
+   "new": "新京菜鸟巢店",
+   "level": "M",
+   "evidence": "08:34 上下文为新京菜",
+   "line": 37,
+   "t": 514.47,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "菩提",
+   "new": "璞邸",
+   "level": "H",
+   "evidence": "09:34 烧录字幕作北京璞邸酒店",
+   "line": 41,
+   "t": 574.71,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "二环自转",
+   "new": "二环内",
+   "level": "M",
+   "evidence": "09:34 上下文为二环内位置",
+   "line": 41,
+   "t": 574.71,
+   "valid": true
+  }
+ ]
+}

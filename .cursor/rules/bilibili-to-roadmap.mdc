@@ -1,0 +1,16 @@
+---
+description: B站视频/合集 → 带时间码字幕 + 语义截图（RAG）。规则以 AGENTS.md 为准。
+alwaysApply: true
+---
+
+规则与硬约束只看仓库根的 `AGENTS.md`（产物结构/参数见 `README.md`），这里不重复。
+
+```bash
+uv sync
+uv run python tools/bili_subs.py "<B站合集或单视频链接>"
+```
+
+- 唯一入口是 CLI；不要自己写下载/转写脚本，也不要手工拼 yt-dlp。
+- 逐条处理、处理完删媒体、遇 412/风控立即停止。
+- 产物布局：`<视频>/metadata.json` + `<标题>.srt|.jsonl` + `snap/`（截图）；审计产物在 `_audit/`；日志在 `logs/download/`、切分日志在 `logs/segments/`。
+- 需要核对：`logs/download/run-*.log`、`logs/download/manifest.jsonl`、`subtitles/**/metadata.json`。

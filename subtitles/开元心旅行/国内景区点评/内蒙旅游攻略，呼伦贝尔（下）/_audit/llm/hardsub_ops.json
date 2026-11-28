@@ -1,0 +1,34 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 10,
+   "t": 147.94,
+   "old": "的",
+   "new": "得",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@159s「猛得吓人」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 10,
+   "t": 147.94,
+   "old": "恶封",
+   "new": "饿疯",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@161s「而且呢都是处于饿疯了的状态」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 15,
+   "t": 219.23,
+   "old": "文字",
+   "new": "蚊子",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@224s「就是蚊子特别多」"
+  }
+ ]
+}

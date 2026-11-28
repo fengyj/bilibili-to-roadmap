@@ -1,0 +1,14 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 11,
+   "t": 150.08,
+   "old": "的",
+   "new": "得",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@157s「而且这个地方的宣传工作做得稀碎」"
+  }
+ ]
+}

@@ -1,0 +1,999 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "古剑国宝",
+   "new": "古建国保",
+   "level": "H",
+   "evidence": "00:00 上下文为古建国保单位",
+   "line": 1,
+   "t": 0.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "剑侠星元",
+   "new": "剑侠情缘",
+   "level": "H",
+   "evidence": "00:00 游戏名，烧录字幕作剑侠情缘",
+   "line": 1,
+   "t": 0.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "腾讯社",
+   "new": "誊印社",
+   "level": "M",
+   "evidence": "00:15 烧录字幕作誉印社，指打字誊印社",
+   "line": 2,
+   "t": 15.41,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三西",
+   "new": "山西",
+   "level": "H",
+   "evidence": "00:33 全片讲山西",
+   "line": 3,
+   "t": 33.63,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "虚空都城",
+   "new": "徐公读城",
+   "level": "M",
+   "evidence": "00:51 后文徐公读城，UP主名",
+   "line": 4,
+   "t": 51.49,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "文曲厅",
+   "new": "文旅厅",
+   "level": "H",
+   "evidence": "00:51 山西省文旅厅",
+   "line": 4,
+   "t": 51.49,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "徐空",
+   "new": "徐公",
+   "level": "H",
+   "evidence": "00:51 烧录字幕作徐公",
+   "line": 4,
+   "t": 51.49,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "古建国堡",
+   "new": "古建国保",
+   "level": "H",
+   "evidence": "01:06 国保单位",
+   "line": 5,
+   "t": 66.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "国之众宝",
+   "new": "国之重宝",
+   "level": "H",
+   "evidence": "01:22 烧录字幕作国之重宝",
+   "line": 6,
+   "t": 82.36,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "华岩寺",
+   "new": "华严寺",
+   "level": "H",
+   "evidence": "01:22 大同华严寺",
+   "line": 6,
+   "t": 82.36,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "新城",
+   "new": "行程",
+   "level": "M",
+   "evidence": "01:22 介绍行程的方式",
+   "line": 6,
+   "t": 82.36,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "徐工都城",
+   "new": "徐公读城",
+   "level": "M",
+   "evidence": "01:38 UP主名",
+   "line": 7,
+   "t": 98.34,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "台阶",
+   "new": "台基",
+   "level": "H",
+   "evidence": "01:38 烧录字幕作台基",
+   "line": 7,
+   "t": 98.34,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "朴树",
+   "new": "补塑",
+   "level": "H",
+   "evidence": "01:38 明代补塑",
+   "line": 7,
+   "t": 98.34,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三门",
+   "new": "山门",
+   "level": "H",
+   "evidence": "02:09 烧录字幕作山门",
+   "line": 9,
+   "t": 129.04,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "古龙壁",
+   "new": "五龙壁",
+   "level": "H",
+   "evidence": "02:09 烧录字幕作五龙壁",
+   "line": 9,
+   "t": 129.04,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "散化寺",
+   "new": "善化寺",
+   "level": "H",
+   "evidence": "02:09 大同善化寺",
+   "line": 9,
+   "t": 129.04,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "华岩寺",
+   "new": "华严寺",
+   "level": "H",
+   "evidence": "02:09 大同华严寺",
+   "line": 9,
+   "t": 129.04,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "云岗石窟",
+   "new": "云冈石窟",
+   "level": "H",
+   "evidence": "02:24 标准写法云冈石窟",
+   "line": 10,
+   "t": 144.3,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "石膏像",
+   "new": "石造像",
+   "level": "H",
+   "evidence": "02:24 烧录字幕作石造像",
+   "line": 10,
+   "t": 144.3,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "起见于",
+   "new": "起建于",
+   "level": "H",
+   "evidence": "02:24 起建于北魏",
+   "line": 10,
+   "t": 144.3,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "百魏",
+   "new": "北魏",
+   "level": "H",
+   "evidence": "02:24 北魏太武帝",
+   "line": 10,
+   "t": 144.3,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "密佛",
+   "new": "灭佛",
+   "level": "H",
+   "evidence": "02:24 太武帝灭佛",
+   "line": 10,
+   "t": 144.3,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "密符",
+   "new": "灭佛",
+   "level": "H",
+   "evidence": "02:40 灭佛事件",
+   "line": 11,
+   "t": 160.52,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "云冈市",
+   "new": "云冈是",
+   "level": "M",
+   "evidence": "02:40 云冈是首次",
+   "line": 11,
+   "t": 160.52,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "对画",
+   "new": "对话",
+   "level": "H",
+   "evidence": "02:57 跨越千年的对话",
+   "line": 12,
+   "t": 177.22,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "祖华岩寺",
+   "new": "走华严寺",
+   "level": "M",
+   "evidence": "02:57 上午走华严寺善化寺",
+   "line": 12,
+   "t": 177.22,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三画寺",
+   "new": "善化寺",
+   "level": "H",
+   "evidence": "02:57 大同善化寺",
+   "line": 12,
+   "t": 177.22,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "华岩寺",
+   "new": "华严寺",
+   "level": "H",
+   "evidence": "02:57 大同华严寺",
+   "line": 12,
+   "t": 177.22,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "国宝单位",
+   "new": "国保单位",
+   "level": "H",
+   "evidence": "03:12 国保单位",
+   "line": 13,
+   "t": 192.72,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "李窑口",
+   "new": "李二口",
+   "level": "M",
+   "evidence": "03:45 大同明长城李二口",
+   "line": 15,
+   "t": 225.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "虎口",
+   "new": "壶口",
+   "level": "H",
+   "evidence": "04:07 黄河壶口瀑布",
+   "line": 16,
+   "t": 247.15,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "硬线木塔",
+   "new": "应县木塔",
+   "level": "H",
+   "evidence": "04:23 应县木塔",
+   "line": 17,
+   "t": 263.45,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "莫构",
+   "new": "木构",
+   "level": "H",
+   "evidence": "04:40 木构建筑",
+   "line": 18,
+   "t": 280.32,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "硬线木塔",
+   "new": "应县木塔",
+   "level": "H",
+   "evidence": "04:40 应县木塔",
+   "line": 18,
+   "t": 280.32,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "击剑狂魔",
+   "new": "基建狂魔",
+   "level": "H",
+   "evidence": "04:56 北魏基建狂魔",
+   "line": 19,
+   "t": 296.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "理悬空寺",
+   "new": "裂，悬空寺",
+   "level": "M",
+   "evidence": "05:10 缺哪一样都会裂",
+   "line": 20,
+   "t": 310.55,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "硬根线",
+   "new": "应县",
+   "level": "H",
+   "evidence": "05:10 应县木塔",
+   "line": 20,
+   "t": 310.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "朔轴",
+   "new": "朔州",
+   "level": "H",
+   "evidence": "05:25 朔州市",
+   "line": 21,
+   "t": 325.95,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "印象木塔",
+   "new": "应县木塔",
+   "level": "H",
+   "evidence": "05:25 应县木塔",
+   "line": 21,
+   "t": 325.95,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "早景",
+   "new": "藻井",
+   "level": "H",
+   "evidence": "05:25 金龙藻井",
+   "line": 21,
+   "t": 325.95,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "百味风格",
+   "new": "北魏风格",
+   "level": "H",
+   "evidence": "05:25 北魏风格狮子",
+   "line": 21,
+   "t": 325.95,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "广谷商城",
+   "new": "广武长城",
+   "level": "M",
+   "evidence": "06:09 山阴广武长城",
+   "line": 24,
+   "t": 369.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "苏州",
+   "new": "朔州",
+   "level": "H",
+   "evidence": "06:25 朔州景点",
+   "line": 25,
+   "t": 385.15,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "塔渊寺",
+   "new": "塔院寺",
+   "level": "H",
+   "evidence": "06:39 五台山塔院寺",
+   "line": 26,
+   "t": 399.25,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "唐款",
+   "new": "唐构",
+   "level": "H",
+   "evidence": "06:55 唐代木构",
+   "line": 27,
+   "t": 415.91,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "福光寺",
+   "new": "佛光寺",
+   "level": "H",
+   "evidence": "06:55 五台山佛光寺",
+   "line": 27,
+   "t": 415.91,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "南禅寺",
+   "new": "南禅寺",
+   "level": "L",
+   "evidence": "07:12 存疑，南禅寺写法本身正确",
+   "line": 28,
+   "t": 432.03,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "幕后建筑",
+   "new": "木构建筑",
+   "level": "H",
+   "evidence": "07:12 现存最早木构建筑",
+   "line": 28,
+   "t": 432.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "新洲",
+   "new": "忻州",
+   "level": "H",
+   "evidence": "07:31 忻州市",
+   "line": 29,
+   "t": 451.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "延府院",
+   "new": "阎府院",
+   "level": "M",
+   "evidence": "07:46 阎锡山故居阎府",
+   "line": 30,
+   "t": 466.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "玉门关",
+   "new": "雁门关",
+   "level": "H",
+   "evidence": "07:46 忻州代县雁门关",
+   "line": 30,
+   "t": 466.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "边境楼",
+   "new": "边靖楼",
+   "level": "H",
+   "evidence": "07:46 代县边靖楼",
+   "line": 30,
+   "t": 466.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "明玉门关",
+   "new": "明雁门关",
+   "level": "H",
+   "evidence": "07:46 代县雁门关",
+   "line": 30,
+   "t": 466.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "晋中式",
+   "new": "晋中市",
+   "level": "H",
+   "evidence": "08:08 晋中市",
+   "line": 31,
+   "t": 488.63,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "平世界",
+   "new": "申报世界",
+   "level": "M",
+   "evidence": "08:41 申报世界文化遗产",
+   "line": 33,
+   "t": 521.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "以建筑盛",
+   "new": "以建筑胜",
+   "level": "H",
+   "evidence": "08:41 以建筑胜的镇国寺",
+   "line": 33,
+   "t": 521.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "万福殿",
+   "new": "万佛殿",
+   "level": "H",
+   "evidence": "08:41 镇国寺万佛殿",
+   "line": 33,
+   "t": 521.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五代石馆",
+   "new": "五代十国",
+   "level": "H",
+   "evidence": "08:41 五代十国",
+   "line": 33,
+   "t": 521.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "以彩塑圣",
+   "new": "以彩塑胜",
+   "level": "H",
+   "evidence": "08:58 以彩塑胜的双林寺",
+   "line": 34,
+   "t": 538.75,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "千湖殿",
+   "new": "千佛殿",
+   "level": "H",
+   "evidence": "09:14 双林寺千佛殿",
+   "line": 35,
+   "t": 554.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "甚子",
+   "new": "身姿",
+   "level": "M",
+   "evidence": "09:14 身姿摆pose",
+   "line": 35,
+   "t": 554.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "韦陀",
+   "new": "韦驮",
+   "level": "M",
+   "evidence": "09:14 双林寺韦驮像",
+   "line": 35,
+   "t": 554.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "斜线",
+   "new": "隰县",
+   "level": "H",
+   "evidence": "09:33 临汾隰县小西天",
+   "line": 36,
+   "t": 573.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "悬素",
+   "new": "悬塑",
+   "level": "H",
+   "evidence": "09:33 小西天悬塑",
+   "line": 36,
+   "t": 573.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "木谷泥质",
+   "new": "木骨泥质",
+   "level": "H",
+   "evidence": "09:49 木骨泥质悬塑",
+   "line": 37,
+   "t": 589.25,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "悬宿",
+   "new": "悬塑",
+   "level": "H",
+   "evidence": "09:49 悬塑绝唱",
+   "line": 37,
+   "t": 589.25,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "广盛寺",
+   "new": "广胜寺",
+   "level": "H",
+   "evidence": "10:10 洪洞广胜寺",
+   "line": 39,
+   "t": 610.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "徒部",
+   "new": "头部",
+   "level": "M",
+   "evidence": "10:10 头部国保单位",
+   "line": 39,
+   "t": 610.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "飞鸿塔",
+   "new": "飞虹塔",
+   "level": "H",
+   "evidence": "10:10 广胜寺飞虹塔",
+   "line": 39,
+   "t": 610.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "造成金藏",
+   "new": "赵城金藏",
+   "level": "M",
+   "evidence": "10:10 广胜寺三绝赵城金藏",
+   "line": 39,
+   "t": 610.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "靖国博物馆",
+   "new": "晋国博物馆",
+   "level": "H",
+   "evidence": "10:26 曲村晋国博物馆",
+   "line": 40,
+   "t": 626.7,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "天马遗址",
+   "new": "天马遗址",
+   "level": "L",
+   "evidence": "10:26 存疑，晋国遗址",
+   "line": 40,
+   "t": 626.7,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "靖国墓葬",
+   "new": "晋国墓葬",
+   "level": "H",
+   "evidence": "10:26 晋国墓葬",
+   "line": 40,
+   "t": 626.7,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五埃级",
+   "new": "5A级",
+   "level": "H",
+   "evidence": "11:00 5A级景区",
+   "line": 43,
+   "t": 660.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "湖口",
+   "new": "壶口",
+   "level": "H",
+   "evidence": "11:16 壶口瀑布",
+   "line": 44,
+   "t": 676.38,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "南楼白塔",
+   "new": "南楼北塔",
+   "level": "H",
+   "evidence": "11:31 南楼北塔",
+   "line": 45,
+   "t": 691.12,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "浮光寺",
+   "new": "佛光寺",
+   "level": "H",
+   "evidence": "11:31 五台山佛光寺",
+   "line": 45,
+   "t": 691.12,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "独拱",
+   "new": "斗拱",
+   "level": "H",
+   "evidence": "11:31 佛光寺斗拱",
+   "line": 45,
+   "t": 691.12,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "厚土祠",
+   "new": "后土祠",
+   "level": "H",
+   "evidence": "11:59 万荣后土祠",
+   "line": 47,
+   "t": 719.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "黄天厚土",
+   "new": "皇天后土",
+   "level": "H",
+   "evidence": "11:59 皇天后土",
+   "line": 47,
+   "t": 719.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "厚土娘娘",
+   "new": "后土娘娘",
+   "level": "H",
+   "evidence": "11:59 后土娘娘",
+   "line": 47,
+   "t": 719.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "秋风祠",
+   "new": "秋风辞",
+   "level": "H",
+   "evidence": "11:59 汉武帝秋风辞",
+   "line": 47,
+   "t": 719.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "亥州",
+   "new": "解州",
+   "level": "H",
+   "evidence": "12:15 运城解州关帝庙",
+   "line": 48,
+   "t": 735.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "观景庙",
+   "new": "关帝庙",
+   "level": "H",
+   "evidence": "12:15 解州关帝庙",
+   "line": 48,
+   "t": 735.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "害州",
+   "new": "解州",
+   "level": "H",
+   "evidence": "12:15 解州镇",
+   "line": 48,
+   "t": 735.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "害州观帝庙",
+   "new": "解州关帝庙",
+   "level": "H",
+   "evidence": "12:30 解州关帝庙",
+   "line": 49,
+   "t": 750.22,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "观景庙",
+   "new": "关帝庙",
+   "level": "H",
+   "evidence": "12:30 关帝庙",
+   "line": 49,
+   "t": 750.22,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "减柱",
+   "new": "减柱",
+   "level": "L",
+   "evidence": "12:46 存疑，减柱造",
+   "line": 50,
+   "t": 766.38,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "宗族线",
+   "new": "中轴线上",
+   "level": "M",
+   "evidence": "12:46 中轴线上排列",
+   "line": 50,
+   "t": 766.38,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "营造法师",
+   "new": "营造法式",
+   "level": "H",
+   "evidence": "12:46 宋代营造法式",
+   "line": 50,
+   "t": 766.38,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "朝原图",
+   "new": "朝元图",
+   "level": "H",
+   "evidence": "12:46 永乐宫朝元图",
+   "line": 50,
+   "t": 766.38,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "南北双书",
+   "new": "南北双姝",
+   "level": "M",
+   "evidence": "13:03 敦煌并称南北双姝",
+   "line": 51,
+   "t": 783.08,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "广陵王庙",
+   "new": "广仁王庙",
+   "level": "H",
+   "evidence": "13:03 芮城广仁王庙",
+   "line": 51,
+   "t": 783.08,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "永隆宫",
+   "new": "永乐宫",
+   "level": "H",
+   "evidence": "13:03 永乐宫",
+   "line": 51,
+   "t": 783.08,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "广教建筑",
+   "new": "广仁王庙",
+   "level": "L",
+   "evidence": "13:03 存疑，晚唐木构",
+   "line": 51,
+   "t": 783.08,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "普旧寺",
+   "new": "普救寺",
+   "level": "H",
+   "evidence": "13:19 永济普救寺",
+   "line": 52,
+   "t": 799.72,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "金鹰塔",
+   "new": "莺莺塔",
+   "level": "H",
+   "evidence": "13:19 普救寺莺莺塔",
+   "line": 52,
+   "t": 799.72,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "鹳雀楼",
+   "new": "鹳雀楼",
+   "level": "L",
+   "evidence": "13:19 存疑，写法本身正确",
+   "line": 52,
+   "t": 799.72,
+   "valid": false,
+   "reject_reason": "空或未变"
+  }
+ ]
+}

@@ -1,0 +1,162 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "荣国府",
+   "new": "荣国府",
+   "level": "H",
+   "evidence": "01:20 烧录字幕为荣国府，正定景点，与红楼梦影视基地对应",
+   "line": 6,
+   "t": 80.96,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "云南的西山",
+   "new": "云南的西山",
+   "level": "L",
+   "evidence": "01:54 三大悬空寺之一，云南西山悬空寺存疑，暂标L",
+   "line": 8,
+   "t": 114.7,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "当合",
+   "new": "适合",
+   "level": "M",
+   "evidence": "02:48 同音近音，上下文为适合周边朋友",
+   "line": 12,
+   "t": 168.04,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "翻采线笔记",
+   "new": "翻踩线笔记",
+   "level": "H",
+   "evidence": "03:10 踩线为旅游行业术语，采线为同音误写",
+   "line": 13,
+   "t": 190.2,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "首批五a",
+   "new": "首批5A",
+   "level": "M",
+   "evidence": "03:47 五a为5A景区误写",
+   "line": 15,
+   "t": 227.91,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "桥呢意识非凡",
+   "new": "桥呢意思非凡",
+   "level": "M",
+   "evidence": "04:03 意识与意思同音误写",
+   "line": 16,
+   "t": 243.71,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "最高等级师还不错",
+   "new": "最高等级是还不错",
+   "level": "M",
+   "evidence": "05:51 师为是之同音误写",
+   "line": 23,
+   "t": 351.57,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "过璃栈道",
+   "new": "玻璃栈道",
+   "level": "H",
+   "evidence": "07:17 漏字，应为玻璃栈道",
+   "line": 28,
+   "t": 437.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "401天的",
+   "new": "400一天的",
+   "level": "L",
+   "evidence": "08:08 价格表述不通，疑为400一天，标L",
+   "line": 31,
+   "t": 488.69,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "海南有两个五a级",
+   "new": "邯郸有两个5A级",
+   "level": "H",
+   "evidence": "08:21 上下文讲邯郸广府古城与娲皇宫，海南为邯郸同音误写",
+   "line": 32,
+   "t": 501.76,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "想响堂山石窟",
+   "new": "响堂山石窟",
+   "level": "H",
+   "evidence": "09:05 想为衍字，响堂山石窟为邯郸景点",
+   "line": 35,
+   "t": 545.89,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "科户脑袋",
+   "new": "割户脑袋",
+   "level": "L",
+   "evidence": "09:25 语义不通，疑为割脑袋，标L",
+   "line": 36,
+   "t": 565.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "七步沟",
+   "new": "七步沟",
+   "level": "L",
+   "evidence": "09:42 邯郸景区名，存疑",
+   "line": 37,
+   "t": 582.99,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "说我们空地压的",
+   "new": "孙悟空压的",
+   "level": "L",
+   "evidence": "09:42 语义断裂，疑为孙悟空，标L",
+   "line": 37,
+   "t": 582.99,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "东太行",
+   "new": "东太行",
+   "level": "L",
+   "evidence": "10:02 邯郸东太行景区，存疑",
+   "line": 38,
+   "t": 602.1,
+   "valid": false,
+   "reject_reason": "空或未变"
+  }
+ ]
+}

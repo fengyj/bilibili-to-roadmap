@@ -1,0 +1,3 @@
+{"op": "replace-row-span", "line": 1, "t": 0.05, "old": "还缺", "new": "还差", "level": "M", "valid": true, "evidence": "A｜语义不通（A，conf 0.90）", "applied_at": 1, "occurrences": 1}
+{"op": "replace-row-span", "line": 4, "t": 45.48, "old": "成重", "new": "成虫", "level": "H", "valid": true, "evidence": "A｜hardsub@45s「之前虽然也有唐但是没有这么壮观意香格里拉推荐哈巴雪山徒步」", "applied_at": 4, "occurrences": 1}
+{"op": "replace-row-span", "line": 12, "t": 160.1, "old": "慕尼黑", "new": "摸你黑", "level": "H", "valid": true, "evidence": "C｜hardsub@160s「族的节目傣族是泼水佤族是抹锅底灰加那种牛血和泥土混在一起」；全片用法：摸你黑×2 / 慕尼黑×1", "applied_at": 12, "occurrences": 1}

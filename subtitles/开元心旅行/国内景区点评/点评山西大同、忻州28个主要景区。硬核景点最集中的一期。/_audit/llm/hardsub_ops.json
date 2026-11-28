@@ -1,0 +1,24 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 28,
+   "t": 400.04,
+   "old": "石铜",
+   "new": "狮童",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@412s「还有一个狮童塑像直接被断带走」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 29,
+   "t": 417.12,
+   "old": "形成",
+   "new": "行程",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@430s「合理的行程呢」"
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 9,
+   "t": 91.89,
+   "old": "稀罕",
+   "new": "西汉",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@109s「保存也是最完好的一个西汉的墓」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 11,
+   "t": 119.88,
+   "old": "它",
+   "new": "他",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@121s「自古以来他就是个名山大川」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 83,
+   "t": 1195.11,
+   "old": "风中",
+   "new": "峰终",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@1200s「就没有办法达成峰终体验」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 96,
+   "t": 1373.74,
+   "old": "导师",
+   "new": "倒是",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@1374s「山上倒是有几万亩的高山草甸」"
+  }
+ ]
+}

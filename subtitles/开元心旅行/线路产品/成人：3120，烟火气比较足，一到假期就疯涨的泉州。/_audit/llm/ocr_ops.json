@@ -1,0 +1,14 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "吴林",
+   "new": "梧林",
+   "level": "H",
+   "line": 12,
+   "t": 161.6,
+   "evidence": "OCR@160.6s 画面写着「梧林古村落」",
+   "valid": true
+  }
+ ]
+}

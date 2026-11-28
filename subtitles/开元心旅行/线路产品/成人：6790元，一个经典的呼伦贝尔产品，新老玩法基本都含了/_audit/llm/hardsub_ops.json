@@ -1,0 +1,54 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 2,
+   "t": 17.97,
+   "old": "派",
+   "new": "拍",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@32s「需要外拍的那个百个超大景区怎么玩」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 5,
+   "t": 67.65,
+   "old": "爸爸",
+   "new": "叭叭",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@84s「少点我光坐着叭叭的镜头」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 9,
+   "t": 117.35,
+   "old": "的",
+   "new": "得",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@121s「尽量带大家玩得更轻松尽兴」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 36,
+   "t": 526.82,
+   "old": "速才",
+   "new": "素材",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@531s「为了取素材开进沟里了」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 37,
+   "t": 542.04,
+   "old": "携手",
+   "new": "写首",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@554s「文艺点就写首发疯小诗」"
+  }
+ ]
+}

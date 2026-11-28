@@ -1,0 +1,354 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "疯团",
+   "new": "封团",
+   "level": "H",
+   "evidence": "00:00 烧录字幕为20人封团",
+   "line": 1,
+   "t": 0.21,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "晚上黑的洞",
+   "new": "晚上嗨得动",
+   "level": "H",
+   "evidence": "00:00 烧录字幕为晚上嗨得动",
+   "line": 1,
+   "t": 0.21,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "个县",
+   "new": "个线",
+   "level": "H",
+   "evidence": "00:14 指线路，烧录字幕为这个线",
+   "line": 2,
+   "t": 14.53,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "每人酒店",
+   "new": "美仑酒店",
+   "level": "H",
+   "evidence": "00:29 烧录字幕为郑州会展中心美仑酒店",
+   "line": 3,
+   "t": 29.39,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四转",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "00:29 酒店星级钻级，烧录字幕为四钻",
+   "line": 3,
+   "t": 29.39,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "你要行成吧",
+   "new": "你要行程吧",
+   "level": "M",
+   "evidence": "01:13 疑为行程，烧录字幕无此句",
+   "line": 6,
+   "t": 73.74,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "贾湖古笛",
+   "new": "贾湖骨笛",
+   "level": "H",
+   "evidence": "01:13 标准写法为贾湖骨笛",
+   "line": 6,
+   "t": 73.74,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "富好萧尊",
+   "new": "妇好鸮尊",
+   "level": "H",
+   "evidence": "01:30 殷墟妇好墓出土鸮尊",
+   "line": 7,
+   "t": 90.12,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "殷戌",
+   "new": "殷墟",
+   "level": "H",
+   "evidence": "01:30 烧录字幕为殷墟妇好墓",
+   "line": 7,
+   "t": 90.12,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "精简年",
+   "new": "金简",
+   "level": "H",
+   "evidence": "01:30 武则天除罪金简",
+   "line": 7,
+   "t": 90.12,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "鹤方湖",
+   "new": "莲鹤方壶",
+   "level": "H",
+   "evidence": "01:30 烧录字幕为莲鹤方壶",
+   "line": 7,
+   "t": 90.12,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "沈博",
+   "new": "省博",
+   "level": "H",
+   "evidence": "01:30 河南省博，烧录字幕为省博",
+   "line": 7,
+   "t": 90.12,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "沈博",
+   "new": "省博",
+   "level": "H",
+   "evidence": "01:47 河南省博",
+   "line": 8,
+   "t": 107.52,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "云岗",
+   "new": "云冈",
+   "level": "H",
+   "evidence": "02:03 大同云冈石窟标准写法",
+   "line": 9,
+   "t": 123.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "石头像",
+   "new": "石造像",
+   "level": "H",
+   "evidence": "02:03 烧录字幕为石造像数量最多",
+   "line": 9,
+   "t": 123.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "碑刻奇迹",
+   "new": "碑刻题记",
+   "level": "H",
+   "evidence": "02:03 烧录字幕为碑刻题记",
+   "line": 9,
+   "t": 123.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "如舍那大佛",
+   "new": "卢舍那大佛",
+   "level": "H",
+   "evidence": "02:21 龙门石窟卢舍那大佛",
+   "line": 10,
+   "t": 141.96,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "万看石壁",
+   "new": "万龛石壁",
+   "level": "M",
+   "evidence": "02:40 官方宣传语，疑为万龛石壁",
+   "line": 11,
+   "t": 160.46,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "登峰遗舍",
+   "new": "登封颐舍",
+   "level": "H",
+   "evidence": "03:03 登封颐舍酒店，烧录字幕为登封颐舍",
+   "line": 13,
+   "t": 183.72,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "洛阳只贵",
+   "new": "洛阳纸贵",
+   "level": "M",
+   "evidence": "03:03 谐音梗，疑为洛阳纸贵",
+   "line": 13,
+   "t": 183.72,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "第一名岔",
+   "new": "第一名刹",
+   "level": "H",
+   "evidence": "03:18 天下第一名刹少林寺",
+   "line": 14,
+   "t": 198.85,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "篱笆",
+   "new": "泥巴",
+   "level": "H",
+   "evidence": "04:04 下文为泥巴制作砚台",
+   "line": 17,
+   "t": 244.95,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "陈丽燕",
+   "new": "澄泥砚",
+   "level": "H",
+   "evidence": "04:04 四大名砚之一澄泥砚",
+   "line": 17,
+   "t": 244.95,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "邓泥雁",
+   "new": "澄泥砚",
+   "level": "H",
+   "evidence": "04:21 更专业说法为澄泥砚",
+   "line": 18,
+   "t": 261.71,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "陈丽艳",
+   "new": "澄泥砚",
+   "level": "H",
+   "evidence": "04:21 澄泥砚",
+   "line": 18,
+   "t": 261.71,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "南果头",
+   "new": "南裹头",
+   "level": "M",
+   "evidence": "04:36 黄河边开放式广场，疑为南裹头",
+   "line": 20,
+   "t": 276.99,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "陈林燕",
+   "new": "澄泥砚",
+   "level": "H",
+   "evidence": "04:36 澄泥砚非遗展馆",
+   "line": 20,
+   "t": 276.99,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "陈丽燕",
+   "new": "澄泥砚",
+   "level": "H",
+   "evidence": "04:36 澄泥砚前世今生",
+   "line": 20,
+   "t": 276.99,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "飞机老师",
+   "new": "非遗老师",
+   "level": "H",
+   "evidence": "05:27 上下文为非遗老师打磨",
+   "line": 23,
+   "t": 327.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "捡陋",
+   "new": "捡漏",
+   "level": "H",
+   "evidence": "05:27 看日落捡漏",
+   "line": 23,
+   "t": 327.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "枪条",
+   "new": "枪挑",
+   "level": "M",
+   "evidence": "05:41 岳飞枪挑小梁王演出",
+   "line": 24,
+   "t": 341.7,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "送服",
+   "new": "宋服",
+   "level": "H",
+   "evidence": "05:57 宋文化主题公园穿宋服",
+   "line": 25,
+   "t": 357.07,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "送服馆",
+   "new": "宋服馆",
+   "level": "H",
+   "evidence": "05:57 宋服馆",
+   "line": 25,
+   "t": 357.07,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "陈年宴",
+   "new": "澄泥砚",
+   "level": "H",
+   "evidence": "07:31 澄泥砚制作体验",
+   "line": 31,
+   "t": 451.47,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "风险",
+   "new": "自理",
+   "level": "M",
+   "evidence": "07:31 晚餐自理，疑为听错",
+   "line": 31,
+   "t": 451.47,
+   "valid": true
+  }
+ ]
+}

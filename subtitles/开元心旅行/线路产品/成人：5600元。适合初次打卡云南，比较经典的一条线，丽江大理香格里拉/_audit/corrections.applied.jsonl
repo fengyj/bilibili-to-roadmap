@@ -1,0 +1,2 @@
+{"op": "replace-row-span", "line": 9, "t": 122.55, "old": "他", "new": "它", "level": "H", "valid": true, "evidence": "hardsub@129s「不过它们这个雨主要是阵雨」", "applied_at": 9, "occurrences": 1}
+{"op": "replace-row-span", "line": 10, "t": 140.47, "old": "合作", "new": "和做", "level": "H", "valid": true, "evidence": "hardsub@153s「就会和做鲜花饼的顺序对调一下」", "applied_at": 10, "occurrences": 1}

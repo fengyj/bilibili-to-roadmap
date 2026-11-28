@@ -1,0 +1,162 @@
+{
+  "bvid": "BV18CgSzYEEF",
+  "url": "https://www.bilibili.com/video/BV18CgSzYEEF",
+  "title": "成人：4580至5640元不等，九寨沟线3个版本对比",
+  "uploader": "开元心旅行",
+  "uploader_id": "570095551",
+  "collection": "线路产品",
+  "part": null,
+  "duration_s": 741.993,
+  "upload_date": "20250701",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-11-26T16:08:52+00:00",
+  "degraded": [
+    "hardsub-bad-ocr"
+  ],
+  "video_height_limit": 720,
+  "video_role": "720p：烧录字幕 OCR + 截图检测（同一份，复用）",
+  "subtitle_source": "asr-paraformer",
+  "asr_engines": [
+    "paraformer"
+  ],
+  "asr_model": null,
+  "hotwords": [
+    "九寨沟",
+    "黄龙",
+    "四姑娘山",
+    "川西环线",
+    "川西旅游",
+    "成都",
+    "大熊猫",
+    "开元心旅行",
+    "线路产品",
+    "哔须有此行",
+    "观光车",
+    "摆渡车",
+    "包车",
+    "旺季",
+    "淡季",
+    "五花海",
+    "诺日朗瀑布",
+    "长海",
+    "珍珠滩",
+    "镜海",
+    "树正群海",
+    "熊猫海",
+    "箭竹海",
+    "犀牛海",
+    "火花海",
+    "芦苇海",
+    "盆景滩",
+    "诺日朗",
+    "日则沟",
+    "则查洼沟",
+    "树正沟",
+    "扎如寺",
+    "黄龙寺",
+    "五彩池",
+    "争艳池",
+    "迎宾池",
+    "雪宝顶",
+    "松潘",
+    "川主寺",
+    "映秀",
+    "卧龙",
+    "巴朗山",
+    "猫鼻梁",
+    "长坪沟",
+    "双桥沟",
+    "海子沟",
+    "日隆镇",
+    "都江堰",
+    "汶川",
+    "茂县",
+    "叠溪海子",
+    "岷江",
+    "岷山"
+  ],
+  "hotwords_source": "llm:title+desc+tags",
+  "media_files": [
+    "video-hs.mp4",
+    "audio.m4a"
+  ],
+  "ocr_frames_with_text": 0,
+  "segment_count": 50,
+  "files": [
+    "_audit/evidence.md",
+    "_audit/hardsub.jsonl",
+    "_audit/hardsub.srt",
+    "_audit/hardsub_samples.jsonl",
+    "_audit/hotwords.txt",
+    "_audit/num_norm.jsonl",
+    "metadata.json",
+    "成人：4580至5640元不等，九寨沟线3个版本对比.jsonl",
+    "成人：4580至5640元不等，九寨沟线3个版本对比.srt"
+  ],
+  "hardsub": {
+    "blocks": 104,
+    "coverage": 0.641,
+    "strip": [
+      0.66,
+      0.995
+    ],
+    "watermark_char": null,
+    "step": 0.7,
+    "upscale": 1.0,
+    "min_votes": 1,
+    "min_span": 0.4,
+    "mask_diff": 0.02,
+    "recapture": true,
+    "lines": [
+      {
+        "y0": 0.591,
+        "y1": 0.834,
+        "votes": 8,
+        "cy": 0.712
+      },
+      {
+        "y0": 0.91,
+        "y1": 1.0,
+        "votes": 4,
+        "cy": 0.962
+      }
+    ],
+    "refine": true,
+    "layout_check": 20,
+    "rows": 50,
+    "rows_with_evidence": 23,
+    "hit_rate": 0.46,
+    "gap_rows": 13,
+    "weak_rows": 14,
+    "covered": 37,
+    "replace": 0,
+    "review": 27,
+    "keep": 23,
+    "sim_median": 0.368,
+    "cue_match_median": 0.448,
+    "verdict": "bad-ocr"
+  },
+  "llm_usage": {
+    "hotwords": {
+      "calls": 1,
+      "prompt_tokens": 472,
+      "completion_tokens": 270,
+      "total_tokens": 742,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 1,
+      "prompt_tokens": 472,
+      "completion_tokens": 270,
+      "total_tokens": 742,
+      "cost": 0.0
+    }
+  }
+}

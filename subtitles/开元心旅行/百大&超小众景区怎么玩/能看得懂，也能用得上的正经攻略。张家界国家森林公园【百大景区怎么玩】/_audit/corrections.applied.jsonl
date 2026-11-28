@@ -1,0 +1,15 @@
+{"op": "replace-row-span", "line": 8, "t": 32.37, "old": "据体", "new": "具体", "level": "H", "valid": true, "evidence": "C｜hardsub@32s「能错峰的冷门景点哎小心小心这些会在视频里面具体介绍好玩吗」", "applied_at": 8, "occurrences": 1}
+{"op": "replace-row-span", "line": 27, "t": 168.74, "old": "玉比峰", "new": "御笔峰", "level": "H", "valid": true, "evidence": "C｜hardsub@168s「笔峰从贺龙公园景交停靠站走过来时长3分钟它是看细细的峰林」；全片用法：御笔峰×7 / 玉比峰×1", "applied_at": 27, "occurrences": 1}
+{"op": "replace-row-span", "line": 111, "t": 740.63, "old": "台藓", "new": "苔藓", "level": "H", "valid": true, "evidence": "C｜hardsub@740s「果从这里下山全程大概要走42公里而且上面苔藓很多有一点滑」", "applied_at": 111, "occurrences": 1}
+{"op": "replace-row-span", "line": 112, "t": 746.33, "old": "天子御比峰", "new": "天子御笔峰", "level": "H", "valid": true, "evidence": "C｜hardsub@746s「有一点滑这里推荐天子御笔峰和建议再加上空中田园」", "applied_at": 112, "occurrences": 1}
+{"op": "replace-row-span", "line": 112, "t": 746.33, "old": "天水山花", "new": "天女散花", "level": "H", "valid": true, "evidence": "C｜全片用法：天女散花×6 / 天水山花×1", "applied_at": 112, "occurrences": 1}
+{"op": "replace-row-span", "line": 119, "t": 793.88, "old": "金边西市", "new": "金鞭溪是", "level": "H", "valid": true, "evidence": "C｜hardsub@793s「主要看峰林金鞭溪是峡谷残林继续这把要换一个山头到杨家界了」", "applied_at": 119, "occurrences": 1}
+{"op": "replace-row-span", "line": 112, "t": 746.33, "old": "必达卡点", "new": "必打卡点", "level": "M", "valid": true, "evidence": "A｜语义不通（A，conf 0.90）", "applied_at": 112, "occurrences": 1}
+{"op": "replace-row-span", "line": 132, "t": 915.28, "old": "窝囊飞们", "new": "窝囊废们", "level": "H", "valid": true, "evidence": "C｜hardsub@915s「果走全程杨家界就成了整个森林公园里面最费腿的适合带仇人去」", "applied_at": 132, "occurrences": 1}
+{"op": "replace-row-span", "line": 222, "t": 1504.17, "old": "都们", "new": "我们", "level": "H", "valid": true, "evidence": "D｜hardsub@1504s「统计的天子山索道其实也是一个大堵点又是阿哥阿妹在那蹦唱的」；全片用法：我们×45 / 都们×1", "applied_at": 222, "occurrences": 1}
+{"op": "replace-row-span", "line": 226, "t": 1528.45, "old": "警交车", "new": "景交车", "level": "H", "valid": true, "evidence": "C｜全片用法：景交车×12 / 警交车×1", "applied_at": 226, "occurrences": 1}
+{"op": "replace-row-span", "line": 233, "t": 1565.98, "old": "景郊", "new": "景交", "level": "H", "valid": true, "evidence": "C｜全片用法：景交×22 / 景郊×1", "applied_at": 233, "occurrences": 1}
+{"op": "replace-row-span", "line": 245, "t": 1655.21, "old": "凑候", "new": "凑合", "level": "M", "valid": true, "evidence": "A｜语义不通（A，conf 0.90）", "applied_at": 245, "occurrences": 1}
+{"op": "replace-row-span", "line": 255, "t": 1732.65, "old": "错风", "new": "错峰", "level": "H", "valid": true, "evidence": "A｜全片用法：错峰×5 / 错风×1", "applied_at": 255, "occurrences": 1}
+{"op": "replace-row-span", "line": 262, "t": 1785.0, "old": "宾马", "new": "宾馆", "level": "H", "valid": true, "evidence": "A｜hardsub@1785s「看到不少老房子的空架子就是这个山上这个宾馆太多了」", "applied_at": 262, "occurrences": 1}
+{"op": "replace-row-span", "line": 132, "t": 915.28, "old": "主果走全程", "new": "如果走全程", "level": "H", "valid": true, "evidence": "A｜hardsub@915s「果走全程杨家界就成了整个森林公园里面最费腿的适合带仇人去」", "applied_at": 132, "occurrences": 1}

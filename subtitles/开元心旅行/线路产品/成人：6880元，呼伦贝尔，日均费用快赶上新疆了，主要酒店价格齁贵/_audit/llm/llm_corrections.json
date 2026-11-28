@@ -1,0 +1,496 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "满烧名成人峰团成价",
+   "new": "满2名成人封团",
+   "level": "H",
+   "evidence": "00:00 烧录字幕为满2名成人封团，成价应为团价",
+   "line": 1,
+   "t": 0.09,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "湘菜",
+   "new": "香菜",
+   "level": "H",
+   "evidence": "00:13 烧录字幕为香菜，指UP主同行者",
+   "line": 2,
+   "t": 13.45,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "暗示回来",
+   "new": "按时回来",
+   "level": "H",
+   "evidence": "00:28 烧录字幕为按时回来",
+   "line": 3,
+   "t": 28.31,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "自转",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "00:57 烧录字幕为四钻，指酒店钻级",
+   "line": 5,
+   "t": 57.89,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "德意酒店",
+   "new": "德薏酒店",
+   "level": "M",
+   "evidence": "00:57 烧录字幕为呼伦贝尔德薏酒店",
+   "line": 5,
+   "t": 57.89,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "维房",
+   "new": "没房",
+   "level": "H",
+   "evidence": "01:10 烧录字幕为如果订的酒店没房",
+   "line": 6,
+   "t": 70.59,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "同级杯酒店",
+   "new": "同级别酒店",
+   "level": "H",
+   "evidence": "01:10 烧录字幕为同级别酒店",
+   "line": 6,
+   "t": 70.59,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "下车奶",
+   "new": "下马奶",
+   "level": "M",
+   "evidence": "01:10 蒙古族献哈达敬下马酒，此处酒换奶",
+   "line": 6,
+   "t": 70.59,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "蒙古包茶",
+   "new": "蒙古锅茶",
+   "level": "H",
+   "evidence": "01:26 烧录字幕为蒙古锅茶",
+   "line": 7,
+   "t": 86.15,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "巴呼蒙古部落",
+   "new": "巴尔虎蒙古部落",
+   "level": "H",
+   "evidence": "01:57 标准写法为巴尔虎蒙古部落",
+   "line": 9,
+   "t": 117.67,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "马支舞",
+   "new": "马之舞",
+   "level": "H",
+   "evidence": "01:57 烧录字幕为马之舞表演",
+   "line": 9,
+   "t": 117.67,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "满洲你",
+   "new": "满洲里",
+   "level": "H",
+   "evidence": "02:28 口岸城市满洲里",
+   "line": 11,
+   "t": 148.52,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "满足你",
+   "new": "满洲里",
+   "level": "H",
+   "evidence": "02:28 同上，满洲里靠近俄罗斯",
+   "line": 11,
+   "t": 148.52,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "新城四段",
+   "new": "新城四钻",
+   "level": "M",
+   "evidence": "02:43 指酒店钻级，四钻",
+   "line": 12,
+   "t": 163.11,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "来都来得及",
+   "new": "来都来了型",
+   "level": "M",
+   "evidence": "02:43 烧录字幕为属于来都来的型",
+   "line": 12,
+   "t": 163.11,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "最晚住蒙古包",
+   "new": "这晚住蒙古包",
+   "level": "H",
+   "evidence": "03:04 烧录字幕为这晚住",
+   "line": 13,
+   "t": 184.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "人身厚度",
+   "new": "人生厚度",
+   "level": "M",
+   "evidence": "03:31 增加人生厚度",
+   "line": 15,
+   "t": 211.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "参标150元",
+   "new": "餐标150元",
+   "level": "H",
+   "evidence": "04:15 烧录字幕为餐标150元",
+   "line": 18,
+   "t": 255.18,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "卡线",
+   "new": "卡线",
+   "level": "L",
+   "evidence": "04:45 卡线为边防公路俗称，存疑",
+   "line": 20,
+   "t": 285.96,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "借待中心",
+   "new": "接待中心",
+   "level": "H",
+   "evidence": "05:01 走到接待中心",
+   "line": 21,
+   "t": 301.12,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "花草体验",
+   "new": "滑草体验",
+   "level": "H",
+   "evidence": "05:15 滑草体验，风从耳旁呼啸而过",
+   "line": 22,
+   "t": 315.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "卡县",
+   "new": "卡线",
+   "level": "H",
+   "evidence": "05:30 走卡线的七卡八卡九卡",
+   "line": 23,
+   "t": 330.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "非法越江馄断他乡",
+   "new": "非法越江魂断他乡",
+   "level": "M",
+   "evidence": "05:30 边境铁丝网标语，疑为魂断他乡",
+   "line": 23,
+   "t": 330.14,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "穆克勒",
+   "new": "木刻楞",
+   "level": "H",
+   "evidence": "05:51 俄式木刻楞建筑",
+   "line": 24,
+   "t": 351.56,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "穆克勒",
+   "new": "木刻楞",
+   "level": "H",
+   "evidence": "06:05 同上",
+   "line": 25,
+   "t": 365.9,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "周围八士七",
+   "new": "周围八十起",
+   "level": "L",
+   "evidence": "06:05 疑为价格八十起，拿不准",
+   "line": 25,
+   "t": 365.9,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "江山三转",
+   "new": "江山三段",
+   "level": "L",
+   "evidence": "06:05 疑为酒店名或钻级，拿不准",
+   "line": 25,
+   "t": 365.9,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三段1000多",
+   "new": "三钻1000多",
+   "level": "M",
+   "evidence": "06:05 指酒店钻级",
+   "line": 25,
+   "t": 365.9,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "根白公路",
+   "new": "根白公路",
+   "level": "L",
+   "evidence": "06:34 根河到白鹿岛公路，存疑",
+   "line": 27,
+   "t": 394.79,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "根合",
+   "new": "根河",
+   "level": "H",
+   "evidence": "06:34 从根河到白鹿岛",
+   "line": 27,
+   "t": 394.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "鄂伦克族",
+   "new": "鄂温克族",
+   "level": "H",
+   "evidence": "06:34 大兴安岭饲养驯鹿的鄂温克族",
+   "line": 27,
+   "t": 394.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "奥伦布亚酒店",
+   "new": "敖鲁古雅酒店",
+   "level": "M",
+   "evidence": "06:50 根河敖鲁古雅，酒店名疑为敖鲁古雅",
+   "line": 28,
+   "t": 410.25,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "仙成四转",
+   "new": "新城四钻",
+   "level": "M",
+   "evidence": "06:50 指酒店钻级四钻",
+   "line": 28,
+   "t": 410.25,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "市转",
+   "new": "四钻",
+   "level": "M",
+   "evidence": "06:50 唯一一家四钻",
+   "line": 28,
+   "t": 410.25,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "额尔纳湿地公园",
+   "new": "额尔古纳湿地公园",
+   "level": "H",
+   "evidence": "07:03 额尔古纳湿地公园",
+   "line": 29,
+   "t": 423.99,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "额谷国家湿地公园",
+   "new": "额尔古纳国家湿地公园",
+   "level": "H",
+   "evidence": "07:18 带国家的额尔古纳国家湿地公园",
+   "line": 30,
+   "t": 438.91,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "中餐餐不我们",
+   "new": "中餐不含我们",
+   "level": "H",
+   "evidence": "07:18 中餐不含，带大家自由逛吃",
+   "line": 30,
+   "t": 438.91,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "摩尔尔纳纳市区",
+   "new": "额尔古纳市区",
+   "level": "H",
+   "evidence": "07:18 额尔古纳市区自由逛吃",
+   "line": 30,
+   "t": 438.91,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "七层飞猪",
+   "new": "携程飞猪",
+   "level": "H",
+   "evidence": "07:40 携程飞猪平台",
+   "line": 31,
+   "t": 460.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "评台费",
+   "new": "平台费",
+   "level": "H",
+   "evidence": "07:40 平台费太高",
+   "line": 31,
+   "t": 460.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五爱莫尔格勒河",
+   "new": "5A莫尔格勒河",
+   "level": "H",
+   "evidence": "07:54 景区升5A",
+   "line": 32,
+   "t": 474.03,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "上位五爱",
+   "new": "上位5A",
+   "level": "H",
+   "evidence": "08:10 景区升5A",
+   "line": 33,
+   "t": 490.24,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "没具出个结果",
+   "new": "没给出个结果",
+   "level": "H",
+   "evidence": "08:24 没给出结果",
+   "line": 34,
+   "t": 504.24,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "赛团日",
+   "new": "散团日",
+   "level": "H",
+   "evidence": "08:37 第七天散团日",
+   "line": 35,
+   "t": 517.66,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "标准稀碎",
+   "new": "标准稀碎",
+   "level": "L",
+   "evidence": "08:37 口语，存疑",
+   "line": 35,
+   "t": 517.66,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "设为住三段",
+   "new": "室韦住三钻",
+   "level": "M",
+   "evidence": "08:37 室韦住三钻木刻楞",
+   "line": 35,
+   "t": 517.66,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "疯团",
+   "new": "封团",
+   "level": "H",
+   "evidence": "08:52 满12名成人封团",
+   "line": 36,
+   "t": 532.16,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "六八八零娃",
+   "new": "六八八零娃",
+   "level": "L",
+   "evidence": "08:52 儿童费用，存疑",
+   "line": 36,
+   "t": 532.16,
+   "valid": false,
+   "reject_reason": "空或未变"
+  }
+ ]
+}

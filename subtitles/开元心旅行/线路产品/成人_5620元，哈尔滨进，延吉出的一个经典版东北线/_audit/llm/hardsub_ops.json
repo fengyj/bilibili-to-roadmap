@@ -1,0 +1,14 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 20,
+   "t": 293.28,
+   "old": "应何",
+   "new": "硬核",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@308s「确实有硬核之处」"
+  }
+ ]
+}

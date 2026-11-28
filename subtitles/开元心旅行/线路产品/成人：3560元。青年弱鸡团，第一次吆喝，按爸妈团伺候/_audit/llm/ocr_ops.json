@@ -1,0 +1,14 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "军锅锅",
+   "new": "菌锅锅",
+   "level": "H",
+   "line": 23,
+   "t": 322.03,
+   "evidence": "OCR@326.0s 画面写着「膳菌锅锅 | 菌锅锅」",
+   "valid": true
+  }
+ ]
+}

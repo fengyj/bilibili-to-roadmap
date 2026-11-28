@@ -1,0 +1,12 @@
+{"op": "replace-row-span", "line": 4, "t": 43.62, "old": "香菜", "new": "向导", "level": "M", "valid": true, "evidence": "A｜语义不通（A，conf 0.95）", "applied_at": 4, "occurrences": 1}
+{"op": "replace-row-span", "line": 11, "t": 147.88, "old": "装向两车道", "new": "双向两车道", "level": "M", "valid": true, "evidence": "A｜语义不通（A，conf 0.90）", "applied_at": 11, "occurrences": 1}
+{"op": "replace-row-span", "line": 16, "t": 224.32, "old": "丰田游人", "new": "丰俭由人", "level": "M", "valid": true, "evidence": "A｜语义不通（A，conf 0.90）", "applied_at": 16, "occurrences": 1}
+{"op": "replace-row-span", "line": 19, "t": 270.94, "old": "一剪一麻袋", "new": "一捡一麻袋", "level": "M", "valid": true, "evidence": "A｜语义不通（A，conf 0.90）", "applied_at": 19, "occurrences": 1}
+{"op": "replace-row-span", "line": 23, "t": 320.16, "old": "可可托海也确实激烈", "new": "可可托海也确实鸡肋", "level": "H", "valid": true, "evidence": "A｜hardsub@320s「海也确实鸡肋不过秋景是比较不错的这里还有一个国家矿山公园」", "applied_at": 23, "occurrences": 1}
+{"op": "replace-row-span", "line": 28, "t": 392.53, "old": "九木来口岸", "new": "吉木乃口岸", "level": "H", "valid": true, "evidence": "C｜hardsub@392s「克斯交河那拉提艾丁湖从大的颜值上来说肯定是不如伊犁的草原」", "applied_at": 28, "occurrences": 1}
+{"op": "replace-row-span", "line": 27, "t": 378.33, "old": "九木莱草原石城", "new": "吉木乃草原石城", "level": "H", "valid": true, "evidence": "C｜hardsub@378s「森林弄一个石头换换回味也不错里面有大量的奇奇怪怪的大石头」", "applied_at": 27, "occurrences": 1}
+{"op": "replace-row-span", "line": 40, "t": 580.6, "old": "蛟河", "new": "交河", "level": "H", "valid": true, "evidence": "C｜hardsub@580s「鄯善县库木塔格的沙山特别震撼垂直的高度很高有很多玩越野的」；全片用法：交河×8 / 蛟河×1", "applied_at": 40, "occurrences": 1}
+{"op": "replace-row-span", "line": 40, "t": 580.6, "old": "高仓", "new": "高昌", "level": "H", "valid": true, "evidence": "C｜hardsub@580s「鄯善县库木塔格的沙山特别震撼垂直的高度很高有很多玩越野的」；全片用法：高昌×4 / 高仓×1", "applied_at": 40, "occurrences": 1}
+{"op": "replace-row-span", "line": 41, "t": 595.56, "old": "巫山公路", "new": "伴山公路", "level": "H", "valid": true, "evidence": "C｜hardsub@595s「评X丁湖库示塔格沙漠吐峪沟然后次日再走伴山公路到奇台县去」；全片用法：伴山公路×2 / 巫山公路×1", "applied_at": 41, "occurrences": 1}
+{"op": "replace-row-span", "line": 46, "t": 672.74, "old": "别人的市区", "new": "别人的四驱", "level": "H", "valid": true, "evidence": "A｜hardsub@672s「四驱现在里面有两个住的地方一个叫火星基地还有个叫火星驿站」", "applied_at": 46, "occurrences": 1}
+{"op": "replace-row-span", "line": 50, "t": 736.01, "old": "古尔班托古特沙漠", "new": "古尔班通古特沙漠", "level": "H", "valid": true, "evidence": "C｜hardsub@736s「以后转到很小众的油画塔城昭苏吐峪沟库尔德宁喀拉峻玉湖夏塔」", "applied_at": 50, "occurrences": 1}

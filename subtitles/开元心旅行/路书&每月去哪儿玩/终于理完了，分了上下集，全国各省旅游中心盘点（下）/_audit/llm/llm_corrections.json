@@ -1,0 +1,415 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "五碍",
+   "new": "5A",
+   "level": "H",
+   "evidence": "00:43 上下文讲景区等级，后文'无碍'同",
+   "line": 4,
+   "t": 43.44,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "无碍",
+   "new": "5A",
+   "level": "H",
+   "evidence": "00:43 哈尔滨唯一5A是太阳岛",
+   "line": 4,
+   "t": 43.44,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五爱",
+   "new": "5A",
+   "level": "H",
+   "evidence": "00:43 国家首批5A",
+   "line": 4,
+   "t": 43.44,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "雪迹",
+   "new": "雪质",
+   "level": "H",
+   "evidence": "01:15 后文'又白又厚粘性高'指雪质",
+   "line": 6,
+   "t": 75.7,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "全达小集团",
+   "new": "拳打脚踢团",
+   "level": "M",
+   "evidence": "01:31 烧录字幕作'拳打脚踢团'",
+   "line": 7,
+   "t": 91.94,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "焚雪",
+   "new": "粉雪",
+   "level": "H",
+   "evidence": "02:16 粉雪基地为滑雪术语",
+   "line": 10,
+   "t": 136.06,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "沈阳加大年",
+   "new": "沈阳加大连",
+   "level": "H",
+   "evidence": "03:15 辽宁旅游中心应为沈阳+大连",
+   "line": 14,
+   "t": 195.68,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "铁路成立馆",
+   "new": "铁路陈列馆",
+   "level": "M",
+   "evidence": "03:38 沈阳铁路陈列馆",
+   "line": 16,
+   "t": 218.23,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "承德秦皇岛县",
+   "new": "承德秦皇岛",
+   "level": "H",
+   "evidence": "03:53 '县'为多字",
+   "line": 17,
+   "t": 233.43,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "清溪陵",
+   "new": "清西陵",
+   "level": "H",
+   "evidence": "04:26 保定清西陵",
+   "line": 19,
+   "t": 266.02,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "绝地中心",
+   "new": "旅游中心",
+   "level": "H",
+   "evidence": "04:59 上下文均为旅游中心",
+   "line": 21,
+   "t": 299.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "陕栗博",
+   "new": "陕历博",
+   "level": "H",
+   "evidence": "04:59 陕西历史博物馆简称",
+   "line": 21,
+   "t": 299.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "石全烂丛",
+   "new": "石峁遗址",
+   "level": "L",
+   "evidence": "04:59 疑为其他遗址名，拿不准",
+   "line": 21,
+   "t": 299.26,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "神武县",
+   "new": "神武线",
+   "level": "M",
+   "evidence": "05:28 指神农架+武当线路",
+   "line": 23,
+   "t": 328.4,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "神龙架",
+   "new": "神农架",
+   "level": "H",
+   "evidence": "05:28 标准写法神农架",
+   "line": 23,
+   "t": 328.4,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "云龙地凤",
+   "new": "云龙地缝",
+   "level": "H",
+   "evidence": "05:43 恩施大峡谷云龙地缝",
+   "line": 24,
+   "t": 343.38,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "桑疤",
+   "new": "伤疤",
+   "level": "H",
+   "evidence": "05:43 地球最美伤疤",
+   "line": 24,
+   "t": 343.38,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "平山",
+   "new": "坪山",
+   "level": "M",
+   "evidence": "05:43 恩施坪山",
+   "line": 24,
+   "t": 343.38,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "特龙洞",
+   "new": "腾龙洞",
+   "level": "H",
+   "evidence": "05:59 利川腾龙洞",
+   "line": 25,
+   "t": 359.2,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "古剑群",
+   "new": "古建群",
+   "level": "H",
+   "evidence": "06:15 武当古建筑群",
+   "line": 26,
+   "t": 375.63,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "干动过",
+   "new": "干得过",
+   "level": "M",
+   "evidence": "06:15 语义应为比得过",
+   "line": 26,
+   "t": 375.63,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "坑亡",
+   "new": "坑王",
+   "level": "M",
+   "evidence": "06:30 坑王指最坑",
+   "line": 27,
+   "t": 390.75,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "阿摩",
+   "new": "阿嬷",
+   "level": "M",
+   "evidence": "06:38 《给阿嬷的情书》",
+   "line": 28,
+   "t": 398.81,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "泥江",
+   "new": "漓江",
+   "level": "H",
+   "evidence": "07:18 桂林漓江",
+   "line": 31,
+   "t": 438.49,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "龙基梯田",
+   "new": "龙脊梯田",
+   "level": "H",
+   "evidence": "07:18 桂林龙脊梯田",
+   "line": 31,
+   "t": 438.49,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "倒浪版",
+   "new": "倒影版",
+   "level": "M",
+   "evidence": "07:18 与镜面版对应",
+   "line": 31,
+   "t": 438.49,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "吃蛙乱叫",
+   "new": "呲哇乱叫",
+   "level": "M",
+   "evidence": "07:18 口语呲哇乱叫",
+   "line": 31,
+   "t": 438.49,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "潍洲岛",
+   "new": "涠洲岛",
+   "level": "H",
+   "evidence": "07:34 北海涠洲岛",
+   "line": 32,
+   "t": 454.37,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "干饭津布是经",
+   "new": "干饭鲸布氏鲸",
+   "level": "L",
+   "evidence": "07:34 疑为布氏鲸捕食场，拿不准",
+   "line": 32,
+   "t": 454.37,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "白头夜猴",
+   "new": "白头叶猴",
+   "level": "H",
+   "evidence": "07:49 崇左白头叶猴",
+   "line": 33,
+   "t": 469.39,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "灵芝",
+   "new": "林芝",
+   "level": "H",
+   "evidence": "08:04 西藏林芝",
+   "line": 34,
+   "t": 484.16,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "泽蚌寺",
+   "new": "哲蚌寺",
+   "level": "M",
+   "evidence": "08:19 拉萨哲蚌寺",
+   "line": 35,
+   "t": 499.92,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "八阔街",
+   "new": "八廓街",
+   "level": "H",
+   "evidence": "08:19 拉萨八廓街",
+   "line": 35,
+   "t": 499.92,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "八坡街",
+   "new": "八廓街",
+   "level": "H",
+   "evidence": "08:19 同上",
+   "line": 35,
+   "t": 499.92,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "拉根拉山口",
+   "new": "那根拉山口",
+   "level": "H",
+   "evidence": "08:50 纳木错那根拉山口",
+   "line": 37,
+   "t": 530.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "汪和桃",
+   "new": "光核桃",
+   "level": "M",
+   "evidence": "09:10 林芝野生桃花学名光核桃",
+   "line": 39,
+   "t": 550.56,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "港仁波齐",
+   "new": "冈仁波齐",
+   "level": "H",
+   "evidence": "09:26 阿里冈仁波齐",
+   "line": 40,
+   "t": 566.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "说州",
+   "new": "苏州",
+   "level": "H",
+   "evidence": "09:44 上下文为苏州",
+   "line": 41,
+   "t": 584.08,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "蒋师故居",
+   "new": "蒋氏故居",
+   "level": "H",
+   "evidence": "09:58 宁波奉化蒋氏故居",
+   "line": 42,
+   "t": 598.24,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "雪州山藤头",
+   "new": "雪窦山滕头",
+   "level": "M",
+   "evidence": "09:58 宁波雪窦山、滕头村",
+   "line": 42,
+   "t": 598.24,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "松南山",
+   "new": "松兰山",
+   "level": "M",
+   "evidence": "09:58 象山松兰山海水浴场",
+   "line": 42,
+   "t": 598.24,
+   "valid": true
+  }
+ ]
+}

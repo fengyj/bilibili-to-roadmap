@@ -1,0 +1,74 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 1,
+   "t": 0.13,
+   "old": "腰和",
+   "new": "吆喝",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@9s「最近吆喝产品的有点多」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 14,
+   "t": 202.59,
+   "old": "在",
+   "new": "再",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@203s「天上再飘点雪」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 33,
+   "t": 520.16,
+   "old": "的",
+   "new": "得",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@526s「我听得很认真啊」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 35,
+   "t": 560.13,
+   "old": "他",
+   "new": "它",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@568s「我暂时还没有找到能和它相提并论的」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 37,
+   "t": 592.96,
+   "old": "它",
+   "new": "他",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@599s「当时这个基本上他就是个野景区」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 37,
+   "t": 592.96,
+   "old": "教导",
+   "new": "叫到",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@605s「就是那个叫到全场第一名的」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 39,
+   "t": 632.02,
+   "old": "长长",
+   "new": "涨涨",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@642s「不拍的也可以去涨涨见识」"
+  }
+ ]
+}

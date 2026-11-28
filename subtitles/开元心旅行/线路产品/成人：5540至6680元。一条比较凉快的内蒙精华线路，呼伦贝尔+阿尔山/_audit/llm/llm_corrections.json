@@ -1,0 +1,510 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "阿尔三",
+   "new": "阿尔山",
+   "level": "H",
+   "evidence": "00:00 标题与烧录字幕均为阿尔山",
+   "line": 1,
+   "t": 0.36,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "满烧民",
+   "new": "满12名",
+   "level": "L",
+   "evidence": "00:00 疑为满12名成人团，与后文十二人团呼应",
+   "line": 1,
+   "t": 0.36,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "二二三",
+   "new": "阿尔山",
+   "level": "H",
+   "evidence": "00:26 上下文指阿尔山国家森林公园",
+   "line": 3,
+   "t": 26.66,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "火山龙原",
+   "new": "火山熔岩",
+   "level": "H",
+   "evidence": "00:39 烧录字幕作火山熔岩地貌",
+   "line": 4,
+   "t": 39.32,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "花草",
+   "new": "滑草",
+   "level": "H",
+   "evidence": "00:39 后文滑草骑马并列",
+   "line": 4,
+   "t": 39.32,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "德意酒店",
+   "new": "德薏酒店",
+   "level": "M",
+   "evidence": "00:55 烧录字幕作德薏酒店",
+   "line": 5,
+   "t": 55.9,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四转",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "00:55 酒店星级钻级，后文三转四转同",
+   "line": 5,
+   "t": 55.9,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "二三",
+   "new": "阿尔山",
+   "level": "H",
+   "evidence": "01:17 指阿尔山国家森林公园",
+   "line": 7,
+   "t": 77.92,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "新安盟",
+   "new": "兴安盟",
+   "level": "H",
+   "evidence": "01:17 阿尔山归兴安盟管",
+   "line": 7,
+   "t": 77.92,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "阿拉赛盟",
+   "new": "阿拉善盟",
+   "level": "H",
+   "evidence": "01:32 内蒙古三盟之一",
+   "line": 8,
+   "t": 92.44,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "嘎察",
+   "new": "嘎查",
+   "level": "H",
+   "evidence": "01:32 旗苏木嘎查对应县乡村",
+   "line": 8,
+   "t": 92.44,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "新安服务区",
+   "new": "兴安服务区",
+   "level": "H",
+   "evidence": "01:52 烧录字幕作兴安服务区",
+   "line": 9,
+   "t": 112.87,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "景郊",
+   "new": "景交",
+   "level": "H",
+   "evidence": "02:06 景区交通车，烧录字幕作景交",
+   "line": 10,
+   "t": 126.73,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "湘菜",
+   "new": "香菜",
+   "level": "M",
+   "evidence": "02:06 UP主自称香菜，后文多处",
+   "line": 10,
+   "t": 126.73,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三三峡",
+   "new": "三潭峡",
+   "level": "H",
+   "evidence": "02:21 标准景点名三潭峡",
+   "line": 11,
+   "t": 141.47,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "食塘林",
+   "new": "石塘林",
+   "level": "H",
+   "evidence": "02:21 标准景点名石塘林",
+   "line": 11,
+   "t": 141.47,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "二山",
+   "new": "阿尔山",
+   "level": "H",
+   "evidence": "02:36 指阿尔山地区",
+   "line": 12,
+   "t": 156.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "火山和湖群",
+   "new": "火山口湖群",
+   "level": "H",
+   "evidence": "02:36 高位火山口湖群",
+   "line": 12,
+   "t": 156.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "湘菜",
+   "new": "香菜",
+   "level": "M",
+   "evidence": "03:03 UP主自称香菜",
+   "line": 14,
+   "t": 183.58,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "香菜",
+   "new": "香菜",
+   "level": "L",
+   "evidence": "03:19 此处疑为同事昵称，保留待核",
+   "line": 15,
+   "t": 199.52,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "四转",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "03:36 酒店钻级",
+   "line": 16,
+   "t": 216.02,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "月星",
+   "new": "月星",
+   "level": "L",
+   "evidence": "04:05 三潭名疑为月牙潭等，待画面确认",
+   "line": 18,
+   "t": 245.22,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "湍结",
+   "new": "湍急",
+   "level": "H",
+   "evidence": "04:05 河流湍急",
+   "line": 18,
+   "t": 245.22,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "哈拉河",
+   "new": "哈拉哈河",
+   "level": "H",
+   "evidence": "04:05 标准河名哈拉哈河",
+   "line": 18,
+   "t": 245.22,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "石塘林",
+   "new": "石塘林",
+   "level": "L",
+   "evidence": "04:20 此处写法正确，无需改",
+   "line": 19,
+   "t": 260.98,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "七星湖",
+   "new": "七仙湖",
+   "level": "H",
+   "evidence": "05:01 标准景点名七仙湖",
+   "line": 22,
+   "t": 301.36,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "巴虎",
+   "new": "巴尔虎",
+   "level": "H",
+   "evidence": "05:14 巴尔虎蒙古部落",
+   "line": 23,
+   "t": 314.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "马支舞",
+   "new": "马之舞",
+   "level": "H",
+   "evidence": "05:14 烧录字幕作马之舞表演",
+   "line": 23,
+   "t": 314.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "马支舞",
+   "new": "马之舞",
+   "level": "H",
+   "evidence": "05:28 同上",
+   "line": 24,
+   "t": 328.24,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "纳达",
+   "new": "那达慕",
+   "level": "H",
+   "evidence": "05:43 蒙古族那达慕大会",
+   "line": 25,
+   "t": 343.32,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "扎莱洛",
+   "new": "扎赉诺尔",
+   "level": "H",
+   "evidence": "06:14 满洲里扎赉诺尔区",
+   "line": 27,
+   "t": 374.88,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "满洲",
+   "new": "满洲里",
+   "level": "H",
+   "evidence": "06:14 边境城市满洲里",
+   "line": 27,
+   "t": 374.88,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "桑塔费",
+   "new": "观光塔",
+   "level": "L",
+   "evidence": "06:30 疑为北疆明珠观光塔，待画面确认",
+   "line": 28,
+   "t": 390.08,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "俄姆纳河",
+   "new": "额尔古纳河",
+   "level": "H",
+   "evidence": "06:58 中俄界河额尔古纳河",
+   "line": 30,
+   "t": 418.71,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "非法越江",
+   "new": "非法越境",
+   "level": "M",
+   "evidence": "07:15 边境标语疑为非法越境",
+   "line": 31,
+   "t": 435.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "奥卡",
+   "new": "二卡",
+   "level": "M",
+   "evidence": "07:23 卡线哨所序号，疑为二卡",
+   "line": 32,
+   "t": 443.02,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "尔古纳河",
+   "new": "额尔古纳河",
+   "level": "H",
+   "evidence": "07:51 标准河名",
+   "line": 34,
+   "t": 471.64,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "景郊车",
+   "new": "景交车",
+   "level": "H",
+   "evidence": "07:51 景区交通车",
+   "line": 34,
+   "t": 471.64,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "穆克顿",
+   "new": "木刻楞",
+   "level": "H",
+   "evidence": "08:06 俄式木刻楞房子",
+   "line": 35,
+   "t": 486.49,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三转",
+   "new": "三钻",
+   "level": "H",
+   "evidence": "08:22 酒店钻级",
+   "line": 36,
+   "t": 502.21,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "哈吾尔小酒店",
+   "new": "哈乌尔小酒店",
+   "level": "M",
+   "evidence": "08:22 恩和哈乌尔酒店",
+   "line": 36,
+   "t": 502.21,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "莫尔格勒河",
+   "new": "莫日格勒河",
+   "level": "H",
+   "evidence": "08:51 标准河名莫日格勒河",
+   "line": 38,
+   "t": 531.37,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "下车奶",
+   "new": "下马酒",
+   "level": "M",
+   "evidence": "08:51 蒙古族迎宾下马酒",
+   "line": 38,
+   "t": 531.37,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "莫尔格勒河",
+   "new": "莫日格勒河",
+   "level": "H",
+   "evidence": "09:41 标准河名",
+   "line": 41,
+   "t": 581.93,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "德意酒店",
+   "new": "德薏酒店",
+   "level": "M",
+   "evidence": "09:56 烧录字幕作德薏酒店",
+   "line": 42,
+   "t": 596.43,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五碗四段",
+   "new": "五晚四钻",
+   "level": "H",
+   "evidence": "10:11 五晚四钻酒店",
+   "line": 43,
+   "t": 611.47,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "默克楞",
+   "new": "木刻楞",
+   "level": "H",
+   "evidence": "10:11 俄式木刻楞",
+   "line": 43,
+   "t": 611.47,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "六十美",
+   "new": "六十每",
+   "level": "M",
+   "evidence": "10:11 六十每味，餐标单位",
+   "line": 43,
+   "t": 611.47,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "八十美",
+   "new": "八十每",
+   "level": "M",
+   "evidence": "10:27 八十每味",
+   "line": 44,
+   "t": 627.45,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "莫名",
+   "new": "莫日",
+   "level": "L",
+   "evidence": "10:27 疑为莫日格勒河附近，待核",
+   "line": 44,
+   "t": 627.45,
+   "valid": true
+  }
+ ]
+}

@@ -1,0 +1,1292 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "奥级",
+   "new": "二级",
+   "level": "H",
+   "evidence": "00:42 上下文为景区等级，应为二级景区",
+   "line": 11,
+   "t": 42.58,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "金边溪",
+   "new": "金鞭溪",
+   "level": "H",
+   "evidence": "00:42 张家界景点标准名",
+   "line": 11,
+   "t": 42.58,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "曜子寨",
+   "new": "鹞子寨",
+   "level": "H",
+   "evidence": "00:42 张家界景点标准名",
+   "line": 11,
+   "t": 42.58,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "喀斯的地貌",
+   "new": "喀斯特地貌",
+   "level": "H",
+   "evidence": "01:15 标准术语",
+   "line": 15,
+   "t": 75.34,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "蜂虫",
+   "new": "峰丛",
+   "level": "H",
+   "evidence": "01:30 地貌术语，上下文为峰丛",
+   "line": 17,
+   "t": 90.78,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "风墙",
+   "new": "峰墙",
+   "level": "H",
+   "evidence": "01:39 地貌术语",
+   "line": 18,
+   "t": 99.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "风丛",
+   "new": "峰丛",
+   "level": "H",
+   "evidence": "01:39 地貌术语",
+   "line": 18,
+   "t": 99.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "风林",
+   "new": "峰林",
+   "level": "H",
+   "evidence": "01:39 地貌术语",
+   "line": 18,
+   "t": 99.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "蜂虫",
+   "new": "峰丛",
+   "level": "H",
+   "evidence": "01:50 地貌术语",
+   "line": 19,
+   "t": 110.7,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "风铃",
+   "new": "峰林",
+   "level": "H",
+   "evidence": "01:50 地貌术语",
+   "line": 19,
+   "t": 110.7,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "蚕林",
+   "new": "残林",
+   "level": "H",
+   "evidence": "01:59 地貌术语，指残林",
+   "line": 20,
+   "t": 119.64,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "金边溪",
+   "new": "金鞭溪",
+   "level": "H",
+   "evidence": "02:25 景点标准名",
+   "line": 24,
+   "t": 145.2,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "神塘湾",
+   "new": "神堂湾",
+   "level": "H",
+   "evidence": "02:33 天子山景点标准名",
+   "line": 25,
+   "t": 153.44,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "御比峰",
+   "new": "御笔峰",
+   "level": "H",
+   "evidence": "02:48 天子山景点标准名",
+   "line": 27,
+   "t": 168.74,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "天女山花",
+   "new": "天女散花",
+   "level": "H",
+   "evidence": "02:48 观景台标准名",
+   "line": 27,
+   "t": 168.74,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "风铃",
+   "new": "峰林",
+   "level": "H",
+   "evidence": "02:56 地貌术语",
+   "line": 28,
+   "t": 176.59,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "玉比峰",
+   "new": "御笔峰",
+   "level": "H",
+   "evidence": "03:12 景点标准名",
+   "line": 30,
+   "t": 192.57,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "玉比峰",
+   "new": "御笔峰",
+   "level": "H",
+   "evidence": "03:19 景点标准名",
+   "line": 31,
+   "t": 199.81,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "仙女散花",
+   "new": "天女散花",
+   "level": "H",
+   "evidence": "03:32 观景台标准名",
+   "line": 34,
+   "t": 212.34,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "玉比峰",
+   "new": "御笔峰",
+   "level": "H",
+   "evidence": "04:27 景点标准名",
+   "line": 44,
+   "t": 267.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "神塘湾",
+   "new": "神堂湾",
+   "level": "H",
+   "evidence": "04:43 景点标准名",
+   "line": 46,
+   "t": 283.92,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "神坛湾",
+   "new": "神堂湾",
+   "level": "H",
+   "evidence": "05:48 景点标准名",
+   "line": 56,
+   "t": 348.39,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "玉比峰",
+   "new": "御笔峰",
+   "level": "H",
+   "evidence": "06:45 景点标准名",
+   "line": 64,
+   "t": 405.83,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "风墙",
+   "new": "峰墙",
+   "level": "H",
+   "evidence": "07:34 地貌术语",
+   "line": 71,
+   "t": 454.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "风丛",
+   "new": "峰丛",
+   "level": "H",
+   "evidence": "07:34 地貌术语",
+   "line": 71,
+   "t": 454.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "神迹足石",
+   "new": "神鸡啄食",
+   "level": "M",
+   "evidence": "08:00 大观台景点名，音近",
+   "line": 74,
+   "t": 480.2,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "风墙",
+   "new": "峰墙",
+   "level": "H",
+   "evidence": "08:09 地貌术语",
+   "line": 75,
+   "t": 489.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "景郊",
+   "new": "景交",
+   "level": "H",
+   "evidence": "09:01 景区交通车简称",
+   "line": 82,
+   "t": 541.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "景郊",
+   "new": "景交",
+   "level": "H",
+   "evidence": "09:09 景区交通车简称",
+   "line": 83,
+   "t": 549.34,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "景郊车",
+   "new": "景交车",
+   "level": "H",
+   "evidence": "09:40 景区交通车",
+   "line": 87,
+   "t": 580.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "蜂丛",
+   "new": "峰丛",
+   "level": "H",
+   "evidence": "09:48 地貌术语",
+   "line": 88,
+   "t": 588.83,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "北龙天梯",
+   "new": "百龙天梯",
+   "level": "H",
+   "evidence": "10:25 景点标准名",
+   "line": 93,
+   "t": 625.53,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "风林",
+   "new": "峰林",
+   "level": "H",
+   "evidence": "10:34 地貌术语",
+   "line": 94,
+   "t": 634.67,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "风铃",
+   "new": "峰林",
+   "level": "H",
+   "evidence": "10:42 地貌术语",
+   "line": 95,
+   "t": 642.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "空中天园",
+   "new": "空中田园",
+   "level": "H",
+   "evidence": "11:12 景点标准名",
+   "line": 99,
+   "t": 672.25,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "烂怂",
+   "new": "南天门",
+   "level": "L",
+   "evidence": "11:49 疑为南天门步道相关，但不确定",
+   "line": 107,
+   "t": 709.49,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "神经画廊",
+   "new": "十里画廊",
+   "level": "H",
+   "evidence": "11:56 张家界景点标准名",
+   "line": 108,
+   "t": 716.11,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "风墙",
+   "new": "峰墙",
+   "level": "H",
+   "evidence": "12:48 地貌术语",
+   "line": 116,
+   "t": 768.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "风丛",
+   "new": "峰丛",
+   "level": "H",
+   "evidence": "12:48 地貌术语",
+   "line": 116,
+   "t": 768.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "云家界",
+   "new": "袁家界",
+   "level": "H",
+   "evidence": "12:56 景区标准名",
+   "line": 117,
+   "t": 776.63,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "金边溪",
+   "new": "金鞭溪",
+   "level": "H",
+   "evidence": "12:56 景点标准名",
+   "line": 117,
+   "t": 776.63,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "耀子寨",
+   "new": "鹞子寨",
+   "level": "H",
+   "evidence": "13:04 景点标准名",
+   "line": 118,
+   "t": 784.96,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "风林",
+   "new": "峰林",
+   "level": "H",
+   "evidence": "13:13 地貌术语",
+   "line": 119,
+   "t": 793.88,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "风墙",
+   "new": "峰墙",
+   "level": "H",
+   "evidence": "13:13 地貌术语",
+   "line": 119,
+   "t": 793.88,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "蜂丛",
+   "new": "峰丛",
+   "level": "H",
+   "evidence": "13:13 地貌术语",
+   "line": 119,
+   "t": 793.88,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "金边西",
+   "new": "金鞭溪",
+   "level": "H",
+   "evidence": "13:13 景点标准名",
+   "line": 119,
+   "t": 793.88,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "残林",
+   "new": "残林",
+   "level": "H",
+   "evidence": "13:13 地貌术语，保留",
+   "line": 119,
+   "t": 793.88,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "景焦",
+   "new": "景交",
+   "level": "H",
+   "evidence": "13:21 景区交通车",
+   "line": 120,
+   "t": 801.15,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "天山长城",
+   "new": "天然长城",
+   "level": "H",
+   "evidence": "13:36 杨家界景点标准名",
+   "line": 122,
+   "t": 816.95,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "风墙",
+   "new": "峰墙",
+   "level": "H",
+   "evidence": "13:36 地貌术语",
+   "line": 122,
+   "t": 816.95,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "康队",
+   "new": "扛队",
+   "level": "L",
+   "evidence": "13:45 疑为扛队，但不确定",
+   "line": 123,
+   "t": 825.11,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "年星桥",
+   "new": "连心桥",
+   "level": "M",
+   "evidence": "16:09 袁家界景点名，音近",
+   "line": 139,
+   "t": 969.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "哈利度假山",
+   "new": "哈利路亚山",
+   "level": "H",
+   "evidence": "16:09 景点标准名",
+   "line": 139,
+   "t": 969.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "至结超新路",
+   "new": "直接抄近路",
+   "level": "M",
+   "evidence": "16:40 音近，语义为抄近路",
+   "line": 143,
+   "t": 1000.68,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "慈力县",
+   "new": "慈利县",
+   "level": "H",
+   "evidence": "17:05 地名标准名",
+   "line": 147,
+   "t": 1025.06,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "桑溪地",
+   "new": "桑植地",
+   "level": "L",
+   "evidence": "17:05 疑为桑植县，但不确定",
+   "line": 147,
+   "t": 1025.06,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大庸士",
+   "new": "大庸市",
+   "level": "H",
+   "evidence": "17:21 地名标准名",
+   "line": 149,
+   "t": 1041.3,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "世界遗坛",
+   "new": "世界遗产",
+   "level": "H",
+   "evidence": "17:28 标准术语",
+   "line": 150,
+   "t": 1048.56,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "风铃",
+   "new": "峰林",
+   "level": "H",
+   "evidence": "17:53 地貌术语",
+   "line": 153,
+   "t": 1073.49,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "蜂丛",
+   "new": "峰丛",
+   "level": "H",
+   "evidence": "18:17 地貌术语",
+   "line": 156,
+   "t": 1097.79,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "黄时在",
+   "new": "黄石寨",
+   "level": "H",
+   "evidence": "18:32 景点标准名",
+   "line": 158,
+   "t": 1112.72,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "奥级",
+   "new": "二级",
+   "level": "H",
+   "evidence": "18:32 景区等级",
+   "line": 158,
+   "t": 1112.72,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "要子寨",
+   "new": "鹞子寨",
+   "level": "H",
+   "evidence": "18:46 景点标准名",
+   "line": 160,
+   "t": 1126.8,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "要子寨",
+   "new": "鹞子寨",
+   "level": "H",
+   "evidence": "19:03 景点标准名",
+   "line": 163,
+   "t": 1143.56,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "紧郊",
+   "new": "景交",
+   "level": "H",
+   "evidence": "19:03 景区交通车",
+   "line": 163,
+   "t": 1143.56,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "金边溪",
+   "new": "金鞭溪",
+   "level": "H",
+   "evidence": "19:36 景点标准名",
+   "line": 167,
+   "t": 1176.3,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "样子",
+   "new": "鹞子寨",
+   "level": "L",
+   "evidence": "19:40 疑为鹞子寨，但不确定",
+   "line": 168,
+   "t": 1180.57,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "风铃",
+   "new": "峰林",
+   "level": "H",
+   "evidence": "19:51 地貌术语",
+   "line": 170,
+   "t": 1191.2,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "金边戏",
+   "new": "金鞭溪",
+   "level": "H",
+   "evidence": "22:06 景点标准名",
+   "line": 197,
+   "t": 1326.32,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "金边西",
+   "new": "金鞭溪",
+   "level": "H",
+   "evidence": "22:18 景点标准名",
+   "line": 199,
+   "t": 1338.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大亚麻广场",
+   "new": "大氧吧广场",
+   "level": "M",
+   "evidence": "22:24 森林公园景点名，音近",
+   "line": 200,
+   "t": 1344.0,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "走道四门",
+   "new": "走到水绕四门",
+   "level": "M",
+   "evidence": "22:28 景点名，音近",
+   "line": 201,
+   "t": 1348.6,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "靖边西",
+   "new": "金鞭溪",
+   "level": "H",
+   "evidence": "23:14 景点标准名",
+   "line": 207,
+   "t": 1394.75,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "耀子寨",
+   "new": "鹞子寨",
+   "level": "H",
+   "evidence": "23:14 景点标准名",
+   "line": 207,
+   "t": 1394.75,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "景焦",
+   "new": "景交",
+   "level": "H",
+   "evidence": "23:31 景区交通车",
+   "line": 209,
+   "t": 1411.23,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "紫博港",
+   "new": "梓木岗",
+   "level": "H",
+   "evidence": "23:46 门票站标准名",
+   "line": 211,
+   "t": 1426.73,
+   "valid": false,
+   "reject_reason": "old 不在字幕里"
+  },
+  {
+   "op": "replace",
+   "old": "奥级",
+   "new": "二级",
+   "level": "H",
+   "evidence": "23:55 景区等级",
+   "line": 213,
+   "t": 1435.36,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "锦郊车",
+   "new": "景交车",
+   "level": "H",
+   "evidence": "23:55 景区交通车",
+   "line": 213,
+   "t": 1435.36,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "半城",
+   "new": "半程",
+   "level": "H",
+   "evidence": "24:11 语义为半程",
+   "line": 215,
+   "t": 1451.84,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "风林",
+   "new": "峰林",
+   "level": "H",
+   "evidence": "24:11 地貌术语",
+   "line": 215,
+   "t": 1451.84,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "风铃",
+   "new": "峰林",
+   "level": "H",
+   "evidence": "24:19 地貌术语",
+   "line": 216,
+   "t": 1459.72,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "锁一",
+   "new": "索一",
+   "level": "H",
+   "evidence": "24:27 索道一",
+   "line": 217,
+   "t": 1467.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "警交车",
+   "new": "景交车",
+   "level": "H",
+   "evidence": "24:40 景区交通车",
+   "line": 219,
+   "t": 1480.38,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "耀子寨",
+   "new": "鹞子寨",
+   "level": "H",
+   "evidence": "24:48 景点标准名",
+   "line": 220,
+   "t": 1488.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "警交车",
+   "new": "景交车",
+   "level": "H",
+   "evidence": "25:28 景区交通车",
+   "line": 226,
+   "t": 1528.45,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "北龙天梯",
+   "new": "百龙天梯",
+   "level": "H",
+   "evidence": "25:43 景点标准名",
+   "line": 229,
+   "t": 1543.99,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "景郊",
+   "new": "景交",
+   "level": "H",
+   "evidence": "25:59 景区交通车",
+   "line": 232,
+   "t": 1559.02,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "鹤龙公园",
+   "new": "贺龙公园",
+   "level": "H",
+   "evidence": "26:05 景点标准名",
+   "line": 233,
+   "t": 1565.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "北龙天梯",
+   "new": "百龙天梯",
+   "level": "H",
+   "evidence": "26:14 景点标准名",
+   "line": 234,
+   "t": 1574.04,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "锦郊车",
+   "new": "景交车",
+   "level": "H",
+   "evidence": "26:14 景区交通车",
+   "line": 234,
+   "t": 1574.04,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "刘环台站",
+   "new": "迷魂台站",
+   "level": "M",
+   "evidence": "26:14 袁家界站点名，音近",
+   "line": 234,
+   "t": 1574.04,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "景郊",
+   "new": "景交",
+   "level": "H",
+   "evidence": "26:21 景区交通车",
+   "line": 235,
+   "t": 1581.7,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "高新地图",
+   "new": "高清地图",
+   "level": "H",
+   "evidence": "26:29 语义为高清地图",
+   "line": 236,
+   "t": 1589.78,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "空中天园",
+   "new": "空中田园",
+   "level": "H",
+   "evidence": "26:36 景点标准名",
+   "line": 237,
+   "t": 1596.91,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "鹤龙公园",
+   "new": "贺龙公园",
+   "level": "H",
+   "evidence": "26:36 景点标准名",
+   "line": 237,
+   "t": 1596.91,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "景郊",
+   "new": "景交",
+   "level": "H",
+   "evidence": "26:44 景区交通车",
+   "line": 238,
+   "t": 1604.59,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "黄石在金边溪",
+   "new": "黄石寨金鞭溪",
+   "level": "H",
+   "evidence": "26:58 景点标准名",
+   "line": 240,
+   "t": 1618.17,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "电子山索道",
+   "new": "天子山索道",
+   "level": "H",
+   "evidence": "27:26 索道标准名",
+   "line": 244,
+   "t": 1646.46,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "北龙天梯",
+   "new": "百龙天梯",
+   "level": "H",
+   "evidence": "27:26 景点标准名",
+   "line": 244,
+   "t": 1646.46,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "龙尾村",
+   "new": "龙尾村",
+   "level": "H",
+   "evidence": "27:35 地名，保留",
+   "line": 245,
+   "t": 1655.21,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "景郊车",
+   "new": "景交车",
+   "level": "H",
+   "evidence": "27:57 景区交通车",
+   "line": 249,
+   "t": 1677.47,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "景郊路线",
+   "new": "景交路线",
+   "level": "H",
+   "evidence": "28:13 上下文与烧录字幕均为景交车/景交路线",
+   "line": 251,
+   "t": 1693.67,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "袁家界",
+   "new": "袁家界",
+   "level": "H",
+   "evidence": "28:13 烧录字幕为袁家界，此处字幕作袁家界，属同音近音，保留标准写法",
+   "line": 251,
+   "t": 1693.67,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "景区车店",
+   "new": "景区车",
+   "level": "M",
+   "evidence": "28:21 疑为景区车预约，店为衍字",
+   "line": 252,
+   "t": 1701.47,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "北龙天梯",
+   "new": "百龙天梯",
+   "level": "H",
+   "evidence": "28:44 张家界标志性电梯为百龙天梯",
+   "line": 254,
+   "t": 1724.77,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "中门",
+   "new": "中门",
+   "level": "H",
+   "evidence": "28:44 烧录字幕为Middle Gate，即中门，保留",
+   "line": 254,
+   "t": 1724.77,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "世纪塘湾",
+   "new": "诗意唐湾",
+   "level": "M",
+   "evidence": "30:17 烧录字幕作诗意唐湾，为景区内民宿名",
+   "line": 267,
+   "t": 1817.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三圈",
+   "new": "三圈",
+   "level": "L",
+   "evidence": "30:17 疑为民宿房型/圈层说法，拿不准不改",
+   "line": 267,
+   "t": 1817.1,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "风林",
+   "new": "峰林",
+   "level": "H",
+   "evidence": "30:25 张家界地貌为峰林",
+   "line": 268,
+   "t": 1825.34,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "天目山",
+   "new": "天子山",
+   "level": "H",
+   "evidence": "31:09 上下文与烧录字幕均为天子山A线",
+   "line": 273,
+   "t": 1869.12,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "警郊车",
+   "new": "景交车",
+   "level": "H",
+   "evidence": "31:20 同音误写，应为景交车",
+   "line": 275,
+   "t": 1880.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "空中天元",
+   "new": "空中田园",
+   "level": "H",
+   "evidence": "31:20 上下文与烧录字幕均为空中田园",
+   "line": 275,
+   "t": 1880.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三所一期",
+   "new": "三索一梯",
+   "level": "H",
+   "evidence": "31:20 指索道与电梯联票，烧录字幕作三锁一t",
+   "line": 275,
+   "t": 1880.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "单层四层",
+   "new": "单程四次",
+   "level": "H",
+   "evidence": "31:28 票种为单程/四次/多次",
+   "line": 276,
+   "t": 1888.42,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "彩信小分队",
+   "new": "踩线小分队",
+   "level": "H",
+   "evidence": "31:38 烧录字幕为踩线小分队",
+   "line": 277,
+   "t": 1898.24,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "创设",
+   "new": "省钱",
+   "level": "H",
+   "evidence": "31:50 上下文为省钱重点",
+   "line": 279,
+   "t": 1910.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "仅郊车",
+   "new": "景交车",
+   "level": "H",
+   "evidence": "31:50 同音误写，应为景交车",
+   "line": 279,
+   "t": 1910.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三锁一t",
+   "new": "三索一梯",
+   "level": "H",
+   "evidence": "31:50 指三条索道加百龙天梯",
+   "line": 279,
+   "t": 1910.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "百隆天机",
+   "new": "百龙天梯",
+   "level": "H",
+   "evidence": "31:57 标准写法为百龙天梯",
+   "line": 280,
+   "t": 1917.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "石英之玉",
+   "new": "石英质玉",
+   "level": "M",
+   "evidence": "32:25 指石英质玉石，字幕近音误写",
+   "line": 285,
+   "t": 1945.24,
+   "valid": false,
+   "reject_reason": "old 不在字幕里"
+  },
+  {
+   "op": "replace",
+   "old": "云家界",
+   "new": "袁家界",
+   "level": "H",
+   "evidence": "33:26 张家界核心景区为袁家界",
+   "line": 293,
+   "t": 2006.35,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "半城精边系",
+   "new": "半程金鞭溪",
+   "level": "M",
+   "evidence": "33:26 指金鞭溪半程，字幕近音误写",
+   "line": 293,
+   "t": 2006.35,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "金边溪",
+   "new": "金鞭溪",
+   "level": "H",
+   "evidence": "33:34 张家界景点标准写法为金鞭溪",
+   "line": 294,
+   "t": 2014.93,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "金边溪",
+   "new": "金鞭溪",
+   "level": "H",
+   "evidence": "34:06 同上",
+   "line": 298,
+   "t": 2046.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "曜子寨",
+   "new": "鹞子寨",
+   "level": "H",
+   "evidence": "34:13 张家界景点为鹞子寨",
+   "line": 299,
+   "t": 2053.31,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三甲寨",
+   "new": "鹞子寨",
+   "level": "M",
+   "evidence": "34:28 上下文为鹞子寨",
+   "line": 301,
+   "t": 2068.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "哈拉郡",
+   "new": "喀纳斯",
+   "level": "M",
+   "evidence": "34:37 下一期新疆目的地，疑为喀纳斯近音误写",
+   "line": 302,
+   "t": 2077.75,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "香菜",
+   "new": "相菜",
+   "level": "L",
+   "evidence": "34:37 拿不准，疑为人名/昵称，不改",
+   "line": 302,
+   "t": 2077.75,
+   "valid": true
+  }
+ ]
+}

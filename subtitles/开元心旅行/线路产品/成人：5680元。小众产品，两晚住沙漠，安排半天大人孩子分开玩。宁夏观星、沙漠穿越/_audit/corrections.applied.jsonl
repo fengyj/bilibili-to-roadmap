@@ -1,0 +1,4 @@
+{"op": "replace-row-span", "line": 13, "t": 182.64, "old": "飞机", "new": "非遗", "level": "H", "valid": true, "evidence": "hardsub@188s「带去一个国家级非遗老师的工作室」", "applied_at": 13, "occurrences": 1}
+{"op": "replace-row-span", "line": 17, "t": 243.38, "old": "他", "new": "它", "level": "H", "valid": true, "evidence": "hardsub@246s「站在它那个无边泳池」", "applied_at": 17, "occurrences": 1}
+{"op": "replace-row-span", "line": 34, "t": 493.26, "old": "的", "new": "地", "level": "H", "valid": true, "evidence": "hardsub@496s「还能连续地在那哇哇哇的叫」", "applied_at": 34, "occurrences": 3}
+{"op": "replace-row-span", "line": 49, "t": 721.86, "old": "有他", "new": "由她", "level": "H", "valid": true, "evidence": "hardsub@723s「会由她的孙女来」", "applied_at": 49, "occurrences": 1}

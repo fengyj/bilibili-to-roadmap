@@ -1,0 +1,10 @@
+{"rule": "big", "from": "五千", "to": "5000"}
+{"rule": "big", "from": "一千四", "to": "1400"}
+{"rule": "hundred", "from": "一百五", "to": "105"}
+{"rule": "approx_duo", "from": "一千两百多", "to": "1200多"}
+{"rule": "time", "from": "七点", "to": "7点"}
+{"rule": "time", "from": "六点半", "to": "6点半"}
+{"rule": "time", "from": "三点", "to": "3点"}
+{"rule": "year", "from": "二零零五年", "to": "2005年"}
+{"rule": "hundred", "from": "六百", "to": "600"}
+{"rule": "approx_duo", "from": "两千多", "to": "2000多"}

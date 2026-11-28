@@ -1,0 +1,476 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "评记",
+   "new": "平季",
+   "level": "H",
+   "evidence": "00:16 与后文\"中秋按平季价格\"及烧录字幕一致",
+   "line": 2,
+   "t": 16.45,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "骆家寺",
+   "new": "洛伽寺",
+   "level": "H",
+   "evidence": "00:45 烧录字幕作洛伽寺，海天佛国洛伽寺",
+   "line": 4,
+   "t": 45.22,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "清云山",
+   "new": "清源山",
+   "level": "H",
+   "evidence": "00:45 泉州名山清源山",
+   "line": 4,
+   "t": 45.22,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "CT work",
+   "new": "citywalk",
+   "level": "H",
+   "evidence": "01:00 烧录字幕作citywalk",
+   "line": 5,
+   "t": 60.68,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "南夷",
+   "new": "南音",
+   "level": "H",
+   "evidence": "01:00 泉州南音，与木偶戏并列",
+   "line": 5,
+   "t": 60.68,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "海礁馆",
+   "new": "海交馆",
+   "level": "H",
+   "evidence": "01:00 海外交通史博物馆简称海交馆",
+   "line": 5,
+   "t": 60.68,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "洛家寺",
+   "new": "洛伽寺",
+   "level": "H",
+   "evidence": "01:19 同前，海天佛国洛伽寺",
+   "line": 6,
+   "t": 79.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四转",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "01:29 携程四钻酒店",
+   "line": 7,
+   "t": 89.25,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "生意成功",
+   "new": "申遗成功",
+   "level": "H",
+   "evidence": "01:45 烧录字幕作整城申遗成功",
+   "line": 8,
+   "t": 105.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "海礁馆",
+   "new": "海交馆",
+   "level": "H",
+   "evidence": "02:01 同前",
+   "line": 9,
+   "t": 121.87,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "适宜之城",
+   "new": "世遗之城",
+   "level": "H",
+   "evidence": "02:01 烧录字幕作世遗之城",
+   "line": 9,
+   "t": 121.87,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "生遗",
+   "new": "申遗",
+   "level": "H",
+   "evidence": "02:07 上下文为申遗遗产点",
+   "line": 10,
+   "t": 127.29,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "德进门",
+   "new": "德济门",
+   "level": "H",
+   "evidence": "02:07 标准写法德济门遗址",
+   "line": 10,
+   "t": 127.29,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "世博司",
+   "new": "市舶司",
+   "level": "H",
+   "evidence": "02:07 泉州古市舶司遗址",
+   "line": 10,
+   "t": 127.29,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "种生",
+   "new": "种地",
+   "level": "M",
+   "evidence": "02:27 纯靠种地要饿死人",
+   "line": 11,
+   "t": 147.25,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "齐大错",
+   "new": "起大厝",
+   "level": "M",
+   "evidence": "02:27 闽南语盖大房子称起大厝",
+   "line": 11,
+   "t": 147.25,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "吴林",
+   "new": "梧林",
+   "level": "H",
+   "evidence": "02:41 梧林传统村落",
+   "line": 12,
+   "t": 161.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "洋人世纪",
+   "new": "洋人世纪",
+   "level": "L",
+   "evidence": "02:41 疑为\"二十世纪\"洋楼",
+   "line": 12,
+   "t": 161.6,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "帆载楼",
+   "new": "番仔楼",
+   "level": "M",
+   "evidence": "02:41 闽南中西合璧洋楼称番仔楼",
+   "line": 12,
+   "t": 161.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "乔皮馆",
+   "new": "侨批馆",
+   "level": "H",
+   "evidence": "02:56 梧林侨批馆，侨批即华侨家书",
+   "line": 13,
+   "t": 176.56,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "乔皮",
+   "new": "侨批",
+   "level": "H",
+   "evidence": "02:56 同前",
+   "line": 13,
+   "t": 176.56,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "落家寺",
+   "new": "洛伽寺",
+   "level": "H",
+   "evidence": "03:22 同前",
+   "line": 15,
+   "t": 202.34,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "落家寺",
+   "new": "洛伽寺",
+   "level": "H",
+   "evidence": "03:22 同前",
+   "line": 15,
+   "t": 202.34,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "洛加寺",
+   "new": "洛伽寺",
+   "level": "H",
+   "evidence": "03:38 同前",
+   "line": 16,
+   "t": 218.82,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "落家寺",
+   "new": "洛伽寺",
+   "level": "H",
+   "evidence": "03:38 同前",
+   "line": 16,
+   "t": 218.82,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "CTwork",
+   "new": "citywalk",
+   "level": "H",
+   "evidence": "04:15 同前",
+   "line": 18,
+   "t": 255.43,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "通通关岳庙",
+   "new": "通淮关岳庙",
+   "level": "M",
+   "evidence": "04:15 涂门街关岳庙全称通淮关岳庙",
+   "line": 18,
+   "t": 255.43,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "制圣杯",
+   "new": "掷筊",
+   "level": "L",
+   "evidence": "04:34 闽南问神掷筊，疑听错",
+   "line": 19,
+   "t": 274.37,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "见来发饭店",
+   "new": "建来发饭店",
+   "level": "M",
+   "evidence": "05:11 泉州老字号建来发",
+   "line": 21,
+   "t": 311.25,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "竹面",
+   "new": "竹篾",
+   "level": "M",
+   "evidence": "05:40 灯笼架用竹篾扎",
+   "line": 24,
+   "t": 340.34,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "塔枯岛",
+   "new": "獭窟岛",
+   "level": "M",
+   "evidence": "06:12 惠安獭窟岛，有鱼市赶海",
+   "line": 26,
+   "t": 372.96,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "西洋橘子海",
+   "new": "夕阳橘子海",
+   "level": "M",
+   "evidence": "06:43 落日海面称橘子海",
+   "line": 29,
+   "t": 403.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "蓝钓时间",
+   "new": "蓝调时间",
+   "level": "H",
+   "evidence": "06:43 摄影术语蓝调时刻",
+   "line": 29,
+   "t": 403.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "全州",
+   "new": "泉州",
+   "level": "H",
+   "evidence": "07:15 上下文为泉州开元寺",
+   "line": 31,
+   "t": 435.88,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "飞一点",
+   "new": "非一点",
+   "level": "L",
+   "evidence": "07:15 疑为\"非一点\"，语义不明",
+   "line": 31,
+   "t": 435.88,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "晚堂",
+   "new": "晚唐",
+   "level": "H",
+   "evidence": "07:31 东西塔始建年代晚唐五代",
+   "line": 32,
+   "t": 451.68,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "午代",
+   "new": "五代",
+   "level": "H",
+   "evidence": "07:31 同前",
+   "line": 32,
+   "t": 451.68,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "人手鸟",
+   "new": "人首鸟",
+   "level": "M",
+   "evidence": "07:47 大雄宝殿妙音鸟为人首鸟身",
+   "line": 33,
+   "t": 467.09,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "活泰",
+   "new": "活态",
+   "level": "H",
+   "evidence": "08:01 活态传承",
+   "line": 34,
+   "t": 481.95,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "交洁",
+   "new": "胶结",
+   "level": "M",
+   "evidence": "08:32 牡蛎附着胶结加固桥基",
+   "line": 36,
+   "t": 512.8,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "男婴",
+   "new": "南音",
+   "level": "H",
+   "evidence": "08:32 同前",
+   "line": 36,
+   "t": 512.8,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "男婴",
+   "new": "南音",
+   "level": "H",
+   "evidence": "08:49 同前",
+   "line": 37,
+   "t": 529.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "叫玄丝傀儡戏",
+   "new": "叫悬丝傀儡戏",
+   "level": "H",
+   "evidence": "08:49 泉州提线木偶称悬丝傀儡戏",
+   "line": 37,
+   "t": 529.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "疯团",
+   "new": "封团",
+   "level": "M",
+   "evidence": "09:19 满十二人封团",
+   "line": 39,
+   "t": 559.94,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "平记",
+   "new": "平季",
+   "level": "H",
+   "evidence": "09:19 同前",
+   "line": 39,
+   "t": 559.94,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四转",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "09:19 同前",
+   "line": 39,
+   "t": 559.94,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "闽醉",
+   "new": "闽最",
+   "level": "L",
+   "evidence": "10:01 疑为\"闽最特色\"，语义不通",
+   "line": 42,
+   "t": 601.06,
+   "valid": true
+  }
+ ]
+}

@@ -1,0 +1,206 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "开源新旅行",
+   "new": "开元心旅行",
+   "level": "H",
+   "evidence": "00:01 烧录字幕与频道名均为开元心旅行",
+   "line": 1,
+   "t": 1.0,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "竖评",
+   "new": "速评",
+   "level": "H",
+   "evidence": "00:01 烧录字幕作速评",
+   "line": 1,
+   "t": 1.0,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "牡山岛",
+   "new": "姥山岛",
+   "level": "H",
+   "evidence": "00:19 巢湖姥山岛，烧录字幕作姥山岛",
+   "line": 2,
+   "t": 19.04,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "野佛山",
+   "new": "冶山",
+   "level": "M",
+   "evidence": "01:20 庐江冶山，烧录字幕作治山风景区，疑为冶山",
+   "line": 6,
+   "t": 80.7,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "欧也子",
+   "new": "欧冶子",
+   "level": "H",
+   "evidence": "01:20 铸剑之父欧冶子",
+   "line": 6,
+   "t": 80.7,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "狼巷尼谷",
+   "new": "狼巷迷谷",
+   "level": "H",
+   "evidence": "01:58 滁州狼巷迷谷，烧录字幕作狼巷迷谷",
+   "line": 9,
+   "t": 118.68,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "慈山湖",
+   "new": "池杉湖",
+   "level": "H",
+   "evidence": "02:25 烧录字幕作池杉湖，跨苏皖两省",
+   "line": 11,
+   "t": 145.94,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "后来走居上",
+   "new": "后来居上",
+   "level": "H",
+   "evidence": "03:09 成语后来居上，走为居之误",
+   "line": 13,
+   "t": 189.97,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "牛顿大军",
+   "new": "刘邓大军",
+   "level": "H",
+   "evidence": "05:33 刘邓大军挺进大别山",
+   "line": 24,
+   "t": 333.36,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "毛毯厂镇",
+   "new": "毛坦厂镇",
+   "level": "H",
+   "evidence": "05:55 六安毛坦厂镇，毛坦厂中学",
+   "line": 25,
+   "t": 355.24,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "万福山",
+   "new": "万佛山",
+   "level": "H",
+   "evidence": "06:30 舒城万佛山，与万佛湖并列",
+   "line": 27,
+   "t": 390.72,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "龙耕馆",
+   "new": "农耕馆",
+   "level": "M",
+   "evidence": "06:30 岛上人造景点，疑为农耕馆",
+   "line": 27,
+   "t": 390.72,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "天水涧",
+   "new": "天水涧",
+   "level": "L",
+   "evidence": "07:09 漂流名待核，暂存疑",
+   "line": 30,
+   "t": 429.08,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "西子湖",
+   "new": "嬉子湖",
+   "level": "M",
+   "evidence": "07:54 安庆桐城嬉子湖，与后文景点同列",
+   "line": 33,
+   "t": 474.5,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "白牙寨",
+   "new": "白崖寨",
+   "level": "H",
+   "evidence": "08:29 宿松白崖寨",
+   "line": 36,
+   "t": 509.11,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "焦仲青",
+   "new": "焦仲卿",
+   "level": "H",
+   "evidence": "08:29 孔雀东南飞男主角焦仲卿",
+   "line": 36,
+   "t": 509.11,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "牛兰芝",
+   "new": "刘兰芝",
+   "level": "H",
+   "evidence": "08:29 孔雀东南飞女主角刘兰芝",
+   "line": 36,
+   "t": 509.11,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "实如其名",
+   "new": "石如其名",
+   "level": "M",
+   "evidence": "09:19 巨石山，石如其名",
+   "line": 39,
+   "t": 559.87,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "天霞景区",
+   "new": "天峡景区",
+   "level": "H",
+   "evidence": "09:45 岳西天峡景区",
+   "line": 41,
+   "t": 585.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "天龙观",
+   "new": "天龙关",
+   "level": "H",
+   "evidence": "10:07 潜山天龙关景区",
+   "line": 43,
+   "t": 607.32,
+   "valid": true
+  }
+ ]
+}

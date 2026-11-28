@@ -1,0 +1,6 @@
+{"op": "replace-row-span", "line": 15, "t": 202.47, "old": "坐", "new": "做", "level": "H", "valid": true, "evidence": "hardsub@207s「回程是直接从这里做雪地摩托」", "applied_at": 15, "occurrences": 1}
+{"op": "replace-row-span", "line": 18, "t": 247.76, "old": "行程", "new": "形成", "level": "H", "valid": true, "evidence": "hardsub@253s「雾松的形成是需要一定的条件的」", "applied_at": 18, "occurrences": 2}
+{"op": "replace-row-span", "line": 22, "t": 292.04, "old": "他", "new": "它", "level": "H", "valid": true, "evidence": "hardsub@300s「冬天去我觉得比其它季节都要漂亮」", "applied_at": 22, "occurrences": 1}
+{"op": "replace-row-span", "line": 26, "t": 348.02, "old": "得", "new": "的", "level": "H", "valid": true, "evidence": "hardsub@359s「景区都能够租的到这个北景区的门票」", "applied_at": 26, "occurrences": 1}
+{"op": "replace-row-span", "line": 31, "t": 421.59, "old": "挖库", "new": "哇酷", "level": "H", "valid": true, "evidence": "hardsub@435s「第三个是哇酷戏雪乐园」", "applied_at": 31, "occurrences": 2}
+{"op": "replace-row-span", "line": 34, "t": 471.01, "old": "湿性", "new": "诗兴", "level": "H", "valid": true, "evidence": "hardsub@472s「搞得我诗兴大发」", "applied_at": 34, "occurrences": 1}

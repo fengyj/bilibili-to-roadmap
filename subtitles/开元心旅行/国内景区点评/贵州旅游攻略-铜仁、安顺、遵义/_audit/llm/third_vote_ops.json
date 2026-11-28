@@ -1,0 +1,16 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "四度赤水",
+   "new": "四渡赤水",
+   "level": "H",
+   "evidence": "第三票：烧录「四渡赤水」全片 2 次 / ASR「四度赤水」1 次",
+   "line": 22,
+   "t": 345.21,
+   "valid": true
+  }
+ ],
+ "pairs": 6,
+ "asr_confirmed": 0
+}

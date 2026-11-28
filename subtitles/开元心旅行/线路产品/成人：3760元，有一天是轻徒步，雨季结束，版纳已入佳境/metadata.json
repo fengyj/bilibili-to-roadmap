@@ -1,0 +1,102 @@
+{
+  "bvid": "BV1tH4y1z7QP",
+  "url": "https://www.bilibili.com/video/BV1tH4y1z7QP",
+  "title": "成人：3760元，有一天是轻徒步，雨季结束，版纳已入佳境",
+  "uploader": "开元心旅行",
+  "uploader_id": "570095551",
+  "collection": "线路产品",
+  "part": null,
+  "duration_s": 518.919,
+  "upload_date": "20231102",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-11-26T21:58:42+00:00",
+  "degraded": [],
+  "video_height_limit": null,
+  "video_role": "无（不需要视频：无烧录字幕且不做截图）",
+  "subtitle_source": "asr-paraformer",
+  "asr_engines": [
+    "paraformer"
+  ],
+  "asr_model": null,
+  "hotwords": [
+    "西双版纳",
+    "版纳",
+    "轻徒步",
+    "雨季",
+    "开元心旅行",
+    "线路产品",
+    "云南旅游",
+    "徒步",
+    "景洪",
+    "告庄",
+    "星光夜市",
+    "澜沧江",
+    "湄公河",
+    "热带雨林",
+    "野象谷",
+    "原始森林公园",
+    "中科院植物园",
+    "曼听公园",
+    "总佛寺",
+    "大金塔",
+    "傣族园",
+    "橄榄坝",
+    "基诺山",
+    "南糯山",
+    "布朗山",
+    "勐海",
+    "勐腊",
+    "勐仑",
+    "打洛",
+    "磨憨",
+    "望天树",
+    "傣族",
+    "哈尼族",
+    "泼水节",
+    "孔雀宴",
+    "菠萝饭",
+    "香茅草烤鱼",
+    "包车",
+    "观光车",
+    "摆渡车",
+    "旺季",
+    "冬日出行体验记"
+  ],
+  "hotwords_source": "llm:title+desc+tags",
+  "media_files": [
+    null,
+    "audio.m4a"
+  ],
+  "ocr_frames_with_text": 0,
+  "segment_count": 36,
+  "files": [
+    "_audit/hotwords.txt",
+    "_audit/num_norm.jsonl",
+    "metadata.json",
+    "成人：3760元，有一天是轻徒步，雨季结束，版纳已入佳境.jsonl",
+    "成人：3760元，有一天是轻徒步，雨季结束，版纳已入佳境.srt"
+  ],
+  "llm_usage": {
+    "hotwords": {
+      "calls": 1,
+      "prompt_tokens": 447,
+      "completion_tokens": 201,
+      "total_tokens": 648,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 1,
+      "prompt_tokens": 447,
+      "completion_tokens": 201,
+      "total_tokens": 648,
+      "cost": 0.0
+    }
+  }
+}

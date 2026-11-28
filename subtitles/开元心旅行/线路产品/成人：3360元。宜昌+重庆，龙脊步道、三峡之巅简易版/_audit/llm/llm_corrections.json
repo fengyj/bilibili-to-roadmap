@@ -1,0 +1,367 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "西宁峡",
+   "new": "西陵峡",
+   "level": "H",
+   "evidence": "00:00 上下文与烧录字幕均为西陵峡",
+   "line": 1,
+   "t": 0.25,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "形程",
+   "new": "行程",
+   "level": "H",
+   "evidence": "00:00 同音写错，上下文为行程亮点",
+   "line": 1,
+   "t": 0.25,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "风团",
+   "new": "封团",
+   "level": "H",
+   "evidence": "00:00 烧录字幕为满12名成人封团",
+   "line": 1,
+   "t": 0.25,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "发湿信",
+   "new": "发诗性",
+   "level": "M",
+   "evidence": "00:46 烧录字幕为容易发诗性的线路",
+   "line": 4,
+   "t": 46.09,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "长江之选假日酒店",
+   "new": "长江智选假日酒店",
+   "level": "H",
+   "evidence": "01:01 烧录字幕为长江智选假日酒店",
+   "line": 5,
+   "t": 61.43,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "插边",
+   "new": "擦边",
+   "level": "H",
+   "evidence": "01:01 烧录字幕为购物擦边",
+   "line": 5,
+   "t": 61.43,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三六坪",
+   "new": "三斗坪",
+   "level": "H",
+   "evidence": "02:24 烧录字幕为三斗坪码头",
+   "line": 10,
+   "t": 144.73,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "长江一务七八九号",
+   "new": "长江15789号",
+   "level": "M",
+   "evidence": "02:41 烧录字幕为长江15789号",
+   "line": 11,
+   "t": 161.47,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "三种平",
+   "new": "三斗坪",
+   "level": "H",
+   "evidence": "02:56 同音写错，指三斗坪码头",
+   "line": 12,
+   "t": 176.75,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "幺八五",
+   "new": "185",
+   "level": "H",
+   "evidence": "02:56 标准写法为185观景台",
+   "line": 12,
+   "t": 176.75,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "幺八五",
+   "new": "185",
+   "level": "H",
+   "evidence": "03:44 标准写法为185观景台",
+   "line": 15,
+   "t": 224.67,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "鸡选假日",
+   "new": "智选假日",
+   "level": "H",
+   "evidence": "04:08 同音写错，指智选假日酒店",
+   "line": 17,
+   "t": 248.47,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "红叶记",
+   "new": "红叶季",
+   "level": "H",
+   "evidence": "04:23 上下文为红叶季",
+   "line": 18,
+   "t": 263.53,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "龙集图步",
+   "new": "龙脊徒步",
+   "level": "H",
+   "evidence": "04:23 标准写法为龙脊步道/徒步",
+   "line": 18,
+   "t": 263.53,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "震撼焊",
+   "new": "震撼喊",
+   "level": "M",
+   "evidence": "04:23 疑为震撼喊个不停",
+   "line": 18,
+   "t": 263.53,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "龙集徒步",
+   "new": "龙脊徒步",
+   "level": "H",
+   "evidence": "04:39 标准写法为龙脊步道",
+   "line": 19,
+   "t": 279.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大排放",
+   "new": "大坪放",
+   "level": "L",
+   "evidence": "04:54 疑为地名，拿不准",
+   "line": 20,
+   "t": 294.11,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三清广场",
+   "new": "三星广场",
+   "level": "M",
+   "evidence": "05:27 后文出现三星广场，疑同一地点",
+   "line": 22,
+   "t": 327.66,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "观箭鱼",
+   "new": "观箭楼",
+   "level": "L",
+   "evidence": "05:27 疑为文峰观相关建筑名，拿不准",
+   "line": 22,
+   "t": 327.66,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "正水塔",
+   "new": "镇水塔",
+   "level": "M",
+   "evidence": "05:45 疑为镇水塔",
+   "line": 23,
+   "t": 345.02,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "希尔顿会停",
+   "new": "希尔顿惠庭",
+   "level": "L",
+   "evidence": "06:02 疑为酒店品牌名，拿不准",
+   "line": 24,
+   "t": 362.8,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "找定迟了",
+   "new": "早定迟了",
+   "level": "L",
+   "evidence": "06:02 疑为早订，拿不准",
+   "line": 24,
+   "t": 362.8,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "同级杯酒店",
+   "new": "同级备酒店",
+   "level": "M",
+   "evidence": "06:02 疑为同级备选酒店",
+   "line": 24,
+   "t": 362.8,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "西林峡",
+   "new": "西陵峡",
+   "level": "H",
+   "evidence": "06:33 标准写法为西陵峡",
+   "line": 26,
+   "t": 393.68,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "十1-2公里",
+   "new": "11-2公里",
+   "level": "L",
+   "evidence": "07:29 数字写法异常，疑为11-12公里",
+   "line": 29,
+   "t": 449.15,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "水景湾",
+   "new": "水井湾",
+   "level": "M",
+   "evidence": "07:44 后文出现水井湾，同一地点",
+   "line": 30,
+   "t": 464.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "六十六道管",
+   "new": "六十六道拐",
+   "level": "M",
+   "evidence": "07:44 疑为六十六道拐",
+   "line": 30,
+   "t": 464.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "危视鸟道",
+   "new": "危石鸟道",
+   "level": "M",
+   "evidence": "08:00 疑为危石鸟道",
+   "line": 31,
+   "t": 480.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "世纪栈道",
+   "new": "诗意栈道",
+   "level": "H",
+   "evidence": "08:00 前文为诗意栈道",
+   "line": 31,
+   "t": 480.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "属以",
+   "new": "所以",
+   "level": "M",
+   "evidence": "08:00 同音写错",
+   "line": 31,
+   "t": 480.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "寄橙",
+   "new": "脐橙",
+   "level": "H",
+   "evidence": "08:18 标准写法为脐橙",
+   "line": 32,
+   "t": 498.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "路上角",
+   "new": "路上嚼",
+   "level": "L",
+   "evidence": "08:18 疑为路上嚼很美味",
+   "line": 32,
+   "t": 498.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "江峡文化馆",
+   "new": "江湾文化馆",
+   "level": "M",
+   "evidence": "08:33 前文为江湾文化馆",
+   "line": 33,
+   "t": 513.49,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "修三峡大坝",
+   "new": "修三峡大坝",
+   "level": "L",
+   "evidence": "08:33 疑为修三峡大坝以前",
+   "line": 33,
+   "t": 513.49,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "江苏",
+   "new": "江中",
+   "level": "L",
+   "evidence": "08:50 疑为江中一个小岛，拿不准",
+   "line": 34,
+   "t": 530.84,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三团日",
+   "new": "散团日",
+   "level": "H",
+   "evidence": "09:05 同音写错，指散团日",
+   "line": 35,
+   "t": 545.46,
+   "valid": true
+  }
+ ]
+}

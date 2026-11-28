@@ -1,0 +1,9 @@
+{"rule": "hundred", "from": "二百一十二", "to": "212"}
+{"rule": "year2", "from": "二零年", "to": "20年"}
+{"rule": "year2", "from": "一零年", "to": "10年"}
+{"rule": "approx_duo", "from": "两百多", "to": "200多"}
+{"rule": "approx_duo", "from": "一百来", "to": "100来"}
+{"rule": "pct", "from": "百分之九百三十一", "to": "931%"}
+{"rule": "year2", "from": "二五年", "to": "25年"}
+{"rule": "approx_duo", "from": "两百多", "to": "200多"}
+{"rule": "hundred", "from": "一百", "to": "100"}

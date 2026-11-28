@@ -1,0 +1,14 @@
+{"rule": "time", "from": "八点", "to": "8点"}
+{"rule": "approx_duo", "from": "三百来", "to": "300来"}
+{"rule": "approx2", "from": "二一", "to": "1-2"}
+{"rule": "big", "from": "四千", "to": "4000"}
+{"rule": "approx2", "from": "七八", "to": "7-8"}
+{"rule": "year", "from": "一九八七年", "to": "1987年"}
+{"rule": "md", "from": "五月六号", "to": "5月6号"}
+{"rule": "year", "from": "二零二零年", "to": "2020年"}
+{"rule": "time", "from": "六点", "to": "6点"}
+{"rule": "time", "from": "十二点", "to": "12点"}
+{"rule": "big", "from": "两千", "to": "2000"}
+{"rule": "hundred", "from": "四百", "to": "400"}
+{"rule": "big", "from": "六十万", "to": "600000"}
+{"rule": "hundred", "from": "七百五十", "to": "750"}

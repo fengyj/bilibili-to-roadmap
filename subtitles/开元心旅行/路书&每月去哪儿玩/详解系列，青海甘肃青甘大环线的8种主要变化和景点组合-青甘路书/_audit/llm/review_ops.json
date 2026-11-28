@@ -1,0 +1,368 @@
+{
+ "issues": [
+  {
+   "line": 2,
+   "span": "模实实用性",
+   "guess": "模块实用性",
+   "kind": "D",
+   "why": "重复吐字且「模实」不成词",
+   "conf": 0.9
+  },
+  {
+   "line": 2,
+   "span": "强强一些",
+   "guess": "强一些",
+   "kind": "D",
+   "why": "重复吐字",
+   "conf": 0.9
+  },
+  {
+   "line": 5,
+   "span": "拖不了路",
+   "guess": "改不了路",
+   "kind": "A",
+   "why": "「拖不了路」搭配不通，应为改不了路",
+   "conf": 0.85
+  },
+  {
+   "line": 9,
+   "span": "绝绝绝大部分",
+   "guess": "绝大部分",
+   "kind": "D",
+   "why": "重复吐字",
+   "conf": 0.95
+  },
+  {
+   "line": 11,
+   "span": "青别人",
+   "guess": "轻别人",
+   "kind": "A",
+   "why": "「青别人」不成词，应为轻别人（轻微高反）",
+   "conf": 0.8
+  },
+  {
+   "line": 17,
+   "span": "平均分泌起来",
+   "guess": "平均分配起来",
+   "kind": "A",
+   "why": "「分泌」与行程分配搭配错误",
+   "conf": 0.9
+  },
+  {
+   "line": 17,
+   "span": "女人就喜欢",
+   "guess": "有人就喜欢",
+   "kind": "A",
+   "why": "上下文讲取舍偏好，「女人」明显不通",
+   "conf": 0.85
+  },
+  {
+   "line": 19,
+   "span": "168 0",
+   "guess": "1680",
+   "kind": "D",
+   "why": "数字被空格拆断",
+   "conf": 0.8
+  },
+  {
+   "line": 19,
+   "span": "推掉的",
+   "guess": "转转的",
+   "kind": "A",
+   "why": "「下车活动推掉」搭配不通",
+   "conf": 0.6
+  },
+  {
+   "line": 21,
+   "span": "一般是指金塔",
+   "guess": "一般是指瓜州",
+   "kind": "B",
+   "why": "前句说瓜州县，此处指金塔与上下文地点冲突",
+   "conf": 0.6
+  },
+  {
+   "line": 22,
+   "span": "直筒子市",
+   "guess": "直筒子市",
+   "kind": "C",
+   "why": "嘉峪关是地级市，非「直筒子市」（不设区的地级市说法），存疑",
+   "conf": 0.4
+  },
+  {
+   "line": 26,
+   "span": "张掖利器",
+   "guess": "张掖那期",
+   "kind": "D",
+   "why": "「利器」应为「那期」的误识",
+   "conf": 0.8
+  },
+  {
+   "line": 28,
+   "span": "必达卡",
+   "guess": "必打卡",
+   "kind": "D",
+   "why": "「达卡」为「打卡」误写",
+   "conf": 0.85
+  },
+  {
+   "line": 29,
+   "span": "雅江地貌",
+   "guess": "雅丹地貌",
+   "kind": "C",
+   "why": "南八仙为雅丹地貌，非雅江",
+   "conf": 0.9
+  },
+  {
+   "line": 29,
+   "span": "改平川道",
+   "guess": "改走平川道",
+   "kind": "A",
+   "why": "缺动词，句子不通",
+   "conf": 0.6
+  },
+  {
+   "line": 31,
+   "span": "渔卡",
+   "guess": "鱼卡",
+   "kind": "C",
+   "why": "服务区名为鱼卡",
+   "conf": 0.85
+  },
+  {
+   "line": 36,
+   "span": "乐山那区",
+   "guess": "乐山那期",
+   "kind": "D",
+   "why": "「那区」应为「那期」",
+   "conf": 0.8
+  },
+  {
+   "line": 39,
+   "span": "每时每啊",
+   "guess": "每时每刻",
+   "kind": "D",
+   "why": "半句被腰斩",
+   "conf": 0.8
+  },
+  {
+   "line": 39,
+   "span": "速八",
+   "guess": "住宿",
+   "kind": "A",
+   "why": "「速八」在此语境不通，疑为「住宿」误识",
+   "conf": 0.6
+  },
+  {
+   "line": 41,
+   "span": "君威",
+   "guess": "武威",
+   "kind": "C",
+   "why": "地名应为武威",
+   "conf": 0.9
+  },
+  {
+   "line": 41,
+   "span": "人文景典",
+   "guess": "人文景点",
+   "kind": "A",
+   "why": "「景典」应为「景点」",
+   "conf": 0.85
+  },
+  {
+   "line": 42,
+   "span": "大大环",
+   "guess": "大环",
+   "kind": "D",
+   "why": "重复吐字",
+   "conf": 0.8
+  },
+  {
+   "line": 43,
+   "span": "美是米到绝",
+   "guess": "美是美到绝",
+   "kind": "D",
+   "why": "「米」为「美」误识，句子不通",
+   "conf": 0.8
+  },
+  {
+   "line": 44,
+   "span": "湾青海湖",
+   "guess": "玩青海湖",
+   "kind": "A",
+   "why": "「湾」应为「玩」",
+   "conf": 0.8
+  },
+  {
+   "line": 47,
+   "span": "看不动权",
+   "guess": "看不动泉",
+   "kind": "C",
+   "why": "青藏线景点为「不冻泉」，字形误",
+   "conf": 0.85
+  },
+  {
+   "line": 48,
+   "span": "寺庙轰刹寺",
+   "guess": "寺庙",
+   "kind": "D",
+   "why": "「轰刹寺」为串行乱码",
+   "conf": 0.7
+  },
+  {
+   "line": 50,
+   "span": "有岸边",
+   "guess": "有暗冰",
+   "kind": "A",
+   "why": "「岸边」与路况语境不符，疑为「暗冰」",
+   "conf": 0.6
+  },
+  {
+   "line": 54,
+   "span": "甘个也是",
+   "guess": "这个也是",
+   "kind": "A",
+   "why": "「甘个」不成词",
+   "conf": 0.7
+  },
+  {
+   "line": 54,
+   "span": "走南最大",
+   "guess": "走呢最大",
+   "kind": "D",
+   "why": "「南」为衍字，句子不通",
+   "conf": 0.6
+  }
+ ],
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 2,
+   "t": 14.55,
+   "old": "模实实用性",
+   "new": "模块实用性",
+   "level": "H",
+   "valid": true,
+   "evidence": "D｜hardsub@14s「就不涉及了比如推荐合适的酒店这个合适的定义其实差别蛮大的」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 17,
+   "t": 235.99,
+   "old": "平均分泌起来",
+   "new": "平均分配起来",
+   "level": "M",
+   "valid": true,
+   "evidence": "A｜语义不通（A，conf 0.90）"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 17,
+   "t": 235.99,
+   "old": "女人就喜欢",
+   "new": "有人就喜欢",
+   "level": "H",
+   "valid": true,
+   "evidence": "A｜hardsub@235s「大柴了这是一个县一级的行政区它离德令哈也是200公里左右」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 26,
+   "t": 367.74,
+   "old": "张掖利器",
+   "new": "张掖那期",
+   "level": "H",
+   "valid": true,
+   "evidence": "D｜hardsub@367s「介绍完了结合住宿地点的选择比如去不去榆林去不去看冰沟丹霞」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 28,
+   "t": 398.8,
+   "old": "必达卡",
+   "new": "必打卡",
+   "level": "H",
+   "valid": true,
+   "evidence": "D｜hardsub@398s「回倒一点尔寺卡盐湖接南八仙魔鬼城这个是非常壮观的雅丹地貌」；全片用法：必打卡×2 / 必达卡×1"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 29,
+   "t": 413.24,
+   "old": "雅江地貌",
+   "new": "雅丹地貌",
+   "level": "H",
+   "valid": true,
+   "evidence": "C｜hardsub@413s「八仙东台吉乃尔广尔寺平盐湖这里还有独一份的水上雅丹乌素特」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 31,
+   "t": 443.48,
+   "old": "渔卡",
+   "new": "鱼卡",
+   "level": "H",
+   "valid": true,
+   "evidence": "C｜hardsub@443s「盐湖能够看到一些当年石油基地的遗址网红打卡点黑独山也在这」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 36,
+   "t": 522.55,
+   "old": "乐山那区",
+   "new": "乐山那期",
+   "level": "H",
+   "valid": true,
+   "evidence": "D｜hardsub@522s「欢玩硬派越野的人里面有一段几公里的涉水路常规旅游角度来说」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 41,
+   "t": 598.64,
+   "old": "君威",
+   "new": "武威",
+   "level": "H",
+   "valid": true,
+   "evidence": "C｜hardsub@598s「为主雷台汉墓鸠摩罗什寺等等详细的可以参考我武威那期的视频」；全片用法：武威×4 / 君威×1"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 41,
+   "t": 598.64,
+   "old": "人文景典",
+   "new": "人文景点",
+   "level": "H",
+   "valid": true,
+   "evidence": "A｜hardsub@598s「为主雷台汉墓鸠摩罗什寺等等详细的可以参考我武威那期的视频」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 50,
+   "t": 741.41,
+   "old": "有岸边",
+   "new": "有暗冰",
+   "level": "H",
+   "valid": true,
+   "evidence": "A｜hardsub@741s「间段去有一些阴面的路就会有暗冰一般就不去了超大环介绍完了」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 54,
+   "t": 800.82,
+   "old": "甘个也是",
+   "new": "这个也是",
+   "level": "H",
+   "valid": true,
+   "evidence": "A｜hardsub@800s「的原因逆时针走呢最大的好处就是堵车的概率小各有各的道理吧」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 54,
+   "t": 800.82,
+   "old": "走南最大",
+   "new": "走呢最大",
+   "level": "H",
+   "valid": true,
+   "evidence": "D｜hardsub@800s「的原因逆时针走呢最大的好处就是堵车的概率小各有各的道理吧」"
+  }
+ ]
+}

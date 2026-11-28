@@ -1,0 +1,16 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "此处风成林",
+   "new": "此处峰成林",
+   "level": "H",
+   "evidence": "第三票：烧录「此处峰成林」全片 2 次 / ASR「此处风成林」1 次",
+   "line": 17,
+   "t": 252.03,
+   "valid": true
+  }
+ ],
+ "pairs": 25,
+ "asr_confirmed": 0
+}

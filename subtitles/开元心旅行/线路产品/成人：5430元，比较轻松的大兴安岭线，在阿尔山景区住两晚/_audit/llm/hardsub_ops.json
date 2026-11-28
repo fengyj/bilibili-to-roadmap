@@ -1,0 +1,34 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 11,
+   "t": 136.56,
+   "old": "他",
+   "new": "它",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@154s「下午它们就不动弹」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 16,
+   "t": 188.0,
+   "old": "驶路",
+   "new": "使鹿",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@200s「营地的使鹿人去聊聊天」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 29,
+   "t": 370.13,
+   "old": "洪家",
+   "new": "鸿嘉",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@374s「二钻的酒店是鸿嘉度假酒店」"
+  }
+ ]
+}

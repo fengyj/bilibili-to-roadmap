@@ -1,0 +1,10 @@
+{"rule": "md", "from": "九月二十九号", "to": "9月29号"}
+{"rule": "big", "from": "四万", "to": "40000"}
+{"rule": "big", "from": "三千七百六十", "to": "3760"}
+{"rule": "year2", "from": "一二年", "to": "12年"}
+{"rule": "big", "from": "四百万", "to": "4000000"}
+{"rule": "big", "from": "一千万", "to": "10000000"}
+{"rule": "hundred", "from": "三两百", "to": "200"}
+{"rule": "hundred", "from": "一百", "to": "100"}
+{"rule": "md", "from": "九月二十九号", "to": "9月29号"}
+{"rule": "big", "from": "三千七百六十", "to": "3760"}

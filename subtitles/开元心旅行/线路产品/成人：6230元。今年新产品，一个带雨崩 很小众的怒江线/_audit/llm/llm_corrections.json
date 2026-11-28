@@ -1,0 +1,428 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "开源新",
+   "new": "开元心",
+   "level": "H",
+   "evidence": "00:00 标题与烧录字幕均为开元心",
+   "line": 1,
+   "t": 0.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "风团",
+   "new": "封团",
+   "level": "H",
+   "evidence": "00:27 烧录字幕为封团",
+   "line": 3,
+   "t": 27.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "费来寺",
+   "new": "飞来寺",
+   "level": "H",
+   "evidence": "01:26 标准写法飞来寺",
+   "line": 6,
+   "t": 86.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "饭团",
+   "new": "返团",
+   "level": "M",
+   "evidence": "01:26 上下文为返程回丽江",
+   "line": 6,
+   "t": 86.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "傈粟族",
+   "new": "傈僳族",
+   "level": "H",
+   "evidence": "01:52 标准写法傈僳族",
+   "line": 8,
+   "t": 112.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "泸水式",
+   "new": "泸水市",
+   "level": "H",
+   "evidence": "02:10 州府为泸水市",
+   "line": 9,
+   "t": 130.47,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "奔登澡堂",
+   "new": "登埂澡塘",
+   "level": "H",
+   "evidence": "02:10 烧录字幕为登埂澡塘",
+   "line": 9,
+   "t": 130.47,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "神兜",
+   "new": "绳兜",
+   "level": "H",
+   "evidence": "02:33 烧录字幕为绳兜",
+   "line": 10,
+   "t": 153.07,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "孟河县城",
+   "new": "梦核县城",
+   "level": "M",
+   "evidence": "03:19 烧录字幕为梦核县城",
+   "line": 13,
+   "t": 199.45,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "阿舞",
+   "new": "阿武",
+   "level": "L",
+   "evidence": "03:24 疑为叔叔阿武",
+   "line": 14,
+   "t": 204.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "齐奔",
+   "new": "起奔",
+   "level": "M",
+   "evidence": "03:24 傈僳族乐器起奔",
+   "line": 14,
+   "t": 204.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "云镜原舍",
+   "new": "云境原舍",
+   "level": "M",
+   "evidence": "03:52 民宿名疑为云境",
+   "line": 16,
+   "t": 232.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "老姆灯",
+   "new": "老姆登",
+   "level": "H",
+   "evidence": "04:45 标准写法老姆登",
+   "line": 20,
+   "t": 285.0,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "十月亮",
+   "new": "石月亮",
+   "level": "H",
+   "evidence": "04:45 标准景点石月亮",
+   "line": 20,
+   "t": 285.0,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "瑞幸河库迪",
+   "new": "瑞幸和库迪",
+   "level": "H",
+   "evidence": "04:45 河为和的误写",
+   "line": 20,
+   "t": 285.0,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "平面人",
+   "new": "晕车人",
+   "level": "L",
+   "evidence": "05:04 疑为晕车的人",
+   "line": 21,
+   "t": 304.9,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "普卡旺村",
+   "new": "普卡旺村",
+   "level": "L",
+   "evidence": "05:38 独龙江村名待核",
+   "line": 23,
+   "t": 338.13,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "有经力",
+   "new": "有精力",
+   "level": "H",
+   "evidence": "06:19 精力误写",
+   "line": 26,
+   "t": 379.31,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "物理村",
+   "new": "雾里村",
+   "level": "H",
+   "evidence": "07:02 标准写法雾里村",
+   "line": 28,
+   "t": 422.72,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "清徒步",
+   "new": "轻徒步",
+   "level": "M",
+   "evidence": "07:02 轻徒步",
+   "line": 28,
+   "t": 422.72,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "朝虹桥",
+   "new": "朝红桥",
+   "level": "M",
+   "evidence": "07:20 丙中洛朝红桥",
+   "line": 29,
+   "t": 440.99,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "雨宫",
+   "new": "雨崩",
+   "level": "H",
+   "evidence": "07:49 标准写法雨崩",
+   "line": 31,
+   "t": 469.7,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "伊拉米拉云居",
+   "new": "伊拉米拉云居",
+   "level": "L",
+   "evidence": "07:49 酒店名待核",
+   "line": 31,
+   "t": 469.7,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "此中村",
+   "new": "茨中村",
+   "level": "H",
+   "evidence": "08:30 标准写法茨中",
+   "line": 33,
+   "t": 510.66,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "西单停车场",
+   "new": "西当停车场",
+   "level": "H",
+   "evidence": "08:30 标准写法西当",
+   "line": 33,
+   "t": 510.66,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "走起旅行酒店",
+   "new": "走起旅行酒店",
+   "level": "L",
+   "evidence": "08:30 酒店名待核",
+   "line": 33,
+   "t": 510.66,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "神瀑县",
+   "new": "神瀑线",
+   "level": "H",
+   "evidence": "08:54 线路误写",
+   "line": 34,
+   "t": 534.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "榆公河",
+   "new": "雨崩河",
+   "level": "M",
+   "evidence": "09:46 雨崩河",
+   "line": 37,
+   "t": 586.31,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "缅慈母",
+   "new": "缅茨姆",
+   "level": "H",
+   "evidence": "09:46 神女峰缅茨姆",
+   "line": 37,
+   "t": 586.31,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "洼人安了锣",
+   "new": "",
+   "level": "L",
+   "evidence": "10:05 疑为乱码或听错",
+   "line": 38,
+   "t": 605.91,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "每里内转山",
+   "new": "梅里内转山",
+   "level": "H",
+   "evidence": "10:26 梅里内转山",
+   "line": 39,
+   "t": 626.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "百纳",
+   "new": "巴纳",
+   "level": "L",
+   "evidence": "10:44 咖啡产地待核",
+   "line": 40,
+   "t": 644.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "雨崩罗队",
+   "new": "雨崩骡队",
+   "level": "H",
+   "evidence": "10:52 骡队误写",
+   "line": 41,
+   "t": 652.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "罗旭罗回",
+   "new": "骡去骡回",
+   "level": "M",
+   "evidence": "11:28 骡去骡回",
+   "line": 43,
+   "t": 688.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "德清",
+   "new": "德钦",
+   "level": "H",
+   "evidence": "11:45 标准写法德钦",
+   "line": 44,
+   "t": 705.59,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "闲程三钻",
+   "new": "携程三钻",
+   "level": "H",
+   "evidence": "11:45 携程误写",
+   "line": 44,
+   "t": 705.59,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "弥散式供养",
+   "new": "弥散式供氧",
+   "level": "H",
+   "evidence": "11:45 供氧误写",
+   "line": 44,
+   "t": 705.59,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "卡瓦伯格",
+   "new": "卡瓦格博",
+   "level": "H",
+   "evidence": "12:20 标准写法卡瓦格博",
+   "line": 48,
+   "t": 740.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "道米伽型",
+   "new": "Ω型",
+   "level": "M",
+   "evidence": "13:03 金沙江大拐弯呈Ω形",
+   "line": 52,
+   "t": 783.31,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "智泉假日酒店",
+   "new": "智选假日酒店",
+   "level": "M",
+   "evidence": "13:03 智选假日",
+   "line": 52,
+   "t": 783.31,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "朗姆登",
+   "new": "老姆登",
+   "level": "H",
+   "evidence": "13:29 标准写法老姆登",
+   "line": 53,
+   "t": 809.17,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "禹波",
+   "new": "雨崩",
+   "level": "H",
+   "evidence": "13:29 标准写法雨崩",
+   "line": 53,
+   "t": 809.17,
+   "valid": true
+  }
+ ]
+}

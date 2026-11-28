@@ -1,0 +1,9 @@
+{"rule": "pct", "from": "百分之十", "to": "10%"}
+{"rule": "year", "from": "一九八三年", "to": "1983年"}
+{"rule": "hundred", "from": "八百", "to": "800"}
+{"rule": "year", "from": "二零一七年", "to": "2017年"}
+{"rule": "year", "from": "一零五六年", "to": "1056年"}
+{"rule": "big", "from": "一千", "to": "1000"}
+{"rule": "hundred", "from": "九百", "to": "900"}
+{"rule": "year2", "from": "一六年", "to": "16年"}
+{"rule": "approx_duo", "from": "一千多", "to": "1000多"}

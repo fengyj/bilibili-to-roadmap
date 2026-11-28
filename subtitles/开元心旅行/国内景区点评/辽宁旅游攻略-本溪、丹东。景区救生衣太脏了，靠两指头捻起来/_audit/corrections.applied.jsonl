@@ -1,0 +1,3 @@
+{"op": "replace", "old": "中华枫叶大道", "new": "中华枫叶之路", "level": "M", "evidence": "03:34 标准写法为中华枫叶之路", "line": 16, "t": 214.29, "valid": true, "applied_at": 16, "occurrences": 1}
+{"op": "replace", "old": "打包平的", "new": "打包评的", "level": "M", "evidence": "04:03 上下文为世界遗产打包申报评定", "line": 18, "t": 243.72, "valid": true, "applied_at": 18, "occurrences": 1}
+{"op": "replace", "old": "赶开景区", "new": "敢开景区", "level": "M", "evidence": "06:01 上下文为敢开景区的都有两把刷子", "line": 26, "t": 361.73, "valid": true, "applied_at": 26, "occurrences": 1}

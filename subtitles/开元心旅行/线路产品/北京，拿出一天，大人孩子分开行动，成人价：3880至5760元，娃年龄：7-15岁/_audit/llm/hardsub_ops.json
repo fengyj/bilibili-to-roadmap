@@ -1,0 +1,24 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 13,
+   "t": 164.14,
+   "old": "他",
+   "new": "它",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@171s「其它线路也都是一样的」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 42,
+   "t": 588.95,
+   "old": "须",
+   "new": "需",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@590s「行程中所有必需的小交通」"
+  }
+ ]
+}

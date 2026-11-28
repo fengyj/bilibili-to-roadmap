@@ -1,0 +1,101 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "稀冷",
+   "new": "西林",
+   "level": "L",
+   "evidence": "00:00 疑为地名/术语，上下文不通，暂标L",
+   "line": 1,
+   "t": 0.73,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "赫兰难改姓佛教",
+   "new": "后来改信佛教",
+   "level": "H",
+   "evidence": "00:36 烧录字幕作'荷后来改信佛教'，语音近音误写",
+   "line": 3,
+   "t": 36.83,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "不到到200人",
+   "new": "不到200人",
+   "level": "H",
+   "evidence": "00:55 多字重复",
+   "line": 5,
+   "t": 55.91,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "从在里面搬出来",
+   "new": "从山里面搬出来",
+   "level": "H",
+   "evidence": "01:12 烧录字幕作'从山里面搬出来'",
+   "line": 6,
+   "t": 72.25,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "养殖200人更完事",
+   "new": "养着200人跟玩似的",
+   "level": "M",
+   "evidence": "01:28 烧录字幕作'跟玩似的'，语音近音误写",
+   "line": 7,
+   "t": 88.83,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "利夫湿地庄园",
+   "new": "丽夫湿地庄园",
+   "level": "L",
+   "evidence": "03:25 专名写法不确定，暂标L",
+   "line": 14,
+   "t": 205.23,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "中科丽丽娅",
+   "new": "中科丽丽娅",
+   "level": "L",
+   "evidence": "03:39 专名写法不确定，暂标L",
+   "line": 15,
+   "t": 219.23,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "评论个五a",
+   "new": "两个五A",
+   "level": "M",
+   "evidence": "04:34 烧录字幕作'国门加套娃评论个五a'，疑为'两个五A'",
+   "line": 20,
+   "t": 274.09,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "布拉格夏宫",
+   "new": "布拉格夏宫",
+   "level": "L",
+   "evidence": "04:47 专名写法不确定，暂标L",
+   "line": 21,
+   "t": 287.65,
+   "valid": false,
+   "reject_reason": "空或未变"
+  }
+ ]
+}

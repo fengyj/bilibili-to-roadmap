@@ -1,0 +1,4 @@
+{"op": "replace", "old": "乌当阳仓", "new": "乌当羊昌", "level": "M", "evidence": "04:44 贵阳乌当区羊昌花画小镇", "line": 20, "t": 284.76, "valid": true, "applied_at": 20, "occurrences": 1}
+{"op": "replace", "old": "野鸡坪浴", "new": "野鸡坪", "level": "M", "evidence": "10:14 野玉海三字拆解，浴为衍字", "line": 44, "t": 614.11, "valid": true, "applied_at": 44, "occurrences": 1}
+{"op": "replace", "old": "海平", "new": "海坪", "level": "M", "evidence": "10:14 六盘水海坪彝族小镇", "line": 44, "t": 614.11, "valid": true, "applied_at": 44, "occurrences": 1}
+{"op": "replace", "old": "中山韭菜坪", "new": "小韭菜坪", "level": "M", "evidence": "11:15 上下文大韭菜坪对应小韭菜坪", "line": 48, "t": 675.56, "valid": true, "applied_at": 49, "occurrences": 1}

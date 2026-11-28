@@ -1,0 +1,24 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 16,
+   "t": 228.92,
+   "old": "形成",
+   "new": "行程",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@230s「我们五台山的行程还安排了三个点」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 36,
+   "t": 525.29,
+   "old": "他",
+   "new": "它",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@531s「刚才说的应县木塔就在它们的北边」"
+  }
+ ]
+}

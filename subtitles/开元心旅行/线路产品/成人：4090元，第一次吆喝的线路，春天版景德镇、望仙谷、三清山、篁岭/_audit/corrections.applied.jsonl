@@ -1,0 +1,6 @@
+{"op": "replace-row-span", "line": 3, "t": 28.55, "old": "得", "new": "的", "level": "H", "valid": true, "evidence": "hardsub@32s「也是非常拿的出手的」", "applied_at": 3, "occurrences": 1}
+{"op": "replace-row-span", "line": 9, "t": 118.14, "old": "他", "new": "它", "level": "H", "valid": true, "evidence": "hardsub@124s「无语佛和它的同事们」", "applied_at": 9, "occurrences": 1}
+{"op": "replace-row-span", "line": 16, "t": 211.85, "old": "他", "new": "她", "level": "H", "valid": true, "evidence": "hardsub@222s「说自已的作品都是她先生亲工的」", "applied_at": 16, "occurrences": 1}
+{"op": "replace-row-span", "line": 16, "t": 211.85, "old": "清宫", "new": "亲工", "level": "H", "valid": true, "evidence": "hardsub@222s「说自已的作品都是她先生亲工的」", "applied_at": 16, "occurrences": 1}
+{"op": "replace-row-span", "line": 28, "t": 381.47, "old": "吵得", "new": "炒的", "level": "H", "valid": true, "evidence": "hardsub@389s「都快被炒的跟岭划上等号了」", "applied_at": 28, "occurrences": 1}
+{"op": "replace-row-span", "line": 32, "t": 446.62, "old": "茶观", "new": "察关", "level": "H", "valid": true, "evidence": "hardsub@452s「逛过察关以后」", "applied_at": 32, "occurrences": 2}

@@ -1,0 +1,2 @@
+{"op": "replace-row-span", "line": 19, "t": 261.43, "old": "他", "new": "它", "level": "H", "valid": true, "evidence": "hardsub@264s「但它是一个很独特的体验」", "applied_at": 19, "occurrences": 1}
+{"op": "replace-row-span", "line": 22, "t": 298.82, "old": "做", "new": "坐", "level": "H", "valid": true, "evidence": "hardsub@303s「然后坐索道上山」", "applied_at": 22, "occurrences": 1}

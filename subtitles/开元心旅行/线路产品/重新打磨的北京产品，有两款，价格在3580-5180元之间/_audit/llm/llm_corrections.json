@@ -1,0 +1,496 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "像你样子",
+   "new": "像点样子",
+   "level": "M",
+   "evidence": "00:00 烧录字幕为“像点样子”，语音近音误写",
+   "line": 1,
+   "t": 0.15,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "爬长城看升级",
+   "new": "爬长城看升旗",
+   "level": "M",
+   "evidence": "00:00 上下文讲早起看升旗，烧录字幕为“起的特别早”",
+   "line": 1,
+   "t": 0.15,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "所果住的偏",
+   "new": "如果住的偏",
+   "level": "H",
+   "evidence": "00:00 烧录字幕为“如果住的偏”",
+   "line": 1,
+   "t": 0.15,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "乘风团",
+   "new": "成人团",
+   "level": "H",
+   "evidence": "00:28 烧录字幕为“满12名成人封团”",
+   "line": 3,
+   "t": 28.77,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "结合日期",
+   "new": "集合日期",
+   "level": "H",
+   "evidence": "00:28 烧录字幕为“集合期比较多”",
+   "line": 3,
+   "t": 28.77,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "结合日",
+   "new": "集合日",
+   "level": "H",
+   "evidence": "00:58 行程首日为集合日",
+   "line": 5,
+   "t": 58.23,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "普吉酒店",
+   "new": "璞邸酒店",
+   "level": "H",
+   "evidence": "00:58 烧录字幕为“璞邸酒店”",
+   "line": 5,
+   "t": 58.23,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "携程五转",
+   "new": "携程五钻",
+   "level": "H",
+   "evidence": "00:58 烧录字幕为“携程五钻”",
+   "line": 5,
+   "t": 58.23,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "高新级酒店",
+   "new": "高星级酒店",
+   "level": "H",
+   "evidence": "01:13 烧录字幕为“高星级酒店”",
+   "line": 6,
+   "t": 73.21,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "旗鼓祭天",
+   "new": "祈谷祭天",
+   "level": "H",
+   "evidence": "01:42 烧录字幕为“祈谷祭天”",
+   "line": 8,
+   "t": 102.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "正月上星日",
+   "new": "正月上辛日",
+   "level": "H",
+   "evidence": "01:42 烧录字幕为“正月上辛日”",
+   "line": 8,
+   "t": 102.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "去旗鼓",
+   "new": "去祈谷",
+   "level": "H",
+   "evidence": "01:42 烧录字幕为“去祈谷”",
+   "line": 8,
+   "t": 102.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "云秋坛",
+   "new": "圜丘坛",
+   "level": "H",
+   "evidence": "01:59 天坛三大建筑为圜丘坛、回音壁、祈年殿",
+   "line": 9,
+   "t": 119.35,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "麒连殿",
+   "new": "祈年殿",
+   "level": "M",
+   "evidence": "01:59 天坛三大建筑之一",
+   "line": 9,
+   "t": 119.35,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "东门处",
+   "new": "东门出",
+   "level": "H",
+   "evidence": "01:59 烧录字幕为“东门出”",
+   "line": 9,
+   "t": 119.35,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "东门，进处",
+   "new": "东门进出",
+   "level": "M",
+   "evidence": "01:59 烧录字幕为“东门进出”",
+   "line": 9,
+   "t": 119.35,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "玉林烤鸭",
+   "new": "玉林烤鸭",
+   "level": "L",
+   "evidence": "02:14 店名待核，暂存疑",
+   "line": 10,
+   "t": 134.97,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "常规新程",
+   "new": "常规行程",
+   "level": "H",
+   "evidence": "02:59 上下文为常规行程",
+   "line": 13,
+   "t": 179.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "交通不风控",
+   "new": "交通不封控",
+   "level": "M",
+   "evidence": "03:15 下文为交通管制，疑为封控",
+   "line": 14,
+   "t": 195.81,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "故宫。说书人",
+   "new": "故宫说书人",
+   "level": "M",
+   "evidence": "03:30 团队名，标点误断",
+   "line": 15,
+   "t": 210.69,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大力了解",
+   "new": "带大家了解",
+   "level": "M",
+   "evidence": "03:49 疑为“带大家了解”近音",
+   "line": 17,
+   "t": 229.9,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "平妃",
+   "new": "嫔妃",
+   "level": "H",
+   "evidence": "03:49 深宫嫔妃居所",
+   "line": 17,
+   "t": 229.9,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四大南域",
+   "new": "四大难约",
+   "level": "H",
+   "evidence": "03:49 下文讲约票难，疑为“难约”",
+   "line": 17,
+   "t": 229.9,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "最们也有",
+   "new": "我们也有",
+   "level": "M",
+   "evidence": "04:08 疑为“我们也有”",
+   "line": 18,
+   "t": 248.52,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "调整心辰",
+   "new": "调整行程",
+   "level": "M",
+   "evidence": "04:08 上下文为调整行程",
+   "line": 18,
+   "t": 248.52,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "镇京的津味",
+   "new": "真正的京味",
+   "level": "M",
+   "evidence": "04:22 疑为“真正的京味”",
+   "line": 19,
+   "t": 262.32,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "古董字化",
+   "new": "古董字画",
+   "level": "H",
+   "evidence": "04:36 上下文为古董字画",
+   "line": 20,
+   "t": 276.66,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "北京新城",
+   "new": "北京行程",
+   "level": "M",
+   "evidence": "04:52 疑为“北京行程”",
+   "line": 21,
+   "t": 292.32,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "咱屯子",
+   "new": "咱屯子",
+   "level": "L",
+   "evidence": "05:06 店名待核",
+   "line": 22,
+   "t": 306.52,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "cit work",
+   "new": "city walk",
+   "level": "H",
+   "evidence": "05:30 英文误写，应为city walk",
+   "line": 24,
+   "t": 330.74,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "西长安的work",
+   "new": "西长安街city walk",
+   "level": "M",
+   "evidence": "05:46 英文误写，应为city walk",
+   "line": 25,
+   "t": 346.69,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "西长安的work",
+   "new": "西长安街city walk",
+   "level": "M",
+   "evidence": "06:01 英文误写，应为city walk",
+   "line": 26,
+   "t": 361.77,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "这段work",
+   "new": "这段city walk",
+   "level": "M",
+   "evidence": "06:01 英文误写，应为city walk",
+   "line": 26,
+   "t": 361.77,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "新餐的安排",
+   "new": "新版的安排",
+   "level": "M",
+   "evidence": "06:01 疑为“新版的安排”",
+   "line": 26,
+   "t": 361.77,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "庆云楼",
+   "new": "庆云楼",
+   "level": "L",
+   "evidence": "06:32 店名待核",
+   "line": 28,
+   "t": 392.55,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "京城八大楼",
+   "new": "京城八大楼",
+   "level": "L",
+   "evidence": "06:32 说法待核",
+   "line": 28,
+   "t": 392.55,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "银安店",
+   "new": "银安殿",
+   "level": "H",
+   "evidence": "06:32 恭王府银安殿",
+   "line": 28,
+   "t": 392.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "恭亲王一新",
+   "new": "恭亲王奕訢",
+   "level": "H",
+   "evidence": "06:47 恭亲王名奕訢",
+   "line": 29,
+   "t": 407.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "向旅会开放",
+   "new": "向游客开放",
+   "level": "M",
+   "evidence": "06:47 疑为“向游客开放”",
+   "line": 29,
+   "t": 407.14,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "因为岛游带着",
+   "new": "因为导游带着",
+   "level": "H",
+   "evidence": "07:03 上下文为导游",
+   "line": 30,
+   "t": 423.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "北京岛游",
+   "new": "北京导游",
+   "level": "H",
+   "evidence": "07:16 上下文为导游",
+   "line": 31,
+   "t": 436.8,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "100元每味",
+   "new": "100元每位",
+   "level": "H",
+   "evidence": "07:52 餐标每位",
+   "line": 33,
+   "t": 472.89,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "故宫叔书人",
+   "new": "故宫说书人",
+   "level": "H",
+   "evidence": "07:52 团队名说书人",
+   "line": 33,
+   "t": 472.89,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "国家博滑馆",
+   "new": "国家速滑馆",
+   "level": "H",
+   "evidence": "08:52 冰丝带为国家速滑馆",
+   "line": 37,
+   "t": 532.38,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "餐室南门四季涮肉",
+   "new": "餐是南门四季涮肉",
+   "level": "M",
+   "evidence": "09:08 疑为“餐是”",
+   "line": 38,
+   "t": 548.62,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "郭博情节",
+   "new": "国博情结",
+   "level": "H",
+   "evidence": "09:08 上下文为国博情结",
+   "line": 38,
+   "t": 548.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五天段",
+   "new": "五天版",
+   "level": "H",
+   "evidence": "09:08 上下文为五天版",
+   "line": 38,
+   "t": 548.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "买烧明成人风团",
+   "new": "满12名成人封团",
+   "level": "M",
+   "evidence": "09:26 烧录字幕为“满12名成人封团”",
+   "line": 39,
+   "t": 566.43,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  }
+ ]
+}

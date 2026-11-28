@@ -1,0 +1,1361 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "伊尼",
+   "new": "伊犁",
+   "level": "H",
+   "evidence": "00:15 上下文讲伊犁草原，与呼伦贝尔对比",
+   "line": 2,
+   "t": 15.57,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "天文城",
+   "new": "逆温层",
+   "level": "H",
+   "evidence": "00:31 烧录字幕作天山逆温层",
+   "line": 3,
+   "t": 31.23,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "独湖公路",
+   "new": "独库公路",
+   "level": "H",
+   "evidence": "00:31 后文均作独库公路",
+   "line": 3,
+   "t": 31.23,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "一朝",
+   "new": "伊昭",
+   "level": "H",
+   "evidence": "00:31 烧录字幕作伊昭公路",
+   "line": 3,
+   "t": 31.23,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "乡村",
+   "new": "香菜",
+   "level": "H",
+   "evidence": "00:31 烧录字幕作我跟香菜两个人",
+   "line": 3,
+   "t": 31.23,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "一零起止",
+   "new": "伊宁起止",
+   "level": "H",
+   "evidence": "01:03 烧录字幕作伊宁起止",
+   "line": 5,
+   "t": 63.53,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "草原剧",
+   "new": "草原绿",
+   "level": "H",
+   "evidence": "01:03 烧录字幕作草原绿的先后顺序",
+   "line": 5,
+   "t": 63.53,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "独步",
+   "new": "独库",
+   "level": "H",
+   "evidence": "01:19 独库公路开通",
+   "line": 6,
+   "t": 79.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "包自蛙乱叫",
+   "new": "包孜哇乱叫",
+   "level": "M",
+   "evidence": "01:19 烧录字幕作包岐哇乱叫，指喀拉峻",
+   "line": 6,
+   "t": 79.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "喀拉郡",
+   "new": "喀拉峻",
+   "level": "H",
+   "evidence": "01:19 标准景区名喀拉峻",
+   "line": 6,
+   "t": 79.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "伊宁成名",
+   "new": "伊犁成名",
+   "level": "H",
+   "evidence": "01:40 烧录字幕作伊犁成名最早的草原",
+   "line": 7,
+   "t": 100.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "乌尔塔吊塔",
+   "new": "沃尔塔交塔",
+   "level": "H",
+   "evidence": "01:40 烧录字幕作天鹰台沃尔塔交塔",
+   "line": 7,
+   "t": 100.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "那拉齐",
+   "new": "那拉提",
+   "level": "H",
+   "evidence": "01:40 标准景区名那拉提",
+   "line": 7,
+   "t": 100.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "那拉旗",
+   "new": "那拉提",
+   "level": "H",
+   "evidence": "01:55 标准景区名那拉提",
+   "line": 8,
+   "t": 115.34,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "那拉齐花海",
+   "new": "那拉提花海",
+   "level": "H",
+   "evidence": "01:55 标准景区名那拉提花海",
+   "line": 8,
+   "t": 115.34,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "那拉旗湿",
+   "new": "那拉提湿",
+   "level": "H",
+   "evidence": "01:55 那拉提湿地公园",
+   "line": 8,
+   "t": 115.34,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "那拉齐",
+   "new": "那拉提",
+   "level": "H",
+   "evidence": "02:09 标准景区名那拉提",
+   "line": 9,
+   "t": 129.96,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "库尔德林",
+   "new": "库尔德宁",
+   "level": "H",
+   "evidence": "02:25 标准景区名库尔德宁",
+   "line": 10,
+   "t": 145.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "保护公路",
+   "new": "宝柯公路",
+   "level": "H",
+   "evidence": "02:25 烧录字幕作宝柯公路",
+   "line": 10,
+   "t": 145.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "肖奥布拉克村",
+   "new": "肖尔布拉克村",
+   "level": "H",
+   "evidence": "02:25 烧录字幕作肖尔布拉克村",
+   "line": 10,
+   "t": 145.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "库尔德林",
+   "new": "库尔德宁",
+   "level": "H",
+   "evidence": "02:40 标准景区名库尔德宁",
+   "line": 11,
+   "t": 160.7,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "喀战旗",
+   "new": "喀赞其",
+   "level": "H",
+   "evidence": "02:56 标准景区名喀赞其",
+   "line": 12,
+   "t": 176.02,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "印尼兰",
+   "new": "伊犁蓝",
+   "level": "H",
+   "evidence": "02:56 烧录字幕作伊犁蓝",
+   "line": 12,
+   "t": 176.02,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "印",
+   "new": "伊",
+   "level": "H",
+   "evidence": "03:10 伊犁将军府",
+   "line": 13,
+   "t": 190.12,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "会员古城",
+   "new": "惠远古城",
+   "level": "H",
+   "evidence": "03:26 标准地名惠远古城",
+   "line": 14,
+   "t": 206.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "会员",
+   "new": "惠远",
+   "level": "H",
+   "evidence": "03:26 惠远古城",
+   "line": 14,
+   "t": 206.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "赛里木湖",
+   "new": "赛里木湖",
+   "level": "H",
+   "evidence": "03:41 标准写法赛里木湖",
+   "line": 15,
+   "t": 221.13,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "赛尼木湖",
+   "new": "赛里木湖",
+   "level": "H",
+   "evidence": "03:54 标准写法赛里木湖",
+   "line": 16,
+   "t": 234.71,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "印尼",
+   "new": "伊犁",
+   "level": "H",
+   "evidence": "03:54 伊犁",
+   "line": 16,
+   "t": 234.71,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "布尔塔拉州",
+   "new": "博尔塔拉州",
+   "level": "H",
+   "evidence": "03:54 标准地名博尔塔拉",
+   "line": 16,
+   "t": 234.71,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "印尼第一景",
+   "new": "伊犁第一景",
+   "level": "H",
+   "evidence": "04:21 伊犁第一景",
+   "line": 18,
+   "t": 261.24,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "白女画廊",
+   "new": "百里画廊",
+   "level": "H",
+   "evidence": "04:34 唐布拉百里画廊",
+   "line": 19,
+   "t": 274.52,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "泽克台",
+   "new": "则克台",
+   "level": "H",
+   "evidence": "04:34 标准地名则克台",
+   "line": 19,
+   "t": 274.52,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "盛世",
+   "new": "胜似",
+   "level": "M",
+   "evidence": "04:34 不是景区胜似景区",
+   "line": 19,
+   "t": 274.52,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "百女画廊",
+   "new": "百里画廊",
+   "level": "H",
+   "evidence": "04:49 唐布拉百里画廊",
+   "line": 20,
+   "t": 289.92,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "孟克特古道",
+   "new": "孟克特古道",
+   "level": "H",
+   "evidence": "04:56 标准写法",
+   "line": 21,
+   "t": 296.94,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "图库拉苏",
+   "new": "托乎拉苏",
+   "level": "H",
+   "evidence": "04:56 标准景区名托乎拉苏",
+   "line": 21,
+   "t": 296.94,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "托库拉苏",
+   "new": "托乎拉苏",
+   "level": "H",
+   "evidence": "04:56 标准景区名托乎拉苏",
+   "line": 21,
+   "t": 296.94,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "卡拉",
+   "new": "喀拉",
+   "level": "H",
+   "evidence": "05:11 喀拉峻",
+   "line": 22,
+   "t": 311.72,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "库尔德林",
+   "new": "库尔德宁",
+   "level": "H",
+   "evidence": "05:28 标准景区名库尔德宁",
+   "line": 24,
+   "t": 328.48,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "叉七六五",
+   "new": "X765",
+   "level": "H",
+   "evidence": "05:28 县道编号X765",
+   "line": 24,
+   "t": 328.48,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "恰普西海",
+   "new": "恰甫其海",
+   "level": "H",
+   "evidence": "05:28 标准水库名恰甫其海",
+   "line": 24,
+   "t": 328.48,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "喀拉郡",
+   "new": "喀拉峻",
+   "level": "H",
+   "evidence": "05:43 标准景区名喀拉峻",
+   "line": 25,
+   "t": 343.78,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "克拉郡",
+   "new": "喀拉峻",
+   "level": "H",
+   "evidence": "05:59 标准景区名喀拉峻",
+   "line": 26,
+   "t": 359.85,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "年票",
+   "new": "联票",
+   "level": "M",
+   "evidence": "05:59 东西喀拉峻为联票",
+   "line": 26,
+   "t": 359.85,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "印尼",
+   "new": "伊犁",
+   "level": "H",
+   "evidence": "06:14 伊犁",
+   "line": 27,
+   "t": 374.27,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "喀拉丁",
+   "new": "喀拉峻",
+   "level": "H",
+   "evidence": "06:29 标准景区名喀拉峻",
+   "line": 28,
+   "t": 389.53,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "琼固石台",
+   "new": "琼库什台",
+   "level": "H",
+   "evidence": "06:43 标准地名琼库什台",
+   "line": 29,
+   "t": 403.56,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "乌松古道",
+   "new": "乌孙古道",
+   "level": "H",
+   "evidence": "06:57 标准古道名乌孙古道",
+   "line": 30,
+   "t": 417.16,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "托拉苏",
+   "new": "托乎拉苏",
+   "level": "H",
+   "evidence": "07:11 标准景区名托乎拉苏",
+   "line": 31,
+   "t": 431.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "克拉郡",
+   "new": "喀拉峻",
+   "level": "H",
+   "evidence": "07:28 标准景区名喀拉峻",
+   "line": 32,
+   "t": 448.18,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "下塔",
+   "new": "夏塔",
+   "level": "H",
+   "evidence": "07:28 标准景区名夏塔",
+   "line": 32,
+   "t": 448.18,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "伊尼",
+   "new": "伊犁",
+   "level": "H",
+   "evidence": "07:28 伊犁",
+   "line": 32,
+   "t": 448.18,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "赛克云端",
+   "new": "塞克云端",
+   "level": "M",
+   "evidence": "07:44 塞克云端草原",
+   "line": 33,
+   "t": 464.34,
+   "valid": false,
+   "reject_reason": "old 不在字幕里"
+  },
+  {
+   "op": "replace",
+   "old": "昭书玉湖",
+   "new": "昭苏玉湖",
+   "level": "H",
+   "evidence": "07:44 标准地名昭苏",
+   "line": 33,
+   "t": 464.34,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "云南草原",
+   "new": "云端草原",
+   "level": "H",
+   "evidence": "07:44 塞克云端草原",
+   "line": 33,
+   "t": 464.34,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "赛尼木湖",
+   "new": "赛里木湖",
+   "level": "H",
+   "evidence": "07:44 标准写法赛里木湖",
+   "line": 33,
+   "t": 464.34,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "昭书",
+   "new": "昭苏",
+   "level": "H",
+   "evidence": "07:44 标准地名昭苏",
+   "line": 33,
+   "t": 464.34,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "特居",
+   "new": "突厥",
+   "level": "M",
+   "evidence": "08:00 古代突厥游牧民族",
+   "line": 34,
+   "t": 480.8,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "客石为巷",
+   "new": "刻石为像",
+   "level": "M",
+   "evidence": "08:00 刻石为像的丧葬习俗",
+   "line": 34,
+   "t": 480.8,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "阿克塔斯",
+   "new": "阿克塔斯",
+   "level": "H",
+   "evidence": "08:23 标准写法",
+   "line": 36,
+   "t": 503.22,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "分谷",
+   "new": "风骨",
+   "level": "M",
+   "evidence": "08:23 七八分的风骨",
+   "line": 36,
+   "t": 503.22,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "一昭公路",
+   "new": "伊昭公路",
+   "level": "H",
+   "evidence": "08:37 标准公路名伊昭公路",
+   "line": 37,
+   "t": 517.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "一朝公路",
+   "new": "伊昭公路",
+   "level": "H",
+   "evidence": "08:37 标准公路名伊昭公路",
+   "line": 37,
+   "t": 517.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "独孤",
+   "new": "独库",
+   "level": "H",
+   "evidence": "08:55 独库公路",
+   "line": 39,
+   "t": 535.97,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "卡拉郡",
+   "new": "喀拉峻",
+   "level": "H",
+   "evidence": "08:55 标准景区名喀拉峻",
+   "line": 39,
+   "t": 535.97,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "为傲刷",
+   "new": "为奥刷",
+   "level": "L",
+   "evidence": "08:55 疑为方案五的代号",
+   "line": 39,
+   "t": 535.97,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "招书",
+   "new": "昭苏",
+   "level": "H",
+   "evidence": "08:55 标准地名昭苏",
+   "line": 39,
+   "t": 535.97,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "伊林",
+   "new": "伊宁",
+   "level": "H",
+   "evidence": "09:12 伊宁出发",
+   "line": 40,
+   "t": 552.67,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "昭书",
+   "new": "昭苏",
+   "level": "H",
+   "evidence": "09:12 标准地名昭苏",
+   "line": 40,
+   "t": 552.67,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "橡子酥",
+   "new": "橡子苏",
+   "level": "M",
+   "evidence": "09:12 昭苏橡子苏",
+   "line": 40,
+   "t": 552.67,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "招书",
+   "new": "昭苏",
+   "level": "H",
+   "evidence": "09:20 标准地名昭苏",
+   "line": 41,
+   "t": 560.41,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "橡子苏",
+   "new": "橡子苏",
+   "level": "H",
+   "evidence": "09:20 标准写法",
+   "line": 41,
+   "t": 560.41,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "看我这镇",
+   "new": "喀夏加尔镇",
+   "level": "L",
+   "evidence": "09:20 疑为昭苏乡镇名",
+   "line": 41,
+   "t": 560.41,
+   "valid": false,
+   "reject_reason": "old 不在字幕里"
+  },
+  {
+   "op": "replace",
+   "old": "印尼",
+   "new": "伊犁",
+   "level": "H",
+   "evidence": "09:36 伊犁",
+   "line": 42,
+   "t": 576.63,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "蚯",
+   "new": "秋",
+   "level": "H",
+   "evidence": "09:36 伊犁的秋",
+   "line": 42,
+   "t": 576.63,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "纳斯",
+   "new": "喀纳斯",
+   "level": "H",
+   "evidence": "09:36 喀纳斯",
+   "line": 42,
+   "t": 576.63,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "伊尼",
+   "new": "伊犁",
+   "level": "H",
+   "evidence": "09:55 伊犁",
+   "line": 43,
+   "t": 595.39,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "库尔德林",
+   "new": "库尔德宁",
+   "level": "H",
+   "evidence": "09:55 标准景区名库尔德宁",
+   "line": 43,
+   "t": 595.39,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "红黄谷",
+   "new": "红黄谷",
+   "level": "H",
+   "evidence": "09:55 标准写法",
+   "line": 43,
+   "t": 595.39,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "莫合八连",
+   "new": "莫合八连",
+   "level": "H",
+   "evidence": "09:55 标准写法",
+   "line": 43,
+   "t": 595.39,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "撒哈耶果林",
+   "new": "萨哈野果林",
+   "level": "M",
+   "evidence": "09:55 标准地名萨哈野果林",
+   "line": 43,
+   "t": 595.39,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "那那提",
+   "new": "那拉提",
+   "level": "H",
+   "evidence": "10:09 标准景区名那拉提",
+   "line": 44,
+   "t": 609.21,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "这克台",
+   "new": "则克台",
+   "level": "H",
+   "evidence": "10:09 标准地名则克台",
+   "line": 44,
+   "t": 609.21,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "塔木拉边",
+   "new": "唐布拉",
+   "level": "H",
+   "evidence": "10:09 唐布拉百里画廊",
+   "line": 44,
+   "t": 609.21,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "湿地古阳",
+   "new": "湿地古杨",
+   "level": "H",
+   "evidence": "10:09 湿地古杨景区",
+   "line": 44,
+   "t": 609.21,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "古墓",
+   "new": "古木",
+   "level": "M",
+   "evidence": "10:25 古杨倒映水面",
+   "line": 45,
+   "t": 625.16,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "伊陵",
+   "new": "伊宁",
+   "level": "H",
+   "evidence": "10:25 伊宁",
+   "line": 45,
+   "t": 625.16,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "印尼",
+   "new": "伊犁",
+   "level": "H",
+   "evidence": "10:33 伊犁",
+   "line": 46,
+   "t": 633.15,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五段酒店",
+   "new": "五钻酒店",
+   "level": "M",
+   "evidence": "10:33 五钻酒店",
+   "line": 46,
+   "t": 633.15,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "含藻",
+   "new": "含早",
+   "level": "H",
+   "evidence": "10:33 含早餐价格",
+   "line": 46,
+   "t": 633.15,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "空中出发",
+   "new": "伊宁出发",
+   "level": "M",
+   "evidence": "10:54 疑为伊宁出发",
+   "line": 47,
+   "t": 654.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "茫茫俱全",
+   "new": "样样俱全",
+   "level": "H",
+   "evidence": "11:08 滑雪温泉样样俱全",
+   "line": 48,
+   "t": 668.87,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "那那西",
+   "new": "那拉提",
+   "level": "H",
+   "evidence": "11:08 那拉提",
+   "line": 48,
+   "t": 668.87,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "库尔德林",
+   "new": "库尔德宁",
+   "level": "H",
+   "evidence": "11:08 标准景区名库尔德宁",
+   "line": 48,
+   "t": 668.87,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "普达串",
+   "new": "普达措",
+   "level": "H",
+   "evidence": "11:46 标准景区名普达措",
+   "line": 50,
+   "t": 706.73,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "印尼",
+   "new": "伊犁",
+   "level": "H",
+   "evidence": "12:02 伊犁",
+   "line": 51,
+   "t": 722.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "强气运",
+   "new": "强气运",
+   "level": "H",
+   "evidence": "12:02 标准写法",
+   "line": 51,
+   "t": 722.55,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "库尔德林",
+   "new": "库尔德宁",
+   "level": "H",
+   "evidence": "12:34 标准景区名库尔德宁",
+   "line": 53,
+   "t": 754.32,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "野性沟",
+   "new": "野杏沟",
+   "level": "M",
+   "evidence": "12:34 看杏花的野杏沟",
+   "line": 53,
+   "t": 754.32,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "那拉齐",
+   "new": "那拉提",
+   "level": "H",
+   "evidence": "12:34 标准景区名那拉提",
+   "line": 53,
+   "t": 754.32,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "土尔根",
+   "new": "吐尔根",
+   "level": "H",
+   "evidence": "12:34 标准地名吐尔根杏花沟",
+   "line": 53,
+   "t": 754.32,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "野性林",
+   "new": "野杏林",
+   "level": "M",
+   "evidence": "12:34 吐尔根野杏林",
+   "line": 53,
+   "t": 754.32,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "土尔根",
+   "new": "吐尔根",
+   "level": "H",
+   "evidence": "12:49 标准地名吐尔根",
+   "line": 54,
+   "t": 769.34,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "塞尼布湖",
+   "new": "赛里木湖",
+   "level": "H",
+   "evidence": "12:49 标准写法赛里木湖",
+   "line": 54,
+   "t": 769.34,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大溪沟",
+   "new": "大西沟",
+   "level": "H",
+   "evidence": "12:49 标准地名大西沟",
+   "line": 54,
+   "t": 769.34,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "土尔根",
+   "new": "吐尔根",
+   "level": "H",
+   "evidence": "12:49 标准地名吐尔根",
+   "line": 54,
+   "t": 769.34,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "伊零其止",
+   "new": "伊宁起止",
+   "level": "H",
+   "evidence": "13:07 伊宁起止",
+   "line": 56,
+   "t": 787.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "独护公路",
+   "new": "独库公路",
+   "level": "H",
+   "evidence": "13:07 独库公路",
+   "line": 56,
+   "t": 787.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "塞尼木湖",
+   "new": "赛里木湖",
+   "level": "H",
+   "evidence": "13:21 标准写法赛里木湖",
+   "line": 57,
+   "t": 801.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "赛尼木湖",
+   "new": "赛里木湖",
+   "level": "H",
+   "evidence": "13:21 标准写法赛里木湖",
+   "line": 57,
+   "t": 801.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "下塔",
+   "new": "夏塔",
+   "level": "H",
+   "evidence": "14:08 标准景区名夏塔",
+   "line": 60,
+   "t": 848.84,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "喀拉郡",
+   "new": "喀拉峻",
+   "level": "H",
+   "evidence": "14:08 标准景区名喀拉峻",
+   "line": 60,
+   "t": 848.84,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "库尔德林",
+   "new": "库尔德宁",
+   "level": "H",
+   "evidence": "14:08 标准景区名库尔德宁",
+   "line": 60,
+   "t": 848.84,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "娜拉提",
+   "new": "那拉提",
+   "level": "H",
+   "evidence": "14:08 标准景区名那拉提",
+   "line": 60,
+   "t": 848.84,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "泽克台",
+   "new": "则克台",
+   "level": "H",
+   "evidence": "14:08 标准地名则克台",
+   "line": 60,
+   "t": 848.84,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "唐姆拉",
+   "new": "唐布拉",
+   "level": "H",
+   "evidence": "14:08 唐布拉百里画廊",
+   "line": 60,
+   "t": 848.84,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "白女画廊",
+   "new": "百里画廊",
+   "level": "H",
+   "evidence": "14:08 唐布拉百里画廊",
+   "line": 60,
+   "t": 848.84,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "乔马",
+   "new": "乔尔玛",
+   "level": "H",
+   "evidence": "14:08 标准地名乔尔玛",
+   "line": 60,
+   "t": 848.84,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "乔马",
+   "new": "乔尔玛",
+   "level": "H",
+   "evidence": "14:24 标准地名乔尔玛",
+   "line": 61,
+   "t": 864.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "桥马",
+   "new": "乔尔玛",
+   "level": "H",
+   "evidence": "14:40 标准地名乔尔玛",
+   "line": 62,
+   "t": 880.22,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "景交",
+   "new": "景交",
+   "level": "H",
+   "evidence": "14:56 标准写法",
+   "line": 63,
+   "t": 896.12,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "撒达性",
+   "new": "撒哈拉性",
+   "level": "L",
+   "evidence": "15:10 疑为形容大",
+   "line": 64,
+   "t": 910.8,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "那扎吉",
+   "new": "那拉提",
+   "level": "H",
+   "evidence": "15:24 那拉提",
+   "line": 65,
+   "t": 924.02,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "泽克台",
+   "new": "则克台",
+   "level": "H",
+   "evidence": "15:24 标准地名则克台",
+   "line": 65,
+   "t": 924.02,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "唐布拉白泥画廊",
+   "new": "唐布拉百里画廊",
+   "level": "H",
+   "evidence": "15:24 唐布拉百里画廊",
+   "line": 65,
+   "t": 924.02,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "桥马",
+   "new": "乔尔玛",
+   "level": "H",
+   "evidence": "15:24 标准地名乔尔玛",
+   "line": 65,
+   "t": 924.02,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "毒库",
+   "new": "独库",
+   "level": "H",
+   "evidence": "15:24 独库公路",
+   "line": 65,
+   "t": 924.02,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "安吉海大峡谷",
+   "new": "安集海大峡谷",
+   "level": "H",
+   "evidence": "15:24 标准地名安集海大峡谷",
+   "line": 65,
+   "t": 924.02,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "白里丹霞",
+   "new": "百里丹霞",
+   "level": "H",
+   "evidence": "15:55 S101百里丹霞",
+   "line": 67,
+   "t": 955.58,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "牛黄沟",
+   "new": "硫磺沟",
+   "level": "H",
+   "evidence": "15:55 标准地名硫磺沟",
+   "line": 67,
+   "t": 955.58,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "康佳",
+   "new": "康家",
+   "level": "M",
+   "evidence": "15:55 康家石门子岩画",
+   "line": 67,
+   "t": 955.58,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "伊宁进乌鲁木齐处",
+   "new": "伊宁进乌鲁木齐出",
+   "level": "H",
+   "evidence": "16:11 伊宁进乌鲁木齐出",
+   "line": 68,
+   "t": 971.75,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "回城",
+   "new": "回程",
+   "level": "H",
+   "evidence": "16:42 回程独库关闭",
+   "line": 70,
+   "t": 1002.29,
+   "valid": true
+  }
+ ]
+}

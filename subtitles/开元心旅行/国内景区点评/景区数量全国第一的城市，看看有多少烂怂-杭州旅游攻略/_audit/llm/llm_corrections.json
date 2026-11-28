@@ -1,0 +1,749 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "素及",
+   "new": "苏堤",
+   "level": "H",
+   "evidence": "00:20 与断桥、白堤并列的西湖景点",
+   "line": 2,
+   "t": 20.15,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "费来峰",
+   "new": "飞来峰",
+   "level": "H",
+   "evidence": "00:52 灵隐寺旁景点，标准写法飞来峰",
+   "line": 5,
+   "t": 52.3,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "生人",
+   "new": "僧人",
+   "level": "H",
+   "evidence": "01:23 灵隐寺晚课为僧人",
+   "line": 7,
+   "t": 83.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "晚客",
+   "new": "晚课",
+   "level": "H",
+   "evidence": "01:23 僧人晚课",
+   "line": 7,
+   "t": 83.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "明宇",
+   "new": "灵隐",
+   "level": "M",
+   "evidence": "01:23 上下文指灵隐寺出来",
+   "line": 7,
+   "t": 83.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "安曼酒店",
+   "new": "安缦酒店",
+   "level": "H",
+   "evidence": "01:23 法云古道旁安缦酒店",
+   "line": 7,
+   "t": 83.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "吐坛",
+   "new": "吐痰",
+   "level": "H",
+   "evidence": "01:38 朝秦桧像吐痰",
+   "line": 8,
+   "t": 98.95,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "西灵隐射",
+   "new": "西泠印社",
+   "level": "M",
+   "evidence": "02:08 下文西泠印社",
+   "line": 10,
+   "t": 128.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "西宁",
+   "new": "西泠",
+   "level": "H",
+   "evidence": "02:08 西泠印社",
+   "line": 10,
+   "t": 128.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "泱泱大社",
+   "new": "印学大社",
+   "level": "L",
+   "evidence": "02:08 疑为印学大社",
+   "line": 10,
+   "t": 128.65,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "西林社",
+   "new": "西泠印社",
+   "level": "H",
+   "evidence": "02:08 西泠印社",
+   "line": 10,
+   "t": 128.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "红衣",
+   "new": "弘一",
+   "level": "H",
+   "evidence": "02:38 弘一法师在此出家",
+   "line": 12,
+   "t": 158.31,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "打牛园",
+   "new": "大牛园",
+   "level": "L",
+   "evidence": "02:54 疑为留园/大牛园，拿不准",
+   "line": 13,
+   "t": 174.25,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "跑泉泉龙龙",
+   "new": "虎跑泉配龙井",
+   "level": "M",
+   "evidence": "02:54 虎跑泉配龙井茶",
+   "line": 13,
+   "t": 174.25,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大同小众",
+   "new": "大桶小桶",
+   "level": "H",
+   "evidence": "03:09 打水用大桶小桶",
+   "line": 14,
+   "t": 189.83,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "全称800富豪",
+   "new": "全村800亩",
+   "level": "L",
+   "evidence": "03:29 疑为全村800亩茶田",
+   "line": 15,
+   "t": 209.32,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "采气",
+   "new": "名气",
+   "level": "L",
+   "evidence": "03:29 疑为名气很大",
+   "line": 15,
+   "t": 209.32,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "九溪十八剑",
+   "new": "九溪十八涧",
+   "level": "H",
+   "evidence": "04:05 九溪十八涧",
+   "line": 18,
+   "t": 245.39,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "九溪十八件",
+   "new": "九溪十八涧",
+   "level": "H",
+   "evidence": "04:05 九溪十八涧",
+   "line": 18,
+   "t": 245.39,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "梅家屋",
+   "new": "梅家坞",
+   "level": "H",
+   "evidence": "04:31 梅家坞茶村",
+   "line": 20,
+   "t": 271.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "云溪竹径",
+   "new": "云栖竹径",
+   "level": "H",
+   "evidence": "05:00 杭州景点云栖竹径",
+   "line": 22,
+   "t": 300.5,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "山西",
+   "new": "三西",
+   "level": "H",
+   "evidence": "06:03 西湖西泠西溪三西",
+   "line": 26,
+   "t": 363.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "西林",
+   "new": "西泠",
+   "level": "H",
+   "evidence": "06:03 西湖西泠西溪",
+   "line": 26,
+   "t": 363.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大景象",
+   "new": "大井巷",
+   "level": "M",
+   "evidence": "06:35 河坊街旁大井巷",
+   "line": 28,
+   "t": 395.69,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "静山寺",
+   "new": "径山寺",
+   "level": "H",
+   "evidence": "06:50 径山寺",
+   "line": 29,
+   "t": 410.59,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "一层粘了",
+   "new": "一城占了",
+   "level": "M",
+   "evidence": "07:06 疑为一城占了三个世界遗产",
+   "line": 30,
+   "t": 426.96,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "杭祖博物院",
+   "new": "良渚博物院",
+   "level": "H",
+   "evidence": "07:24 良渚博物院",
+   "line": 31,
+   "t": 444.4,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "遗植",
+   "new": "遗址",
+   "level": "H",
+   "evidence": "07:55 良渚古城遗址",
+   "line": 33,
+   "t": 475.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "毛塘",
+   "new": "茅塘",
+   "level": "M",
+   "evidence": "07:55 山沟沟景区茅塘",
+   "line": 33,
+   "t": 475.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "塘西古镇",
+   "new": "塘栖古镇",
+   "level": "H",
+   "evidence": "08:26 塘栖古镇",
+   "line": 35,
+   "t": 506.64,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "塘溪",
+   "new": "塘栖",
+   "level": "H",
+   "evidence": "08:41 塘栖古镇",
+   "line": 36,
+   "t": 521.74,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "唐溪",
+   "new": "塘栖",
+   "level": "H",
+   "evidence": "08:41 塘栖古镇",
+   "line": 36,
+   "t": 521.74,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "曹山",
+   "new": "超山",
+   "level": "H",
+   "evidence": "08:57 超山赏梅",
+   "line": 37,
+   "t": 537.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "西林人社",
+   "new": "西泠印社",
+   "level": "H",
+   "evidence": "09:15 西泠印社",
+   "line": 38,
+   "t": 555.56,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小河时间",
+   "new": "小河直街",
+   "level": "H",
+   "evidence": "09:31 桥西直街、小河直街",
+   "line": 39,
+   "t": 571.64,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "体育嘴巴",
+   "new": "武林门",
+   "level": "M",
+   "evidence": "09:46 武林门码头坐船",
+   "line": 40,
+   "t": 586.92,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "新江江水电站",
+   "new": "新安江水电站",
+   "level": "H",
+   "evidence": "10:59 千岛湖为新安江水电站",
+   "line": 45,
+   "t": 659.9,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "娱乐岛",
+   "new": "猴岛",
+   "level": "M",
+   "evidence": "11:13 千岛湖猴岛",
+   "line": 46,
+   "t": 673.92,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "黄山间",
+   "new": "黄山尖",
+   "level": "H",
+   "evidence": "11:13 千岛湖黄山尖",
+   "line": 46,
+   "t": 673.92,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "立位",
+   "new": "腻味",
+   "level": "L",
+   "evidence": "11:28 疑为看两三个就腻味",
+   "line": 47,
+   "t": 688.44,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "森林养吧",
+   "new": "森林氧吧",
+   "level": "H",
+   "evidence": "11:58 千岛湖森林氧吧",
+   "line": 49,
+   "t": 718.18,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "砖树林",
+   "new": "樟树林",
+   "level": "L",
+   "evidence": "11:58 疑为樟树林",
+   "line": 49,
+   "t": 718.18,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "酒袍界",
+   "new": "九咆界",
+   "level": "H",
+   "evidence": "12:13 九咆界景区",
+   "line": 50,
+   "t": 733.44,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "天宇山",
+   "new": "天屿山",
+   "level": "H",
+   "evidence": "12:29 千岛湖天屿山",
+   "line": 51,
+   "t": 749.3,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "富春桃园",
+   "new": "富春桃源",
+   "level": "H",
+   "evidence": "12:59 富春桃源景区",
+   "line": 53,
+   "t": 779.46,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "富春桃园",
+   "new": "富春桃源",
+   "level": "H",
+   "evidence": "13:27 富春桃源景区",
+   "line": 55,
+   "t": 807.67,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "金陵馆",
+   "new": "纪念馆",
+   "level": "L",
+   "evidence": "13:57 疑为纪念馆",
+   "line": 57,
+   "t": 837.83,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "富春三居图",
+   "new": "富春山居图",
+   "level": "H",
+   "evidence": "13:57 富春山居图",
+   "line": 57,
+   "t": 837.83,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "香菜",
+   "new": "香榧",
+   "level": "L",
+   "evidence": "14:42 疑为香榧",
+   "line": 60,
+   "t": 882.07,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "燕子林钓台",
+   "new": "严子陵钓台",
+   "level": "H",
+   "evidence": "15:09 严子陵钓台",
+   "line": 62,
+   "t": 909.44,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "碑客",
+   "new": "碑刻",
+   "level": "H",
+   "evidence": "15:09 碑刻",
+   "line": 62,
+   "t": 909.44,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "莲子林钓台",
+   "new": "严子陵钓台",
+   "level": "H",
+   "evidence": "15:25 严子陵钓台",
+   "line": 63,
+   "t": 925.88,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "摇林仙境",
+   "new": "瑶琳仙境",
+   "level": "H",
+   "evidence": "15:58 瑶琳仙境",
+   "line": 65,
+   "t": 958.75,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "辽宁仙境",
+   "new": "瑶琳仙境",
+   "level": "H",
+   "evidence": "15:58 瑶琳仙境",
+   "line": 65,
+   "t": 958.75,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大岐山",
+   "new": "大奇山",
+   "level": "H",
+   "evidence": "16:27 大奇山森林公园",
+   "line": 67,
+   "t": 987.57,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大其",
+   "new": "大奇",
+   "level": "H",
+   "evidence": "16:27 大奇山",
+   "line": 67,
+   "t": 987.57,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大西山",
+   "new": "大奇山",
+   "level": "M",
+   "evidence": "16:27 大奇山",
+   "line": 67,
+   "t": 987.57,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "兖州古城",
+   "new": "严州古城",
+   "level": "H",
+   "evidence": "16:41 严州古城梅城",
+   "line": 68,
+   "t": 1001.95,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "沿州古城",
+   "new": "严州古城",
+   "level": "H",
+   "evidence": "16:57 严州古城",
+   "line": 69,
+   "t": 1017.11,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "灵溪洞",
+   "new": "灵栖洞",
+   "level": "H",
+   "evidence": "16:57 灵栖洞",
+   "line": 69,
+   "t": 1017.11,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大四爷",
+   "new": "大慈岩",
+   "level": "H",
+   "evidence": "17:28 大慈岩悬空寺",
+   "line": 71,
+   "t": 1048.29,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "浙溪小九华",
+   "new": "浙西小九华",
+   "level": "H",
+   "evidence": "17:28 大慈岩称浙西小九华",
+   "line": 71,
+   "t": 1048.29,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "江板",
+   "new": "桨板",
+   "level": "H",
+   "evidence": "17:58 青山湖桨板",
+   "line": 73,
+   "t": 1078.41,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "太湖园",
+   "new": "太湖源",
+   "level": "H",
+   "evidence": "18:42 太湖源景区",
+   "line": 76,
+   "t": 1122.39,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "太湖园",
+   "new": "太湖源",
+   "level": "H",
+   "evidence": "18:42 太湖源景区",
+   "line": 76,
+   "t": 1122.39,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "乌皮矿",
+   "new": "钨铍矿",
+   "level": "L",
+   "evidence": "19:27 疑为钨铍矿",
+   "line": 79,
+   "t": 1167.58,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "东天墓",
+   "new": "东天目",
+   "level": "H",
+   "evidence": "19:43 东天目山",
+   "line": 80,
+   "t": 1183.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "西天墓",
+   "new": "西天目",
+   "level": "H",
+   "evidence": "19:43 西天目山",
+   "line": 80,
+   "t": 1183.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "东天木",
+   "new": "东天目",
+   "level": "H",
+   "evidence": "19:58 东天目山",
+   "line": 81,
+   "t": 1198.11,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "西径山",
+   "new": "西径山",
+   "level": "L",
+   "evidence": "20:19 疑为西径山，拿不准",
+   "line": 83,
+   "t": 1219.37,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "浙溪天池",
+   "new": "浙西天池",
+   "level": "H",
+   "evidence": "20:53 浙西天池",
+   "line": 85,
+   "t": 1253.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五岳古道",
+   "new": "吴越古道",
+   "level": "H",
+   "evidence": "20:53 吴越古道",
+   "line": 85,
+   "t": 1253.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "情溪香谷",
+   "new": "琴溪香谷",
+   "level": "H",
+   "evidence": "21:08 琴溪香谷",
+   "line": 86,
+   "t": 1268.27,
+   "valid": false,
+   "reject_reason": "old 不在字幕里"
+  },
+  {
+   "op": "replace",
+   "old": "梁缘峡漂流",
+   "new": "凉源峡漂流",
+   "level": "M",
+   "evidence": "22:04 临安凉源峡漂流",
+   "line": 90,
+   "t": 1324.31,
+   "valid": true
+  }
+ ]
+}

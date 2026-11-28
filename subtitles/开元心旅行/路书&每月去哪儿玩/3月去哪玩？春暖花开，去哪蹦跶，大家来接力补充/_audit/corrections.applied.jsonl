@@ -1,0 +1,13 @@
+{"op": "replace-row-span", "line": 4, "t": 45.74, "old": "你连片", "new": "被连片", "level": "M", "valid": true, "evidence": "A｜语义不通（A，conf 0.90）", "applied_at": 4, "occurrences": 1}
+{"op": "replace-row-span", "line": 6, "t": 75.38, "old": "景白山", "new": "景迈山", "level": "H", "valid": true, "evidence": "C｜全片用法：景迈山×3 / 景白山×1", "applied_at": 6, "occurrences": 1}
+{"op": "replace-row-span", "line": 8, "t": 106.86, "old": "泉州", "new": "全州", "level": "H", "valid": true, "evidence": "C｜hardsub@106s「期时令学小依清依绿从山月份开始艾绿到了4月份逐渐进入雨季」", "applied_at": 8, "occurrences": 1}
+{"op": "replace-row-span", "line": 13, "t": 187.13, "old": "锥形小三", "new": "锥形小山", "level": "H", "valid": true, "evidence": "C｜hardsub@187s「住开网油采化时金巴入地上再配点村庄小路老牛灿禾速上延化人」", "applied_at": 13, "occurrences": 1}
+{"op": "replace-row-span", "line": 18, "t": 261.12, "old": "多一术老虎嘴巴达", "new": "多依树老虎嘴坝达", "level": "H", "valid": true, "evidence": "C｜hardsub@261s「一些没有来得反圈起来的地方也不错像人瓦巡发利利这些都可以」", "applied_at": 18, "occurrences": 1}
+{"op": "replace-row-span", "line": 32, "t": 477.13, "old": "小月份", "new": "三月份", "level": "H", "valid": true, "evidence": "C｜全片用法：三月份×14 / 小月份×1", "applied_at": 32, "occurrences": 1}
+{"op": "replace-row-span", "line": 49, "t": 723.37, "old": "性欲很强", "new": "杏欲很强", "level": "M", "valid": true, "evidence": "A｜语义不通（A，conf 0.90）", "applied_at": 49, "occurrences": 1}
+{"op": "replace-row-span", "line": 52, "t": 769.49, "old": "市区", "new": "四驱", "level": "H", "valid": true, "evidence": "C｜hardsub@769s「牧野时区域比如罗布拍之眼还定用四驱比牧对最对定别入时四驱」", "applied_at": 52, "occurrences": 1}
+{"op": "replace-row-span", "line": 57, "t": 847.8, "old": "大泥江", "new": "大漓江", "level": "H", "valid": true, "evidence": "C｜hardsub@847s「防越安迎现四上像老中新三代现生性林公南张家乔哪个不定土作」", "applied_at": 57, "occurrences": 1}
+{"op": "replace-row-span", "line": 59, "t": 880.87, "old": "观景期", "new": "观鲸期", "level": "H", "valid": true, "evidence": "C｜hardsub@880s「双仕观鲸期五外北海银滩不错沙于依细依目沙顶见侍定非吊对时」", "applied_at": 59, "occurrences": 1}
+{"op": "replace-row-span", "line": 66, "t": 982.17, "old": "股市配樱花", "new": "古寺配樱花", "level": "M", "valid": true, "evidence": "A｜语义不通（A，conf 0.95）", "applied_at": 66, "occurrences": 1}
+{"op": "replace-row-span", "line": 6, "t": 75.38, "old": "猪酵", "new": "猪叫", "level": "H", "valid": true, "evidence": "C｜hardsub@75s「山一条非吊原生态时大线始挨着普洱的西双版纳也适合3月份去」", "applied_at": 6, "occurrences": 1}
+{"op": "replace-row-span", "line": 16, "t": 227.93, "old": "君子", "new": "菌子", "level": "H", "valid": true, "evidence": "C｜hardsub@227s「弟二个壳点定元阳哈化讶出他们秋天稻子收割完以后1月份灌示」", "applied_at": 16, "occurrences": 1}

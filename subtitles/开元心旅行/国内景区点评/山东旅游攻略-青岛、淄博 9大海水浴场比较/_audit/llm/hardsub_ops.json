@@ -1,0 +1,14 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 32,
+   "t": 448.35,
+   "old": "大咖",
+   "new": "打卡",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@458s「五四广场这就是一个网红的打卡点」"
+  }
+ ]
+}

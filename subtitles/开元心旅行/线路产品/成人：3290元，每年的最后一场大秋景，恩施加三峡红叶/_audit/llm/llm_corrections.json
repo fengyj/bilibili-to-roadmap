@@ -1,0 +1,615 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "红叶记",
+   "new": "红叶季",
+   "level": "H",
+   "evidence": "00:00 上下文讲红叶观赏期",
+   "line": 1,
+   "t": 0.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "国家电子",
+   "new": "国家地理",
+   "level": "H",
+   "evidence": "00:00 英文AI字幕为National Geographic，烧录字幕作国家地理",
+   "line": 1,
+   "t": 0.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "赏丘",
+   "new": "赏秋",
+   "level": "H",
+   "evidence": "00:14 上下文为赏秋联盟",
+   "line": 2,
+   "t": 14.77,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "相畔",
+   "new": "相伴",
+   "level": "H",
+   "evidence": "00:14 烧录字幕作相伴",
+   "line": 2,
+   "t": 14.77,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "蜂团",
+   "new": "封团",
+   "level": "H",
+   "evidence": "00:44 满二十人封团",
+   "line": 4,
+   "t": 44.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "两点，五公里",
+   "new": "两点五公里",
+   "level": "H",
+   "evidence": "01:00 标点误断，实为2.5公里",
+   "line": 5,
+   "t": 60.56,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "青徒步",
+   "new": "轻徒步",
+   "level": "H",
+   "evidence": "01:00 烧录字幕作轻徒步",
+   "line": 5,
+   "t": 60.56,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "赖岛",
+   "new": "赖导",
+   "level": "H",
+   "evidence": "01:00 指导游同款小红船",
+   "line": 5,
+   "t": 60.56,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "携程三段",
+   "new": "携程三钻",
+   "level": "H",
+   "evidence": "01:15 酒店钻级",
+   "line": 6,
+   "t": 75.81,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "西湖酒店",
+   "new": "希璞酒店",
+   "level": "H",
+   "evidence": "01:15 烧录字幕作希璞酒店",
+   "line": 6,
+   "t": 75.81,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "返乡旅游",
+   "new": "反向旅游",
+   "level": "H",
+   "evidence": "01:29 烧录字幕作反向旅游",
+   "line": 7,
+   "t": 89.93,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "古湖床",
+   "new": "古河床",
+   "level": "H",
+   "evidence": "01:46 清江古河床",
+   "line": 8,
+   "t": 106.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "喀斯的地貌",
+   "new": "喀斯特地貌",
+   "level": "H",
+   "evidence": "01:46 漏字，喀斯特",
+   "line": 8,
+   "t": 106.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "新女",
+   "new": "新驴",
+   "level": "H",
+   "evidence": "02:02 户外圈称新驴",
+   "line": 9,
+   "t": 122.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "记忆",
+   "new": "技艺",
+   "level": "M",
+   "evidence": "02:02 烧录字幕作技艺，指有一定经验",
+   "line": 9,
+   "t": 122.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "跳女",
+   "new": "跳驴",
+   "level": "H",
+   "evidence": "02:17 与上文新驴对应",
+   "line": 10,
+   "t": 137.9,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "短驳",
+   "new": "短驳",
+   "level": "L",
+   "evidence": "02:32 短驳为接驳术语，存疑",
+   "line": 11,
+   "t": 152.26,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "切心态",
+   "new": "七星寨",
+   "level": "H",
+   "evidence": "03:03 恩施大峡谷主景区七星寨",
+   "line": 13,
+   "t": 183.68,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "云龙，对凤",
+   "new": "云龙地缝",
+   "level": "H",
+   "evidence": "03:03 云龙地缝，标点误断",
+   "line": 13,
+   "t": 183.68,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "地球最美伤疤",
+   "new": "地球最美伤痕",
+   "level": "M",
+   "evidence": "03:03 常见说法为最美伤痕",
+   "line": 13,
+   "t": 183.68,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "坝",
+   "new": "吧",
+   "level": "L",
+   "evidence": "03:18 语气词，非专名",
+   "line": 14,
+   "t": 198.36,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "携城三转",
+   "new": "携程三钻",
+   "level": "H",
+   "evidence": "03:32 酒店钻级",
+   "line": 15,
+   "t": 212.56,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "青山碧水度假酒店",
+   "new": "青山碧水度假酒店",
+   "level": "L",
+   "evidence": "03:32 酒店名存疑，待画面确认",
+   "line": 15,
+   "t": 212.56,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "窃行",
+   "new": "七星寨",
+   "level": "H",
+   "evidence": "03:49 大峡谷主景区七星寨",
+   "line": 16,
+   "t": 229.38,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "地缆",
+   "new": "地缆",
+   "level": "L",
+   "evidence": "03:49 疑为地轨缆车，待确认",
+   "line": 16,
+   "t": 229.38,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "服务器",
+   "new": "扶梯",
+   "level": "M",
+   "evidence": "03:49 下行扶梯，疑听错",
+   "line": 16,
+   "t": 229.38,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "倒霉",
+   "new": "到没",
+   "level": "L",
+   "evidence": "04:03 疑为口语到没，非专名",
+   "line": 17,
+   "t": 243.5,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "餐，标",
+   "new": "餐标",
+   "level": "H",
+   "evidence": "04:17 餐标105",
+   "line": 18,
+   "t": 257.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "鸿飞酒店",
+   "new": "鸿飞酒店",
+   "level": "L",
+   "evidence": "04:35 酒店名存疑，待画面确认",
+   "line": 20,
+   "t": 275.08,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "三晚年住",
+   "new": "三晚连住",
+   "level": "H",
+   "evidence": "04:35 连住三晚",
+   "line": 20,
+   "t": 275.08,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "通缉杯酒店",
+   "new": "通济杯酒店",
+   "level": "L",
+   "evidence": "04:35 疑为备选酒店名，待确认",
+   "line": 20,
+   "t": 275.08,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五a",
+   "new": "5A",
+   "level": "H",
+   "evidence": "05:06 景区等级",
+   "line": 22,
+   "t": 306.91,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "赤假山",
+   "new": "赤甲山",
+   "level": "H",
+   "evidence": "05:37 瞿塘峡赤甲山",
+   "line": 24,
+   "t": 337.47,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "围贡",
+   "new": "围攻",
+   "level": "H",
+   "evidence": "05:53 徒步围攻三峡之巅",
+   "line": 25,
+   "t": 353.56,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "十1-2公里",
+   "new": "11-12公里",
+   "level": "H",
+   "evidence": "05:53 数字误写",
+   "line": 25,
+   "t": 353.56,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "喂食鸟道",
+   "new": "危石鸟道",
+   "level": "M",
+   "evidence": "05:53 三峡之巅危石鸟道",
+   "line": 25,
+   "t": 353.56,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "枯天喊两节",
+   "new": "哭天喊娘",
+   "level": "L",
+   "evidence": "06:08 口语夸张，存疑",
+   "line": 26,
+   "t": 368.72,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "窝囊飞版",
+   "new": "窝囊废版",
+   "level": "M",
+   "evidence": "06:08 自嘲窝囊废版",
+   "line": 26,
+   "t": 368.72,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "两点五公斤",
+   "new": "两点五公里",
+   "level": "H",
+   "evidence": "06:08 徒步距离单位",
+   "line": 26,
+   "t": 368.72,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "念城",
+   "new": "恋橙",
+   "level": "M",
+   "evidence": "06:22 巫山恋橙品牌",
+   "line": 27,
+   "t": 382.24,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "正经的巅",
+   "new": "正经的巅",
+   "level": "L",
+   "evidence": "06:38 口语，存疑",
+   "line": 28,
+   "t": 398.76,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "神旅景区",
+   "new": "神女景区",
+   "level": "H",
+   "evidence": "07:09 巫山神女景区",
+   "line": 30,
+   "t": 429.22,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "黄龙",
+   "new": "黄栌",
+   "level": "M",
+   "evidence": "07:41 红叶树种黄栌",
+   "line": 32,
+   "t": 461.23,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "霓虹",
+   "new": "乌桕",
+   "level": "L",
+   "evidence": "07:41 红叶树种存疑",
+   "line": 32,
+   "t": 461.23,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "翻天",
+   "new": "翻蔫",
+   "level": "L",
+   "evidence": "07:56 叶子状态存疑",
+   "line": 33,
+   "t": 476.57,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "发诗性",
+   "new": "发诗兴",
+   "level": "M",
+   "evidence": "08:13 发诗兴",
+   "line": 34,
+   "t": 493.04,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "景郊",
+   "new": "景交",
+   "level": "H",
+   "evidence": "08:30 景区交通车",
+   "line": 35,
+   "t": 510.11,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "最多行",
+   "new": "最多情",
+   "level": "M",
+   "evidence": "08:30 神女峰最多情",
+   "line": 35,
+   "t": 510.11,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三峡之星",
+   "new": "三峡之星",
+   "level": "L",
+   "evidence": "08:30 地名存疑，待确认",
+   "line": 35,
+   "t": 510.11,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "肺膝盖",
+   "new": "费膝盖",
+   "level": "H",
+   "evidence": "08:59 下行费膝盖",
+   "line": 37,
+   "t": 539.25,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "自挖乱叫",
+   "new": "吱哇乱叫",
+   "level": "H",
+   "evidence": "09:14 口语吱哇乱叫",
+   "line": 38,
+   "t": 554.02,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "濑岛",
+   "new": "赖导",
+   "level": "H",
+   "evidence": "09:28 赖导同款小红船",
+   "line": 39,
+   "t": 568.8,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "肺岩壳",
+   "new": "废烟壳",
+   "level": "M",
+   "evidence": "10:03 旧船票像废烟壳",
+   "line": 41,
+   "t": 603.08,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "龙街徒步",
+   "new": "龙脊徒步",
+   "level": "M",
+   "evidence": "10:18 巫山龙脊徒步",
+   "line": 42,
+   "t": 618.29,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "龙街徒步",
+   "new": "龙脊徒步",
+   "level": "M",
+   "evidence": "10:32 同上",
+   "line": 43,
+   "t": 632.91,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三段",
+   "new": "三钻",
+   "level": "H",
+   "evidence": "10:48 酒店钻级",
+   "line": 44,
+   "t": 648.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "六十元美人",
+   "new": "六十元每人",
+   "level": "H",
+   "evidence": "10:48 每人餐标",
+   "line": 44,
+   "t": 648.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "入参",
+   "new": "路餐",
+   "level": "M",
+   "evidence": "10:48 自备路餐",
+   "line": 44,
+   "t": 648.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "十有人",
+   "new": "十五人",
+   "level": "L",
+   "evidence": "11:02 标准团人数存疑",
+   "line": 45,
+   "t": 662.44,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四转酒店",
+   "new": "四钻酒店",
+   "level": "H",
+   "evidence": "11:18 酒店钻级",
+   "line": 46,
+   "t": 678.14,
+   "valid": true
+  }
+ ]
+}

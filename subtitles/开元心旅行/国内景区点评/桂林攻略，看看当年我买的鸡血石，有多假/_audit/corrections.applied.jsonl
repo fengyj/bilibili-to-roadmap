@@ -1,0 +1,4 @@
+{"op": "replace-row-span", "line": 26, "t": 387.22, "old": "他", "new": "它", "level": "H", "valid": true, "evidence": "hardsub@394s「现在看来它就是个正经假货」", "applied_at": 26, "occurrences": 1}
+{"op": "replace-row-span", "line": 28, "t": 421.3, "old": "独为", "new": "读圩", "level": "H", "valid": true, "evidence": "hardsub@434s「在这里读圩不读圩」", "applied_at": 28, "occurrences": 1}
+{"op": "replace-row-span", "line": 32, "t": 486.66, "old": "划到", "new": "滑道", "level": "H", "valid": true, "evidence": "hardsub@487s「各种滑道玻璃桥都有」", "applied_at": 32, "occurrences": 1}
+{"op": "replace-row-span", "line": 33, "t": 492.95, "old": "得", "new": "的", "level": "H", "valid": true, "evidence": "hardsub@493s「不反正肯定是能够玩的回来票价的」", "applied_at": 33, "occurrences": 1}

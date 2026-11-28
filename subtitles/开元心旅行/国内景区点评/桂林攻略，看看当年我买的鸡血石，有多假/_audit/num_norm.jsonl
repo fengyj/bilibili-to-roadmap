@@ -1,0 +1,5 @@
+{"rule": "big", "from": "一千五百", "to": "1500"}
+{"rule": "hundred", "from": "一百六十", "to": "160"}
+{"rule": "big", "from": "三千", "to": "3000"}
+{"rule": "big", "from": "两千一百四十一", "to": "2141"}
+{"rule": "hundred", "from": "一百", "to": "100"}

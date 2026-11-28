@@ -1,0 +1,2 @@
+{"op": "replace-row-span", "line": 4, "t": 48.75, "old": "泸山庐在邛海边上", "new": "泸山就在邛海边上", "level": "H", "valid": true, "evidence": "D｜hardsub@48s「是吃拿卡要型不过比峨眉山的土匪猴还是要好一点的不怎么打人」", "applied_at": 4, "occurrences": 1}
+{"op": "replace-row-span", "line": 4, "t": 48.75, "old": "也是吃拿卡要行", "new": "也是吃拿卡要型", "level": "H", "valid": true, "evidence": "A｜hardsub@48s「是吃拿卡要型不过比峨眉山的土匪猴还是要好一点的不怎么打人」", "applied_at": 4, "occurrences": 1}

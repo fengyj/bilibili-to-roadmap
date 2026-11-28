@@ -1,0 +1,54 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 18,
+   "t": 271.39,
+   "old": "娃娃",
+   "new": "哇哇",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@272s「看看这种号称伊犁蓝的蓝哇哇的房子」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 20,
+   "t": 305.99,
+   "old": "他",
+   "new": "它",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@317s「近代史上有它一笔还不错」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 21,
+   "t": 322.69,
+   "old": "洼洼",
+   "new": "哇哇",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@324s「大家去新疆更愿意看蓝哇哇的天」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 22,
+   "t": 339.11,
+   "old": "垃圾",
+   "new": "辣鸡",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@345s「这个玩意就是一个辣鸡购物店」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 39,
+   "t": 604.8,
+   "old": "在",
+   "new": "再",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@620s「最后我们再重点说一下独库公路」"
+  }
+ ]
+}

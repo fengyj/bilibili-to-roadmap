@@ -1,0 +1,24 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 10,
+   "t": 127.08,
+   "old": "的",
+   "new": "地",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@130s「我觉得接地气地讲」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 30,
+   "t": 415.61,
+   "old": "郊",
+   "new": "交",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@415s「有人说门票加景交120块钱不值」"
+  }
+ ]
+}

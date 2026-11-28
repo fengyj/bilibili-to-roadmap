@@ -1,0 +1,335 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "正中街",
+   "new": "正中间",
+   "level": "H",
+   "evidence": "00:37 上下文说房门不开在正中间，同段后文也出现“不是正中街”",
+   "line": 4,
+   "t": 37.85,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "清零宫",
+   "new": "清宁宫",
+   "level": "H",
+   "evidence": "00:55 皇太极崩于清宁宫，烧录字幕亦作清宁宫",
+   "line": 5,
+   "t": 55.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "正中街",
+   "new": "正中间",
+   "level": "H",
+   "evidence": "00:55 与前文“正中街”同误，应为正中间",
+   "line": 5,
+   "t": 55.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "沈阳宫",
+   "new": "沈阳故宫",
+   "level": "H",
+   "evidence": "01:10 上下文均指沈阳故宫，漏字",
+   "line": 6,
+   "t": 70.97,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "青年局长",
+   "new": "青年旅长",
+   "level": "M",
+   "evidence": "01:42 烧录字幕作“青年旅长”，此处疑为近音误写",
+   "line": 8,
+   "t": 102.57,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "老裘",
+   "new": "老邱",
+   "level": "L",
+   "evidence": "01:57 疑为人名近音，拿不准",
+   "line": 9,
+   "t": 117.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "野里评味",
+   "new": "也还评味",
+   "level": "L",
+   "evidence": "02:13 语义不通，疑为近音误写，拿不准",
+   "line": 10,
+   "t": 133.38,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大青楼",
+   "new": "大青楼",
+   "level": "H",
+   "evidence": "02:33 烧录字幕作大青楼，字幕此处写法一致，无需改",
+   "line": 12,
+   "t": 153.05,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "上过工楼市",
+   "new": "上过工，楼是",
+   "level": "L",
+   "evidence": "03:05 疑为断句/漏字，拿不准",
+   "line": 14,
+   "t": 185.37,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "中，其是",
+   "new": "尤其是",
+   "level": "H",
+   "evidence": "03:42 近音误写，应为尤其是",
+   "line": 17,
+   "t": 222.29,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "斧头胞",
+   "new": "斧头帮",
+   "level": "L",
+   "evidence": "04:36 疑为近音误写，拿不准",
+   "line": 21,
+   "t": 276.71,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "一顶吉普车厂",
+   "new": "一汽吉普车厂",
+   "level": "L",
+   "evidence": "05:09 疑为厂名近音误写，拿不准",
+   "line": 23,
+   "t": 309.21,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "新的遗址博物馆",
+   "new": "新乐遗址博物馆",
+   "level": "H",
+   "evidence": "05:39 沈阳新乐遗址，近音误写",
+   "line": 25,
+   "t": 339.9,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "歼五六七八",
+   "new": "歼五、六、七、八",
+   "level": "H",
+   "evidence": "05:55 指歼-5至歼-8机型，断句问题",
+   "line": 26,
+   "t": 355.4,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "央视视频道",
+   "new": "央视某频道",
+   "level": "L",
+   "evidence": "06:24 疑为漏字，拿不准",
+   "line": 28,
+   "t": 384.23,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "副检，长长电话",
+   "new": "副检察长电话",
+   "level": "M",
+   "evidence": "06:56 疑为断句/多字，应为副检察长",
+   "line": 30,
+   "t": 416.23,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "央视野营销",
+   "new": "央视也营销",
+   "level": "L",
+   "evidence": "07:10 疑为近音误写，拿不准",
+   "line": 31,
+   "t": 430.8,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "站台上字，见枪、圆的吹牛",
+   "new": "站台上自吹自擂、见枪就圆的吹牛",
+   "level": "L",
+   "evidence": "07:26 语义断裂，疑为听错，拿不准",
+   "line": 32,
+   "t": 446.22,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "算我恨李急盗墓空间",
+   "new": "算我还恨，稻梦空间",
+   "level": "L",
+   "evidence": "08:12 疑为近音误写，稻梦空间为专名，拿不准",
+   "line": 35,
+   "t": 492.04,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "拖猎",
+   "new": "脱粒",
+   "level": "M",
+   "evidence": "08:12 收割脱粒，近音误写",
+   "line": 35,
+   "t": 492.04,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "盗梦空间",
+   "new": "稻梦空间",
+   "level": "H",
+   "evidence": "08:44 专名应为稻梦空间，前文亦误",
+   "line": 37,
+   "t": 524.07,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "长白三甲不累",
+   "new": "长白山，就不累了",
+   "level": "L",
+   "evidence": "09:24 疑为近音误写，拿不准",
+   "line": 40,
+   "t": 564.1,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "冰葬",
+   "new": "冰雕",
+   "level": "M",
+   "evidence": "09:24 与冰雕并列，近音误写",
+   "line": 40,
+   "t": 564.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "辽宁沈博",
+   "new": "辽宁省博",
+   "level": "H",
+   "evidence": "09:38 辽宁省博物馆简称，近音误写",
+   "line": 41,
+   "t": 578.64,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "鸭行、波尼柱",
+   "new": "鸭形、波尼柱",
+   "level": "L",
+   "evidence": "09:56 疑为文物名近音误写，拿不准",
+   "line": 42,
+   "t": 596.3,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "省立馆",
+   "new": "沈铁馆",
+   "level": "L",
+   "evidence": "10:12 疑为沈阳铁路陈列馆简称近音误写，拿不准",
+   "line": 43,
+   "t": 612.83,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "托马斯来开大会",
+   "new": "托马斯来开大会",
+   "level": "L",
+   "evidence": "10:12 疑为火车头近音误写，拿不准",
+   "line": 43,
+   "t": 612.83,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "小户型故宫",
+   "new": "小户型故宫",
+   "level": "L",
+   "evidence": "10:57 比喻用法，疑为口语，不改",
+   "line": 46,
+   "t": 657.12,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "唯一的母爱",
+   "new": "唯一的5A",
+   "level": "L",
+   "evidence": "11:16 疑为5A近音误写，拿不准",
+   "line": 47,
+   "t": 676.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "斗气的",
+   "new": "斗胆的",
+   "level": "M",
+   "evidence": "11:16 近音误写，应为斗胆",
+   "line": 47,
+   "t": 676.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小馄饨框哐吃两碗",
+   "new": "小馄饨哐哐吃两碗",
+   "level": "L",
+   "evidence": "12:00 疑为多字/听错，拿不准",
+   "line": 50,
+   "t": 720.29,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "喜以做做亲子活动",
+   "new": "可以去做亲子活动",
+   "level": "L",
+   "evidence": "12:00 疑为近音误写，拿不准",
+   "line": 50,
+   "t": 720.29,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  }
+ ]
+}

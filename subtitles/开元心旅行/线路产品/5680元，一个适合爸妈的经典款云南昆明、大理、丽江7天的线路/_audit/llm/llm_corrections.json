@@ -1,0 +1,460 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "大年丽江",
+   "new": "大理丽江",
+   "level": "H",
+   "evidence": "00:29 上下文为昆明大理丽江线路",
+   "line": 3,
+   "t": 29.89,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "昆大内",
+   "new": "昆大丽",
+   "level": "H",
+   "evidence": "00:54 昆大丽为云南黄金线固定说法",
+   "line": 5,
+   "t": 54.68,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大连",
+   "new": "大理",
+   "level": "H",
+   "evidence": "00:54 昆明到大理段车程",
+   "line": 5,
+   "t": 54.68,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "风度酒店",
+   "new": "枫渡酒店",
+   "level": "H",
+   "evidence": "01:11 烧录字幕作官渡枫渡酒店",
+   "line": 6,
+   "t": 71.18,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四转",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "01:11 酒店星级用钻",
+   "line": 6,
+   "t": 71.18,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "村关团",
+   "new": "纯玩团",
+   "level": "H",
+   "evidence": "01:27 上下文为无购物纯玩团",
+   "line": 7,
+   "t": 87.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "客户店",
+   "new": "购物店",
+   "level": "H",
+   "evidence": "01:27 上下文为进购物店",
+   "line": 7,
+   "t": 87.19,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三笑夫人",
+   "new": "撒切尔夫人",
+   "level": "H",
+   "evidence": "01:59 与里根并列的外事接待人物",
+   "line": 9,
+   "t": 119.18,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "李根",
+   "new": "里根",
+   "level": "H",
+   "evidence": "01:59 美国前总统里根",
+   "line": 9,
+   "t": 119.18,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "核心丰置",
+   "new": "核心位置",
+   "level": "H",
+   "evidence": "01:59 长期占宣传核心位置",
+   "line": 9,
+   "t": 119.18,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "检解员",
+   "new": "讲解员",
+   "level": "M",
+   "evidence": "02:16 景区讲解员变导购",
+   "line": 10,
+   "t": 136.32,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "移米水乡",
+   "new": "彝米水乡",
+   "level": "H",
+   "evidence": "02:32 彝族特色餐厅名",
+   "line": 11,
+   "t": 152.84,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "羊锅汤",
+   "new": "羊汤锅",
+   "level": "M",
+   "evidence": "02:32 云南常见菜名羊汤锅",
+   "line": 11,
+   "t": 152.84,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "四段",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "02:47 酒店星级用钻",
+   "line": 12,
+   "t": 167.8,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "崇庆寺",
+   "new": "崇圣寺",
+   "level": "H",
+   "evidence": "03:33 大理地标崇圣寺三塔",
+   "line": 15,
+   "t": 213.68,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "附建",
+   "new": "复建",
+   "level": "H",
+   "evidence": "03:33 2005年复建",
+   "line": 15,
+   "t": 213.68,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "弱水3000",
+   "new": "若水三千",
+   "level": "M",
+   "evidence": "04:00 餐厅名疑为若水三千",
+   "line": 17,
+   "t": 240.32,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "树木丹青",
+   "new": "树木丹青",
+   "level": "L",
+   "evidence": "04:00 疑为白族民居描述，拿不准",
+   "line": 17,
+   "t": 240.32,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "音乐车",
+   "new": "音乐车",
+   "level": "L",
+   "evidence": "04:16 疑为电瓶车/观光车，拿不准",
+   "line": 18,
+   "t": 256.54,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "完熬海",
+   "new": "玩洱海",
+   "level": "H",
+   "evidence": "04:47 上下文为游洱海",
+   "line": 20,
+   "t": 287.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "肥奈",
+   "new": "斐奈",
+   "level": "M",
+   "evidence": "05:02 丽江酒店名疑为斐奈",
+   "line": 21,
+   "t": 302.22,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "两碗凝珠",
+   "new": "两晚连住",
+   "level": "H",
+   "evidence": "05:02 接下来两晚连住",
+   "line": 21,
+   "t": 302.22,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "诗君客",
+   "new": "食菌客",
+   "level": "M",
+   "evidence": "05:02 菌汤餐厅名疑为食菌客",
+   "line": 21,
+   "t": 302.22,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "云山平",
+   "new": "云杉坪",
+   "level": "H",
+   "evidence": "05:17 玉龙雪山索道云杉坪",
+   "line": 22,
+   "t": 317.9,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "蓝洼洼",
+   "new": "蓝汪汪",
+   "level": "M",
+   "evidence": "05:32 形容蓝月谷水色",
+   "line": 23,
+   "t": 332.53,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "云山平",
+   "new": "云杉坪",
+   "level": "H",
+   "evidence": "05:47 同上索道名",
+   "line": 24,
+   "t": 347.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "张继谋",
+   "new": "张艺谋",
+   "level": "H",
+   "evidence": "06:01 印象系列导演张艺谋",
+   "line": 25,
+   "t": 361.95,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "张大岛",
+   "new": "张导",
+   "level": "M",
+   "evidence": "06:01 指张艺谋导演",
+   "line": 25,
+   "t": 361.95,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "沙风景",
+   "new": "煞风景",
+   "level": "H",
+   "evidence": "06:31 煞风景的骗人店",
+   "line": 27,
+   "t": 391.93,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大一p",
+   "new": "大IP",
+   "level": "M",
+   "evidence": "07:04 围绕泸沽湖这个大IP",
+   "line": 30,
+   "t": 424.9,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "骑泸沽湖",
+   "new": "去泸沽湖",
+   "level": "M",
+   "evidence": "07:04 上下文为前往泸沽湖",
+   "line": 30,
+   "t": 424.9,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "跑马坪",
+   "new": "跑马坪",
+   "level": "L",
+   "evidence": "07:27 服务区名拿不准",
+   "line": 31,
+   "t": 447.06,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "先江两丽江",
+   "new": "先讲一下丽江",
+   "level": "M",
+   "evidence": "07:41 语义断裂疑为讲一下",
+   "line": 32,
+   "t": 461.5,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "坐长船",
+   "new": "坐猪槽船",
+   "level": "H",
+   "evidence": "07:41 摩梭人特有猪槽船",
+   "line": 32,
+   "t": 461.5,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "泸沽州",
+   "new": "泸沽湖",
+   "level": "H",
+   "evidence": "07:41 上下文为泸沽湖",
+   "line": 32,
+   "t": 461.5,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "做珠巢船",
+   "new": "坐猪槽船",
+   "level": "H",
+   "evidence": "07:41 猪槽船",
+   "line": 32,
+   "t": 461.5,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "珠巢",
+   "new": "猪槽",
+   "level": "H",
+   "evidence": "07:59 猪槽船",
+   "line": 33,
+   "t": 479.49,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "尼乌比岛",
+   "new": "里务比岛",
+   "level": "H",
+   "evidence": "08:15 泸沽湖最大岛里务比岛",
+   "line": 34,
+   "t": 495.67,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "尼乌比寺",
+   "new": "里务比寺",
+   "level": "H",
+   "evidence": "08:15 岛上里务比寺",
+   "line": 34,
+   "t": 495.67,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "清城假日",
+   "new": "清尘假日",
+   "level": "M",
+   "evidence": "08:15 泸沽湖酒店名疑为清尘",
+   "line": 34,
+   "t": 495.67,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "李河村",
+   "new": "里格村",
+   "level": "H",
+   "evidence": "08:47 泸沽湖里格村",
+   "line": 36,
+   "t": 527.0,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "泸渊崖",
+   "new": "泸源崖",
+   "level": "H",
+   "evidence": "08:47 泸沽湖泸源崖",
+   "line": 36,
+   "t": 527.0,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "潮海",
+   "new": "草海",
+   "level": "H",
+   "evidence": "08:47 泸沽湖草海走婚桥",
+   "line": 36,
+   "t": 527.0,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "潮海",
+   "new": "草海",
+   "level": "H",
+   "evidence": "09:04 草海芦苇地",
+   "line": 37,
+   "t": 544.02,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "走风文化",
+   "new": "走婚文化",
+   "level": "H",
+   "evidence": "09:04 摩梭人走婚文化",
+   "line": 37,
+   "t": 544.02,
+   "valid": true
+  }
+ ]
+}

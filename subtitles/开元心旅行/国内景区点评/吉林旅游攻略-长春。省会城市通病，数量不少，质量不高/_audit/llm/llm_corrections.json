@@ -1,0 +1,355 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "魏松",
+   "new": "魏松",
+   "level": "L",
+   "evidence": "00:00 UP主自称，疑为开元心旅行主播名，无法确认",
+   "line": 1,
+   "t": 0.34,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "收音的脉",
+   "new": "收音的麦",
+   "level": "H",
+   "evidence": "00:15 上下文为麦克风",
+   "line": 2,
+   "t": 15.82,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "印入",
+   "new": "硬录",
+   "level": "M",
+   "evidence": "00:15 烧录字幕为硬录",
+   "line": 2,
+   "t": 15.82,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "出进去看",
+   "new": "戳进去看",
+   "level": "M",
+   "evidence": "00:15 烧录字幕为戳进去看",
+   "line": 2,
+   "t": 15.82,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "长春站了",
+   "new": "长春占了",
+   "level": "H",
+   "evidence": "00:23 上下文为占四个",
+   "line": 3,
+   "t": 23.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "work一下",
+   "new": "walk一下",
+   "level": "M",
+   "evidence": "01:18 烧录字幕为wak，意为走一走",
+   "line": 7,
+   "t": 78.2,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "吉大学",
+   "new": "吉大占",
+   "level": "H",
+   "evidence": "01:35 上下文为吉林大学占了不少",
+   "line": 8,
+   "t": 95.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "东北论县室陈列馆",
+   "new": "东北沦陷史陈列馆",
+   "level": "H",
+   "evidence": "01:46 标准景点名",
+   "line": 9,
+   "t": 106.41,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "有含量",
+   "new": "有含金量",
+   "level": "M",
+   "evidence": "01:46 疑漏字",
+   "line": 9,
+   "t": 106.41,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "迁图像素",
+   "new": "签投降书",
+   "level": "M",
+   "evidence": "02:02 烧录字幕为签投降书",
+   "line": 10,
+   "t": 122.41,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "激地点",
+   "new": "鸡肋点",
+   "level": "H",
+   "evidence": "02:15 上下文为鸡肋",
+   "line": 11,
+   "t": 135.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "为满洲国",
+   "new": "伪满洲国",
+   "level": "H",
+   "evidence": "02:15 标准历史名称",
+   "line": 11,
+   "t": 135.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "里面作为",
+   "new": "里面租个",
+   "level": "M",
+   "evidence": "02:15 烧录字幕为租一个小电瓶车",
+   "line": 11,
+   "t": 135.98,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "掳",
+   "new": "撸",
+   "level": "M",
+   "evidence": "02:51 烧录字幕为撸",
+   "line": 13,
+   "t": 171.24,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "硬核长影世纪城",
+   "new": "硬核。长影世纪城",
+   "level": "L",
+   "evidence": "03:06 疑为断句",
+   "line": 14,
+   "t": 186.56,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "长春新城",
+   "new": "长春行程",
+   "level": "M",
+   "evidence": "03:37 上下文为安排行程",
+   "line": 16,
+   "t": 217.72,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "继承评价",
+   "new": "整体评价",
+   "level": "M",
+   "evidence": "03:52 上下文为总体评价",
+   "line": 17,
+   "t": 232.28,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "硬装撑一称",
+   "new": "硬装撑一撑",
+   "level": "M",
+   "evidence": "04:48 上下文为勉强撑一撑",
+   "line": 21,
+   "t": 288.16,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "最高成就级",
+   "new": "最高等级",
+   "level": "L",
+   "evidence": "04:48 疑为最高等级5A",
+   "line": 21,
+   "t": 288.16,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "国信南山",
+   "new": "国信南山",
+   "level": "L",
+   "evidence": "05:23 温泉名，无法确认标准写法",
+   "line": 23,
+   "t": 323.25,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "埋太极凯撒",
+   "new": "埋汰极凯撒",
+   "level": "M",
+   "evidence": "05:57 上下文为埋汰",
+   "line": 25,
+   "t": 357.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "着去",
+   "new": "这去",
+   "level": "M",
+   "evidence": "05:57 上下文为就在净月潭这去",
+   "line": 25,
+   "t": 357.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "玉龙温泉",
+   "new": "御龙温泉",
+   "level": "H",
+   "evidence": "06:14 烧录字幕为御龙温泉",
+   "line": 26,
+   "t": 374.38,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "从从今年",
+   "new": "从今年",
+   "level": "M",
+   "evidence": "06:30 多字",
+   "line": 27,
+   "t": 390.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "位置置不错",
+   "new": "位置不错",
+   "level": "M",
+   "evidence": "06:30 多字",
+   "line": 27,
+   "t": 390.1,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "错在机",
+   "new": "处在机",
+   "level": "M",
+   "evidence": "06:30 上下文为处在机场和市区之间",
+   "line": 27,
+   "t": 390.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "命冻雕半条",
+   "new": "免得冻掉半条命",
+   "level": "M",
+   "evidence": "07:19 疑听错",
+   "line": 30,
+   "t": 439.0,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "谷腻结的",
+   "new": "鼓励给的",
+   "level": "L",
+   "evidence": "07:19 疑为评价用语",
+   "line": 30,
+   "t": 439.0,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "属悉的",
+   "new": "熟悉的",
+   "level": "H",
+   "evidence": "07:48 上下文为熟悉",
+   "line": 32,
+   "t": 468.68,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "葡萄很友好",
+   "new": "坡度很友好",
+   "level": "H",
+   "evidence": "08:03 上下文为滑雪坡度",
+   "line": 33,
+   "t": 483.7,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "妙香山",
+   "new": "庙香山",
+   "level": "H",
+   "evidence": "08:03 标准雪场名",
+   "line": 33,
+   "t": 483.7,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "勉想算",
+   "new": "勉强算",
+   "level": "H",
+   "evidence": "08:20 上下文为勉强",
+   "line": 34,
+   "t": 500.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "地板结的",
+   "new": "地接的",
+   "level": "L",
+   "evidence": "08:58 疑为地接评价",
+   "line": 37,
+   "t": 538.12,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "采线",
+   "new": "踩线",
+   "level": "H",
+   "evidence": "08:58 上下文为踩线",
+   "line": 37,
+   "t": 538.12,
+   "valid": true
+  }
+ ]
+}

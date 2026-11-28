@@ -1,0 +1,23 @@
+{"op": "replace", "old": "自然光力", "new": "自然风光类", "level": "M", "evidence": "00:00 上下文讲景区类型，应为风光类", "line": 1, "t": 0.27, "valid": true, "applied_at": 1, "occurrences": 1}
+{"op": "replace", "old": "第一一站", "new": "第一站", "level": "H", "evidence": "00:00 重复字，应为第一站", "line": 1, "t": 0.27, "valid": true, "applied_at": 1, "occurrences": 1}
+{"op": "replace", "old": "打造成的", "new": "打造成", "level": "H", "evidence": "00:16 多字", "line": 2, "t": 16.03, "valid": true, "applied_at": 2, "occurrences": 1}
+{"op": "replace", "old": "第一次次", "new": "第一次", "level": "H", "evidence": "00:45 重复字", "line": 4, "t": 45.49, "valid": true, "applied_at": 4, "occurrences": 1}
+{"op": "replace", "old": "五块块钱", "new": "五块钱", "level": "H", "evidence": "00:59 重复字", "line": 5, "t": 59.93, "valid": true, "applied_at": 5, "occurrences": 1}
+{"op": "replace", "old": "如如一定", "new": "如果一定", "level": "H", "evidence": "01:31 重复字，应为如果", "line": 7, "t": 91.33, "valid": true, "applied_at": 7, "occurrences": 1}
+{"op": "replace", "old": "红山更更好些", "new": "红山更好些", "level": "H", "evidence": "01:31 重复字", "line": 7, "t": 91.33, "valid": true, "applied_at": 7, "occurrences": 1}
+{"op": "replace", "old": "登山山顶", "new": "登上山顶", "level": "M", "evidence": "01:31 同音误写", "line": 7, "t": 91.33, "valid": true, "applied_at": 7, "occurrences": 1}
+{"op": "replace", "old": "俯俯乌鲁木齐", "new": "俯瞰乌鲁木齐", "level": "H", "evidence": "01:31 重复字，应为俯瞰", "line": 7, "t": 91.33, "valid": true, "applied_at": 7, "occurrences": 1}
+{"op": "replace", "old": "由由没有", "new": "由于没有", "level": "H", "evidence": "01:31 同音误写", "line": 7, "t": 91.33, "valid": true, "applied_at": 7, "occurrences": 1}
+{"op": "replace", "old": "外地地可以", "new": "外地人可以", "level": "H", "evidence": "01:31 重复字", "line": 7, "t": 91.33, "valid": true, "applied_at": 7, "occurrences": 1}
+{"op": "replace", "old": "胡杨树跟", "new": "胡杨树根", "level": "H", "evidence": "02:02 同音误写，上下文是树根", "line": 9, "t": 122.35, "valid": true, "applied_at": 9, "occurrences": 1}
+{"op": "replace", "old": "一以去看一看", "new": "可以去看一看", "level": "H", "evidence": "02:31 同音误写", "line": 11, "t": 151.15, "valid": true, "applied_at": 11, "occurrences": 1}
+{"op": "replace", "old": "东白杨", "new": "东白杨沟", "level": "H", "evidence": "02:45 漏字，应为东白杨沟", "line": 12, "t": 165.17, "valid": true, "applied_at": 12, "occurrences": 1, "swept_extra": 1}
+{"op": "replace", "old": "昌吉州家", "new": "昌吉州", "level": "H", "evidence": "03:27 多字", "line": 15, "t": 207.71, "valid": true, "applied_at": 15, "occurrences": 1}
+{"op": "replace", "old": "景交天池", "new": "景交，天池", "level": "H", "evidence": "03:42 断句，景交指景区交通", "line": 16, "t": 222.41, "valid": true, "applied_at": 16, "occurrences": 1}
+{"op": "replace", "old": "奇葩级", "new": "奇葩", "level": "H", "evidence": "04:13 多字", "line": 18, "t": 253.24, "valid": true, "applied_at": 18, "occurrences": 1}
+{"op": "replace", "old": "被保护者", "new": "被保护着", "level": "H", "evidence": "05:14 同音误写", "line": 22, "t": 314.7, "valid": true, "applied_at": 23, "occurrences": 1}
+{"op": "replace", "old": "看不懂心", "new": "看不懂", "level": "H", "evidence": "05:14 多字", "line": 22, "t": 314.7, "valid": true, "applied_at": 23, "occurrences": 1}
+{"op": "replace", "old": "天山，怪坡", "new": "天山怪坡", "level": "H", "evidence": "05:59 断句，应为天山怪坡", "line": 25, "t": 359.54, "valid": true, "applied_at": 25, "occurrences": 1}
+{"op": "replace", "old": "大旱胡杨", "new": "旱胡杨", "level": "H", "evidence": "06:20 多字", "line": 27, "t": 380.11, "valid": true, "applied_at": 27, "occurrences": 1}
+{"op": "replace", "old": "一场这个古道", "new": "一趟这个古道", "level": "H", "evidence": "07:35 同音误写", "line": 32, "t": 455.99, "valid": true, "applied_at": 32, "occurrences": 1}
+{"op": "replace", "old": "西龙化石", "new": "恐龙化石", "level": "M", "evidence": "08:54 同音误写", "line": 37, "t": 534.63, "valid": true, "applied_at": 38, "occurrences": 1}

@@ -1,0 +1,24 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 20,
+   "t": 256.54,
+   "old": "坐",
+   "new": "做",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@263s「我们做过一个十一飞的新疆私人订制」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 23,
+   "t": 298.81,
+   "old": "做",
+   "new": "坐",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@299s「二就先坐一个电瓶车」"
+  }
+ ]
+}

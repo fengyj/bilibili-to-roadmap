@@ -1,0 +1,17 @@
+{"rule": "time", "from": "十一点", "to": "11点"}
+{"rule": "year2", "from": "二三年", "to": "23年"}
+{"rule": "big", "from": "两三千", "to": "3000"}
+{"rule": "approx2", "from": "二三", "to": "2-3"}
+{"rule": "approx2", "from": "四五", "to": "4-5"}
+{"rule": "approx2", "from": "七八", "to": "7-8"}
+{"rule": "big", "from": "三千", "to": "3000"}
+{"rule": "hundred", "from": "三百", "to": "300"}
+{"rule": "hundred", "from": "八百", "to": "800"}
+{"rule": "approx_duo", "from": "两百多", "to": "200多"}
+{"rule": "md", "from": "十月五号", "to": "10月5号"}
+{"rule": "pct", "from": "百分之九十", "to": "90%"}
+{"rule": "big", "from": "四百万", "to": "4000000"}
+{"rule": "big", "from": "两万", "to": "20000"}
+{"rule": "big", "from": "一万", "to": "10000"}
+{"rule": "pct", "from": "百分之九十二", "to": "92%"}
+{"rule": "big", "from": "一千五百四十七", "to": "1547"}

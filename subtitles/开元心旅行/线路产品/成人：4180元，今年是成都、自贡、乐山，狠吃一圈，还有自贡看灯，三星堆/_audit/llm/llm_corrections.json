@@ -1,0 +1,631 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "疯团",
+   "new": "封团",
+   "level": "H",
+   "evidence": "00:00 烧录字幕作\"封团\"，满12名成人封团",
+   "line": 1,
+   "t": 0.13,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "蓝光店",
+   "new": "蓝光鉴",
+   "level": "H",
+   "evidence": "00:14 烧录字幕作\"蓝光鉴大师\"，川菜名厨",
+   "line": 2,
+   "t": 14.77,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "飞鸿旅馆",
+   "new": "飞虹鱼馆",
+   "level": "M",
+   "evidence": "00:30 后文作\"飞红鱼馆/飞虹鱼馆\"，自贡盐帮菜馆名",
+   "line": 3,
+   "t": 30.45,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "夫妻肺店",
+   "new": "夫妻肺片",
+   "level": "H",
+   "evidence": "01:00 店名夫妻肺片总店",
+   "line": 5,
+   "t": 60.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "留作",
+   "new": "留座",
+   "level": "H",
+   "evidence": "01:00 提前留座",
+   "line": 5,
+   "t": 60.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "残导",
+   "new": "馋导",
+   "level": "M",
+   "evidence": "01:46 烧录字幕作\"馋导\"，好吃嘴的馋导",
+   "line": 8,
+   "t": 106.5,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "行成",
+   "new": "行程",
+   "level": "H",
+   "evidence": "01:57 没有行程",
+   "line": 9,
+   "t": 117.4,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四转",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "01:57 携程四钻酒店",
+   "line": 9,
+   "t": 117.4,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "秃头火锅",
+   "new": "兔头火锅",
+   "level": "H",
+   "evidence": "01:57 成都名吃兔头",
+   "line": 9,
+   "t": 117.4,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "熊猫院",
+   "new": "熊猫苑",
+   "level": "H",
+   "evidence": "02:12 烧录字幕作\"熊猫苑\"，养老院加医院",
+   "line": 10,
+   "t": 132.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "猫中重气",
+   "new": "猫中重器",
+   "level": "H",
+   "evidence": "02:28 烧录字幕作\"猫中重器花花\"",
+   "line": 11,
+   "t": 148.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "前河过短症",
+   "new": "前颌过短症",
+   "level": "H",
+   "evidence": "02:43 烧录字幕作\"前颌过短症\"",
+   "line": 12,
+   "t": 163.84,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "中水饺",
+   "new": "钟水饺",
+   "level": "H",
+   "evidence": "02:59 成都名小吃钟水饺",
+   "line": 13,
+   "t": 179.9,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "中谢森",
+   "new": "钟燮森",
+   "level": "H",
+   "evidence": "02:59 烧录字幕作\"钟燮森\"，钟水饺创始人",
+   "line": 13,
+   "t": 179.9,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "千民公园",
+   "new": "人民公园",
+   "level": "H",
+   "evidence": "03:31 成都人民公园钟水饺总店",
+   "line": 15,
+   "t": 211.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "炫子",
+   "new": "馓子",
+   "level": "M",
+   "evidence": "03:31 小吃馓子，与龙抄手担担面并列",
+   "line": 15,
+   "t": 211.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "盐爷历史博物馆",
+   "new": "盐业历史博物馆",
+   "level": "H",
+   "evidence": "03:46 自贡盐业历史博物馆",
+   "line": 16,
+   "t": 226.97,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "千年盐度",
+   "new": "千年盐都",
+   "level": "H",
+   "evidence": "03:46 自贡为千年盐都",
+   "line": 16,
+   "t": 226.97,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "新型会馆",
+   "new": "西秦会馆",
+   "level": "M",
+   "evidence": "03:46 盐业历史博物馆设于西秦会馆",
+   "line": 16,
+   "t": 226.97,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "盐艺博物馆",
+   "new": "盐业博物馆",
+   "level": "H",
+   "evidence": "04:01 与前文盐业历史博物馆一致",
+   "line": 17,
+   "t": 241.39,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "深海景",
+   "new": "燊海井",
+   "level": "H",
+   "evidence": "04:15 自贡燊海井，世界第一口超千米深井",
+   "line": 18,
+   "t": 255.64,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "赚凿抄千米",
+   "new": "钻凿超千米",
+   "level": "M",
+   "evidence": "04:15 人工钻凿超千米",
+   "line": 18,
+   "t": 255.64,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "森井",
+   "new": "深井",
+   "level": "H",
+   "evidence": "04:15 超千米深井",
+   "line": 18,
+   "t": 255.64,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "古法之言",
+   "new": "古法制盐",
+   "level": "M",
+   "evidence": "04:31 了解古法制盐流程",
+   "line": 19,
+   "t": 271.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "知程",
+   "new": "制程",
+   "level": "M",
+   "evidence": "04:31 制盐制程",
+   "line": 19,
+   "t": 271.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "飞鸿旅馆",
+   "new": "飞虹鱼馆",
+   "level": "M",
+   "evidence": "04:31 自贡盐帮菜馆飞虹鱼馆",
+   "line": 19,
+   "t": 271.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "打跑",
+   "new": "打炮",
+   "level": "L",
+   "evidence": "04:45 疑为\"打炮\"口语，拿不准",
+   "line": 20,
+   "t": 285.52,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "飞红",
+   "new": "飞虹",
+   "level": "M",
+   "evidence": "04:55 馆名飞虹鱼馆",
+   "line": 21,
+   "t": 295.74,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "飞红翘角",
+   "new": "飞虹翘角",
+   "level": "M",
+   "evidence": "05:10 飞虹鱼馆名菜翘角",
+   "line": 22,
+   "t": 310.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "钵鱼",
+   "new": "鮰鱼",
+   "level": "L",
+   "evidence": "05:10 疑为翘嘴鮰鱼，拿不准",
+   "line": 22,
+   "t": 310.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "灯盏",
+   "new": "灯展",
+   "level": "M",
+   "evidence": "05:40 全国灯展",
+   "line": 24,
+   "t": 340.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "无处其右",
+   "new": "无出其右",
+   "level": "H",
+   "evidence": "05:40 成语无出其右",
+   "line": 24,
+   "t": 340.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五段",
+   "new": "五钻",
+   "level": "H",
+   "evidence": "05:55 与四钻对应，酒店钻级",
+   "line": 25,
+   "t": 355.73,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "国投豪生大酒",
+   "new": "国投豪生大酒店",
+   "level": "M",
+   "evidence": "05:55 酒店名，跨行截断",
+   "line": 25,
+   "t": 355.73,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四段",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "06:11 与五钻对应",
+   "line": 26,
+   "t": 371.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "耳间",
+   "new": "年间",
+   "level": "M",
+   "evidence": "06:26 前后用了九十年间",
+   "line": 27,
+   "t": 386.91,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "盛唐风暴",
+   "new": "盛唐风貌",
+   "level": "H",
+   "evidence": "06:26 保持盛唐风貌",
+   "line": 27,
+   "t": 386.91,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "发迹",
+   "new": "发髻",
+   "level": "H",
+   "evidence": "06:26 大佛发髻内有排水沟",
+   "line": 27,
+   "t": 386.91,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "胡氏海河团",
+   "new": "胡吃海喝团",
+   "level": "M",
+   "evidence": "06:58 与前文胡吃海喝一致",
+   "line": 29,
+   "t": 418.83,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "贺年合国",
+   "new": "猴年马月",
+   "level": "L",
+   "evidence": "06:58 疑为口语夸张说法，拿不准",
+   "line": 29,
+   "t": 418.83,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "上河帮",
+   "new": "上河帮",
+   "level": "L",
+   "evidence": "07:20 乐山属上河帮菜，写法存疑",
+   "line": 31,
+   "t": 440.59,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "水滴工程",
+   "new": "水利工程",
+   "level": "H",
+   "evidence": "08:07 都江堰为水利工程",
+   "line": 34,
+   "t": 487.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "秦燕楼",
+   "new": "秦堰楼",
+   "level": "H",
+   "evidence": "08:23 都江堰秦堰楼",
+   "line": 35,
+   "t": 503.92,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "旅流公园",
+   "new": "离堆公园",
+   "level": "H",
+   "evidence": "08:23 都江堰离堆公园",
+   "line": 35,
+   "t": 503.92,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "电记",
+   "new": "奠基",
+   "level": "H",
+   "evidence": "08:39 现代川菜奠基人",
+   "line": 36,
+   "t": 519.24,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "蓝光念",
+   "new": "蓝光鉴",
+   "level": "H",
+   "evidence": "08:39 与前文蓝光鉴一致",
+   "line": 36,
+   "t": 519.24,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "葱末干片",
+   "new": "葱末肝片",
+   "level": "M",
+   "evidence": "08:58 川菜葱末肝片",
+   "line": 37,
+   "t": 538.24,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "叶丽",
+   "new": "叶师傅",
+   "level": "L",
+   "evidence": "09:14 疑为人名称呼，拿不准",
+   "line": 38,
+   "t": 554.8,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "功利",
+   "new": "功力",
+   "level": "H",
+   "evidence": "09:14 说明有点功力",
+   "line": 38,
+   "t": 554.8,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "结合",
+   "new": "集合",
+   "level": "M",
+   "evidence": "09:29 第一天集合的酒店",
+   "line": 39,
+   "t": 569.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "教科级",
+   "new": "教科书",
+   "level": "M",
+   "evidence": "09:45 很多教科书的书",
+   "line": 40,
+   "t": 585.8,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "想淮夏谷",
+   "new": "想怀古",
+   "level": "L",
+   "evidence": "10:00 疑为怀古之意，拿不准",
+   "line": 41,
+   "t": 600.28,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "饭",
+   "new": "范",
+   "level": "L",
+   "evidence": "10:00 川西古典园林的范，拿不准",
+   "line": 41,
+   "t": 600.28,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "出篇",
+   "new": "出片",
+   "level": "H",
+   "evidence": "10:00 花镜也很出片",
+   "line": 41,
+   "t": 600.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "突破子放屁钱",
+   "new": "脱裤子放屁钱",
+   "level": "M",
+   "evidence": "10:16 与前文脱裤子放屁一致",
+   "line": 42,
+   "t": 616.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "张田正",
+   "new": "张田政",
+   "level": "L",
+   "evidence": "10:32 郭朝华张田政夫妇，写法存疑",
+   "line": 43,
+   "t": 632.02,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "罗锅荣",
+   "new": "罗国荣",
+   "level": "H",
+   "evidence": "10:48 川菜大师罗国荣",
+   "line": 44,
+   "t": 648.12,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "吃门关系",
+   "new": "师门关系",
+   "level": "M",
+   "evidence": "11:03 讲传承的师门关系",
+   "line": 45,
+   "t": 663.12,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "王青瑞",
+   "new": "王清瑞",
+   "level": "H",
+   "evidence": "11:03 与前文王清瑞一致",
+   "line": 45,
+   "t": 663.12,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "一通",
+   "new": "一桶",
+   "level": "L",
+   "evidence": "11:18 疑为\"一桶\"，拿不准",
+   "line": 46,
+   "t": 678.64,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大力人",
+   "new": "大立人",
+   "level": "H",
+   "evidence": "11:18 三星堆青铜大立人",
+   "line": 46,
+   "t": 678.64,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "虎吃海喝",
+   "new": "胡吃海喝",
+   "level": "H",
+   "evidence": "11:33 与前文胡吃海喝一致",
+   "line": 47,
+   "t": 693.71,
+   "valid": true
+  }
+ ]
+}

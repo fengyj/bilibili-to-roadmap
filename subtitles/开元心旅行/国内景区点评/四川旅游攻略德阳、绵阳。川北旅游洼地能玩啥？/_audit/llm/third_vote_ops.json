@@ -1,0 +1,16 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "绵族年画",
+   "new": "绵竹年画",
+   "level": "H",
+   "evidence": "第三票：烧录「绵竹年画」全片 3 次 / ASR「绵族年画」1 次",
+   "line": 7,
+   "t": 96.3,
+   "valid": true
+  }
+ ],
+ "pairs": 8,
+ "asr_confirmed": 0
+}

@@ -1,0 +1,1194 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "整举",
+   "new": "整理",
+   "level": "H",
+   "evidence": "00:00 烧录字幕为“整理过”",
+   "line": 1,
+   "t": 0.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "颈部",
+   "new": "颈部",
+   "level": "H",
+   "evidence": "00:00 烧录字幕为“颈部”，保留",
+   "line": 1,
+   "t": 0.05,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "到寻",
+   "new": "到旬",
+   "level": "H",
+   "evidence": "00:00 烧录字幕为“到旬”",
+   "line": 1,
+   "t": 0.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "景白山",
+   "new": "景迈山",
+   "level": "H",
+   "evidence": "00:29 上下文及烧录字幕均为景迈山",
+   "line": 3,
+   "t": 29.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "喀栏式",
+   "new": "干栏式",
+   "level": "H",
+   "evidence": "00:29 烧录字幕为“干栏式”",
+   "line": 3,
+   "t": 29.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "最段",
+   "new": "这段",
+   "level": "H",
+   "evidence": "00:45 烧录字幕为“这段”",
+   "line": 4,
+   "t": 45.73,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三明",
+   "new": "山民",
+   "level": "H",
+   "evidence": "01:02 烧录字幕为“山民”",
+   "line": 5,
+   "t": 62.33,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "井白山",
+   "new": "景迈山",
+   "level": "H",
+   "evidence": "01:18 上下文及烧录字幕均为景迈山",
+   "line": 6,
+   "t": 78.07,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "升级成功",
+   "new": "申遗成功",
+   "level": "H",
+   "evidence": "01:18 烧录字幕为“申遗成功”",
+   "line": 6,
+   "t": 78.07,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "尽枣",
+   "new": "尽早",
+   "level": "H",
+   "evidence": "01:34 烧录字幕为“尽早”",
+   "line": 7,
+   "t": 94.12,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "片子",
+   "new": "骗子",
+   "level": "H",
+   "evidence": "01:34 烧录字幕为“骗子”",
+   "line": 7,
+   "t": 94.12,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "经鸡蜂丛",
+   "new": "金鸡峰丛",
+   "level": "H",
+   "evidence": "01:49 烧录字幕为“金鸡峰丛”",
+   "line": 8,
+   "t": 109.58,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "追寻小三",
+   "new": "锥形小山",
+   "level": "H",
+   "evidence": "01:57 烧录字幕为“锥形小山”",
+   "line": 9,
+   "t": 117.32,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "a崂山",
+   "new": "哀牢山",
+   "level": "H",
+   "evidence": "02:48 烧录字幕为“哀牢山”",
+   "line": 12,
+   "t": 168.41,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "A崂山",
+   "new": "哀牢山",
+   "level": "H",
+   "evidence": "02:48 烧录字幕为“哀牢山”",
+   "line": 12,
+   "t": 168.41,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "外挖地草",
+   "new": "歪瓜裂枣",
+   "level": "H",
+   "evidence": "03:03 烧录字幕为“歪瓜裂枣”",
+   "line": 13,
+   "t": 183.23,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "欧们",
+   "new": "候鸟",
+   "level": "M",
+   "evidence": "03:03 上下文指避寒人群，疑为“候鸟”",
+   "line": 13,
+   "t": 183.23,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "借疗石",
+   "new": "借疗养",
+   "level": "M",
+   "evidence": "03:18 疑为“借疗养”",
+   "line": 14,
+   "t": 198.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "吊大",
+   "new": "第三大",
+   "level": "H",
+   "evidence": "03:18 烧录字幕为“第三大”",
+   "line": 14,
+   "t": 198.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "丽肃族",
+   "new": "傈僳族",
+   "level": "H",
+   "evidence": "03:33 怒江全称为怒江傈僳族自治州",
+   "line": 15,
+   "t": 213.52,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "泉州",
+   "new": "全州",
+   "level": "H",
+   "evidence": "03:33 烧录字幕为“全州”",
+   "line": 15,
+   "t": 213.52,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "沪外",
+   "new": "户外",
+   "level": "H",
+   "evidence": "03:50 烧录字幕为“户外”",
+   "line": 16,
+   "t": 230.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "碧螺雪山",
+   "new": "碧罗雪山",
+   "level": "H",
+   "evidence": "04:06 标准写法为碧罗雪山",
+   "line": 17,
+   "t": 246.42,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "试联",
+   "new": "失联",
+   "level": "H",
+   "evidence": "04:06 烧录字幕为“失联”",
+   "line": 17,
+   "t": 246.42,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "雨崩约坏",
+   "new": "雨崩约坏",
+   "level": "L",
+   "evidence": "04:38 疑为“雨崩约坏”但不确定",
+   "line": 19,
+   "t": 278.31,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "乍都",
+   "new": "蔗都",
+   "level": "H",
+   "evidence": "04:54 崇左为蔗都",
+   "line": 20,
+   "t": 294.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "乍季",
+   "new": "榨季",
+   "level": "H",
+   "evidence": "04:54 糖产量相关为榨季",
+   "line": 20,
+   "t": 294.28,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "白头界河",
+   "new": "白头叶猴",
+   "level": "H",
+   "evidence": "05:10 崇左为白头叶猴栖息地",
+   "line": 21,
+   "t": 310.52,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "白头界河",
+   "new": "白头叶猴",
+   "level": "H",
+   "evidence": "05:25 同上",
+   "line": 22,
+   "t": 325.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "宝宝河",
+   "new": "白头叶猴",
+   "level": "H",
+   "evidence": "05:25 上下文指白头叶猴",
+   "line": 22,
+   "t": 325.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "潍洲岛",
+   "new": "涠洲岛",
+   "level": "H",
+   "evidence": "05:40 标准写法为涠洲岛",
+   "line": 23,
+   "t": 340.57,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "布什鲸",
+   "new": "布氏鲸",
+   "level": "H",
+   "evidence": "05:40 涠洲岛为布氏鲸捕食场",
+   "line": 23,
+   "t": 340.57,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "渭洲岛",
+   "new": "涠洲岛",
+   "level": "H",
+   "evidence": "05:55 标准写法为涠洲岛",
+   "line": 24,
+   "t": 355.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "布什干饭鲸",
+   "new": "布氏鲸",
+   "level": "H",
+   "evidence": "05:55 同上",
+   "line": 24,
+   "t": 355.51,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "气田",
+   "new": "梯田",
+   "level": "H",
+   "evidence": "06:09 黔东南亮点为梯田",
+   "line": 25,
+   "t": 369.73,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三木河",
+   "new": "杉木河",
+   "level": "H",
+   "evidence": "06:24 标准写法为杉木河",
+   "line": 26,
+   "t": 384.75,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "野冻河",
+   "new": "野洞河",
+   "level": "H",
+   "evidence": "06:24 标准写法为野洞河",
+   "line": 26,
+   "t": 384.75,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "野洞河",
+   "new": "野洞河",
+   "level": "H",
+   "evidence": "06:40 保留",
+   "line": 27,
+   "t": 400.51,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "雨物异物",
+   "new": "以物易物",
+   "level": "H",
+   "evidence": "06:56 烧录字幕为“以物易物”",
+   "line": 28,
+   "t": 416.02,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "家榜",
+   "new": "加榜",
+   "level": "H",
+   "evidence": "07:11 标准写法为加榜梯田",
+   "line": 29,
+   "t": 431.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "七田界",
+   "new": "梯田界",
+   "level": "H",
+   "evidence": "07:11 上下文为梯田",
+   "line": 29,
+   "t": 431.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "鸳阳龙集",
+   "new": "元阳龙脊",
+   "level": "H",
+   "evidence": "07:11 元阳梯田和龙脊梯田",
+   "line": 29,
+   "t": 431.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "白女杜鹃",
+   "new": "百里杜鹃",
+   "level": "H",
+   "evidence": "07:27 标准写法为百里杜鹃",
+   "line": 30,
+   "t": 447.26,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "申花期",
+   "new": "盛花期",
+   "level": "H",
+   "evidence": "07:43 烧录字幕为“盛花期”",
+   "line": 31,
+   "t": 463.36,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "白女杜鹃",
+   "new": "百里杜鹃",
+   "level": "H",
+   "evidence": "07:59 同上",
+   "line": 32,
+   "t": 479.5,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "阿西里希",
+   "new": "阿西里西",
+   "level": "H",
+   "evidence": "08:13 标准写法为阿西里西韭菜坪",
+   "line": 33,
+   "t": 493.95,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "申花期",
+   "new": "盛花期",
+   "level": "H",
+   "evidence": "08:13 同上",
+   "line": 33,
+   "t": 493.95,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "这川景部",
+   "new": "四川颈部",
+   "level": "H",
+   "evidence": "08:28 上下文为四川颈部目的地",
+   "line": 34,
+   "t": 508.95,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "牛背山",
+   "new": "牛背山",
+   "level": "H",
+   "evidence": "08:28 保留",
+   "line": 34,
+   "t": 508.95,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "雅语",
+   "new": "雅雨",
+   "level": "H",
+   "evidence": "08:28 雅安三雅为雅雨",
+   "line": 34,
+   "t": 508.95,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "亚雨",
+   "new": "雅雨",
+   "level": "H",
+   "evidence": "08:28 同上",
+   "line": 34,
+   "t": 508.95,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "牛臂山",
+   "new": "牛背山",
+   "level": "H",
+   "evidence": "08:45 标准写法为牛背山",
+   "line": 35,
+   "t": 525.45,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "真诚气候",
+   "new": "真诚气候",
+   "level": "L",
+   "evidence": "08:45 疑为“真诚气候”但不确定",
+   "line": 35,
+   "t": 525.45,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "贡嘎牛臂山",
+   "new": "贡嘎牛背山",
+   "level": "H",
+   "evidence": "09:00 标准写法为牛背山",
+   "line": 36,
+   "t": 540.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "五爱",
+   "new": "五A",
+   "level": "H",
+   "evidence": "09:17 指5A级景区",
+   "line": 37,
+   "t": 557.22,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "米苍山",
+   "new": "米仓山",
+   "level": "H",
+   "evidence": "09:17 标准写法为米仓山",
+   "line": 37,
+   "t": 557.22,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "雾曼",
+   "new": "雾漫",
+   "level": "H",
+   "evidence": "09:32 小东江雾漫",
+   "line": 38,
+   "t": 572.2,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "活照前",
+   "new": "活照前",
+   "level": "L",
+   "evidence": "09:32 疑为“活照前”但不确定",
+   "line": 38,
+   "t": 572.2,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "平山大峡谷",
+   "new": "坪山大峡谷",
+   "level": "H",
+   "evidence": "10:04 标准写法为坪山大峡谷",
+   "line": 40,
+   "t": 604.25,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "滚去滚去",
+   "new": "滚去滚去",
+   "level": "L",
+   "evidence": "10:04 疑为“滚去滚去”但不确定",
+   "line": 40,
+   "t": 604.25,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "清疆口",
+   "new": "清江口",
+   "level": "H",
+   "evidence": "10:19 恩施清江",
+   "line": 41,
+   "t": 619.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "灰堂",
+   "new": "灰堂",
+   "level": "L",
+   "evidence": "10:19 疑为“灰堂”但不确定",
+   "line": 41,
+   "t": 619.61,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "新余小驴",
+   "new": "新余小驴",
+   "level": "L",
+   "evidence": "10:19 疑为“新余小驴”但不确定",
+   "line": 41,
+   "t": 619.61,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "秋蚓",
+   "new": "秋景",
+   "level": "H",
+   "evidence": "10:19 上下文为秋景",
+   "line": 41,
+   "t": 619.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "漂流传",
+   "new": "漂流船",
+   "level": "H",
+   "evidence": "10:34 上下文为漂流",
+   "line": 42,
+   "t": 634.85,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "一春",
+   "new": "伊春",
+   "level": "H",
+   "evidence": "10:51 标准写法为伊春",
+   "line": 43,
+   "t": 651.43,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "造蛙乱叫",
+   "new": "吱哇乱叫",
+   "level": "H",
+   "evidence": "10:51 烧录字幕为“吱哇乱叫”",
+   "line": 43,
+   "t": 651.43,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "汤望和宁海",
+   "new": "汤旺河林海",
+   "level": "H",
+   "evidence": "10:51 伊春汤旺河林海",
+   "line": 43,
+   "t": 651.43,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "花栗鼠",
+   "new": "花栗鼠",
+   "level": "H",
+   "evidence": "11:06 保留",
+   "line": 44,
+   "t": 666.25,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "武林森林公园",
+   "new": "五营森林公园",
+   "level": "H",
+   "evidence": "11:22 伊春五营国家森林公园",
+   "line": 45,
+   "t": 682.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "毛兰沟",
+   "new": "茅兰沟",
+   "level": "H",
+   "evidence": "11:22 标准写法为茅兰沟",
+   "line": 45,
+   "t": 682.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "乌带公路",
+   "new": "乌带公路",
+   "level": "H",
+   "evidence": "11:22 保留",
+   "line": 45,
+   "t": 682.01,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "五花辽宁",
+   "new": "五花山",
+   "level": "H",
+   "evidence": "11:22 上下文为五花山",
+   "line": 45,
+   "t": 682.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "彩铃树",
+   "new": "彩林树",
+   "level": "H",
+   "evidence": "11:39 上下文为彩林",
+   "line": 46,
+   "t": 699.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "应",
+   "new": "应",
+   "level": "L",
+   "evidence": "11:54 疑为“应”但不确定",
+   "line": 47,
+   "t": 714.65,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "连蜂王都吐成了个大棍子",
+   "new": "连蜂王都秃成了个大棍子",
+   "level": "M",
+   "evidence": "11:54 疑为“秃”",
+   "line": 47,
+   "t": 714.65,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "赏峰",
+   "new": "赏枫",
+   "level": "H",
+   "evidence": "12:10 本溪赏枫",
+   "line": 48,
+   "t": 730.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "关山红叶",
+   "new": "关门山红叶",
+   "level": "H",
+   "evidence": "12:10 关门山红叶",
+   "line": 48,
+   "t": 730.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "层林进展",
+   "new": "层林尽染",
+   "level": "H",
+   "evidence": "12:10 成语层林尽染",
+   "line": 48,
+   "t": 730.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "惠腾西勒",
+   "new": "辉腾锡勒",
+   "level": "H",
+   "evidence": "12:26 标准写法为辉腾锡勒草原",
+   "line": 49,
+   "t": 746.72,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "回特西勒",
+   "new": "辉腾锡勒",
+   "level": "H",
+   "evidence": "12:41 同上",
+   "line": 50,
+   "t": 761.8,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "风车镇",
+   "new": "风车阵",
+   "level": "H",
+   "evidence": "12:41 上下文为风车阵",
+   "line": 50,
+   "t": 761.8,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "早晚娘",
+   "new": "早晚凉",
+   "level": "M",
+   "evidence": "12:41 上下文为早晚凉",
+   "line": 50,
+   "t": 761.8,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "一市十一线",
+   "new": "一市十一县",
+   "level": "H",
+   "evidence": "13:12 喀什一市十一县",
+   "line": 52,
+   "t": 792.29,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "帕庙高原",
+   "new": "帕米尔高原",
+   "level": "H",
+   "evidence": "13:27 标准写法为帕米尔高原",
+   "line": 53,
+   "t": 807.93,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "湖阳记",
+   "new": "胡杨季",
+   "level": "H",
+   "evidence": "13:43 上下文为胡杨季",
+   "line": 54,
+   "t": 823.75,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "金湖阳",
+   "new": "金胡杨",
+   "level": "H",
+   "evidence": "13:43 泽普金胡杨景区",
+   "line": 54,
+   "t": 823.75,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "沙堰州",
+   "new": "沙雅州",
+   "level": "H",
+   "evidence": "13:43 疑为沙雅",
+   "line": 54,
+   "t": 823.75,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "金湖湖",
+   "new": "金胡杨",
+   "level": "H",
+   "evidence": "13:43 同上",
+   "line": 54,
+   "t": 823.75,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "巴音过伦",
+   "new": "巴音布鲁克",
+   "level": "H",
+   "evidence": "14:02 标准写法为巴音布鲁克",
+   "line": 56,
+   "t": 842.29,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "巴音过伦",
+   "new": "巴音布鲁克",
+   "level": "H",
+   "evidence": "14:16 同上",
+   "line": 57,
+   "t": 856.29,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "卢布人村",
+   "new": "罗布人村",
+   "level": "H",
+   "evidence": "14:16 标准写法为罗布人村寨",
+   "line": 57,
+   "t": 856.29,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "徒部",
+   "new": "头部",
+   "level": "H",
+   "evidence": "14:32 上下文为头部景区",
+   "line": 58,
+   "t": 872.75,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大傻拉傻哒",
+   "new": "大傻拉傻哒",
+   "level": "L",
+   "evidence": "14:32 疑为口语但不确定",
+   "line": 58,
+   "t": 872.75,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "沙堰洲",
+   "new": "沙雅",
+   "level": "H",
+   "evidence": "14:32 同上",
+   "line": 58,
+   "t": 872.75,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "库什老城",
+   "new": "库车老城",
+   "level": "H",
+   "evidence": "14:47 阿克苏库车老城",
+   "line": 59,
+   "t": 887.86,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "热斯坦路",
+   "new": "热斯坦路",
+   "level": "H",
+   "evidence": "14:47 保留",
+   "line": 59,
+   "t": 887.86,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "克兹岛石窟",
+   "new": "克孜尔石窟",
+   "level": "H",
+   "evidence": "15:02 标准写法为克孜尔石窟",
+   "line": 60,
+   "t": 902.7,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "木高窟",
+   "new": "莫高窟",
+   "level": "H",
+   "evidence": "15:02 标准写法为莫高窟",
+   "line": 60,
+   "t": 902.7,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "林氏罪",
+   "new": "林氏罪",
+   "level": "L",
+   "evidence": "15:02 疑为“林氏罪”但不确定",
+   "line": 60,
+   "t": 902.7,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "科兹岛石窟",
+   "new": "克孜尔石窟",
+   "level": "H",
+   "evidence": "15:18 同上",
+   "line": 61,
+   "t": 918.42,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "托帽大峡谷",
+   "new": "托木尔大峡谷",
+   "level": "H",
+   "evidence": "15:33 标准写法为托木尔大峡谷",
+   "line": 62,
+   "t": 933.24,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "温素大峡谷",
+   "new": "温宿大峡谷",
+   "level": "H",
+   "evidence": "15:33 标准写法为温宿大峡谷",
+   "line": 62,
+   "t": 933.24,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大海盗",
+   "new": "大海道",
+   "level": "H",
+   "evidence": "15:43 标准写法为大海道",
+   "line": 63,
+   "t": 943.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "青海湖国梁",
+   "new": "青海湖国梁",
+   "level": "L",
+   "evidence": "15:43 疑为“青海湖国梁”但不确定",
+   "line": 63,
+   "t": 943.01,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "鹅姑梁",
+   "new": "俄博梁",
+   "level": "H",
+   "evidence": "15:43 标准写法为俄博梁",
+   "line": 63,
+   "t": 943.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大海盗",
+   "new": "大海道",
+   "level": "H",
+   "evidence": "15:56 同上",
+   "line": 64,
+   "t": 956.39,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "萍江",
+   "new": "萍乡",
+   "level": "H",
+   "evidence": "16:12 江西萍乡",
+   "line": 65,
+   "t": 972.07,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "硬吐",
+   "new": "硬徒",
+   "level": "H",
+   "evidence": "16:12 上下文为徒步",
+   "line": 65,
+   "t": 972.07,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "硬吐",
+   "new": "硬徒",
+   "level": "H",
+   "evidence": "16:28 同上",
+   "line": 66,
+   "t": 988.74,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "没图",
+   "new": "没徒",
+   "level": "H",
+   "evidence": "16:28 上下文为徒步",
+   "line": 66,
+   "t": 988.74,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "采线报",
+   "new": "踩线报",
+   "level": "H",
+   "evidence": "16:28 上下文为踩线",
+   "line": 66,
+   "t": 988.74,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "黄柏源",
+   "new": "黄柏塬",
+   "level": "H",
+   "evidence": "16:43 标准写法为黄柏塬",
+   "line": 67,
+   "t": 1003.64,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "牛坝",
+   "new": "留坝",
+   "level": "H",
+   "evidence": "16:43 汉中留坝县",
+   "line": 67,
+   "t": 1003.64,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "高江路",
+   "new": "高江路",
+   "level": "H",
+   "evidence": "16:59 保留",
+   "line": 68,
+   "t": 1019.32,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "紫柏山",
+   "new": "紫柏山",
+   "level": "H",
+   "evidence": "17:13 保留",
+   "line": 69,
+   "t": 1033.36,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "四十个牧场",
+   "new": "狮子沟牧场",
+   "level": "H",
+   "evidence": "17:13 留坝狮子沟牧场",
+   "line": 69,
+   "t": 1033.36,
+   "valid": true
+  }
+ ]
+}

@@ -1,0 +1,637 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "阿坝省半畴",
+   "new": "阿坝胜半筹",
+   "level": "H",
+   "evidence": "00:00 烧录字幕为“阿坝胜半筹”，省/胜、畴/筹同音近音误写",
+   "line": 1,
+   "t": 0.15,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四姑、梁山",
+   "new": "四姑娘山",
+   "level": "H",
+   "evidence": "00:15 烧录字幕及上下文均为四姑娘山，断句误加顿号",
+   "line": 2,
+   "t": 15.37,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "碧棚沟",
+   "new": "毕棚沟",
+   "level": "H",
+   "evidence": "00:15 标准写法为毕棚沟，棚/棚同音误写",
+   "line": 2,
+   "t": 15.37,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大过冰川",
+   "new": "达古冰川",
+   "level": "H",
+   "evidence": "00:15 标准写法为达古冰川，大过/达古近音误写",
+   "line": 2,
+   "t": 15.37,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "年堡、叶泽",
+   "new": "莲宝叶则",
+   "level": "H",
+   "evidence": "00:15 英文AI字幕为Lianbao Yeze，标准写法莲宝叶则",
+   "line": 2,
+   "t": 15.37,
+   "valid": false,
+   "reject_reason": "新词不在热词/另一引擎/同拼音里"
+  },
+  {
+   "op": "replace",
+   "old": "白哈巴和木喀纳斯",
+   "new": "白哈巴禾木喀纳斯",
+   "level": "M",
+   "evidence": "00:30 烧录字幕为“禾木喀纳斯”，和木应为禾木",
+   "line": 3,
+   "t": 30.89,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "看守所籍",
+   "new": "看守所级",
+   "level": "H",
+   "evidence": "00:30 烧录字幕为“看守所级”，籍/级同音误写",
+   "line": 3,
+   "t": 30.89,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "阿爸",
+   "new": "阿坝",
+   "level": "H",
+   "evidence": "01:01 上下文均指阿坝州，爸/坝同音误写",
+   "line": 5,
+   "t": 61.7,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "甘孜内溪",
+   "new": "甘孜那期",
+   "level": "H",
+   "evidence": "01:15 烧录字幕为“甘孜那期”，内溪为那期误写",
+   "line": 6,
+   "t": 75.7,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "九带",
+   "new": "九寨",
+   "level": "H",
+   "evidence": "01:32 上下文为九寨沟，带/寨近音误写",
+   "line": 7,
+   "t": 92.88,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "纸带",
+   "new": "指代",
+   "level": "H",
+   "evidence": "01:47 烧录字幕为“指代”，纸带/指代同音误写",
+   "line": 8,
+   "t": 107.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "青藏环线",
+   "new": "青甘环线",
+   "level": "H",
+   "evidence": "01:47 烧录字幕为“青甘环线”，青藏为青甘误写",
+   "line": 8,
+   "t": 107.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "约定成熟",
+   "new": "约定俗成",
+   "level": "H",
+   "evidence": "01:47 烧录字幕为“约定俗成”，成熟为俗成误写",
+   "line": 8,
+   "t": 107.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "长平沟",
+   "new": "长坪沟",
+   "level": "H",
+   "evidence": "02:29 标准写法为长坪沟，平/坪同音误写",
+   "line": 11,
+   "t": 149.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "长平沟",
+   "new": "长坪沟",
+   "level": "H",
+   "evidence": "02:43 标准写法为长坪沟，平/坪同音误写",
+   "line": 12,
+   "t": 163.81,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "长川壁",
+   "new": "长穿毕",
+   "level": "H",
+   "evidence": "02:58 指长坪沟穿毕棚沟线路，烧录字幕为“长穿毕”",
+   "line": 13,
+   "t": 178.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "碧棚沟",
+   "new": "毕棚沟",
+   "level": "H",
+   "evidence": "02:58 标准写法为毕棚沟",
+   "line": 13,
+   "t": 178.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "岔子",
+   "new": "叉子",
+   "level": "M",
+   "evidence": "02:58 叉子沟为长穿毕翻越垭口地名，岔子为近音误写",
+   "line": 13,
+   "t": 178.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "丹巴",
+   "new": "丹巴",
+   "level": "L",
+   "evidence": "03:30 丹巴为地名标准写法，此处存疑待核",
+   "line": 15,
+   "t": 210.45,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "甲居藏在",
+   "new": "甲居藏寨",
+   "level": "H",
+   "evidence": "03:45 标准写法为甲居藏寨，漏字",
+   "line": 16,
+   "t": 225.71,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "牧斯公园",
+   "new": "墨石公园",
+   "level": "H",
+   "evidence": "03:45 网红景点为墨石公园，牧斯为墨石近音误写",
+   "line": 16,
+   "t": 225.71,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "鱼子溪",
+   "new": "鱼子西",
+   "level": "H",
+   "evidence": "04:17 网红景点为鱼子西，溪/西同音误写",
+   "line": 18,
+   "t": 257.42,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "斯汀措",
+   "new": "斯丁措",
+   "level": "H",
+   "evidence": "04:32 景点标准写法为斯丁措，汀/丁同音误写",
+   "line": 19,
+   "t": 272.12,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "亚拉、青岛",
+   "new": "亚拉、青绕",
+   "level": "M",
+   "evidence": "04:32 青绕神山为当地雪山名，青岛为青绕近音误写",
+   "line": 19,
+   "t": 272.12,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四姑梁山",
+   "new": "四姑娘山",
+   "level": "H",
+   "evidence": "04:44 标准写法为四姑娘山，梁/娘近音误写",
+   "line": 20,
+   "t": 284.23,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "九黄县",
+   "new": "九黄线",
+   "level": "H",
+   "evidence": "04:58 指九黄线路，县/线同音误写",
+   "line": 21,
+   "t": 298.65,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "中国古乡城",
+   "new": "中国古羌城",
+   "level": "H",
+   "evidence": "05:15 茂县景点为中国古羌城，乡/羌近音误写",
+   "line": 22,
+   "t": 315.69,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "杨绒哈的",
+   "new": "羊茸哈德",
+   "level": "H",
+   "evidence": "05:33 黑水县村寨标准写法为羊茸哈德",
+   "line": 23,
+   "t": 333.39,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "达谷冰川",
+   "new": "达古冰川",
+   "level": "H",
+   "evidence": "05:33 标准写法为达古冰川",
+   "line": 23,
+   "t": 333.39,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "乃子沟彩铃",
+   "new": "奶子沟彩林",
+   "level": "H",
+   "evidence": "05:47 黑水县景点为奶子沟彩林，乃/奶、铃/林同音误写",
+   "line": 24,
+   "t": 347.11,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "八十米彩铃",
+   "new": "八十里彩林",
+   "level": "H",
+   "evidence": "05:47 号称八十里彩林，米/里、铃/林误写",
+   "line": 24,
+   "t": 347.11,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "贾居藏",
+   "new": "甲居藏寨",
+   "level": "H",
+   "evidence": "06:01 标准写法为甲居藏寨",
+   "line": 25,
+   "t": 361.89,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四姑梁山",
+   "new": "四姑娘山",
+   "level": "H",
+   "evidence": "06:17 标准写法为四姑娘山",
+   "line": 26,
+   "t": 377.57,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "陆苏讲解",
+   "new": "路书讲解",
+   "level": "H",
+   "evidence": "06:32 标题为川西路书，陆苏为路书近音误写",
+   "line": 27,
+   "t": 392.45,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "李小路",
+   "new": "理小路",
+   "level": "H",
+   "evidence": "07:23 理县到小金的公路称理小路，李/理同音误写",
+   "line": 31,
+   "t": 443.18,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "澧县",
+   "new": "理县",
+   "level": "H",
+   "evidence": "07:23 标准写法为理县，澧/理同音误写",
+   "line": 31,
+   "t": 443.18,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "碧棚沟",
+   "new": "毕棚沟",
+   "level": "H",
+   "evidence": "07:39 标准写法为毕棚沟",
+   "line": 32,
+   "t": 459.43,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "古堡沟",
+   "new": "古尔沟",
+   "level": "H",
+   "evidence": "07:39 理县温泉地为古尔沟，堡/尔近音误写",
+   "line": 32,
+   "t": 459.43,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "澧县",
+   "new": "理县",
+   "level": "H",
+   "evidence": "07:39 标准写法为理县",
+   "line": 32,
+   "t": 459.43,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "甘宝藏寨",
+   "new": "甘堡藏寨",
+   "level": "H",
+   "evidence": "07:55 理县景点为甘堡藏寨，宝/堡同音误写",
+   "line": 33,
+   "t": 475.47,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "嘉荣",
+   "new": "嘉绒",
+   "level": "H",
+   "evidence": "07:55 藏族分支标准写法为嘉绒，荣/绒同音误写",
+   "line": 33,
+   "t": 475.47,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "川楚寺",
+   "new": "川主寺",
+   "level": "H",
+   "evidence": "08:39 标准写法为川主寺，楚/主近音误写",
+   "line": 36,
+   "t": 519.31,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "碧棚沟",
+   "new": "毕棚沟",
+   "level": "H",
+   "evidence": "09:04 标准写法为毕棚沟",
+   "line": 38,
+   "t": 544.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "宏源县",
+   "new": "红原县",
+   "level": "H",
+   "evidence": "09:04 标准写法为红原县，宏/红同音误写",
+   "line": 38,
+   "t": 544.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "唐客",
+   "new": "唐克",
+   "level": "H",
+   "evidence": "09:04 若尔盖唐克镇，客/克同音误写",
+   "line": 38,
+   "t": 544.54,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "峨眉塘花海",
+   "new": "俄么塘花海",
+   "level": "H",
+   "evidence": "09:20 红原景点为俄么塘花海，峨眉塘为近音误写",
+   "line": 39,
+   "t": 560.08,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "红源花海",
+   "new": "红原花海",
+   "level": "H",
+   "evidence": "09:20 标准写法为红原，源/原同音误写",
+   "line": 39,
+   "t": 560.08,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "红源、小草原",
+   "new": "红原小草原",
+   "level": "H",
+   "evidence": "09:20 标准写法为红原",
+   "line": 39,
+   "t": 560.08,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "吟饰",
+   "new": "吟诗",
+   "level": "H",
+   "evidence": "09:36 烧录字幕为“吟诗”，饰/诗同音误写",
+   "line": 40,
+   "t": 576.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "若尔干",
+   "new": "若尔盖",
+   "level": "H",
+   "evidence": "09:36 标准写法为若尔盖，干/盖近音误写",
+   "line": 40,
+   "t": 576.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "浑源县",
+   "new": "红原县",
+   "level": "H",
+   "evidence": "09:36 标准写法为红原县，浑源为红原误写",
+   "line": 40,
+   "t": 576.62,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "鹅摩塘",
+   "new": "俄么塘",
+   "level": "H",
+   "evidence": "09:52 红原景点为俄么塘，鹅摩塘为近音误写",
+   "line": 41,
+   "t": 592.85,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "若尔干",
+   "new": "若尔盖",
+   "level": "H",
+   "evidence": "09:52 标准写法为若尔盖",
+   "line": 41,
+   "t": 592.85,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "朗姆寺",
+   "new": "郎木寺",
+   "level": "H",
+   "evidence": "09:52 标准写法为郎木寺，朗姆为郎木近音误写",
+   "line": 41,
+   "t": 592.85,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "扎嘎纳",
+   "new": "扎尕那",
+   "level": "H",
+   "evidence": "09:52 甘南景点标准写法为扎尕那，嘎纳为尕那近音误写",
+   "line": 41,
+   "t": 592.85,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四姑梁山",
+   "new": "四姑娘山",
+   "level": "H",
+   "evidence": "10:24 标准写法为四姑娘山",
+   "line": 43,
+   "t": 624.32,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "李小路",
+   "new": "理小路",
+   "level": "H",
+   "evidence": "10:39 理县到小金的公路称理小路",
+   "line": 44,
+   "t": 639.74,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "乃至沟彩铃",
+   "new": "奶子沟彩林",
+   "level": "H",
+   "evidence": "10:39 黑水县景点为奶子沟彩林",
+   "line": 44,
+   "t": 639.74,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "羊绒哈德",
+   "new": "羊茸哈德",
+   "level": "H",
+   "evidence": "10:39 黑水县村寨标准写法为羊茸哈德",
+   "line": 44,
+   "t": 639.74,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大谷冰川",
+   "new": "达古冰川",
+   "level": "H",
+   "evidence": "10:55 标准写法为达古冰川",
+   "line": 45,
+   "t": 655.22,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "昆大利",
+   "new": "昆大丽",
+   "level": "H",
+   "evidence": "11:15 昆明大理丽江线路简称昆大丽，利/丽同音误写",
+   "line": 46,
+   "t": 675.4,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "陈九黄俄勒",
+   "new": "成九黄峨乐",
+   "level": "H",
+   "evidence": "11:15 成都九寨黄龙峨眉乐山线路简称，陈/成、俄勒/峨乐近音误写",
+   "line": 46,
+   "t": 675.4,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "特出展示",
+   "new": "特别展示",
+   "level": "M",
+   "evidence": "11:21 烧录字幕为“特别展示”，出/别近音误写",
+   "line": 47,
+   "t": 681.66,
+   "valid": true
+  }
+ ]
+}

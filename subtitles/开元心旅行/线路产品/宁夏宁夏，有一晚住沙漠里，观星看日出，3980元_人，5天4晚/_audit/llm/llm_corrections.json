@@ -1,0 +1,390 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "宁夏团",
+   "new": "宁夏团",
+   "level": "H",
+   "evidence": "00:00 标题与烧录字幕均为宁夏",
+   "line": 1,
+   "t": 0.15,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "时之光",
+   "new": "时之光",
+   "level": "L",
+   "evidence": "00:14 烧录字幕同写时之光，疑为酒店名，暂不硬改",
+   "line": 2,
+   "t": 14.35,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "疯团",
+   "new": "封团",
+   "level": "H",
+   "evidence": "00:27 烧录字幕为满12名成人封团",
+   "line": 3,
+   "t": 27.23,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "游过鱼",
+   "new": "游购娱",
+   "level": "H",
+   "evidence": "00:42 烧录字幕为吃住行游购娱",
+   "line": 4,
+   "t": 42.43,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "吃游鱼",
+   "new": "吃游娱",
+   "level": "H",
+   "evidence": "00:42 烧录字幕为吃游娱",
+   "line": 4,
+   "t": 42.43,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "正是离谱",
+   "new": "真是离谱",
+   "level": "H",
+   "evidence": "00:42 烧录字幕为真是离谱",
+   "line": 4,
+   "t": 42.43,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "城三城四",
+   "new": "乘3乘4",
+   "level": "H",
+   "evidence": "00:42 烧录字幕为乘3乘4的在涨",
+   "line": 4,
+   "t": 42.43,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "行程机攻略",
+   "new": "行程及攻略",
+   "level": "M",
+   "evidence": "00:56 疑为行程及攻略",
+   "line": 5,
+   "t": 56.2,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "携程四转",
+   "new": "携程四钻",
+   "level": "H",
+   "evidence": "00:56 烧录字幕为携程四钻",
+   "line": 5,
+   "t": 56.2,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "镇比堡",
+   "new": "镇北堡",
+   "level": "H",
+   "evidence": "01:24 标准写法镇北堡西部影城",
+   "line": 7,
+   "t": 84.11,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "凑速",
+   "new": "凑数",
+   "level": "H",
+   "evidence": "01:24 烧录字幕为凑数的点",
+   "line": 7,
+   "t": 84.11,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "影视城单",
+   "new": "影视城",
+   "level": "M",
+   "evidence": "01:39 单为多字",
+   "line": 8,
+   "t": 99.52,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "岩阳",
+   "new": "岩羊",
+   "level": "H",
+   "evidence": "02:01 上下文为岩羊",
+   "line": 10,
+   "t": 121.72,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "银羊",
+   "new": "岩羊",
+   "level": "H",
+   "evidence": "02:01 上下文为岩羊",
+   "line": 10,
+   "t": 121.72,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "净化",
+   "new": "进化",
+   "level": "H",
+   "evidence": "02:01 烧录字幕为进化",
+   "line": 10,
+   "t": 121.72,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "开水厂",
+   "new": "开始一场",
+   "level": "H",
+   "evidence": "02:32 烧录字幕为开始一场沙漠穿越之旅",
+   "line": 12,
+   "t": 152.71,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "其他湖",
+   "new": "吉他湖",
+   "level": "H",
+   "evidence": "02:47 烧录字幕为吉他湖",
+   "line": 13,
+   "t": 167.85,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "红绿个",
+   "new": "红色的",
+   "level": "M",
+   "evidence": "02:56 疑为红色的",
+   "line": 14,
+   "t": 176.17,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "慕名家",
+   "new": "牧民家",
+   "level": "H",
+   "evidence": "03:38 上下文为牧民家",
+   "line": 18,
+   "t": 218.63,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "换成",
+   "new": "换乘",
+   "level": "H",
+   "evidence": "03:59 换乘沙漠冲浪车",
+   "line": 19,
+   "t": 239.47,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "1918晚",
+   "new": "1918元",
+   "level": "M",
+   "evidence": "04:14 疑为价格1918元",
+   "line": 20,
+   "t": 254.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小规",
+   "new": "小柜",
+   "level": "L",
+   "evidence": "04:14 疑为小柜",
+   "line": 20,
+   "t": 254.1,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "关心",
+   "new": "观星",
+   "level": "H",
+   "evidence": "04:21 上下文为观星课堂",
+   "line": 21,
+   "t": 261.08,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "关心",
+   "new": "观星",
+   "level": "H",
+   "evidence": "04:34 上下文为观星",
+   "line": 22,
+   "t": 274.84,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "凑速",
+   "new": "凑数",
+   "level": "H",
+   "evidence": "05:51 烧录字幕为凑数的点",
+   "line": 27,
+   "t": 351.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "北长滩下滩村",
+   "new": "北长滩下滩村",
+   "level": "L",
+   "evidence": "06:06 地名待核，暂不硬改",
+   "line": 28,
+   "t": 366.01,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "转到冬天",
+   "new": "转到动态",
+   "level": "H",
+   "evidence": "06:06 上下文为动态",
+   "line": 28,
+   "t": 366.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "我段路",
+   "new": "这段路",
+   "level": "H",
+   "evidence": "06:24 疑为这段路",
+   "line": 29,
+   "t": 384.75,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "封拣由人",
+   "new": "丰俭由人",
+   "level": "H",
+   "evidence": "07:21 丰俭由人自理",
+   "line": 33,
+   "t": 441.23,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "正美堡西湖影城",
+   "new": "镇北堡西部影城",
+   "level": "H",
+   "evidence": "07:49 标准写法镇北堡西部影城",
+   "line": 35,
+   "t": 469.47,
+   "valid": false,
+   "reject_reason": "old 长度不在 2–6 字"
+  },
+  {
+   "op": "replace",
+   "old": "贺兰山岩化",
+   "new": "贺兰山岩画",
+   "level": "H",
+   "evidence": "07:49 标准写法贺兰山岩画",
+   "line": 35,
+   "t": 469.47,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "观心课堂",
+   "new": "观星课堂",
+   "level": "H",
+   "evidence": "07:49 上下文为观星课堂",
+   "line": 35,
+   "t": 469.47,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三段",
+   "new": "三钻",
+   "level": "M",
+   "evidence": "08:04 疑为三钻玻璃房",
+   "line": 36,
+   "t": 484.97,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四站",
+   "new": "四钻",
+   "level": "H",
+   "evidence": "08:04 上下文为四钻酒店",
+   "line": 36,
+   "t": 484.97,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "自拟",
+   "new": "自理",
+   "level": "H",
+   "evidence": "08:04 上下文为自理",
+   "line": 36,
+   "t": 484.97,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "干净的",
+   "new": "干净的",
+   "level": "L",
+   "evidence": "08:22 疑为干净的/无坑，暂不硬改",
+   "line": 37,
+   "t": 502.25,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "烧明",
+   "new": "烧明",
+   "level": "L",
+   "evidence": "08:22 疑为满12名，暂不硬改",
+   "line": 37,
+   "t": 502.25,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "风团",
+   "new": "封团",
+   "level": "H",
+   "evidence": "08:22 烧录字幕为封团",
+   "line": 37,
+   "t": 502.25,
+   "valid": true
+  }
+ ]
+}

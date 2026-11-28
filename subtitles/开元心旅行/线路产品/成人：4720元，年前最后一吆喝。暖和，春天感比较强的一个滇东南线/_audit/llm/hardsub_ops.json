@@ -1,0 +1,34 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 5,
+   "t": 57.89,
+   "old": "爱崂",
+   "new": "哀牢",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@69s「这个产品和哀牢山版的滇东南」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 6,
+   "t": 73.89,
+   "old": "风度",
+   "new": "枫渡",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@80s「我们在昆明的万象城枫渡酒店集合」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 16,
+   "t": 226.19,
+   "old": "在",
+   "new": "再",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@231s「走到西门再一起尝尝建水的烤豆腐」"
+  }
+ ]
+}
