@@ -1,0 +1,48 @@
+{
+  "bvid": "BV1Xw4m1r7i1",
+  "url": "https://www.bilibili.com/video/BV1Xw4m1r7i1",
+  "title": "浙江唯一蓝色海岛，胜过舟山东极岛、花鸟岛、枸杞岛，仅剩两个月，抓住最后登岛机会",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "江苏、浙江、安徽，三省自驾游攻略",
+  "part": null,
+  "duration_s": 80.852,
+  "upload_date": "20240726",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-11-28T15:00:09+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 46,
+  "files": [
+    "metadata.json",
+    "snap/shots.jsonl",
+    "浙江唯一蓝色海岛，胜过舟山东极岛、花鸟岛、枸杞岛，仅剩两个月，抓住最后登岛机会.jsonl",
+    "浙江唯一蓝色海岛，胜过舟山东极岛、花鸟岛、枸杞岛，仅剩两个月，抓住最后登岛机会.srt"
+  ],
+  "shots": 0,
+  "shot_step_s": 5.0,
+  "shot_height": 1080,
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "bvid": "BV1eF4a62EcQ",
+  "url": "https://www.bilibili.com/video/BV1eF4a62EcQ",
+  "title": "浙江自驾线路｜新昌到宁海135公里主线｜十八渡停车徒步、古桥水库与茶山支线",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "江苏、浙江、安徽，三省自驾游攻略",
+  "part": null,
+  "duration_s": 449.352,
+  "upload_date": "20261105",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-11-29T00:38:09+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 228,
+  "files": [
+    "metadata.json",
+    "snap/0001_000080.jpg",
+    "snap/0002_000130.jpg",
+    "snap/0003_000145.jpg",
+    "snap/0004_000175.jpg",
+    "snap/0005_000205.jpg",
+    "snap/0006_000250.jpg",
+    "snap/0007_000265.jpg",
+    "snap/0008_000280.jpg",
+    "snap/0009_000310.jpg",
+    "snap/0010_000355.jpg",
+    "snap/0011_000385.jpg",
+    "snap/0012_000400.jpg",
+    "snap/0013_000430.jpg",
+    "snap/shots.jsonl",
+    "snap/shots.md",
+    "浙江自驾线路｜新昌到宁海135公里主线｜十八渡停车徒步、古桥水库与茶山支线.jsonl",
+    "浙江自驾线路｜新昌到宁海135公里主线｜十八渡停车徒步、古桥水库与茶山支线.srt"
+  ],
+  "shots": 13,
+  "shot_step_s": 5.0,
+  "shot_height": 1080,
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  }
+}

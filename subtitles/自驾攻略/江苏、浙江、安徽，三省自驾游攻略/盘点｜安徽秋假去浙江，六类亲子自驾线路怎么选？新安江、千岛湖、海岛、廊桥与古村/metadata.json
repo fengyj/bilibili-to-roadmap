@@ -1,0 +1,60 @@
+{
+  "bvid": "BV1U64q69EdL",
+  "url": "https://www.bilibili.com/video/BV1U64q69EdL",
+  "title": "盘点｜安徽秋假去浙江，六类亲子自驾线路怎么选？新安江、千岛湖、海岛、廊桥与古村",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "江苏、浙江、安徽，三省自驾游攻略",
+  "part": null,
+  "duration_s": 682.248,
+  "upload_date": "20261106",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-11-29T00:39:39+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 317,
+  "files": [
+    "_audit/num_norm.jsonl",
+    "metadata.json",
+    "snap/0001_000040.jpg",
+    "snap/0002_000070.jpg",
+    "snap/0003_000160.jpg",
+    "snap/0004_000280.jpg",
+    "snap/0005_000325.jpg",
+    "snap/0006_000385.jpg",
+    "snap/0007_000400.jpg",
+    "snap/0008_000520.jpg",
+    "snap/0009_000565.jpg",
+    "snap/0010_000625.jpg",
+    "snap/shots.jsonl",
+    "snap/shots.md",
+    "盘点｜安徽秋假去浙江，六类亲子自驾线路怎么选？新安江、千岛湖、海岛、廊桥与古村.jsonl",
+    "盘点｜安徽秋假去浙江，六类亲子自驾线路怎么选？新安江、千岛湖、海岛、廊桥与古村.srt"
+  ],
+  "shots": 10,
+  "shot_step_s": 5.0,
+  "shot_height": 1080,
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  }
+}

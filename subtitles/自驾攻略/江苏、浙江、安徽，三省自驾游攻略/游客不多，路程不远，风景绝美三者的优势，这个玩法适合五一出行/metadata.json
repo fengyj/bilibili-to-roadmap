@@ -1,0 +1,54 @@
+{
+  "bvid": "BV1AH4y1V71m",
+  "url": "https://www.bilibili.com/video/BV1AH4y1V71m",
+  "title": "游客不多，路程不远，风景绝美三者的优势，这个玩法适合五一出行",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "江苏、浙江、安徽，三省自驾游攻略",
+  "part": null,
+  "duration_s": 261.27,
+  "upload_date": "20240430",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-11-28T14:41:39+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 139,
+  "files": [
+    "metadata.json",
+    "snap/0001_000070.jpg",
+    "snap/0002_000145.jpg",
+    "snap/0003_000155.jpg",
+    "snap/0004_000205.jpg",
+    "snap/0005_000250.jpg",
+    "snap/shots.jsonl",
+    "snap/shots.md",
+    "游客不多，路程不远，风景绝美三者的优势，这个玩法适合五一出行.jsonl",
+    "游客不多，路程不远，风景绝美三者的优势，这个玩法适合五一出行.srt"
+  ],
+  "shots": 5,
+  "shot_step_s": 5.0,
+  "shot_height": 1080,
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  }
+}

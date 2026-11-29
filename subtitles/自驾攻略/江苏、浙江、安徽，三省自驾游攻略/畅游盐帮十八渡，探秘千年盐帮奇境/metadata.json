@@ -1,0 +1,56 @@
+{
+  "bvid": "BV1h4jAzJEE7",
+  "url": "https://www.bilibili.com/video/BV1h4jAzJEE7",
+  "title": "畅游盐帮十八渡，探秘千年盐帮奇境",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "江苏、浙江、安徽，三省自驾游攻略",
+  "part": null,
+  "duration_s": 413.825,
+  "upload_date": "20250427",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-11-28T15:30:36+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 208,
+  "files": [
+    "metadata.json",
+    "snap/0001_000040.jpg",
+    "snap/0002_000065.jpg",
+    "snap/0003_000085.jpg",
+    "snap/0004_000235.jpg",
+    "snap/0005_000250.jpg",
+    "snap/0006_000280.jpg",
+    "snap/0007_000400.jpg",
+    "snap/shots.jsonl",
+    "snap/shots.md",
+    "畅游盐帮十八渡，探秘千年盐帮奇境.jsonl",
+    "畅游盐帮十八渡，探秘千年盐帮奇境.srt"
+  ],
+  "shots": 7,
+  "shot_step_s": 5.0,
+  "shot_height": 1080,
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  }
+}

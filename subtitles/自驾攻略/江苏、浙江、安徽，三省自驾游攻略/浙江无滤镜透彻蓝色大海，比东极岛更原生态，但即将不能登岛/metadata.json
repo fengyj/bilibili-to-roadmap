@@ -1,0 +1,48 @@
+{
+  "bvid": "BV1yb42177XC",
+  "url": "https://www.bilibili.com/video/BV1yb42177XC",
+  "title": "浙江无滤镜透彻蓝色大海，比东极岛更原生态，但即将不能登岛",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "江苏、浙江、安徽，三省自驾游攻略",
+  "part": null,
+  "duration_s": 113.73,
+  "upload_date": "20240823",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-11-28T15:07:27+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 61,
+  "files": [
+    "metadata.json",
+    "snap/shots.jsonl",
+    "浙江无滤镜透彻蓝色大海，比东极岛更原生态，但即将不能登岛.jsonl",
+    "浙江无滤镜透彻蓝色大海，比东极岛更原生态，但即将不能登岛.srt"
+  ],
+  "shots": 0,
+  "shot_step_s": 5.0,
+  "shot_height": 1080,
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  }
+}

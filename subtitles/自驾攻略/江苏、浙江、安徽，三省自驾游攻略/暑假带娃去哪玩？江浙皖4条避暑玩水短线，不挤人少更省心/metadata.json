@@ -1,0 +1,54 @@
+{
+  "bvid": "BV1eP7k6HENf",
+  "url": "https://www.bilibili.com/video/BV1eP7k6HENf",
+  "title": "暑假带娃去哪玩？江浙皖4条避暑玩水短线，不挤人少更省心",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "江苏、浙江、安徽，三省自驾游攻略",
+  "part": null,
+  "duration_s": 141.711,
+  "upload_date": "20260605",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-11-29T00:35:14+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 73,
+  "files": [
+    "_audit/num_norm.jsonl",
+    "metadata.json",
+    "snap/0001_000010.jpg",
+    "snap/0002_000025.jpg",
+    "snap/0003_000055.jpg",
+    "snap/0004_000115.jpg",
+    "snap/shots.jsonl",
+    "snap/shots.md",
+    "暑假带娃去哪玩？江浙皖4条避暑玩水短线，不挤人少更省心.jsonl",
+    "暑假带娃去哪玩？江浙皖4条避暑玩水短线，不挤人少更省心.srt"
+  ],
+  "shots": 4,
+  "shot_step_s": 5.0,
+  "shot_height": 1080,
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  }
+}

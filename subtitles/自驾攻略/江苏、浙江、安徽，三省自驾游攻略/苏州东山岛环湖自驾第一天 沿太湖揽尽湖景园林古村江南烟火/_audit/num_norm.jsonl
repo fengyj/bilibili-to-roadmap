@@ -1,0 +1,5 @@
+{"rule": "hundred", "from": "一百三十八", "to": "138"}
+{"rule": "hundred", "from": "九百", "to": "900"}
+{"rule": "hundred", "from": "三百六十", "to": "360"}
+{"rule": "time", "from": "八点", "to": "8点"}
+{"rule": "time", "from": "五点", "to": "5点"}

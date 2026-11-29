@@ -1,0 +1,74 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "桐木观",
+   "new": "桐木关",
+   "level": "H",
+   "evidence": "00:17 英文 Tongmu Pass 与烧录字幕均作桐木关",
+   "line": 2,
+   "t": 17.93,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "黄芪半岛",
+   "new": "黄岐半岛",
+   "level": "H",
+   "evidence": "00:51 烧录字幕作黄岐半岛，连江黄岐半岛为地名",
+   "line": 4,
+   "t": 51.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "蓝眼类",
+   "new": "蓝眼泪",
+   "level": "H",
+   "evidence": "00:51 平潭蓝眼泪为固定说法，烧录字幕亦作蓝眼泪",
+   "line": 4,
+   "t": 51.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "逆史珍",
+   "new": "逆时针",
+   "level": "H",
+   "evidence": "00:51 烧录字幕作逆时针，与前文逆时针走一致",
+   "line": 4,
+   "t": 51.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "冠寨山",
+   "new": "冠豸山",
+   "level": "H",
+   "evidence": "01:06 标准写法冠豸山，烧录字幕作冠山为漏字",
+   "line": 5,
+   "t": 66.87,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "长青古城",
+   "new": "长汀古城",
+   "level": "H",
+   "evidence": "01:06 烧录字幕作长汀古城，长汀为客家首府",
+   "line": 5,
+   "t": 66.87,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "听舟",
+   "new": "汀州",
+   "level": "H",
+   "evidence": "01:06 烧录字幕作夜游汀州，汀州为长汀古称",
+   "line": 5,
+   "t": 66.87,
+   "valid": true
+  }
+ ]
+}

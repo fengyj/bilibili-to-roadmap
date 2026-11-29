@@ -1,0 +1,70 @@
+{
+  "bvid": "BV1FQ96BEEtf",
+  "url": "https://www.bilibili.com/video/BV1FQ96BEEtf",
+  "title": "江浙沪环太湖攻略，新手或老司机，看完直接出发，附详细导航点",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "江苏、浙江、安徽，三省自驾游攻略",
+  "part": null,
+  "duration_s": 693.51,
+  "upload_date": "20260428",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-11-29T00:23:25+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 354,
+  "files": [
+    "_audit/num_norm.jsonl",
+    "metadata.json",
+    "snap/0001_000020.jpg",
+    "snap/0002_000100.jpg",
+    "snap/0003_000180.jpg",
+    "snap/0004_000235.jpg",
+    "snap/0005_000280.jpg",
+    "snap/0006_000310.jpg",
+    "snap/0007_000325.jpg",
+    "snap/0008_000355.jpg",
+    "snap/0009_000380.jpg",
+    "snap/0010_000395.jpg",
+    "snap/0011_000430.jpg",
+    "snap/0012_000475.jpg",
+    "snap/0013_000520.jpg",
+    "snap/0014_000535.jpg",
+    "snap/0015_000580.jpg",
+    "snap/0016_000595.jpg",
+    "snap/0017_000610.jpg",
+    "snap/0018_000625.jpg",
+    "snap/0019_000645.jpg",
+    "snap/0020_000680.jpg",
+    "snap/shots.jsonl",
+    "snap/shots.md",
+    "江浙沪环太湖攻略，新手或老司机，看完直接出发，附详细导航点.jsonl",
+    "江浙沪环太湖攻略，新手或老司机，看完直接出发，附详细导航点.srt"
+  ],
+  "shots": 20,
+  "shot_step_s": 5.0,
+  "shot_height": 1080,
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  }
+}

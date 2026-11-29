@@ -1,0 +1,325 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "敬士之乡",
+   "new": "进士之乡",
+   "level": "H",
+   "evidence": "00:00 烧录字幕作进士之乡",
+   "line": 1,
+   "t": 0.05,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "临湖主公园",
+   "new": "菱湖渚公园",
+   "level": "H",
+   "evidence": "00:58 烧录字幕作菱湖诸公园，实为菱湖渚公园",
+   "line": 5,
+   "t": 58.5,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "起源",
+   "new": "启园",
+   "level": "H",
+   "evidence": "01:47 烧录字幕与标准名均为启园",
+   "line": 8,
+   "t": 107.17,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "启源",
+   "new": "启园",
+   "level": "H",
+   "evidence": "02:03 同段前文作启园",
+   "line": 9,
+   "t": 123.43,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "起源",
+   "new": "启园",
+   "level": "H",
+   "evidence": "02:18 景点名统一为启园",
+   "line": 10,
+   "t": 138.87,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "起源",
+   "new": "启园",
+   "level": "H",
+   "evidence": "02:35 景点名统一为启园",
+   "line": 11,
+   "t": 155.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "起源",
+   "new": "启园",
+   "level": "H",
+   "evidence": "02:51 景点名统一为启园",
+   "line": 12,
+   "t": 171.45,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "起源",
+   "new": "启园",
+   "level": "H",
+   "evidence": "03:08 景点名统一为启园",
+   "line": 13,
+   "t": 188.89,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "曲园",
+   "new": "启园",
+   "level": "M",
+   "evidence": "03:08 上下文从启园出来",
+   "line": 13,
+   "t": 188.89,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "莫莉村",
+   "new": "莫厘村",
+   "level": "H",
+   "evidence": "03:25 莫厘峰所在村",
+   "line": 14,
+   "t": 205.94,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "带兴湾",
+   "new": "岱心湾",
+   "level": "H",
+   "evidence": "03:25 苏州小镰仓即岱心湾",
+   "line": 14,
+   "t": 205.94,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小莲仓",
+   "new": "小镰仓",
+   "level": "H",
+   "evidence": "03:25 网红称呼为小镰仓",
+   "line": 14,
+   "t": 205.94,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "平头路树",
+   "new": "平头路书",
+   "level": "H",
+   "evidence": "03:25 后文小程序名",
+   "line": 14,
+   "t": 205.94,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "虞山岛",
+   "new": "渔山岛",
+   "level": "H",
+   "evidence": "04:30 后文作渔山岛",
+   "line": 19,
+   "t": 270.99,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "渔山岛",
+   "new": "渔山岛",
+   "level": "L",
+   "evidence": "04:30 太湖小岛名待核",
+   "line": 19,
+   "t": 270.99,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "百度上岛",
+   "new": "摆渡上岛",
+   "level": "H",
+   "evidence": "04:47 坐船上岛",
+   "line": 20,
+   "t": 287.71,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "搬船",
+   "new": "班船",
+   "level": "H",
+   "evidence": "04:47 固定班船时间",
+   "line": 20,
+   "t": 287.71,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "琵琶园",
+   "new": "枇杷园",
+   "level": "H",
+   "evidence": "05:20 后文白玉枇杷",
+   "line": 22,
+   "t": 320.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "枇琶",
+   "new": "枇杷",
+   "level": "H",
+   "evidence": "05:20 水果名",
+   "line": 22,
+   "t": 320.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "风崎大桥",
+   "new": "丰圻大桥",
+   "level": "M",
+   "evidence": "05:20 东山丰圻大桥",
+   "line": 22,
+   "t": 320.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "风崎大桥",
+   "new": "丰圻大桥",
+   "level": "M",
+   "evidence": "05:37 同上",
+   "line": 23,
+   "t": 337.74,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "茉莉峰",
+   "new": "莫厘峰",
+   "level": "H",
+   "evidence": "05:37 东山最高峰莫厘峰",
+   "line": 23,
+   "t": 337.74,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "茉莉峰",
+   "new": "莫厘峰",
+   "level": "H",
+   "evidence": "06:11 同上",
+   "line": 25,
+   "t": 371.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "生子阁",
+   "new": "生字阁",
+   "level": "L",
+   "evidence": "06:11 导航点名称待核",
+   "line": 25,
+   "t": 371.55,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "东山会",
+   "new": "东山汇",
+   "level": "L",
+   "evidence": "06:31 小区名待核",
+   "line": 27,
+   "t": 391.58,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "茉莉风",
+   "new": "莫厘峰",
+   "level": "H",
+   "evidence": "06:48 观景亭在莫厘峰",
+   "line": 28,
+   "t": 408.06,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "摆度地图",
+   "new": "百度地图",
+   "level": "H",
+   "evidence": "06:48 与高德并列",
+   "line": 28,
+   "t": 408.06,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "白玉方高",
+   "new": "白玉方糕",
+   "level": "H",
+   "evidence": "07:20 东山糕点",
+   "line": 30,
+   "t": 440.87,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "长崎码头",
+   "new": "长圻码头",
+   "level": "H",
+   "evidence": "08:10 三山岛主码头为长圻码头",
+   "line": 33,
+   "t": 490.63,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "平头路出",
+   "new": "平头路书",
+   "level": "H",
+   "evidence": "08:42 小程序名",
+   "line": 35,
+   "t": 522.74,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "平头哥书",
+   "new": "平头路书",
+   "level": "H",
+   "evidence": "09:13 小程序名",
+   "line": 37,
+   "t": 553.77,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "茉里峰",
+   "new": "莫厘峰",
+   "level": "H",
+   "evidence": "10:48 同上",
+   "line": 43,
+   "t": 648.02,
+   "valid": true
+  }
+ ]
+}

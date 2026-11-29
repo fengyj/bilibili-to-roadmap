@@ -1,0 +1,174 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "亲手自驾",
+   "new": "新手自驾",
+   "level": "H",
+   "evidence": "00:00 烧录字幕为新手自驾，上下文讲新手避坑",
+   "line": 1,
+   "t": 0.07,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "文旦釉",
+   "new": "文旦柚",
+   "level": "H",
+   "evidence": "00:15 烧录字幕为文旦柚，水果名",
+   "line": 2,
+   "t": 15.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "泰州一号公",
+   "new": "台州一号公",
+   "level": "H",
+   "evidence": "00:33 台州地名，烧录字幕为台州1号公路",
+   "line": 3,
+   "t": 33.41,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "蛇盘岛",
+   "new": "蛇蟠岛",
+   "level": "H",
+   "evidence": "00:49 三门县蛇蟠岛，烧录字幕一致",
+   "line": 4,
+   "t": 49.03,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "滚桩轮渡",
+   "new": "滚装轮渡",
+   "level": "H",
+   "evidence": "01:42 烧录字幕为滚装轮渡",
+   "line": 8,
+   "t": 102.35,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "乘雾绕岛",
+   "new": "晨雾绕岛",
+   "level": "M",
+   "evidence": "02:08 烧录字幕为晨雾绕岛，与洁白如玉对仗",
+   "line": 10,
+   "t": 128.46,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "洁白入玉",
+   "new": "洁白如玉",
+   "level": "H",
+   "evidence": "02:08 烧录字幕为洁白如玉",
+   "line": 10,
+   "t": 128.46,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "龙集县",
+   "new": "龙脊线",
+   "level": "H",
+   "evidence": "02:24 上下文均为龙脊线",
+   "line": 11,
+   "t": 144.64,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "仙岭村",
+   "new": "鲜岭村",
+   "level": "H",
+   "evidence": "02:24 烧录字幕为鲜岭村",
+   "line": 11,
+   "t": 144.64,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "流头井",
+   "new": "牛头颈",
+   "level": "H",
+   "evidence": "02:24 烧录字幕为牛头颈，龙脊线终点",
+   "line": 11,
+   "t": 144.64,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "龙集驿站",
+   "new": "龙脊驿站",
+   "level": "H",
+   "evidence": "03:05 龙脊线沿线驿站",
+   "line": 14,
+   "t": 185.9,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "农集茶社",
+   "new": "龙脊茶社",
+   "level": "M",
+   "evidence": "03:05 与龙脊驿站并列，疑为龙脊茶社",
+   "line": 14,
+   "t": 185.9,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "鱼竿",
+   "new": "鱼鲞",
+   "level": "H",
+   "evidence": "03:38 玉环特产鱼鲞，晒鱼鲞，非鱼竿",
+   "line": 16,
+   "t": 218.23,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "文蛋柚",
+   "new": "文旦柚",
+   "level": "H",
+   "evidence": "04:10 玉环文旦柚，前文已出现",
+   "line": 18,
+   "t": 250.37,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "文蛋柚",
+   "new": "文旦柚",
+   "level": "H",
+   "evidence": "04:25 同上",
+   "line": 19,
+   "t": 265.87,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "农集县",
+   "new": "龙脊线",
+   "level": "H",
+   "evidence": "05:13 上下文为玉环龙脊线",
+   "line": 22,
+   "t": 313.61,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "农机线",
+   "new": "龙脊线",
+   "level": "H",
+   "evidence": "05:29 上下文为龙脊线",
+   "line": 23,
+   "t": 329.42,
+   "valid": true
+  }
+ ]
+}

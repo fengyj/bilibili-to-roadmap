@@ -1,0 +1,48 @@
+{
+  "bvid": "BV1fj9JBDEcs",
+  "url": "https://www.bilibili.com/video/BV1fj9JBDEcs",
+  "title": "皖南古村落、新安江山水、土楼、千岛湖，这条自驾路线全包含",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "江苏、浙江、安徽，三省自驾游攻略",
+  "part": null,
+  "duration_s": 195.883,
+  "upload_date": "20260402",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-11-28T16:24:21+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 94,
+  "files": [
+    "metadata.json",
+    "snap/shots.jsonl",
+    "皖南古村落、新安江山水、土楼、千岛湖，这条自驾路线全包含.jsonl",
+    "皖南古村落、新安江山水、土楼、千岛湖，这条自驾路线全包含.srt"
+  ],
+  "shots": 0,
+  "shot_step_s": 5.0,
+  "shot_height": 1080,
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  }
+}

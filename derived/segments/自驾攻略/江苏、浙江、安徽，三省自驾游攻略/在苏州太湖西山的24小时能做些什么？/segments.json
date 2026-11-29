@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "video_id": "BILI:BV1v6ewzYEGp",
+  "bvid": "BV1v6ewzYEGp",
+  "title": "在苏州太湖西山的24小时能做些什么？",
+  "uploader": "自驾攻略",
+  "collection": "江苏、浙江、安徽，三省自驾游攻略",
+  "duration_s": 205.449,
+  "source": {
+    "subtitle_source": "asr-paraformer",
+    "hardsub": "bad-ocr",
+    "degraded": [
+      "hardsub-bad-ocr"
+    ],
+    "jsonl": "subtitles/自驾攻略/江苏、浙江、安徽，三省自驾游攻略/在苏州太湖西山的24小时能做些什么？/在苏州太湖西山的24小时能做些什么？.jsonl"
+  },
+  "model": "deepseek-v4.1-flash",
+  "prompt_version": "section-v1/passage-v1",
+  "segmented_at": "2026-11-29T00:47:56+00:00",
+  "llm_usage": {
+    "calls": 2,
+    "prompt_tokens": 602,
+    "completion_tokens": 93,
+    "total_tokens": 695,
+    "cost": 0.0001461
+  },
+  "sections": [
+    {
+      "section_id": "s001",
+      "title": "无意义哼唱片段",
+      "summary": "仅有一行无明确语义的哼唱与零散词句，无法构成独立主题章节。",
+      "start_line": 1,
+      "end_line": 1,
+      "start": 23.07,
+      "end": 116.66,
+      "chars": 22,
+      "raw_text": "嗯，嗯嗯妈妈你会日落花掉啦啦啦啦啦啦，没有。",
+      "warnings": [
+        "section-short=22"
+      ],
+      "passages": [
+        {
+          "passage_id": "s001-p001",
+          "section_id": "s001",
+          "bvid": "BV1v6ewzYEGp",
+          "start_line": 1,
+          "end_line": 1,
+          "start": 23.07,
+          "end": 116.66,
+          "url": "https://www.bilibili.com/video/BV1v6ewzYEGp?t=23",
+          "raw_text": "嗯，嗯嗯妈妈你会日落花掉啦啦啦啦啦啦，没有。",
+          "clean_text": "嗯，嗯嗯，妈妈，你会日落花掉，啦啦啦啦啦啦，没有。",
+          "llm_text": null,
+          "chars": 25,
+          "text_match": 1.0,
+          "warnings": [
+            "short=25"
+          ]
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "lines": 1,
+    "sections": 1,
+    "passages": 1,
+    "section_avg_chars": 22,
+    "passage_avg_chars": 25
+  }
+}

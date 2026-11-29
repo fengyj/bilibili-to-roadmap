@@ -1,0 +1,56 @@
+{
+  "bvid": "BV1Mi421a72f",
+  "url": "https://www.bilibili.com/video/BV1Mi421a72f",
+  "title": "必去浙江舟山群岛自驾，选择哪个岛，每个岛玩什么，一篇攻略搞懂",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "江苏、浙江、安徽，三省自驾游攻略",
+  "part": null,
+  "duration_s": 250.635,
+  "upload_date": "20240721",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-11-28T14:57:34+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 129,
+  "files": [
+    "metadata.json",
+    "snap/0001_000070.jpg",
+    "snap/0002_000090.jpg",
+    "snap/0003_000100.jpg",
+    "snap/0004_000160.jpg",
+    "snap/0005_000190.jpg",
+    "snap/0006_000220.jpg",
+    "snap/0007_000235.jpg",
+    "snap/shots.jsonl",
+    "snap/shots.md",
+    "必去浙江舟山群岛自驾，选择哪个岛，每个岛玩什么，一篇攻略搞懂.jsonl",
+    "必去浙江舟山群岛自驾，选择哪个岛，每个岛玩什么，一篇攻略搞懂.srt"
+  ],
+  "shots": 7,
+  "shot_step_s": 5.0,
+  "shot_height": 1080,
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  }
+}

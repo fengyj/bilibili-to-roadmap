@@ -1,0 +1,51 @@
+{
+  "bvid": "BV1EM4m1S743",
+  "url": "https://www.bilibili.com/video/BV1EM4m1S743",
+  "title": "环天目山一次跑遍浙江安吉205省道、深王线、大鱼线、浪白线等",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "江苏、浙江、安徽，三省自驾游攻略",
+  "part": null,
+  "duration_s": 293.406,
+  "upload_date": "20240607",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-11-28T14:49:01+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 152,
+  "files": [
+    "metadata.json",
+    "snap/0001_000090.jpg",
+    "snap/0002_000115.jpg",
+    "snap/shots.jsonl",
+    "snap/shots.md",
+    "环天目山一次跑遍浙江安吉205省道、深王线、大鱼线、浪白线等.jsonl",
+    "环天目山一次跑遍浙江安吉205省道、深王线、大鱼线、浪白线等.srt"
+  ],
+  "shots": 2,
+  "shot_step_s": 5.0,
+  "shot_height": 1080,
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  }
+}

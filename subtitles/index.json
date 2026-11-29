@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-11-28T12:22:41+00:00",
-  "video_count": 475,
+  "updated_at": "2026-11-29T00:40:59+00:00",
+  "video_count": 588,
   "videos": {
     "BV11H4y1F7xi": {
       "bvid": "BV11H4y1F7xi",
@@ -15,6 +15,42 @@
       "ocr_frames": null,
       "path": "自驾攻略/蒙东大环线自驾游攻略/内蒙古自驾游出行建议，大草原自驾的正确打开方式",
       "processed_at": "2026-11-28T11:40:28+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
+    "BV11KQ8BHEFq": {
+      "bvid": "BV11KQ8BHEFq",
+      "url": "https://www.bilibili.com/video/BV11KQ8BHEFq",
+      "title": "黄山景区三大入口到底怎么选？选错排队两小时，看完这篇全讲透！",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 507.587,
+      "subtitle_source": "ai-zh",
+      "segments": 242,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/黄山景区三大入口到底怎么选？选错排队两小时，看完这篇全讲透！",
+      "processed_at": "2026-11-28T16:30:25+00:00",
       "llm_usage": {
         "hotwords": {
           "calls": 0,
@@ -471,6 +507,42 @@
         }
       }
     },
+    "BV12w4m1k71Q": {
+      "bvid": "BV12w4m1k71Q",
+      "url": "https://www.bilibili.com/video/BV12w4m1k71Q",
+      "title": "《黑神话悟空》浙江丽水取景地时思寺，自驾串联云和、龙泉、泰顺",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 198.297,
+      "subtitle_source": "ai-zh",
+      "segments": 100,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/《黑神话悟空》浙江丽水取景地时思寺，自驾串联云和、龙泉、泰顺",
+      "processed_at": "2026-11-28T15:07:14+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV12xpteuErS": {
       "bvid": "BV12xpteuErS",
       "url": "https://www.bilibili.com/video/BV12xpteuErS",
@@ -735,6 +807,42 @@
       "ocr_frames": null,
       "path": "自驾攻略/蒙东大环线自驾游攻略/内蒙古自驾游一定不要错过最美草原公路，热阿线达达线自驾游攻略",
       "processed_at": "2026-11-28T11:31:48+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
+    "BV13kZhYZEmK": {
+      "bvid": "BV13kZhYZEmK",
+      "url": "https://www.bilibili.com/video/BV13kZhYZEmK",
+      "title": "说走就走的清明自驾线路！广德自驾玩法完结篇：小众的油菜花海到风车天路，废弃的矿坑到茶园险路",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 473.64,
+      "subtitle_source": "ai-zh",
+      "segments": 233,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/说走就走的清明自驾线路！广德自驾玩法完结篇：小众的油菜花海到风车天路，废弃的矿坑到茶园险路",
+      "processed_at": "2026-11-28T15:25:45+00:00",
       "llm_usage": {
         "hotwords": {
           "calls": 0,
@@ -1335,6 +1443,78 @@
         }
       }
     },
+    "BV15AojByE9i": {
+      "bvid": "BV15AojByE9i",
+      "url": "https://www.bilibili.com/video/BV15AojByE9i",
+      "title": "千岛湖小众玩法，避开人潮，看不一样的千岛风光，尝衢州美食",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 111.014,
+      "subtitle_source": "ai-zh",
+      "segments": 63,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/千岛湖小众玩法，避开人潮，看不一样的千岛风光，尝衢州美食",
+      "processed_at": "2026-11-29T00:23:09+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
+    "BV15D9eBREUD": {
+      "bvid": "BV15D9eBREUD",
+      "url": "https://www.bilibili.com/video/BV15D9eBREUD",
+      "title": "舟山自驾避坑：这 3 个岛能开车直达！周末看海不折腾",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 87.283,
+      "subtitle_source": "ai-zh",
+      "segments": 44,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/舟山自驾避坑：这 3 个岛能开车直达！周末看海不折腾",
+      "processed_at": "2026-11-29T00:28:45+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV15E421A7wB": {
       "bvid": "BV15E421A7wB",
       "url": "https://www.bilibili.com/video/BV15E421A7wB",
@@ -1383,6 +1563,78 @@
       "ocr_frames": null,
       "path": "自驾攻略/福建山海玩法自驾游攻略/福建最佳自驾时间就是现在！人少、景美、价格低，2-30天超详细路书攻略",
       "processed_at": "2026-11-28T05:25:01+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
+    "BV15K9uBUE9D": {
+      "bvid": "BV15K9uBUE9D",
+      "url": "https://www.bilibili.com/video/BV15K9uBUE9D",
+      "title": "清明黄山自驾首选！一号风景道 3 天逛古村品徽菜环线全攻略",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 389.816,
+      "subtitle_source": "ai-zh",
+      "segments": 191,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/清明黄山自驾首选！一号风景道 3 天逛古村品徽菜环线全攻略",
+      "processed_at": "2026-11-28T16:27:17+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
+    "BV15N9uBJEXp": {
+      "bvid": "BV15N9uBJEXp",
+      "url": "https://www.bilibili.com/video/BV15N9uBJEXp",
+      "title": "黄山自驾不爬山！一号风景道访古村赏山水全程行程保姆级详解",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 552.913,
+      "subtitle_source": "ai-zh",
+      "segments": 290,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/黄山自驾不爬山！一号风景道访古村赏山水全程行程保姆级详解",
+      "processed_at": "2026-11-28T16:29:10+00:00",
       "llm_usage": {
         "hotwords": {
           "calls": 0,
@@ -1767,6 +2019,78 @@
         }
       }
     },
+    "BV16C411V74D": {
+      "bvid": "BV16C411V74D",
+      "url": "https://www.bilibili.com/video/BV16C411V74D",
+      "title": "四明山+覆卮山自驾串联，避堵、小众、越野线路这样走",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 290.666,
+      "subtitle_source": "ai-zh",
+      "segments": 155,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/四明山+覆卮山自驾串联，避堵、小众、越野线路这样走",
+      "processed_at": "2026-11-28T14:22:19+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
+    "BV16H4y1N7Qb": {
+      "bvid": "BV16H4y1N7Qb",
+      "url": "https://www.bilibili.com/video/BV16H4y1N7Qb",
+      "title": "马丁公路避堵环线攻略，安徽皖西大别山，被低估的五一经典自驾线路",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 281.842,
+      "subtitle_source": "ai-zh",
+      "segments": 139,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/马丁公路避堵环线攻略，安徽皖西大别山，被低估的五一经典自驾线路",
+      "processed_at": "2026-11-28T14:40:19+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV16Vwxz4EPh": {
       "bvid": "BV16Vwxz4EPh",
       "url": "https://www.bilibili.com/video/BV16Vwxz4EPh",
@@ -1836,6 +2160,42 @@
           "completion_tokens": 1005,
           "total_tokens": 5317,
           "cost": 0.0020994
+        }
+      }
+    },
+    "BV16sdSByEE9": {
+      "bvid": "BV16sdSByEE9",
+      "url": "https://www.bilibili.com/video/BV16sdSByEE9",
+      "title": "皖北小318龙脊天路 江浙皖徐州淮北周末自驾必打卡胜地！",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 73.839,
+      "subtitle_source": "ai-zh",
+      "segments": 40,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/皖北小318龙脊天路 江浙皖徐州淮北周末自驾必打卡胜地！",
+      "processed_at": "2026-11-29T00:20:40+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
         }
       }
     },
@@ -2163,6 +2523,42 @@
         }
       }
     },
+    "BV17UUPYqEoy": {
+      "bvid": "BV17UUPYqEoy",
+      "url": "https://www.bilibili.com/video/BV17UUPYqEoy",
+      "title": "阳澄湖自驾最佳时间已到！品绝对正宗阳澄湖大闸蟹，绝非洗澡蟹！",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 349.134,
+      "subtitle_source": "ai-zh",
+      "segments": 180,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/阳澄湖自驾最佳时间已到！品绝对正宗阳澄湖大闸蟹，绝非洗澡蟹！",
+      "processed_at": "2026-11-28T15:11:19+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV17r421E7xD": {
       "bvid": "BV17r421E7xD",
       "url": "https://www.bilibili.com/video/BV17r421E7xD",
@@ -2196,6 +2592,78 @@
           "completion_tokens": 5292,
           "total_tokens": 10214,
           "cost": 0.00361875
+        }
+      }
+    },
+    "BV17x4y1x7w9": {
+      "bvid": "BV17x4y1x7w9",
+      "url": "https://www.bilibili.com/video/BV17x4y1x7w9",
+      "title": "千万不要去舟山、舟山的海又黄又脏?教你选择舟山群岛蓝色大海！",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 228.298,
+      "subtitle_source": "ai-zh",
+      "segments": 114,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/千万不要去舟山、舟山的海又黄又脏_教你选择舟山群岛蓝色大海！",
+      "processed_at": "2026-11-28T14:57:15+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
+    "BV17y46zfEze": {
+      "bvid": "BV17y46zfEze",
+      "url": "https://www.bilibili.com/video/BV17y46zfEze",
+      "title": "包吃到正宗阳澄湖大闸蟹湖蟹，再环阳澄湖自驾一圈，一天轻松搞定",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 238.886,
+      "subtitle_source": "ai-zh",
+      "segments": 120,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/包吃到正宗阳澄湖大闸蟹湖蟹，再环阳澄湖自驾一圈，一天轻松搞定",
+      "processed_at": "2026-11-28T15:57:53+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
         }
       }
     },
@@ -2487,6 +2955,42 @@
         }
       }
     },
+    "BV18t421c7nq": {
+      "bvid": "BV18t421c7nq",
+      "url": "https://www.bilibili.com/video/BV18t421c7nq",
+      "title": "避开热门景区，避开热门自驾线路，在浙南皖西这些线路人少不堵车",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 164.489,
+      "subtitle_source": "ai-zh",
+      "segments": 87,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/避开热门景区，避开热门自驾线路，在浙南皖西这些线路人少不堵车",
+      "processed_at": "2026-11-28T14:41:21+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV18y4y1D7Bd": {
       "bvid": "BV18y4y1D7Bd",
       "url": "https://www.bilibili.com/video/BV18y4y1D7Bd",
@@ -2595,6 +3099,42 @@
         }
       }
     },
+    "BV19H4y1c7Up": {
+      "bvid": "BV19H4y1c7Up",
+      "url": "https://www.bilibili.com/video/BV19H4y1c7Up",
+      "title": "江浙沪皖避暑胜地，周末桐庐玻璃水玩水圣地+峡谷漂流，轻松休闲",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 255.744,
+      "subtitle_source": "ai-zh",
+      "segments": 136,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/江浙沪皖避暑胜地，周末桐庐玻璃水玩水圣地+峡谷漂流，轻松休闲",
+      "processed_at": "2026-11-28T15:02:58+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV19H4y1d7UW": {
       "bvid": "BV19H4y1d7UW",
       "url": "https://www.bilibili.com/video/BV19H4y1d7UW",
@@ -2664,6 +3204,42 @@
           "completion_tokens": 959,
           "total_tokens": 5166,
           "cost": 0.00099765
+        }
+      }
+    },
+    "BV19TnHzSEmP": {
+      "bvid": "BV19TnHzSEmP",
+      "url": "https://www.bilibili.com/video/BV19TnHzSEmP",
+      "title": "十一不堵车的自驾路线，江浙皖4-5天组合玩法，千万别去皖南川藏线",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 189.706,
+      "subtitle_source": "ai-zh",
+      "segments": 86,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/十一不堵车的自驾路线，江浙皖4-5天组合玩法，千万别去皖南川藏线",
+      "processed_at": "2026-11-28T15:55:38+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
         }
       }
     },
@@ -2751,6 +3327,78 @@
       "ocr_frames": null,
       "path": "自驾攻略/鄂西大环线/鄂西大环线Day3：大九湖早起看晨雾，130公里自驾到巫山小三峡",
       "processed_at": "2026-11-28T10:10:34+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
+    "BV19m7GzSE3T": {
+      "bvid": "BV19m7GzSE3T",
+      "url": "https://www.bilibili.com/video/BV19m7GzSE3T",
+      "title": "避开90%人群的端午路线：莫干山自驾线路全攻略",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 357.822,
+      "subtitle_source": "ai-zh",
+      "segments": 191,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/避开90%人群的端午路线：莫干山自驾线路全攻略",
+      "processed_at": "2026-11-28T15:38:06+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
+    "BV19r421u7aR": {
+      "bvid": "BV19r421u7aR",
+      "url": "https://www.bilibili.com/video/BV19r421u7aR",
+      "title": "千岛湖五一避堵自驾、摩旅，一半山川一半湖，寻找风味小城衢州",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 197.833,
+      "subtitle_source": "ai-zh",
+      "segments": 109,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/千岛湖五一避堵自驾、摩旅，一半山川一半湖，寻找风味小城衢州",
+      "processed_at": "2026-11-28T14:44:20+00:00",
       "llm_usage": {
         "hotwords": {
           "calls": 0,
@@ -2919,6 +3567,42 @@
         }
       }
     },
+    "BV1AH4y1V71m": {
+      "bvid": "BV1AH4y1V71m",
+      "url": "https://www.bilibili.com/video/BV1AH4y1V71m",
+      "title": "游客不多，路程不远，风景绝美三者的优势，这个玩法适合五一出行",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 261.27,
+      "subtitle_source": "ai-zh",
+      "segments": 139,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/游客不多，路程不远，风景绝美三者的优势，这个玩法适合五一出行",
+      "processed_at": "2026-11-28T14:42:21+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1AHfUYFEst": {
       "bvid": "BV1AHfUYFEst",
       "url": "https://www.bilibili.com/video/BV1AHfUYFEst",
@@ -2952,6 +3636,78 @@
           "completion_tokens": 926,
           "total_tokens": 6043,
           "cost": 0.00107685
+        }
+      }
+    },
+    "BV1AKsZenENE": {
+      "bvid": "BV1AKsZenENE",
+      "url": "https://www.bilibili.com/video/BV1AKsZenENE",
+      "title": "苏州阳澄湖自驾，都是洗澡蟹?带你吃到正宗阳澄湖大闸蟹必看攻略！",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 164.814,
+      "subtitle_source": "ai-zh",
+      "segments": 87,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/苏州阳澄湖自驾，都是洗澡蟹_带你吃到正宗阳澄湖大闸蟹必看攻略！",
+      "processed_at": "2026-11-28T15:09:49+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
+    "BV1ATwqzcEiY": {
+      "bvid": "BV1ATwqzcEiY",
+      "url": "https://www.bilibili.com/video/BV1ATwqzcEiY",
+      "title": "苏州东山岛环湖自驾总览篇｜湖光山色 + 江南烟火一站式慢游攻略",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 464.352,
+      "subtitle_source": "ai-zh",
+      "segments": 240,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/苏州东山岛环湖自驾总览篇｜湖光山色 + 江南烟火一站式慢游攻略",
+      "processed_at": "2026-11-28T16:10:27+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
         }
       }
     },
@@ -3039,6 +3795,42 @@
       "ocr_frames": null,
       "path": "自驾攻略/蒙东大环线自驾游攻略/暑期前往蒙东看呼伦贝尔大草原，和大兴安岭林海，根河段自驾攻略",
       "processed_at": "2026-11-28T12:00:09+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
+    "BV1As8RzSELV": {
+      "bvid": "BV1As8RzSELV",
+      "url": "https://www.bilibili.com/video/BV1As8RzSELV",
+      "title": "江浙皖四天三晚玩水线：沙滩、海岛、云海全打卡",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 311.231,
+      "subtitle_source": "ai-zh",
+      "segments": 170,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/江浙皖四天三晚玩水线：沙滩、海岛、云海全打卡",
+      "processed_at": "2026-11-28T15:40:22+00:00",
       "llm_usage": {
         "hotwords": {
           "calls": 0,
@@ -3783,6 +4575,42 @@
         }
       }
     },
+    "BV1DbPLzpE6a": {
+      "bvid": "BV1DbPLzpE6a",
+      "url": "https://www.bilibili.com/video/BV1DbPLzpE6a",
+      "title": "江浙皖安徽徽派花海自驾攻略，推荐三条线路带你避开人潮",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 247.57,
+      "subtitle_source": "ai-zh",
+      "segments": 120,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/江浙皖安徽徽派花海自驾攻略，推荐三条线路带你避开人潮",
+      "processed_at": "2026-11-28T16:08:44+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1Df421B7Ei": {
       "bvid": "BV1Df421B7Ei",
       "url": "https://www.bilibili.com/video/BV1Df421B7Ei",
@@ -4035,6 +4863,42 @@
         }
       }
     },
+    "BV1EM4m1S743": {
+      "bvid": "BV1EM4m1S743",
+      "url": "https://www.bilibili.com/video/BV1EM4m1S743",
+      "title": "环天目山一次跑遍浙江安吉205省道、深王线、大鱼线、浪白线等",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 293.406,
+      "subtitle_source": "ai-zh",
+      "segments": 152,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/环天目山一次跑遍浙江安吉205省道、深王线、大鱼线、浪白线等",
+      "processed_at": "2026-11-28T14:50:15+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1EP411v7dH": {
       "bvid": "BV1EP411v7dH",
       "url": "https://www.bilibili.com/video/BV1EP411v7dH",
@@ -4139,6 +5003,42 @@
           "prompt_tokens": 457,
           "completion_tokens": 247,
           "total_tokens": 704,
+          "cost": 0.0
+        }
+      }
+    },
+    "BV1EWXKB2ESY": {
+      "bvid": "BV1EWXKB2ESY",
+      "url": "https://www.bilibili.com/video/BV1EWXKB2ESY",
+      "title": "苏州太湖东山岛第二天自驾 品碧螺春逛古寺赏湖景玩露营全攻略",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 340.52,
+      "subtitle_source": "ai-zh",
+      "segments": 155,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/苏州太湖东山岛第二天自驾 品碧螺春逛古寺赏湖景玩露营全攻略",
+      "processed_at": "2026-11-28T16:21:06+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
           "cost": 0.0
         }
       }
@@ -4359,6 +5259,42 @@
         }
       }
     },
+    "BV1FQ96BEEtf": {
+      "bvid": "BV1FQ96BEEtf",
+      "url": "https://www.bilibili.com/video/BV1FQ96BEEtf",
+      "title": "江浙沪环太湖攻略，新手或老司机，看完直接出发，附详细导航点",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 693.51,
+      "subtitle_source": "ai-zh",
+      "segments": 354,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/江浙沪环太湖攻略，新手或老司机，看完直接出发，附详细导航点",
+      "processed_at": "2026-11-29T00:26:09+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1FfDVYzEpJ": {
       "bvid": "BV1FfDVYzEpJ",
       "url": "https://www.bilibili.com/video/BV1FfDVYzEpJ",
@@ -4503,6 +5439,42 @@
         }
       }
     },
+    "BV1GJ4m1P7pN": {
+      "bvid": "BV1GJ4m1P7pN",
+      "url": "https://www.bilibili.com/video/BV1GJ4m1P7pN",
+      "title": "浙江这个沿海小岛，距离宁波只有两小时车程，就能看到蔚蓝的大海",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 277.478,
+      "subtitle_source": "ai-zh",
+      "segments": 143,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/浙江这个沿海小岛，距离宁波只有两小时车程，就能看到蔚蓝的大海",
+      "processed_at": "2026-11-28T14:47:54+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1GM4y1D7S6": {
       "bvid": "BV1GM4y1D7S6",
       "url": "https://www.bilibili.com/video/BV1GM4y1D7S6",
@@ -4536,6 +5508,78 @@
           "completion_tokens": 1575,
           "total_tokens": 6596,
           "cost": 0.0014967
+        }
+      }
+    },
+    "BV1GMjBzJEMo": {
+      "bvid": "BV1GMjBzJEMo",
+      "url": "https://www.bilibili.com/video/BV1GMjBzJEMo",
+      "title": "端午节假期倒计时，带你前往小众景美秘境。",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 221.622,
+      "subtitle_source": "ai-zh",
+      "segments": 114,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/端午节假期倒计时，带你前往小众景美秘境。",
+      "processed_at": "2026-11-28T15:37:03+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
+    "BV1GQtk61Es6": {
+      "bvid": "BV1GQtk61Es6",
+      "url": "https://www.bilibili.com/video/BV1GQtk61Es6",
+      "title": "江浙沪别只逛古镇｜家门口“小川藏”跑山总览",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 169.366,
+      "subtitle_source": "ai-zh",
+      "segments": 84,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/江浙沪别只逛古镇｜家门口“小川藏”跑山总览",
+      "processed_at": "2026-11-29T00:36:40+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
         }
       }
     },
@@ -5076,6 +6120,42 @@
           "completion_tokens": 1116,
           "total_tokens": 5886,
           "cost": 0.0011775
+        }
+      }
+    },
+    "BV1JBdcBrEPE": {
+      "bvid": "BV1JBdcBrEPE",
+      "url": "https://www.bilibili.com/video/BV1JBdcBrEPE",
+      "title": "高邮湖自驾全攻略：江浙沪私藏周末，环湖吃美食，京杭大运河日落",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 312.749,
+      "subtitle_source": "ai-zh",
+      "segments": 162,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/高邮湖自驾全攻略：江浙沪私藏周末，环湖吃美食，京杭大运河日落",
+      "processed_at": "2026-11-29T00:32:18+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
         }
       }
     },
@@ -5979,6 +7059,42 @@
         }
       }
     },
+    "BV1La4y1z7b9": {
+      "bvid": "BV1La4y1z7b9",
+      "url": "https://www.bilibili.com/video/BV1La4y1z7b9",
+      "title": "浙江也有可以看到蓝色大海的景观公路，它就是温州东海岸一号公路",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 367.338,
+      "subtitle_source": "ai-zh",
+      "segments": 188,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/浙江也有可以看到蓝色大海的景观公路，它就是温州东海岸一号公路",
+      "processed_at": "2026-11-28T14:31:34+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1Li421a7Pa": {
       "bvid": "BV1Li421a7Pa",
       "url": "https://www.bilibili.com/video/BV1Li421a7Pa",
@@ -6339,6 +7455,78 @@
         }
       }
     },
+    "BV1Mi421a72f": {
+      "bvid": "BV1Mi421a72f",
+      "url": "https://www.bilibili.com/video/BV1Mi421a72f",
+      "title": "必去浙江舟山群岛自驾，选择哪个岛，每个岛玩什么，一篇攻略搞懂",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 250.635,
+      "subtitle_source": "ai-zh",
+      "segments": 129,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/必去浙江舟山群岛自驾，选择哪个岛，每个岛玩什么，一篇攻略搞懂",
+      "processed_at": "2026-11-28T14:58:28+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
+    "BV1MvAaz8EbD": {
+      "bvid": "BV1MvAaz8EbD",
+      "url": "https://www.bilibili.com/video/BV1MvAaz8EbD",
+      "title": "平头哥推荐 江浙皖自驾油菜花地 赏花海吃美食不绕路",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 437.347,
+      "subtitle_source": "ai-zh",
+      "segments": 213,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/平头哥推荐 江浙皖自驾油菜花地 赏花海吃美食不绕路",
+      "processed_at": "2026-11-28T16:07:34+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1MwYg6tEc9": {
       "bvid": "BV1MwYg6tEc9",
       "url": "https://www.bilibili.com/video/BV1MwYg6tEc9",
@@ -6495,6 +7683,42 @@
       "ocr_frames": null,
       "path": "自驾攻略/甘南环线2026攻略/7 天甘南大环线自驾保姆级路书，兰州落地，新手也能轻松出发",
       "processed_at": "2026-11-28T10:30:31+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
+    "BV1NNo7BAEgq": {
+      "bvid": "BV1NNo7BAEgq",
+      "url": "https://www.bilibili.com/video/BV1NNo7BAEgq",
+      "title": "浙江千岛湖环湖，适合全家自驾、骑行，全程免费",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 132.934,
+      "subtitle_source": "ai-zh",
+      "segments": 65,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/浙江千岛湖环湖，适合全家自驾、骑行，全程免费",
+      "processed_at": "2026-11-29T00:22:12+00:00",
       "llm_usage": {
         "hotwords": {
           "calls": 0,
@@ -6807,6 +8031,42 @@
         }
       }
     },
+    "BV1PN9QBJEKn": {
+      "bvid": "BV1PN9QBJEKn",
+      "url": "https://www.bilibili.com/video/BV1PN9QBJEKn",
+      "title": "五一假期周边游推荐！安徽大别山马丁公路200公里风景绝美",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 132.887,
+      "subtitle_source": "ai-zh",
+      "segments": 76,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/五一假期周边游推荐！安徽大别山马丁公路200公里风景绝美",
+      "processed_at": "2026-11-29T00:27:07+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1PQ4y1V7Mz": {
       "bvid": "BV1PQ4y1V7Mz",
       "url": "https://www.bilibili.com/video/BV1PQ4y1V7Mz",
@@ -6984,6 +8244,42 @@
           "completion_tokens": 1072,
           "total_tokens": 6192,
           "cost": 0.00110989
+        }
+      }
+    },
+    "BV1Pw4m1k7Mo": {
+      "bvid": "BV1Pw4m1k7Mo",
+      "url": "https://www.bilibili.com/video/BV1Pw4m1k7Mo",
+      "title": "杭州桐庐，附详细玩水点，江浙沪1-3小时就能到的夏季玩水胜地",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 279.707,
+      "subtitle_source": "ai-zh",
+      "segments": 152,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/杭州桐庐，附详细玩水点，江浙沪1-3小时就能到的夏季玩水胜地",
+      "processed_at": "2026-11-28T15:03:56+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
         }
       }
     },
@@ -7527,6 +8823,42 @@
         }
       }
     },
+    "BV1RqHsegE5y": {
+      "bvid": "BV1RqHsegE5y",
+      "url": "https://www.bilibili.com/video/BV1RqHsegE5y",
+      "title": "绍兴新昌盐帮十八渡，古时候的财富大道，可涉水自驾、徒步，远眺大海日落、小众露营地",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 155.015,
+      "subtitle_source": "ai-zh",
+      "segments": 82,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/绍兴新昌盐帮十八渡，古时候的财富大道，可涉水自驾、徒步，远眺大海日落、小众露营地",
+      "processed_at": "2026-11-28T15:08:56+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1S6t36QEYu": {
       "bvid": "BV1S6t36QEYu",
       "url": "https://www.bilibili.com/video/BV1S6t36QEYu",
@@ -7779,6 +9111,42 @@
         }
       }
     },
+    "BV1SZ421T7Ws": {
+      "bvid": "BV1SZ421T7Ws",
+      "url": "https://www.bilibili.com/video/BV1SZ421T7Ws",
+      "title": "江浙沪最能吃辣的城市，本地人周迅强烈推荐衢州美食，自驾之旅",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 324.706,
+      "subtitle_source": "ai-zh",
+      "segments": 170,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/江浙沪最能吃辣的城市，本地人周迅强烈推荐衢州美食，自驾之旅",
+      "processed_at": "2026-11-28T15:06:37+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1Sh4y1D77g": {
       "bvid": "BV1Sh4y1D77g",
       "url": "https://www.bilibili.com/video/BV1Sh4y1D77g",
@@ -7995,6 +9363,78 @@
         }
       }
     },
+    "BV1Sr421T7AC": {
+      "bvid": "BV1Sr421T7AC",
+      "url": "https://www.bilibili.com/video/BV1Sr421T7AC",
+      "title": "绝对不能错过的自驾海岛，浙江舟山群岛怎么选择，怎么买轮渡攻略",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 241.069,
+      "subtitle_source": "ai-zh",
+      "segments": 121,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/绝对不能错过的自驾海岛，浙江舟山群岛怎么选择，怎么买轮渡攻略",
+      "processed_at": "2026-11-28T14:56:23+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
+    "BV1SroaYWEi3": {
+      "bvid": "BV1SroaYWEi3",
+      "url": "https://www.bilibili.com/video/BV1SroaYWEi3",
+      "title": "自驾环太湖必停！西山岛，一场逃离城市的岛居慢生活",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 333.995,
+      "subtitle_source": "ai-zh",
+      "segments": 180,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/自驾环太湖必停！西山岛，一场逃离城市的岛居慢生活",
+      "processed_at": "2026-11-28T15:15:42+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1T34y1F7EZ": {
       "bvid": "BV1T34y1F7EZ",
       "url": "https://www.bilibili.com/video/BV1T34y1F7EZ",
@@ -8064,6 +9504,114 @@
           "completion_tokens": 1573,
           "total_tokens": 6903,
           "cost": 0.00154755
+        }
+      }
+    },
+    "BV1TA4m1P7t1": {
+      "bvid": "BV1TA4m1P7t1",
+      "url": "https://www.bilibili.com/video/BV1TA4m1P7t1",
+      "title": "清明自驾，江浙沪皖下雨才必须要去的，皖南避堵小众最佳线路",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 226.393,
+      "subtitle_source": "ai-zh",
+      "segments": 102,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/清明自驾，江浙沪皖下雨才必须要去的，皖南避堵小众最佳线路",
+      "processed_at": "2026-11-28T14:33:47+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
+    "BV1TM9vBVEBv": {
+      "bvid": "BV1TM9vBVEBv",
+      "url": "https://www.bilibili.com/video/BV1TM9vBVEBv",
+      "title": "别只去厦门！福建 12 条自驾神仙路线，海陆全包",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 91.486,
+      "subtitle_source": "asr-paraformer",
+      "segments": 6,
+      "ocr_frames": 0,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/别只去厦门！福建 12 条自驾神仙路线，海陆全包",
+      "processed_at": "2026-11-29T00:30:46+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 1,
+          "prompt_tokens": 449,
+          "completion_tokens": 230,
+          "total_tokens": 679,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 1,
+          "prompt_tokens": 1991,
+          "completion_tokens": 446,
+          "total_tokens": 2437,
+          "cost": 0.00056625
+        },
+        "total": {
+          "calls": 2,
+          "prompt_tokens": 2440,
+          "completion_tokens": 676,
+          "total_tokens": 3116,
+          "cost": 0.00056625
+        }
+      }
+    },
+    "BV1TW421974x": {
+      "bvid": "BV1TW421974x",
+      "url": "https://www.bilibili.com/video/BV1TW421974x",
+      "title": "浙江舟山岛、朱家尖岛，可以自驾到达的蓝色海边",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 231.038,
+      "subtitle_source": "ai-zh",
+      "segments": 124,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/浙江舟山岛、朱家尖岛，可以自驾到达的蓝色海边",
+      "processed_at": "2026-11-28T14:59:22+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
         }
       }
     },
@@ -8331,6 +9879,78 @@
       "ocr_frames": null,
       "path": "自驾攻略/蒙东大环线自驾游攻略/天边草原乌拉盖自驾游攻略，推荐乌拉盖环湖游玩，全程不要免费",
       "processed_at": "2026-11-28T11:33:44+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
+    "BV1U64q69EdL": {
+      "bvid": "BV1U64q69EdL",
+      "url": "https://www.bilibili.com/video/BV1U64q69EdL",
+      "title": "盘点｜安徽秋假去浙江，六类亲子自驾线路怎么选？新安江、千岛湖、海岛、廊桥与古村",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 682.248,
+      "subtitle_source": "ai-zh",
+      "segments": 317,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/盘点｜安徽秋假去浙江，六类亲子自驾线路怎么选？新安江、千岛湖、海岛、廊桥与古村",
+      "processed_at": "2026-11-29T00:40:59+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
+    "BV1UC411a7aQ": {
+      "bvid": "BV1UC411a7aQ",
+      "url": "https://www.bilibili.com/video/BV1UC411a7aQ",
+      "title": "小众避堵自驾线路+江苏、浙江、安徽多地免票景区，就这样玩！",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 194.628,
+      "subtitle_source": "ai-zh",
+      "segments": 98,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/小众避堵自驾线路+江苏、浙江、安徽多地免票景区，就这样玩！",
+      "processed_at": "2026-11-28T14:35:38+00:00",
       "llm_usage": {
         "hotwords": {
           "calls": 0,
@@ -8715,6 +10335,78 @@
         }
       }
     },
+    "BV1VDndzEEfH": {
+      "bvid": "BV1VDndzEEfH",
+      "url": "https://www.bilibili.com/video/BV1VDndzEEfH",
+      "title": "国庆自驾出游，江浙皖4-5天，人少不堵车的路线，下雨都不怕",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 205.148,
+      "subtitle_source": "ai-zh",
+      "segments": 107,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/国庆自驾出游，江浙皖4-5天，人少不堵车的路线，下雨都不怕",
+      "processed_at": "2026-11-28T15:56:36+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
+    "BV1VJXrBKEWX": {
+      "bvid": "BV1VJXrBKEWX",
+      "url": "https://www.bilibili.com/video/BV1VJXrBKEWX",
+      "title": "皖浙一号公路小众玩法，周末2天自驾，皖南+千岛湖+新安江",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 348.508,
+      "subtitle_source": "ai-zh",
+      "segments": 153,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/皖浙一号公路小众玩法，周末2天自驾，皖南+千岛湖+新安江",
+      "processed_at": "2026-11-28T16:22:37+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1VJnZ6MEpU": {
       "bvid": "BV1VJnZ6MEpU",
       "url": "https://www.bilibili.com/video/BV1VJnZ6MEpU",
@@ -9039,6 +10731,42 @@
         }
       }
     },
+    "BV1WU411Z7uh": {
+      "bvid": "BV1WU411Z7uh",
+      "url": "https://www.bilibili.com/video/BV1WU411Z7uh",
+      "title": "皖南刺激的盘山公路，你不会只知道皖南川藏线吧，这条也足够惊艳",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 232.43,
+      "subtitle_source": "ai-zh",
+      "segments": 123,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/皖南刺激的盘山公路，你不会只知道皖南川藏线吧，这条也足够惊艳",
+      "processed_at": "2026-11-28T14:46:37+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1WVMqzmEDs": {
       "bvid": "BV1WVMqzmEDs",
       "url": "https://www.bilibili.com/video/BV1WVMqzmEDs",
@@ -9219,6 +10947,42 @@
         }
       }
     },
+    "BV1XA7HzrEmS": {
+      "bvid": "BV1XA7HzrEmS",
+      "url": "https://www.bilibili.com/video/BV1XA7HzrEmS",
+      "title": "什么？在2025年浙江还有遇见塌方过不去的路段？探秘！隐藏在深山之中的风车天路",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 253.19,
+      "subtitle_source": "ai-zh",
+      "segments": 131,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/什么？在2025年浙江还有遇见塌方过不去的路段？探秘！隐藏在深山之中的风车天路",
+      "processed_at": "2026-11-28T15:39:06+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1XE421w7ip": {
       "bvid": "BV1XE421w7ip",
       "url": "https://www.bilibili.com/video/BV1XE421w7ip",
@@ -9255,6 +11019,42 @@
         }
       }
     },
+    "BV1XNX1YQEAG": {
+      "bvid": "BV1XNX1YQEAG",
+      "url": "https://www.bilibili.com/video/BV1XNX1YQEAG",
+      "title": "可以看星空的西山岛，苏州橘子海，环太湖西山自驾攻略",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 322.664,
+      "subtitle_source": "ai-zh",
+      "segments": 178,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/可以看星空的西山岛，苏州橘子海，环太湖西山自驾攻略",
+      "processed_at": "2026-11-28T15:13:41+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1XW421X7WX": {
       "bvid": "BV1XW421X7WX",
       "url": "https://www.bilibili.com/video/BV1XW421X7WX",
@@ -9288,6 +11088,42 @@
           "completion_tokens": 2495,
           "total_tokens": 7068,
           "cost": 0.00195032
+        }
+      }
+    },
+    "BV1Xc411k7zx": {
+      "bvid": "BV1Xc411k7zx",
+      "url": "https://www.bilibili.com/video/BV1Xc411k7zx",
+      "title": "《清明上河图》中的廊桥，就在浙江这个县城，泰顺廊桥自驾游攻略",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 326.75,
+      "subtitle_source": "ai-zh",
+      "segments": 147,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/《清明上河图》中的廊桥，就在浙江这个县城，泰顺廊桥自驾游攻略",
+      "processed_at": "2026-11-28T14:28:29+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
         }
       }
     },
@@ -9399,6 +11235,78 @@
         }
       }
     },
+    "BV1Xw4m1r7i1": {
+      "bvid": "BV1Xw4m1r7i1",
+      "url": "https://www.bilibili.com/video/BV1Xw4m1r7i1",
+      "title": "浙江唯一蓝色海岛，胜过舟山东极岛、花鸟岛、枸杞岛，仅剩两个月，抓住最后登岛机会",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 80.852,
+      "subtitle_source": "ai-zh",
+      "segments": 46,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/浙江唯一蓝色海岛，胜过舟山东极岛、花鸟岛、枸杞岛，仅剩两个月，抓住最后登岛机会",
+      "processed_at": "2026-11-28T15:00:18+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
+    "BV1Y5HXzgEhs": {
+      "bvid": "BV1Y5HXzgEhs",
+      "url": "https://www.bilibili.com/video/BV1Y5HXzgEhs",
+      "title": "象山急速12小时，利用完整的白天时间，为江浙皖合集探索新线路",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 398.941,
+      "subtitle_source": "ai-zh",
+      "segments": 180,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/象山急速12小时，利用完整的白天时间，为江浙皖合集探索新线路",
+      "processed_at": "2026-11-28T15:44:16+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1Y6421g7ff": {
       "bvid": "BV1Y6421g7ff",
       "url": "https://www.bilibili.com/video/BV1Y6421g7ff",
@@ -9471,6 +11379,42 @@
         }
       }
     },
+    "BV1YdQoYpEQv": {
+      "bvid": "BV1YdQoYpEQv",
+      "url": "https://www.bilibili.com/video/BV1YdQoYpEQv",
+      "title": "3月19日四条油菜花线路盘点",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 270.419,
+      "subtitle_source": "ai-zh",
+      "segments": 129,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/3月19日四条油菜花线路盘点",
+      "processed_at": "2026-11-28T15:12:28+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1YdpEeoEkL": {
       "bvid": "BV1YdpEeoEkL",
       "url": "https://www.bilibili.com/video/BV1YdpEeoEkL",
@@ -9504,6 +11448,42 @@
           "completion_tokens": 1899,
           "total_tokens": 6856,
           "cost": 0.00166335
+        }
+      }
+    },
+    "BV1Yi421a7RH": {
+      "bvid": "BV1Yi421a7RH",
+      "url": "https://www.bilibili.com/video/BV1Yi421a7RH",
+      "title": "浙江桐庐县浦江县，自驾玩水攻略，平头哥来教你如何省钱避开人多",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 325.728,
+      "subtitle_source": "ai-zh",
+      "segments": 164,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/浙江桐庐县浦江县，自驾玩水攻略，平头哥来教你如何省钱避开人多",
+      "processed_at": "2026-11-28T15:01:49+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
         }
       }
     },
@@ -9723,6 +11703,42 @@
         }
       }
     },
+    "BV1Zb421H7L8": {
+      "bvid": "BV1Zb421H7L8",
+      "url": "https://www.bilibili.com/video/BV1Zb421H7L8",
+      "title": "江苏最美公路环太湖，自驾、摩旅、骑行，一次性打卡全部美景",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 254.583,
+      "subtitle_source": "ai-zh",
+      "segments": 141,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/江苏最美公路环太湖，自驾、摩旅、骑行，一次性打卡全部美景",
+      "processed_at": "2026-11-28T14:54:50+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1ZdXWYTEUt": {
       "bvid": "BV1ZdXWYTEUt",
       "url": "https://www.bilibili.com/video/BV1ZdXWYTEUt",
@@ -9756,6 +11772,42 @@
           "completion_tokens": 1518,
           "total_tokens": 5903,
           "cost": 0.00136335
+        }
+      }
+    },
+    "BV1ZgC7BDEB2": {
+      "bvid": "BV1ZgC7BDEB2",
+      "url": "https://www.bilibili.com/video/BV1ZgC7BDEB2",
+      "title": "江浙皖自驾宝藏线！台州玉环龙脊线核心路段打卡攻略！",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 313.84,
+      "subtitle_source": "ai-zh",
+      "segments": 147,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/江浙皖自驾宝藏线！台州玉环龙脊线核心路段打卡攻略！",
+      "processed_at": "2026-11-28T16:03:36+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
         }
       }
     },
@@ -9939,6 +11991,42 @@
         }
       }
     },
+    "BV1aZ421t7t4": {
+      "bvid": "BV1aZ421t7t4",
+      "url": "https://www.bilibili.com/video/BV1aZ421t7t4",
+      "title": "宁波最美盘山公路四明山，绍兴最美梯田油菜花覆卮山，自驾串联攻略",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 149.071,
+      "subtitle_source": "ai-zh",
+      "segments": 75,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/宁波最美盘山公路四明山，绍兴最美梯田油菜花覆卮山，自驾串联攻略",
+      "processed_at": "2026-11-28T14:21:02+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1aa4y1G7MT": {
       "bvid": "BV1aa4y1G7MT",
       "url": "https://www.bilibili.com/video/BV1aa4y1G7MT",
@@ -10011,6 +12099,42 @@
         }
       }
     },
+    "BV1agL3zgEhG": {
+      "bvid": "BV1agL3zgEhG",
+      "url": "https://www.bilibili.com/video/BV1agL3zgEhG",
+      "title": "浙江深山里的秘境之路，三市交界的盐帮古道",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 305.667,
+      "subtitle_source": "ai-zh",
+      "segments": 149,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/浙江深山里的秘境之路，三市交界的盐帮古道",
+      "processed_at": "2026-11-28T15:30:18+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1ak4y1x7fG": {
       "bvid": "BV1ak4y1x7fG",
       "url": "https://www.bilibili.com/video/BV1ak4y1x7fG",
@@ -10080,6 +12204,42 @@
           "completion_tokens": 2092,
           "total_tokens": 6486,
           "cost": 0.00171315
+        }
+      }
+    },
+    "BV1b39jBtETB": {
+      "bvid": "BV1b39jBtETB",
+      "url": "https://www.bilibili.com/video/BV1b39jBtETB",
+      "title": "江浙沪必打卡自驾线路，皖浙一号公路，串联皖浙新安江最美山水",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 393.369,
+      "subtitle_source": "ai-zh",
+      "segments": 174,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/江浙沪必打卡自驾线路，皖浙一号公路，串联皖浙新安江最美山水",
+      "processed_at": "2026-11-28T16:24:05+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
         }
       }
     },
@@ -10335,6 +12495,42 @@
         }
       }
     },
+    "BV1bx421D7j4": {
+      "bvid": "BV1bx421D7j4",
+      "url": "https://www.bilibili.com/video/BV1bx421D7j4",
+      "title": "江浙沪皖周边，适合清明假期小众的玩法，赶紧收藏出发吧",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 285.605,
+      "subtitle_source": "ai-zh",
+      "segments": 136,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/江浙沪皖周边，适合清明假期小众的玩法，赶紧收藏出发吧",
+      "processed_at": "2026-11-28T14:34:57+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1c4421S7Y2": {
       "bvid": "BV1c4421S7Y2",
       "url": "https://www.bilibili.com/video/BV1c4421S7Y2",
@@ -10371,6 +12567,78 @@
         }
       }
     },
+    "BV1cCopBrE4f": {
+      "bvid": "BV1cCopBrE4f",
+      "url": "https://www.bilibili.com/video/BV1cCopBrE4f",
+      "title": "合肥周边庐南川藏线120公里，六道弯九曲人生路周末自驾必去！",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 83.522,
+      "subtitle_source": "ai-zh",
+      "segments": 45,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/合肥周边庐南川藏线120公里，六道弯九曲人生路周末自驾必去！",
+      "processed_at": "2026-11-29T00:21:08+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
+    "BV1cFdSYpEte": {
+      "bvid": "BV1cFdSYpEte",
+      "url": "https://www.bilibili.com/video/BV1cFdSYpEte",
+      "title": "覆卮山野驾！平头哥探秘私藏路线",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 286.455,
+      "subtitle_source": "ai-zh",
+      "segments": 154,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/覆卮山野驾！平头哥探秘私藏路线",
+      "processed_at": "2026-11-28T15:29:08+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1cG5LzhE8e": {
       "bvid": "BV1cG5LzhE8e",
       "url": "https://www.bilibili.com/video/BV1cG5LzhE8e",
@@ -10404,6 +12672,78 @@
           "completion_tokens": 2536,
           "total_tokens": 7935,
           "cost": 0.0021306
+        }
+      }
+    },
+    "BV1cNJyz4ERR": {
+      "bvid": "BV1cNJyz4ERR",
+      "url": "https://www.bilibili.com/video/BV1cNJyz4ERR",
+      "title": "快去看象山蓝色的大海，周末或国庆假期两天时间，详细版自驾攻略",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 421.441,
+      "subtitle_source": "ai-zh",
+      "segments": 188,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/快去看象山蓝色的大海，周末或国庆假期两天时间，详细版自驾攻略",
+      "processed_at": "2026-11-28T15:46:32+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
+    "BV1cg4y1y7VR": {
+      "bvid": "BV1cg4y1y7VR",
+      "url": "https://www.bilibili.com/video/BV1cg4y1y7VR",
+      "title": "这里的桥，不用一颗钉子却几百年不倒？中国廊桥之乡泰顺自驾攻略",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 239.861,
+      "subtitle_source": "ai-zh",
+      "segments": 107,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/这里的桥，不用一颗钉子却几百年不倒？中国廊桥之乡泰顺自驾攻略",
+      "processed_at": "2026-11-28T14:27:14+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
         }
       }
     },
@@ -10512,6 +12852,42 @@
           "completion_tokens": 3169,
           "total_tokens": 9947,
           "cost": 0.00269445
+        }
+      }
+    },
+    "BV1cx4y1W7m3": {
+      "bvid": "BV1cx4y1W7m3",
+      "url": "https://www.bilibili.com/video/BV1cx4y1W7m3",
+      "title": "皖南玩水圣地牯牛降、仙寓山+红旗岭天路、石台天路这样串联",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 266.564,
+      "subtitle_source": "ai-zh",
+      "segments": 131,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/皖南玩水圣地牯牛降、仙寓山+红旗岭天路、石台天路这样串联",
+      "processed_at": "2026-11-28T14:45:07+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
         }
       }
     },
@@ -11019,6 +13395,42 @@
         }
       }
     },
+    "BV1eF4a62EcQ": {
+      "bvid": "BV1eF4a62EcQ",
+      "url": "https://www.bilibili.com/video/BV1eF4a62EcQ",
+      "title": "浙江自驾线路｜新昌到宁海135公里主线｜十八渡停车徒步、古桥水库与茶山支线",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 449.352,
+      "subtitle_source": "ai-zh",
+      "segments": 228,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/浙江自驾线路｜新昌到宁海135公里主线｜十八渡停车徒步、古桥水库与茶山支线",
+      "processed_at": "2026-11-29T00:39:24+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1eFKjezEcH": {
       "bvid": "BV1eFKjezEcH",
       "url": "https://www.bilibili.com/video/BV1eFKjezEcH",
@@ -11055,6 +13467,114 @@
         }
       }
     },
+    "BV1eHZ3Y6EfH": {
+      "bvid": "BV1eHZ3Y6EfH",
+      "url": "https://www.bilibili.com/video/BV1eHZ3Y6EfH",
+      "title": "三省交界处的广德，非常适合周末自驾游，竹海山路矿坑美食全都有",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 315.837,
+      "subtitle_source": "ai-zh",
+      "segments": 151,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/三省交界处的广德，非常适合周末自驾游，竹海山路矿坑美食全都有",
+      "processed_at": "2026-11-28T15:16:49+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
+    "BV1eJ4m1n7yU": {
+      "bvid": "BV1eJ4m1n7yU",
+      "url": "https://www.bilibili.com/video/BV1eJ4m1n7yU",
+      "title": "千岛湖五一避堵小众玩法，自驾、摩旅公路旅行+美食冷门小城衢州",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 227.322,
+      "subtitle_source": "ai-zh",
+      "segments": 120,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/千岛湖五一避堵小众玩法，自驾、摩旅公路旅行+美食冷门小城衢州",
+      "processed_at": "2026-11-28T14:43:10+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
+    "BV1eP7k6HENf": {
+      "bvid": "BV1eP7k6HENf",
+      "url": "https://www.bilibili.com/video/BV1eP7k6HENf",
+      "title": "暑假带娃去哪玩？江浙皖4条避暑玩水短线，不挤人少更省心",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 141.711,
+      "subtitle_source": "ai-zh",
+      "segments": 73,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/暑假带娃去哪玩？江浙皖4条避暑玩水短线，不挤人少更省心",
+      "processed_at": "2026-11-29T00:35:53+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1eS42197Vv": {
       "bvid": "BV1eS42197Vv",
       "url": "https://www.bilibili.com/video/BV1eS42197Vv",
@@ -11067,6 +13587,42 @@
       "ocr_frames": null,
       "path": "自驾攻略/蒙东大环线自驾游攻略/呼伦湖的这两个地方，不仅不收门票，景色比呼伦湖景区更好",
       "processed_at": "2026-11-28T11:43:34+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
+    "BV1ef421q78j": {
+      "bvid": "BV1ef421q78j",
+      "url": "https://www.bilibili.com/video/BV1ef421q78j",
+      "title": "浙江百年老茶馆，一元能喝一天，凌晨三点的江湖定格老时光",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 105.0,
+      "subtitle_source": "ai-zh",
+      "segments": 45,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/浙江百年老茶馆，一元能喝一天，凌晨三点的江湖定格老时光",
+      "processed_at": "2026-11-28T14:59:56+00:00",
       "llm_usage": {
         "hotwords": {
           "calls": 0,
@@ -11307,6 +13863,42 @@
         }
       }
     },
+    "BV1fS421X798": {
+      "bvid": "BV1fS421X798",
+      "url": "https://www.bilibili.com/video/BV1fS421X798",
+      "title": "杭州桐庐玩水，一键式打卡溯溪、游泳、露营、惊险漂流",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 296.797,
+      "subtitle_source": "ai-zh",
+      "segments": 155,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/杭州桐庐玩水，一键式打卡溯溪、游泳、露营、惊险漂流",
+      "processed_at": "2026-11-28T15:05:12+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1fapE6kEoP": {
       "bvid": "BV1fapE6kEoP",
       "url": "https://www.bilibili.com/video/BV1fapE6kEoP",
@@ -11376,6 +13968,42 @@
           "completion_tokens": 2281,
           "total_tokens": 7487,
           "cost": 0.0019239
+        }
+      }
+    },
+    "BV1fj9JBDEcs": {
+      "bvid": "BV1fj9JBDEcs",
+      "url": "https://www.bilibili.com/video/BV1fj9JBDEcs",
+      "title": "皖南古村落、新安江山水、土楼、千岛湖，这条自驾路线全包含",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 195.883,
+      "subtitle_source": "ai-zh",
+      "segments": 94,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/皖南古村落、新安江山水、土楼、千岛湖，这条自驾路线全包含",
+      "processed_at": "2026-11-28T16:24:53+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
         }
       }
     },
@@ -11463,6 +14091,42 @@
       "ocr_frames": null,
       "path": "自驾攻略/蒙东大环线自驾游攻略/内蒙古东部草原自驾游路书，推荐赤峰开启环线，第一天感受辽文化",
       "processed_at": "2026-11-28T11:50:25+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
+    "BV1g1421X7Kc": {
+      "bvid": "BV1g1421X7Kc",
+      "url": "https://www.bilibili.com/video/BV1g1421X7Kc",
+      "title": "安徽大别山，五一避堵自驾，马丁公路详细攻略",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 233.87,
+      "subtitle_source": "ai-zh",
+      "segments": 117,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/安徽大别山，五一避堵自驾，马丁公路详细攻略",
+      "processed_at": "2026-11-28T14:38:47+00:00",
       "llm_usage": {
         "hotwords": {
           "calls": 0,
@@ -11811,6 +14475,42 @@
         }
       }
     },
+    "BV1h4jAzJEE7": {
+      "bvid": "BV1h4jAzJEE7",
+      "url": "https://www.bilibili.com/video/BV1h4jAzJEE7",
+      "title": "畅游盐帮十八渡，探秘千年盐帮奇境",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 413.825,
+      "subtitle_source": "ai-zh",
+      "segments": 208,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/畅游盐帮十八渡，探秘千年盐帮奇境",
+      "processed_at": "2026-11-28T15:31:36+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1hG41117Lg": {
       "bvid": "BV1hG41117Lg",
       "url": "https://www.bilibili.com/video/BV1hG41117Lg",
@@ -11988,6 +14688,114 @@
           "completion_tokens": 2336,
           "total_tokens": 8154,
           "cost": 0.0045486
+        }
+      }
+    },
+    "BV1hNnbzNEC1": {
+      "bvid": "BV1hNnbzNEC1",
+      "url": "https://www.bilibili.com/video/BV1hNnbzNEC1",
+      "title": "象山自驾游攻略，大沙沙滩段的海景公路绝美，国庆绕远路才不堵车",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 420.513,
+      "subtitle_source": "asr-paraformer",
+      "segments": 29,
+      "ocr_frames": 0,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/象山自驾游攻略，大沙沙滩段的海景公路绝美，国庆绕远路才不堵车",
+      "processed_at": "2026-11-28T15:53:06+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 1,
+          "prompt_tokens": 532,
+          "completion_tokens": 237,
+          "total_tokens": 769,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 1,
+          "prompt_tokens": 3793,
+          "completion_tokens": 1098,
+          "total_tokens": 4891,
+          "cost": 0.00122775
+        },
+        "total": {
+          "calls": 2,
+          "prompt_tokens": 4325,
+          "completion_tokens": 1335,
+          "total_tokens": 5660,
+          "cost": 0.00122775
+        }
+      }
+    },
+    "BV1hZ421B75c": {
+      "bvid": "BV1hZ421B75c",
+      "url": "https://www.bilibili.com/video/BV1hZ421B75c",
+      "title": "浙江覆卮山+四明山，只有这样自驾，才能避开大量游客",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 166.068,
+      "subtitle_source": "ai-zh",
+      "segments": 82,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/浙江覆卮山+四明山，只有这样自驾，才能避开大量游客",
+      "processed_at": "2026-11-28T14:23:07+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
+    "BV1hZ421H7fn": {
+      "bvid": "BV1hZ421H7fn",
+      "url": "https://www.bilibili.com/video/BV1hZ421H7fn",
+      "title": "浙江安吉205省道、江南天池、大鱼线、深王线等自驾攻略详细版",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 323.128,
+      "subtitle_source": "ai-zh",
+      "segments": 161,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/浙江安吉205省道、江南天池、大鱼线、深王线等自驾攻略详细版",
+      "processed_at": "2026-11-28T14:48:51+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
         }
       }
     },
@@ -12315,6 +15123,42 @@
         }
       }
     },
+    "BV1icdgBZEec": {
+      "bvid": "BV1icdgBZEec",
+      "url": "https://www.bilibili.com/video/BV1icdgBZEec",
+      "title": "江浙沪不想堵？莫干山小众环线160公里，风车水库竹林全免费",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 137.972,
+      "subtitle_source": "ai-zh",
+      "segments": 66,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/江浙沪不想堵？莫干山小众环线160公里，风车水库竹林全免费",
+      "processed_at": "2026-11-29T00:32:53+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1ij411B7VL": {
       "bvid": "BV1ij411B7VL",
       "url": "https://www.bilibili.com/video/BV1ij411B7VL",
@@ -12459,6 +15303,42 @@
         }
       }
     },
+    "BV1iwobYWEPr": {
+      "bvid": "BV1iwobYWEPr",
+      "url": "https://www.bilibili.com/video/BV1iwobYWEPr",
+      "title": "太湖西山岛自驾治愈清单：湖边露营、民宿与星空电影院",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 370.079,
+      "subtitle_source": "ai-zh",
+      "segments": 213,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/太湖西山岛自驾治愈清单：湖边露营、民宿与星空电影院",
+      "processed_at": "2026-11-28T15:14:51+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1iycHejEJ9": {
       "bvid": "BV1iycHejEJ9",
       "url": "https://www.bilibili.com/video/BV1iycHejEJ9",
@@ -12507,6 +15387,78 @@
       "ocr_frames": null,
       "path": "自驾攻略/福建山海玩法自驾游攻略/福建年味天花板，体验震撼的游神氛围，闽南自驾环线",
       "processed_at": "2026-11-28T05:22:15+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
+    "BV1jEfKYwEV9": {
+      "bvid": "BV1jEfKYwEV9",
+      "url": "https://www.bilibili.com/video/BV1jEfKYwEV9",
+      "title": "四明山自驾赏樱指南 探寻覆卮山春日花路",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 370.222,
+      "subtitle_source": "ai-zh",
+      "segments": 179,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/四明山自驾赏樱指南 探寻覆卮山春日花路",
+      "processed_at": "2026-11-28T15:27:21+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
+    "BV1jF4m1F7o7": {
+      "bvid": "BV1jF4m1F7o7",
+      "url": "https://www.bilibili.com/video/BV1jF4m1F7o7",
+      "title": "错开人流，浙江周末出行好线路，既有小众的湖泊，又有宁静的山顶",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 195.836,
+      "subtitle_source": "ai-zh",
+      "segments": 104,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/错开人流，浙江周末出行好线路，既有小众的湖泊，又有宁静的山顶",
+      "processed_at": "2026-11-28T14:25:37+00:00",
       "llm_usage": {
         "hotwords": {
           "calls": 0,
@@ -12636,6 +15588,42 @@
           "completion_tokens": 2308,
           "total_tokens": 6757,
           "cost": 0.00176569
+        }
+      }
+    },
+    "BV1jp2MBYEwh": {
+      "bvid": "BV1jp2MBYEwh",
+      "url": "https://www.bilibili.com/video/BV1jp2MBYEwh",
+      "title": "台州玉环龙脊线，这个环线可以说是浙江最棒的沿海自驾体验了",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 354.034,
+      "subtitle_source": "asr-paraformer",
+      "segments": 24,
+      "ocr_frames": 0,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/台州玉环龙脊线，这个环线可以说是浙江最棒的沿海自驾体验了",
+      "processed_at": "2026-11-28T16:02:30+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 1,
+          "prompt_tokens": 498,
+          "completion_tokens": 199,
+          "total_tokens": 697,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 1,
+          "prompt_tokens": 3387,
+          "completion_tokens": 713,
+          "total_tokens": 4100,
+          "cost": 0.00093585
+        },
+        "total": {
+          "calls": 2,
+          "prompt_tokens": 3885,
+          "completion_tokens": 912,
+          "total_tokens": 4797,
+          "cost": 0.00093585
         }
       }
     },
@@ -12783,6 +15771,42 @@
         }
       }
     },
+    "BV1kgxQ6mEix": {
+      "bvid": "BV1kgxQ6mEix",
+      "url": "https://www.bilibili.com/video/BV1kgxQ6mEix",
+      "title": "浙中川藏线自驾攻略｜磐安周末两天、约97公里主线｜风车、悬崖村与选路",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 435.467,
+      "subtitle_source": "ai-zh",
+      "segments": 234,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/浙中川藏线自驾攻略｜磐安周末两天、约97公里主线｜风车、悬崖村与选路",
+      "processed_at": "2026-11-29T00:37:58+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1ki421m7D3": {
       "bvid": "BV1ki421m7D3",
       "url": "https://www.bilibili.com/video/BV1ki421m7D3",
@@ -12816,6 +15840,42 @@
           "completion_tokens": 2335,
           "total_tokens": 7172,
           "cost": 0.0019308
+        }
+      }
+    },
+    "BV1kpGRzuEqr": {
+      "bvid": "BV1kpGRzuEqr",
+      "url": "https://www.bilibili.com/video/BV1kpGRzuEqr",
+      "title": "雁荡山周末2天1晚自驾线路，含雁荡三绝及必玩景点：灵峰、灵岩、方洞、大龙湫",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 195.743,
+      "subtitle_source": "ai-zh",
+      "segments": 103,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/雁荡山周末2天1晚自驾线路，含雁荡三绝及必玩景点：灵峰、灵岩、方洞、大龙湫",
+      "processed_at": "2026-11-28T15:35:17+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
         }
       }
     },
@@ -12999,6 +16059,42 @@
         }
       }
     },
+    "BV1m5VP6xEjC": {
+      "bvid": "BV1m5VP6xEjC",
+      "url": "https://www.bilibili.com/video/BV1m5VP6xEjC",
+      "title": "清凉峰自驾两大天路，浙西天路（华浪线）+皖浙天路（荆州公路）",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 142.338,
+      "subtitle_source": "ai-zh",
+      "segments": 69,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/清凉峰自驾两大天路，浙西天路（华浪线）+皖浙天路（荆州公路）",
+      "processed_at": "2026-11-29T00:34:59+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1m84y1X7uc": {
       "bvid": "BV1m84y1X7uc",
       "url": "https://www.bilibili.com/video/BV1m84y1X7uc",
@@ -13047,6 +16143,42 @@
       "ocr_frames": null,
       "path": "自驾攻略/北疆自驾出行攻略/前往新疆自驾，总要知道北疆有四大游玩区域吧，最后一个今年最火",
       "processed_at": "2026-11-28T11:00:56+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
+    "BV1me411z7Gt": {
+      "bvid": "BV1me411z7Gt",
+      "url": "https://www.bilibili.com/video/BV1me411z7Gt",
+      "title": "苍南水霞线，串联浙江温州168+福建泰顺，自驾山海景观，赏风车云海，集山顶云海、环海风车公路、灵魂美食以及文化之旅的小众自驾线路",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 262.431,
+      "subtitle_source": "ai-zh",
+      "segments": 126,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/苍南水霞线，串联浙江温州168+福建泰顺，自驾山海景观，赏风车云海，集山顶云海、环海风车公路、灵魂美食以及文化之旅的小众自驾线路",
+      "processed_at": "2026-11-28T14:29:34+00:00",
       "llm_usage": {
         "hotwords": {
           "calls": 0,
@@ -13215,6 +16347,114 @@
         }
       }
     },
+    "BV1my411q778": {
+      "bvid": "BV1my411q778",
+      "url": "https://www.bilibili.com/video/BV1my411q778",
+      "title": "浙西天路+皖浙天路一次性打卡，浙江、安徽最美公路自驾最全攻略",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 452.928,
+      "subtitle_source": "ai-zh",
+      "segments": 238,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/浙西天路+皖浙天路一次性打卡，浙江、安徽最美公路自驾最全攻略",
+      "processed_at": "2026-11-28T14:52:24+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
+    "BV1n5jEzCE9z": {
+      "bvid": "BV1n5jEzCE9z",
+      "url": "https://www.bilibili.com/video/BV1n5jEzCE9z",
+      "title": "告别渔山岛，永久关闭，后会无期",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 217.477,
+      "subtitle_source": "ai-zh",
+      "segments": 30,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/告别渔山岛，永久关闭，后会无期",
+      "processed_at": "2026-11-28T15:36:06+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
+    "BV1n6421Z7UC": {
+      "bvid": "BV1n6421Z7UC",
+      "url": "https://www.bilibili.com/video/BV1n6421Z7UC",
+      "title": "皖浙天路、浙西天路，环清凉峰，安徽、浙江周末必跑自驾公路",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 262.199,
+      "subtitle_source": "ai-zh",
+      "segments": 139,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/皖浙天路、浙西天路，环清凉峰，安徽、浙江周末必跑自驾公路",
+      "processed_at": "2026-11-28T14:53:24+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1n841167Zw": {
       "bvid": "BV1n841167Zw",
       "url": "https://www.bilibili.com/video/BV1n841167Zw",
@@ -13248,6 +16488,78 @@
           "completion_tokens": 1125,
           "total_tokens": 5800,
           "cost": 0.0011475
+        }
+      }
+    },
+    "BV1n8qfBtEUc": {
+      "bvid": "BV1n8qfBtEUc",
+      "url": "https://www.bilibili.com/video/BV1n8qfBtEUc",
+      "title": "安徽寿县这座宝藏小城，是豆腐的发源地，可以感受慢生活的松弛感",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 390.954,
+      "subtitle_source": "ai-zh",
+      "segments": 178,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/安徽寿县这座宝藏小城，是豆腐的发源地，可以感受慢生活的松弛感",
+      "processed_at": "2026-11-28T16:06:00+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
+    "BV1nA4m1P7Nh": {
+      "bvid": "BV1nA4m1P7Nh",
+      "url": "https://www.bilibili.com/video/BV1nA4m1P7Nh",
+      "title": "探秘浙江最美公路，盐帮十八渡小众玩法，适合假期出行",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 240.279,
+      "subtitle_source": "ai-zh",
+      "segments": 117,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/探秘浙江最美公路，盐帮十八渡小众玩法，适合假期出行",
+      "processed_at": "2026-11-28T14:24:43+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
         }
       }
     },
@@ -13431,6 +16743,42 @@
         }
       }
     },
+    "BV1nfRDB7EuG": {
+      "bvid": "BV1nfRDB7EuG",
+      "url": "https://www.bilibili.com/video/BV1nfRDB7EuG",
+      "title": "江浙沪周边人少景美不收费，广德自驾被严重低估，打卡广德三件套",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 181.045,
+      "subtitle_source": "ai-zh",
+      "segments": 90,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/江浙沪周边人少景美不收费，广德自驾被严重低估，打卡广德三件套",
+      "processed_at": "2026-11-29T00:33:50+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1ng4y157GM": {
       "bvid": "BV1ng4y157GM",
       "url": "https://www.bilibili.com/video/BV1ng4y157GM",
@@ -13464,6 +16812,42 @@
           "completion_tokens": 1246,
           "total_tokens": 5243,
           "cost": 0.00115335
+        }
+      }
+    },
+    "BV1ni421R73v": {
+      "bvid": "BV1ni421R73v",
+      "url": "https://www.bilibili.com/video/BV1ni421R73v",
+      "title": "绍兴水上公路+宁波盘山公路，这个小众玩法推荐给大家",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 200.666,
+      "subtitle_source": "ai-zh",
+      "segments": 94,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/绍兴水上公路+宁波盘山公路，这个小众玩法推荐给大家",
+      "processed_at": "2026-11-28T14:23:47+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
         }
       }
     },
@@ -13539,6 +16923,42 @@
         }
       }
     },
+    "BV1ny411q7xw": {
+      "bvid": "BV1ny411q7xw",
+      "url": "https://www.bilibili.com/video/BV1ny411q7xw",
+      "title": "安徽、浙江顶级自驾最美公路：浙西天路+皖浙天路，周末两日攻略",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 224.118,
+      "subtitle_source": "ai-zh",
+      "segments": 109,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/安徽、浙江顶级自驾最美公路：浙西天路+皖浙天路，周末两日攻略",
+      "processed_at": "2026-11-28T14:51:08+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1o1421C74o": {
       "bvid": "BV1o1421C74o",
       "url": "https://www.bilibili.com/video/BV1o1421C74o",
@@ -13551,6 +16971,42 @@
       "ocr_frames": null,
       "path": "自驾攻略/福建山海玩法自驾游攻略/福建武夷山桐木村，核心保护区中的核心，自驾前往需要提前报备",
       "processed_at": "2026-11-28T05:18:47+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
+    "BV1o64y1H7c1": {
+      "bvid": "BV1o64y1H7c1",
+      "url": "https://www.bilibili.com/video/BV1o64y1H7c1",
+      "title": "东海岸一号公路自驾游攻略，线路140公里，适合周末两天自驾游",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 321.363,
+      "subtitle_source": "ai-zh",
+      "segments": 164,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/东海岸一号公路自驾游攻略，线路140公里，适合周末两天自驾游",
+      "processed_at": "2026-11-28T14:32:43+00:00",
       "llm_usage": {
         "hotwords": {
           "calls": 0,
@@ -13827,6 +17283,78 @@
         }
       }
     },
+    "BV1oYQmBdEBq": {
+      "bvid": "BV1oYQmBdEBq",
+      "url": "https://www.bilibili.com/video/BV1oYQmBdEBq",
+      "title": "苏州东山岛环湖自驾第一天 沿太湖揽尽湖景园林古村江南烟火",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 672.983,
+      "subtitle_source": "asr-paraformer",
+      "segments": 44,
+      "ocr_frames": 0,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/苏州东山岛环湖自驾第一天 沿太湖揽尽湖景园林古村江南烟火",
+      "processed_at": "2026-11-28T16:19:13+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 1,
+          "prompt_tokens": 508,
+          "completion_tokens": 210,
+          "total_tokens": 718,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 1,
+          "prompt_tokens": 4509,
+          "completion_tokens": 1218,
+          "total_tokens": 5727,
+          "cost": 0.00140715
+        },
+        "total": {
+          "calls": 2,
+          "prompt_tokens": 5017,
+          "completion_tokens": 1428,
+          "total_tokens": 6445,
+          "cost": 0.00140715
+        }
+      }
+    },
+    "BV1oZ42157jD": {
+      "bvid": "BV1oZ42157jD",
+      "url": "https://www.bilibili.com/video/BV1oZ42157jD",
+      "title": "浙江最蓝渔山岛，银河与星空，亚洲第一钓场，最后的登岛机会",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 173.452,
+      "subtitle_source": "ai-zh",
+      "segments": 96,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/浙江最蓝渔山岛，银河与星空，亚洲第一钓场，最后的登岛机会",
+      "processed_at": "2026-11-28T15:08:17+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1oqU6BFEC2": {
       "bvid": "BV1oqU6BFEC2",
       "url": "https://www.bilibili.com/video/BV1oqU6BFEC2",
@@ -13971,6 +17499,42 @@
         }
       }
     },
+    "BV1pAdrBZEm2": {
+      "bvid": "BV1pAdrBZEm2",
+      "url": "https://www.bilibili.com/video/BV1pAdrBZEm2",
+      "title": "【平头哥自驾】浙江五一自驾全攻略！4条短途线路实测，莫干山千岛湖天目山清凉峰这样玩",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 113.406,
+      "subtitle_source": "ai-zh",
+      "segments": 68,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/【平头哥自驾】浙江五一自驾全攻略！4条短途线路实测，莫干山千岛湖天目山清凉峰这样玩",
+      "processed_at": "2026-11-29T00:20:09+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1pHZhYGEkB": {
       "bvid": "BV1pHZhYGEkB",
       "url": "https://www.bilibili.com/video/BV1pHZhYGEkB",
@@ -14040,6 +17604,42 @@
           "completion_tokens": 2004,
           "total_tokens": 6902,
           "cost": 0.00171105
+        }
+      }
+    },
+    "BV1pVoXYPEgq": {
+      "bvid": "BV1pVoXYPEgq",
+      "url": "https://www.bilibili.com/video/BV1pVoXYPEgq",
+      "title": "广德深藏不露！我挖到了三个无法导航的秘境：锁山古桥×官帽山观景台×小三线兵工厂",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 460.312,
+      "subtitle_source": "asr-paraformer",
+      "segments": 32,
+      "ocr_frames": 0,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/广德深藏不露！我挖到了三个无法导航的秘境：锁山古桥×官帽山观景台×小三线兵工厂",
+      "processed_at": "2026-11-28T15:23:43+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 1,
+          "prompt_tokens": 537,
+          "completion_tokens": 256,
+          "total_tokens": 793,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 1,
+          "prompt_tokens": 3734,
+          "completion_tokens": 1327,
+          "total_tokens": 5061,
+          "cost": 0.0013563
+        },
+        "total": {
+          "calls": 2,
+          "prompt_tokens": 4271,
+          "completion_tokens": 1583,
+          "total_tokens": 5854,
+          "cost": 0.0013563
         }
       }
     },
@@ -14475,6 +18075,42 @@
         }
       }
     },
+    "BV1rVZmYQE5E": {
+      "bvid": "BV1rVZmYQE5E",
+      "url": "https://www.bilibili.com/video/BV1rVZmYQE5E",
+      "title": "温州苍南东海岸一号公路，168黄金海岸线，这四个无死角全景视野，老司机也搜不到",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 226.255,
+      "subtitle_source": "ai-zh",
+      "segments": 117,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/温州苍南东海岸一号公路，168黄金海岸线，这四个无死角全景视野，老司机也搜不到",
+      "processed_at": "2026-11-28T15:28:24+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1rVxFesEHg": {
       "bvid": "BV1rVxFesEHg",
       "url": "https://www.bilibili.com/video/BV1rVxFesEHg",
@@ -14583,6 +18219,42 @@
         }
       }
     },
+    "BV1s82CByEPj": {
+      "bvid": "BV1s82CByEPj",
+      "url": "https://www.bilibili.com/video/BV1s82CByEPj",
+      "title": "绍兴新昌到台州天台，周末2天自驾，全程无门票，人少山路随便跑",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 361.116,
+      "subtitle_source": "ai-zh",
+      "segments": 176,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/绍兴新昌到台州天台，周末2天自驾，全程无门票，人少山路随便跑",
+      "processed_at": "2026-11-28T16:05:00+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1sD421573h": {
       "bvid": "BV1sD421573h",
       "url": "https://www.bilibili.com/video/BV1sD421573h",
@@ -14616,6 +18288,42 @@
           "completion_tokens": 1539,
           "total_tokens": 5697,
           "cost": 0.0013359
+        }
+      }
+    },
+    "BV1sDnwzUE2c": {
+      "bvid": "BV1sDnwzUE2c",
+      "url": "https://www.bilibili.com/video/BV1sDnwzUE2c",
+      "title": "浙江宁波象山自驾游攻略，沿着山海景观公路行驶，两天时间就足够",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 324.173,
+      "subtitle_source": "ai-zh",
+      "segments": 146,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/浙江宁波象山自驾游攻略，沿着山海景观公路行驶，两天时间就足够",
+      "processed_at": "2026-11-28T15:45:27+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
         }
       }
     },
@@ -15591,6 +19299,42 @@
         }
       }
     },
+    "BV1v6ewzYEGp": {
+      "bvid": "BV1v6ewzYEGp",
+      "url": "https://www.bilibili.com/video/BV1v6ewzYEGp",
+      "title": "在苏州太湖西山的24小时能做些什么？",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 205.449,
+      "subtitle_source": "asr-paraformer",
+      "segments": 1,
+      "ocr_frames": 0,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/在苏州太湖西山的24小时能做些什么？",
+      "processed_at": "2026-11-28T15:43:25+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 1,
+          "prompt_tokens": 467,
+          "completion_tokens": 221,
+          "total_tokens": 688,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 1,
+          "prompt_tokens": 467,
+          "completion_tokens": 221,
+          "total_tokens": 688,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1v8uz6tEqm": {
       "bvid": "BV1v8uz6tEqm",
       "url": "https://www.bilibili.com/video/BV1v8uz6tEqm",
@@ -15732,6 +19476,42 @@
           "completion_tokens": 1603,
           "total_tokens": 6941,
           "cost": 0.00153705
+        }
+      }
+    },
+    "BV1vtL2zyEd6": {
+      "bvid": "BV1vtL2zyEd6",
+      "url": "https://www.bilibili.com/video/BV1vtL2zyEd6",
+      "title": "隐藏小众风车观景路 探秘天空之城逐步村",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 267.911,
+      "subtitle_source": "ai-zh",
+      "segments": 142,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/隐藏小众风车观景路 探秘天空之城逐步村",
+      "processed_at": "2026-11-28T15:32:42+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
         }
       }
     },
@@ -15915,6 +19695,42 @@
         }
       }
     },
+    "BV1wJ4m1p7nt": {
+      "bvid": "BV1wJ4m1p7nt",
+      "url": "https://www.bilibili.com/video/BV1wJ4m1p7nt",
+      "title": "五一安徽避堵自驾攻略，大别山金寨红岭公路、马丁公路总览篇",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 292.384,
+      "subtitle_source": "ai-zh",
+      "segments": 137,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/五一安徽避堵自驾攻略，大别山金寨红岭公路、马丁公路总览篇",
+      "processed_at": "2026-11-28T14:37:31+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1wQ4y1373U": {
       "bvid": "BV1wQ4y1373U",
       "url": "https://www.bilibili.com/video/BV1wQ4y1373U",
@@ -16071,6 +19887,78 @@
       "ocr_frames": null,
       "path": "自驾攻略/福建山海玩法自驾游攻略/福建，适合春节全家自驾出游，过年气氛第一名！",
       "processed_at": "2026-11-28T05:23:00+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
+    "BV1wg9hBxEpN": {
+      "bvid": "BV1wg9hBxEpN",
+      "url": "https://www.bilibili.com/video/BV1wg9hBxEpN",
+      "title": "浙江最低调秘境！华东天路180公里发卡弯，五一人少可以冲",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 136.858,
+      "subtitle_source": "ai-zh",
+      "segments": 69,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/浙江最低调秘境！华东天路180公里发卡弯，五一人少可以冲",
+      "processed_at": "2026-11-29T00:27:58+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
+    "BV1whngzvET5": {
+      "bvid": "BV1whngzvET5",
+      "url": "https://www.bilibili.com/video/BV1whngzvET5",
+      "title": "苏州人实测吃阳澄湖大闸蟹，洗澡蟹？够全国人民吃?花多少能吃到?",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 605.042,
+      "subtitle_source": "ai-zh",
+      "segments": 242,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/苏州人实测吃阳澄湖大闸蟹，洗澡蟹？够全国人民吃_花多少能吃到_",
+      "processed_at": "2026-11-28T15:54:46+00:00",
       "llm_usage": {
         "hotwords": {
           "calls": 0,
@@ -16599,6 +20487,42 @@
         }
       }
     },
+    "BV1yJGRz3E62": {
+      "bvid": "BV1yJGRz3E62",
+      "url": "https://www.bilibili.com/video/BV1yJGRz3E62",
+      "title": "雁荡山，如此多的景点怎么选择，不走回头路的2天1晚自驾路线",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 292.292,
+      "subtitle_source": "ai-zh",
+      "segments": 161,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/雁荡山，如此多的景点怎么选择，不走回头路的2天1晚自驾路线",
+      "processed_at": "2026-11-28T15:34:32+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1yLqYYaET3": {
       "bvid": "BV1yLqYYaET3",
       "url": "https://www.bilibili.com/video/BV1yLqYYaET3",
@@ -16704,6 +20628,78 @@
           "completion_tokens": 1863,
           "total_tokens": 7321,
           "cost": 0.00166457
+        }
+      }
+    },
+    "BV1yb42177XC": {
+      "bvid": "BV1yb42177XC",
+      "url": "https://www.bilibili.com/video/BV1yb42177XC",
+      "title": "浙江无滤镜透彻蓝色大海，比东极岛更原生态，但即将不能登岛",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 113.73,
+      "subtitle_source": "ai-zh",
+      "segments": 61,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/浙江无滤镜透彻蓝色大海，比东极岛更原生态，但即将不能登岛",
+      "processed_at": "2026-11-28T15:07:40+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
+    "BV1yed5BQEgL": {
+      "bvid": "BV1yed5BQEgL",
+      "url": "https://www.bilibili.com/video/BV1yed5BQEgL",
+      "title": "本地人都不知道的环太湖玩法，自驾、摩旅、骑行、房车均可",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 448.168,
+      "subtitle_source": "ai-zh",
+      "segments": 242,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/本地人都不知道的环太湖玩法，自驾、摩旅、骑行、房车均可",
+      "processed_at": "2026-11-28T16:32:20+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
         }
       }
     },
@@ -17031,6 +21027,42 @@
         }
       }
     },
+    "BV1zW421R7Up": {
+      "bvid": "BV1zW421R7Up",
+      "url": "https://www.bilibili.com/video/BV1zW421R7Up",
+      "title": "苏州西山上的隐世岛屿，被太湖藏在了最深处，环太湖自驾免费登岛",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 132.771,
+      "subtitle_source": "ai-zh",
+      "segments": 72,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/苏州西山上的隐世岛屿，被太湖藏在了最深处，环太湖自驾免费登岛",
+      "processed_at": "2026-11-28T14:55:22+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1zgFCzvEFX": {
       "bvid": "BV1zgFCzvEFX",
       "url": "https://www.bilibili.com/video/BV1zgFCzvEFX",
@@ -17100,6 +21132,42 @@
           "completion_tokens": 2244,
           "total_tokens": 7865,
           "cost": 0.0019662
+        }
+      }
+    },
+    "BV1zn4y1d7gB": {
+      "bvid": "BV1zn4y1d7gB",
+      "url": "https://www.bilibili.com/video/BV1zn4y1d7gB",
+      "title": "这个小岛拥有浙江的蓝色大海，可以自驾前往，而且全岛景点免费",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "duration_s": 194.907,
+      "subtitle_source": "ai-zh",
+      "segments": 100,
+      "ocr_frames": null,
+      "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/这个小岛拥有浙江的蓝色大海，可以自驾前往，而且全岛景点免费",
+      "processed_at": "2026-11-28T14:45:52+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
         }
       }
     }
@@ -17500,6 +21568,129 @@
         "BV1d7b36hEcJ"
       ],
       "last_checked": "2026-11-28T11:01:58+00:00"
+    },
+    "自驾攻略/江苏、浙江、安徽，三省自驾游攻略": {
+      "key": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略",
+      "uploader": "自驾攻略",
+      "collection": "江苏、浙江、安徽，三省自驾游攻略",
+      "source_url": "https://space.bilibili.com/353700880/lists/2754969?type=season",
+      "video_count": 113,
+      "bvid_list": [
+        "BV1aZ421t7t4",
+        "BV16C411V74D",
+        "BV1hZ421B75c",
+        "BV1ni421R73v",
+        "BV1nA4m1P7Nh",
+        "BV1jF4m1F7o7",
+        "BV1cg4y1y7VR",
+        "BV1Xc411k7zx",
+        "BV1me411z7Gt",
+        "BV1La4y1z7b9",
+        "BV1o64y1H7c1",
+        "BV1TA4m1P7t1",
+        "BV1bx421D7j4",
+        "BV1UC411a7aQ",
+        "BV1wJ4m1p7nt",
+        "BV1g1421X7Kc",
+        "BV16H4y1N7Qb",
+        "BV18t421c7nq",
+        "BV1AH4y1V71m",
+        "BV1eJ4m1n7yU",
+        "BV19r421u7aR",
+        "BV1cx4y1W7m3",
+        "BV1zn4y1d7gB",
+        "BV1WU411Z7uh",
+        "BV1GJ4m1P7pN",
+        "BV1hZ421H7fn",
+        "BV1EM4m1S743",
+        "BV1ny411q7xw",
+        "BV1my411q778",
+        "BV1n6421Z7UC",
+        "BV1Zb421H7L8",
+        "BV1zW421R7Up",
+        "BV1Sr421T7AC",
+        "BV17x4y1x7w9",
+        "BV1Mi421a72f",
+        "BV1TW421974x",
+        "BV1ef421q78j",
+        "BV1Xw4m1r7i1",
+        "BV1Yi421a7RH",
+        "BV19H4y1c7Up",
+        "BV1Pw4m1k7Mo",
+        "BV1fS421X798",
+        "BV1SZ421T7Ws",
+        "BV12w4m1k71Q",
+        "BV1yb42177XC",
+        "BV1oZ42157jD",
+        "BV1RqHsegE5y",
+        "BV1AKsZenENE",
+        "BV17UUPYqEoy",
+        "BV1YdQoYpEQv",
+        "BV1XNX1YQEAG",
+        "BV1iwobYWEPr",
+        "BV1SroaYWEi3",
+        "BV1eHZ3Y6EfH",
+        "BV1pVoXYPEgq",
+        "BV13kZhYZEmK",
+        "BV1jEfKYwEV9",
+        "BV1rVZmYQE5E",
+        "BV1cFdSYpEte",
+        "BV1agL3zgEhG",
+        "BV1h4jAzJEE7",
+        "BV1vtL2zyEd6",
+        "BV1yJGRz3E62",
+        "BV1kpGRzuEqr",
+        "BV1n5jEzCE9z",
+        "BV1GMjBzJEMo",
+        "BV19m7GzSE3T",
+        "BV1XA7HzrEmS",
+        "BV1As8RzSELV",
+        "BV1v6ewzYEGp",
+        "BV1Y5HXzgEhs",
+        "BV1sDnwzUE2c",
+        "BV1cNJyz4ERR",
+        "BV1hNnbzNEC1",
+        "BV1whngzvET5",
+        "BV19TnHzSEmP",
+        "BV1VDndzEEfH",
+        "BV17y46zfEze",
+        "BV1jp2MBYEwh",
+        "BV1ZgC7BDEB2",
+        "BV1s82CByEPj",
+        "BV1n8qfBtEUc",
+        "BV1MvAaz8EbD",
+        "BV1DbPLzpE6a",
+        "BV1ATwqzcEiY",
+        "BV1oYQmBdEBq",
+        "BV1EWXKB2ESY",
+        "BV1VJXrBKEWX",
+        "BV1b39jBtETB",
+        "BV1fj9JBDEcs",
+        "BV15K9uBUE9D",
+        "BV15N9uBJEXp",
+        "BV11KQ8BHEFq",
+        "BV1yed5BQEgL",
+        "BV1pAdrBZEm2",
+        "BV16sdSByEE9",
+        "BV1cCopBrE4f",
+        "BV1NNo7BAEgq",
+        "BV15AojByE9i",
+        "BV1FQ96BEEtf",
+        "BV1PN9QBJEKn",
+        "BV1wg9hBxEpN",
+        "BV15D9eBREUD",
+        "BV1TM9vBVEBv",
+        "BV1JBdcBrEPE",
+        "BV1icdgBZEec",
+        "BV1nfRDB7EuG",
+        "BV1m5VP6xEjC",
+        "BV1eP7k6HENf",
+        "BV1GQtk61Es6",
+        "BV1kgxQ6mEix",
+        "BV1eF4a62EcQ",
+        "BV1U64q69EdL"
+      ],
+      "last_checked": "2026-11-29T00:40:59+00:00"
     },
     "自驾攻略/海南环岛2026攻略": {
       "key": "自驾攻略/海南环岛2026攻略",

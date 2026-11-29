@@ -1,0 +1,238 @@
+{
+  "version": 1,
+  "video_id": "BILI:BV15AojByE9i",
+  "bvid": "BV15AojByE9i",
+  "title": "千岛湖小众玩法，避开人潮，看不一样的千岛风光，尝衢州美食",
+  "uploader": "自驾攻略",
+  "collection": "江苏、浙江、安徽，三省自驾游攻略",
+  "duration_s": 111.014,
+  "source": {
+    "subtitle_source": "ai-zh",
+    "hardsub": null,
+    "degraded": [],
+    "jsonl": "subtitles/自驾攻略/江苏、浙江、安徽，三省自驾游攻略/千岛湖小众玩法，避开人潮，看不一样的千岛风光，尝衢州美食/千岛湖小众玩法，避开人潮，看不一样的千岛风光，尝衢州美食.jsonl"
+  },
+  "model": "deepseek-v4.1-flash",
+  "prompt_version": "section-v1/passage-v1",
+  "segmented_at": "2026-11-29T00:45:59+00:00",
+  "llm_usage": {
+    "calls": 7,
+    "prompt_tokens": 4045,
+    "completion_tokens": 882,
+    "total_tokens": 4927,
+    "cost": 0.00113595
+  },
+  "sections": [
+    {
+      "section_id": "s001",
+      "title": "千岛湖小众自驾玩法总览",
+      "summary": "介绍避开中心湖区人潮的千岛湖小众自驾线路，约200公里、两到三天轻松走完，并提示文字版攻略在视频最后。",
+      "start_line": 1,
+      "end_line": 8,
+      "start": 0.04,
+      "end": 19.33,
+      "chars": 96,
+      "raw_text": "千岛湖大家都知道但大部分游客都挤在中心湖区坐船上岛今天给大家分享一条千岛湖的小众玩法避开人潮可以看到不一样的千岛风光导航的文字版本放在视频的最后这条小众线路呢约200km两到三天呢走完就很轻松",
+      "warnings": [
+        "section-short=96"
+      ],
+      "passages": [
+        {
+          "passage_id": "s001-p001",
+          "section_id": "s001",
+          "bvid": "BV15AojByE9i",
+          "start_line": 1,
+          "end_line": 8,
+          "start": 0.04,
+          "end": 19.33,
+          "url": "https://www.bilibili.com/video/BV15AojByE9i?t=0",
+          "raw_text": "千岛湖大家都知道但大部分游客都挤在中心湖区坐船上岛今天给大家分享一条千岛湖的小众玩法避开人潮可以看到不一样的千岛风光导航的文字版本放在视频的最后这条小众线路呢约200km两到三天呢走完就很轻松",
+          "clean_text": "千岛湖大家都知道，但大部分游客都挤在中心湖区坐船上岛。今天给大家分享一条千岛湖的小众玩法，避开人潮，可以看到不一样的千岛风光。导航的文字版本放在视频的最后。这条小众线路约200km，两到三天走完就很轻松。",
+          "llm_text": null,
+          "chars": 102,
+          "text_match": 0.989,
+          "warnings": [
+            "short=102"
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "s002",
+      "title": "建德下高速走白小巷进千岛湖",
+      "summary": "旺季建议从建德市下高速，避开千岛湖主入口，走白小巷沿新安江进入千岛湖，沿途观景台可停车拍照，雨后云雾漂亮。",
+      "start_line": 9,
+      "end_line": 19,
+      "start": 19.33,
+      "end": 36.39,
+      "chars": 85,
+      "raw_text": "旺季时啊建议从建德市下高速先不走千岛湖的主入口这样可以避开大部分的游客走白小巷进入千岛湖沿途沿着新安江开这里有很多观景台可以把车停好走到步道边上拍照小雨过后这里云雾很漂亮",
+      "warnings": [
+        "section-short=85"
+      ],
+      "passages": [
+        {
+          "passage_id": "s002-p001",
+          "section_id": "s002",
+          "bvid": "BV15AojByE9i",
+          "start_line": 9,
+          "end_line": 19,
+          "start": 19.33,
+          "end": 36.39,
+          "url": "https://www.bilibili.com/video/BV15AojByE9i?t=19",
+          "raw_text": "旺季时啊建议从建德市下高速先不走千岛湖的主入口这样可以避开大部分的游客走白小巷进入千岛湖沿途沿着新安江开这里有很多观景台可以把车停好走到步道边上拍照小雨过后这里云雾很漂亮",
+          "clean_text": "旺季时建议从建德市下高速，先不走千岛湖的主入口，这样可以避开大部分的游客。走白小巷进入千岛湖，沿途沿着新安江开，这里有很多观景台，可以把车停好，走到步道边上拍照。小雨过后，这里云雾很漂亮。",
+          "llm_text": null,
+          "chars": 94,
+          "text_match": 0.994,
+          "warnings": [
+            "short=94"
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "s003",
+      "title": "串联淳安西南湖区赏湖岸风光",
+      "summary": "线路串联淳阳县走西南湖区方向，游客少，3月油菜花开时沿途很美，可玩路边露营地、贡山间登山徒步，欣赏湖岸风光。",
+      "start_line": 20,
+      "end_line": 30,
+      "start": 36.39,
+      "end": 56.86,
+      "chars": 83,
+      "raw_text": "接着串联纯阳县走西南湖区方向这条线路游客少尤其是3月份油菜花开的时候沿途很美不管是路边的露营地还是登山徒步的贡山间玩千岛湖的湖岸风光看完后再去自驾跑山看沿途的山林风光",
+      "warnings": [
+        "section-short=83"
+      ],
+      "passages": [
+        {
+          "passage_id": "s003-p001",
+          "section_id": "s003",
+          "bvid": "BV15AojByE9i",
+          "start_line": 20,
+          "end_line": 30,
+          "start": 36.39,
+          "end": 56.86,
+          "url": "https://www.bilibili.com/video/BV15AojByE9i?t=36",
+          "raw_text": "接着串联纯阳县走西南湖区方向这条线路游客少尤其是3月份油菜花开的时候沿途很美不管是路边的露营地还是登山徒步的贡山间玩千岛湖的湖岸风光看完后再去自驾跑山看沿途的山林风光",
+          "clean_text": "接着串联淳阳县，走西南湖区方向。这条线路游客少，尤其是3月份油菜花开的时候，沿途很美。不管是路边的露营地，还是登山徒步的贡山间，玩千岛湖的湖岸风光，看完后再去自驾跑山，看沿途的山林风光。",
+          "llm_text": null,
+          "chars": 93,
+          "text_match": 0.988,
+          "warnings": [
+            "short=93"
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "s004",
+      "title": "自驾跑山到衢州吃鲜辣美食",
+      "summary": "从千岛湖沿小众山路自驾到衢州，车辆少、景色原始、驾驶乐趣足，到衢州品尝浙江最能吃辣的鲜辣美食，招牌是三头一掌。",
+      "start_line": 31,
+      "end_line": 42,
+      "start": 56.86,
+      "end": 75.61,
+      "chars": 94,
+      "raw_text": "从千岛湖到衢州沿着小众的山路沿途车辆少景色原始很有驾驶的乐趣跟着推荐的路线一路到达衢州去吃美食这是浙江最能吃辣的城市衢州美食的核心是鲜辣入味招牌呢是三头一掌也是衢州的灵魂还是推荐去尝一尝的",
+      "warnings": [
+        "section-short=94"
+      ],
+      "passages": [
+        {
+          "passage_id": "s004-p001",
+          "section_id": "s004",
+          "bvid": "BV15AojByE9i",
+          "start_line": 31,
+          "end_line": 42,
+          "start": 56.86,
+          "end": 75.61,
+          "url": "https://www.bilibili.com/video/BV15AojByE9i?t=56",
+          "raw_text": "从千岛湖到衢州沿着小众的山路沿途车辆少景色原始很有驾驶的乐趣跟着推荐的路线一路到达衢州去吃美食这是浙江最能吃辣的城市衢州美食的核心是鲜辣入味招牌呢是三头一掌也是衢州的灵魂还是推荐去尝一尝的",
+          "clean_text": "从千岛湖到衢州，沿着小众的山路，沿途车辆少，景色原始，很有驾驶的乐趣。跟着推荐的路线一路到达衢州去吃美食。这是浙江最能吃辣的城市，衢州美食的核心是鲜辣入味，招牌呢是三头一掌，也是衢州的灵魂，还是推荐去尝一尝的。",
+          "llm_text": null,
+          "chars": 105,
+          "text_match": 1.0,
+          "warnings": [
+            "short=105"
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "s005",
+      "title": "住宿建议与路书小程序使用",
+      "summary": "提醒节假日住宿建议选建德市或汾口镇，避开淳安县城高峰；游玩点、美食、住宿已放在平头路书小程序，可看攻略视频、文字说明、高清线路图并直接跳转导航。",
+      "start_line": 43,
+      "end_line": 57,
+      "start": 75.61,
+      "end": 102.66,
+      "chars": 146,
+      "raw_text": "最后要提醒一下节假日期间住宿上建议住建德市或者是汾口镇避开淳安县城的游客高峰那这一路的游玩点以及美食住宿都已经放在平头路书小程序上了千岛湖小众自驾玩法里有攻略视频有文字说明有高清的线路图点开查看游玩点攻略每一个游玩点都可以查看详情想去的就可以直接跳转导航说走就走非常的方便有需要的可以直接购买",
+      "warnings": [
+        "section-short=146"
+      ],
+      "passages": [
+        {
+          "passage_id": "s005-p001",
+          "section_id": "s005",
+          "bvid": "BV15AojByE9i",
+          "start_line": 43,
+          "end_line": 57,
+          "start": 75.61,
+          "end": 102.66,
+          "url": "https://www.bilibili.com/video/BV15AojByE9i?t=75",
+          "raw_text": "最后要提醒一下节假日期间住宿上建议住建德市或者是汾口镇避开淳安县城的游客高峰那这一路的游玩点以及美食住宿都已经放在平头路书小程序上了千岛湖小众自驾玩法里有攻略视频有文字说明有高清的线路图点开查看游玩点攻略每一个游玩点都可以查看详情想去的就可以直接跳转导航说走就走非常的方便有需要的可以直接购买",
+          "clean_text": "最后要提醒一下，节假日期间住宿上建议住建德市或者是汾口镇，避开淳安县城的游客高峰。这一路的游玩点以及美食、住宿都已经放在平头路书小程序上了。千岛湖小众自驾玩法里有攻略视频，有文字说明，有高清的线路图。点开查看游玩点攻略，每一个游玩点都可以查看详情，想去的就可以直接跳转导航，说走就走，非常的方便。有需要的可以直接购买。",
+          "llm_text": null,
+          "chars": 159,
+          "text_match": 0.997,
+          "warnings": [
+            "short=159"
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "s006",
+      "title": "线路更新与互动邀约",
+      "summary": "说明线路不断更新增加，欢迎评论区留言一起出发采线，并道别下期再见。",
+      "start_line": 58,
+      "end_line": 63,
+      "start": 102.66,
+      "end": 111.0,
+      "chars": 50,
+      "raw_text": "线路是不断更新并且在增加的想跟着我们一起玩的也可以评论区留言我们一起出发去采线那我们就下期视频再见啦",
+      "warnings": [
+        "section-short=50"
+      ],
+      "passages": [
+        {
+          "passage_id": "s006-p001",
+          "section_id": "s006",
+          "bvid": "BV15AojByE9i",
+          "start_line": 58,
+          "end_line": 63,
+          "start": 102.66,
+          "end": 111.0,
+          "url": "https://www.bilibili.com/video/BV15AojByE9i?t=102",
+          "raw_text": "线路是不断更新并且在增加的想跟着我们一起玩的也可以评论区留言我们一起出发去采线那我们就下期视频再见啦",
+          "clean_text": "线路是不断更新，并且在增加的。想跟着我们一起玩的，也可以评论区留言，我们一起出发去采线。那我们就下期视频再见啦。",
+          "llm_text": null,
+          "chars": 56,
+          "text_match": 1.0,
+          "warnings": [
+            "short=56"
+          ]
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "lines": 63,
+    "sections": 6,
+    "passages": 6,
+    "section_avg_chars": 92,
+    "passage_avg_chars": 102
+  }
+}

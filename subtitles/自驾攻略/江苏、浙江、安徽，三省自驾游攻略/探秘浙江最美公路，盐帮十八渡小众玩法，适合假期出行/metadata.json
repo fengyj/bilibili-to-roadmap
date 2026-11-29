@@ -1,0 +1,56 @@
+{
+  "bvid": "BV1nA4m1P7Nh",
+  "url": "https://www.bilibili.com/video/BV1nA4m1P7Nh",
+  "title": "探秘浙江最美公路，盐帮十八渡小众玩法，适合假期出行",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "江苏、浙江、安徽，三省自驾游攻略",
+  "part": null,
+  "duration_s": 240.279,
+  "upload_date": "20240320",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-11-28T14:23:58+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 117,
+  "files": [
+    "metadata.json",
+    "snap/0001_000025.jpg",
+    "snap/0002_000100.jpg",
+    "snap/0003_000160.jpg",
+    "snap/0004_000175.jpg",
+    "snap/0005_000190.jpg",
+    "snap/0006_000205.jpg",
+    "snap/0007_000220.jpg",
+    "snap/shots.jsonl",
+    "snap/shots.md",
+    "探秘浙江最美公路，盐帮十八渡小众玩法，适合假期出行.jsonl",
+    "探秘浙江最美公路，盐帮十八渡小众玩法，适合假期出行.srt"
+  ],
+  "shots": 7,
+  "shot_step_s": 5.0,
+  "shot_height": 1080,
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  }
+}

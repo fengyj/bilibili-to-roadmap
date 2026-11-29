@@ -1,0 +1,64 @@
+{
+  "bvid": "BV15K9uBUE9D",
+  "url": "https://www.bilibili.com/video/BV15K9uBUE9D",
+  "title": "清明黄山自驾首选！一号风景道 3 天逛古村品徽菜环线全攻略",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "江苏、浙江、安徽，三省自驾游攻略",
+  "part": null,
+  "duration_s": 389.816,
+  "upload_date": "20260403",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-11-28T16:25:11+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 191,
+  "files": [
+    "metadata.json",
+    "snap/0001_000025.jpg",
+    "snap/0002_000055.jpg",
+    "snap/0003_000100.jpg",
+    "snap/0004_000125.jpg",
+    "snap/0005_000140.jpg",
+    "snap/0006_000160.jpg",
+    "snap/0007_000190.jpg",
+    "snap/0008_000235.jpg",
+    "snap/0009_000245.jpg",
+    "snap/0010_000265.jpg",
+    "snap/0011_000280.jpg",
+    "snap/0012_000310.jpg",
+    "snap/0013_000340.jpg",
+    "snap/0014_000355.jpg",
+    "snap/0015_000370.jpg",
+    "snap/shots.jsonl",
+    "snap/shots.md",
+    "清明黄山自驾首选！一号风景道 3 天逛古村品徽菜环线全攻略.jsonl",
+    "清明黄山自驾首选！一号风景道 3 天逛古村品徽菜环线全攻略.srt"
+  ],
+  "shots": 15,
+  "shot_step_s": 5.0,
+  "shot_height": 1080,
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  }
+}

@@ -1,0 +1,365 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "竹香画廊",
+   "new": "竹乡画廊",
+   "level": "H",
+   "evidence": "00:00 烧录字幕与标准写法均为竹乡画廊",
+   "line": 1,
+   "t": 0.25,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "六道湾",
+   "new": "六道弯",
+   "level": "M",
+   "evidence": "00:00 烧录字幕作六道弯山路",
+   "line": 1,
+   "t": 0.25,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四安收费站",
+   "new": "泗安收费站",
+   "level": "H",
+   "evidence": "00:17 烧录字幕作泗安收费站",
+   "line": 2,
+   "t": 17.11,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大西屋驿站",
+   "new": "大溪坞驿站",
+   "level": "H",
+   "evidence": "00:31 烧录字幕作大溪坞驿站",
+   "line": 3,
+   "t": 31.83,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "不满油",
+   "new": "补满油",
+   "level": "H",
+   "evidence": "00:31 烧录字幕作补满油",
+   "line": 3,
+   "t": 31.83,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "平头路出",
+   "new": "平头路书",
+   "level": "H",
+   "evidence": "00:47 烧录字幕作平头路书",
+   "line": 4,
+   "t": 47.09,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "涪陵面馆",
+   "new": "福临面馆",
+   "level": "M",
+   "evidence": "00:47 下文作福临面馆，涪陵为近音误写",
+   "line": 4,
+   "t": 47.09,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "四安收费站",
+   "new": "泗安收费站",
+   "level": "H",
+   "evidence": "01:17 烧录字幕作泗安收费站",
+   "line": 6,
+   "t": 77.85,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "三线交界",
+   "new": "三县交界",
+   "level": "H",
+   "evidence": "01:32 烧录字幕作三县交界处",
+   "line": 7,
+   "t": 92.83,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大西湖驿站",
+   "new": "大溪坞驿站",
+   "level": "H",
+   "evidence": "01:32 前文与烧录字幕作大溪坞驿站",
+   "line": 7,
+   "t": 92.83,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "黄金崖市场",
+   "new": "黄金芽市场",
+   "level": "H",
+   "evidence": "01:32 烧录字幕作黄金芽市场",
+   "line": 7,
+   "t": 92.83,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大西屋驿站",
+   "new": "大溪坞驿站",
+   "level": "H",
+   "evidence": "01:48 烧录字幕作大溪坞驿站",
+   "line": 8,
+   "t": 108.38,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "竹坝观景台",
+   "new": "大坝观景台",
+   "level": "H",
+   "evidence": "02:04 下文与烧录字幕作大坝观景台",
+   "line": 9,
+   "t": 124.58,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "平头路出",
+   "new": "平头路书",
+   "level": "H",
+   "evidence": "02:04 烧录字幕作平头路书",
+   "line": 9,
+   "t": 124.58,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "大巴的坝顶",
+   "new": "大坝的坝顶",
+   "level": "H",
+   "evidence": "02:18 上下文为大坝",
+   "line": 10,
+   "t": 138.3,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "徐家湾",
+   "new": "许家湾",
+   "level": "M",
+   "evidence": "02:49 烧录字幕作许家湾停车场",
+   "line": 12,
+   "t": 169.47,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "平头路树",
+   "new": "平头路书",
+   "level": "H",
+   "evidence": "03:20 烧录字幕作平头路书",
+   "line": 14,
+   "t": 200.81,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "骊山村",
+   "new": "笄山村",
+   "level": "M",
+   "evidence": "03:46 标准写法为笄山，骊山为近音误写",
+   "line": 16,
+   "t": 226.36,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "霉豆腐",
+   "new": "霉豆腐",
+   "level": "L",
+   "evidence": "03:46 疑为豆腐乳相关，暂保留",
+   "line": 16,
+   "t": 226.36,
+   "valid": false,
+   "reject_reason": "空或未变"
+  },
+  {
+   "op": "replace",
+   "old": "北岭六道湾",
+   "new": "北岭六道弯",
+   "level": "M",
+   "evidence": "04:01 烧录字幕作六道弯",
+   "line": 17,
+   "t": 241.08,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "松林珠海",
+   "new": "松林竹海",
+   "level": "H",
+   "evidence": "04:20 珠海为竹海近音误写",
+   "line": 18,
+   "t": 260.92,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "茅田山宝",
+   "new": "茅田山",
+   "level": "M",
+   "evidence": "04:35 宝字疑为衍字，标准写法为茅田山",
+   "line": 19,
+   "t": 275.36,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "天山",
+   "new": "茅田山",
+   "level": "M",
+   "evidence": "04:35 承上指茅田山",
+   "line": 19,
+   "t": 275.36,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "慈山庙",
+   "new": "祠山庙",
+   "level": "M",
+   "evidence": "04:35 皖南乡土庙宇多作祠山庙",
+   "line": 19,
+   "t": 275.36,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "索隆桥",
+   "new": "锁山桥",
+   "level": "M",
+   "evidence": "04:35 前文古桥为锁山桥，索隆为近音误写",
+   "line": 19,
+   "t": 275.36,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "慈山庙",
+   "new": "祠山庙",
+   "level": "M",
+   "evidence": "04:49 同上",
+   "line": 20,
+   "t": 289.24,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "观帽山",
+   "new": "官帽山",
+   "level": "H",
+   "evidence": "05:05 标题与烧录字幕作官帽山",
+   "line": 21,
+   "t": 305.82,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "柏店镇",
+   "new": "柏垫镇",
+   "level": "H",
+   "evidence": "05:38 标准写法为柏垫镇",
+   "line": 24,
+   "t": 338.17,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "骊山村",
+   "new": "笄山村",
+   "level": "M",
+   "evidence": "05:38 标准写法为笄山",
+   "line": 24,
+   "t": 338.17,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小三县",
+   "new": "小三线",
+   "level": "H",
+   "evidence": "05:52 上下文为小三线工程",
+   "line": 25,
+   "t": 352.63,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小三县",
+   "new": "小三线",
+   "level": "H",
+   "evidence": "06:25 上下文为小三线",
+   "line": 27,
+   "t": 385.38,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "华珠会",
+   "new": "华住会",
+   "level": "H",
+   "evidence": "07:00 下文作华住汇，标准为华住会",
+   "line": 30,
+   "t": 420.76,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "平头露叔",
+   "new": "平头路书",
+   "level": "H",
+   "evidence": "07:17 烧录字幕作平头路书",
+   "line": 31,
+   "t": 437.38,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "华住汇",
+   "new": "华住会",
+   "level": "H",
+   "evidence": "07:17 酒店集团标准写法为华住会",
+   "line": 31,
+   "t": 437.38,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "双枣",
+   "new": "双早",
+   "level": "H",
+   "evidence": "07:17 酒店含双早",
+   "line": 31,
+   "t": 437.38,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "路叔",
+   "new": "路书",
+   "level": "H",
+   "evidence": "07:17 上下文为路书会员",
+   "line": 31,
+   "t": 437.38,
+   "valid": true
+  }
+ ]
+}

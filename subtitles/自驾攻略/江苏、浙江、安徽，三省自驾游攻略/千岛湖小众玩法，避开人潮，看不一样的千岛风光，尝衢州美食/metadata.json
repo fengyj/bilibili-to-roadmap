@@ -1,0 +1,52 @@
+{
+  "bvid": "BV15AojByE9i",
+  "url": "https://www.bilibili.com/video/BV15AojByE9i",
+  "title": "千岛湖小众玩法，避开人潮，看不一样的千岛风光，尝衢州美食",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "江苏、浙江、安徽，三省自驾游攻略",
+  "part": null,
+  "duration_s": 111.014,
+  "upload_date": "20260425",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-11-29T00:22:23+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 63,
+  "files": [
+    "metadata.json",
+    "snap/0001_000025.jpg",
+    "snap/0002_000080.jpg",
+    "snap/0003_000100.jpg",
+    "snap/shots.jsonl",
+    "snap/shots.md",
+    "千岛湖小众玩法，避开人潮，看不一样的千岛风光，尝衢州美食.jsonl",
+    "千岛湖小众玩法，避开人潮，看不一样的千岛风光，尝衢州美食.srt"
+  ],
+  "shots": 3,
+  "shot_step_s": 5.0,
+  "shot_height": 1080,
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  }
+}

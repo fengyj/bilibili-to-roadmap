@@ -1,0 +1,56 @@
+{
+  "bvid": "BV1Xc411k7zx",
+  "url": "https://www.bilibili.com/video/BV1Xc411k7zx",
+  "title": "《清明上河图》中的廊桥，就在浙江这个县城，泰顺廊桥自驾游攻略",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "江苏、浙江、安徽，三省自驾游攻略",
+  "part": null,
+  "duration_s": 326.75,
+  "upload_date": "20231221",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-11-28T14:27:27+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 147,
+  "files": [
+    "metadata.json",
+    "snap/0001_000085.jpg",
+    "snap/0002_000100.jpg",
+    "snap/0003_000190.jpg",
+    "snap/0004_000220.jpg",
+    "snap/0005_000225.jpg",
+    "snap/0006_000235.jpg",
+    "snap/0007_000295.jpg",
+    "snap/shots.jsonl",
+    "snap/shots.md",
+    "《清明上河图》中的廊桥，就在浙江这个县城，泰顺廊桥自驾游攻略.jsonl",
+    "《清明上河图》中的廊桥，就在浙江这个县城，泰顺廊桥自驾游攻略.srt"
+  ],
+  "shots": 7,
+  "shot_step_s": 5.0,
+  "shot_height": 1080,
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  }
+}

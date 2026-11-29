@@ -1,0 +1,50 @@
+{
+  "bvid": "BV12w4m1k71Q",
+  "url": "https://www.bilibili.com/video/BV12w4m1k71Q",
+  "title": "《黑神话悟空》浙江丽水取景地时思寺，自驾串联云和、龙泉、泰顺",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "江苏、浙江、安徽，三省自驾游攻略",
+  "part": null,
+  "duration_s": 198.297,
+  "upload_date": "20240820",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-11-28T15:06:54+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 100,
+  "files": [
+    "metadata.json",
+    "snap/0001_000085.jpg",
+    "snap/shots.jsonl",
+    "snap/shots.md",
+    "《黑神话悟空》浙江丽水取景地时思寺，自驾串联云和、龙泉、泰顺.jsonl",
+    "《黑神话悟空》浙江丽水取景地时思寺，自驾串联云和、龙泉、泰顺.srt"
+  ],
+  "shots": 1,
+  "shot_step_s": 5.0,
+  "shot_height": 1080,
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  }
+}

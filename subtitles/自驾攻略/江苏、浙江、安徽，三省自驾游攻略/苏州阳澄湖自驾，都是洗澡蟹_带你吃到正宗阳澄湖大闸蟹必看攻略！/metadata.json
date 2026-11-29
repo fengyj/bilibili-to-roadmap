@@ -1,0 +1,53 @@
+{
+  "bvid": "BV1AKsZenENE",
+  "url": "https://www.bilibili.com/video/BV1AKsZenENE",
+  "title": "苏州阳澄湖自驾，都是洗澡蟹?带你吃到正宗阳澄湖大闸蟹必看攻略！",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "江苏、浙江、安徽，三省自驾游攻略",
+  "part": null,
+  "duration_s": 164.814,
+  "upload_date": "20240928",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-11-28T15:09:13+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 87,
+  "files": [
+    "metadata.json",
+    "snap/0001_000085.jpg",
+    "snap/0002_000115.jpg",
+    "snap/0003_000130.jpg",
+    "snap/0004_000135.jpg",
+    "snap/shots.jsonl",
+    "snap/shots.md",
+    "苏州阳澄湖自驾，都是洗澡蟹_带你吃到正宗阳澄湖大闸蟹必看攻略！.jsonl",
+    "苏州阳澄湖自驾，都是洗澡蟹_带你吃到正宗阳澄湖大闸蟹必看攻略！.srt"
+  ],
+  "shots": 4,
+  "shot_step_s": 5.0,
+  "shot_height": 1080,
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  }
+}

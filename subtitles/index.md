@@ -1,6 +1,6 @@
 # 字幕索引
 
-共 475 个视频 / 14 个分组；机器可读版见 `index.json`（主键 BV 号）。重跑同一合集只会处理新增条目。
+共 588 个视频 / 15 个分组；机器可读版见 `index.json`（主键 BV 号）。重跑同一合集只会处理新增条目。
 
 ## 开元心旅行 / -
 
@@ -383,6 +383,125 @@
 | 北疆自驾游中的两条景观大道，阿禾公路+铁贾公路自驾游攻略 | 4:01 | 112 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1QJ4m1u7zt |
 | 可可托海没有牧羊人，但是北疆大环线自驾时，依然值得前往游玩 | 6:18 | 179 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV15E421A7wB |
 | 暑期前往阿勒泰，就别头铁的去人挤人了，小众秘境青河县十分推荐 | 4:28 | 122 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1Ax4y1b7dH |
+
+## 自驾攻略 / 江苏、浙江、安徽，三省自驾游攻略
+来源合集：https://space.bilibili.com/353700880/lists/2754969?type=season （113 条，最近枚举 2026-11-29T00:40:59+00:00）
+
+| 标题 | 时长 | 段数 | 来源 | 处理时间 | 链接 |
+|---|---|---|---|---|---|
+| 3月19日四条油菜花线路盘点 | 4:30 | 129 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1YdQoYpEQv |
+| 《清明上河图》中的廊桥，就在浙江这个县城，泰顺廊桥自驾游攻略 | 5:26 | 147 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1Xc411k7zx |
+| 《黑神话悟空》浙江丽水取景地时思寺，自驾串联云和、龙泉、泰顺 | 3:18 | 100 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV12w4m1k71Q |
+| 【平头哥自驾】浙江五一自驾全攻略！4条短途线路实测，莫干山千岛湖天目山清凉峰这样玩 | 1:53 | 68 | ai-zh | 2026-11-29 | https://www.bilibili.com/video/BV1pAdrBZEm2 |
+| 三省交界处的广德，非常适合周末自驾游，竹海山路矿坑美食全都有 | 5:15 | 151 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1eHZ3Y6EfH |
+| 东海岸一号公路自驾游攻略，线路140公里，适合周末两天自驾游 | 5:21 | 164 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1o64y1H7c1 |
+| 五一假期周边游推荐！安徽大别山马丁公路200公里风景绝美 | 2:12 | 76 | ai-zh | 2026-11-29 | https://www.bilibili.com/video/BV1PN9QBJEKn |
+| 五一安徽避堵自驾攻略，大别山金寨红岭公路、马丁公路总览篇 | 4:52 | 137 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1wJ4m1p7nt |
+| 什么？在2025年浙江还有遇见塌方过不去的路段？探秘！隐藏在深山之中的风车天路 | 4:13 | 131 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1XA7HzrEmS |
+| 别只去厦门！福建 12 条自驾神仙路线，海陆全包 | 1:31 | 6 | asr-paraformer | 2026-11-29 | https://www.bilibili.com/video/BV1TM9vBVEBv |
+| 包吃到正宗阳澄湖大闸蟹湖蟹，再环阳澄湖自驾一圈，一天轻松搞定 | 3:58 | 120 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV17y46zfEze |
+| 十一不堵车的自驾路线，江浙皖4-5天组合玩法，千万别去皖南川藏线 | 3:09 | 86 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV19TnHzSEmP |
+| 千万不要去舟山、舟山的海又黄又脏?教你选择舟山群岛蓝色大海！ | 3:48 | 114 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV17x4y1x7w9 |
+| 千岛湖五一避堵小众玩法，自驾、摩旅公路旅行+美食冷门小城衢州 | 3:47 | 120 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1eJ4m1n7yU |
+| 千岛湖五一避堵自驾、摩旅，一半山川一半湖，寻找风味小城衢州 | 3:17 | 109 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV19r421u7aR |
+| 千岛湖小众玩法，避开人潮，看不一样的千岛风光，尝衢州美食 | 1:51 | 63 | ai-zh | 2026-11-29 | https://www.bilibili.com/video/BV15AojByE9i |
+| 可以看星空的西山岛，苏州橘子海，环太湖西山自驾攻略 | 5:22 | 178 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1XNX1YQEAG |
+| 台州玉环龙脊线，这个环线可以说是浙江最棒的沿海自驾体验了 | 5:54 | 24 | asr-paraformer | 2026-11-28 | https://www.bilibili.com/video/BV1jp2MBYEwh |
+| 合肥周边庐南川藏线120公里，六道弯九曲人生路周末自驾必去！ | 1:23 | 45 | ai-zh | 2026-11-29 | https://www.bilibili.com/video/BV1cCopBrE4f |
+| 告别渔山岛，永久关闭，后会无期 | 3:37 | 30 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1n5jEzCE9z |
+| 四明山+覆卮山自驾串联，避堵、小众、越野线路这样走 | 4:50 | 155 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV16C411V74D |
+| 四明山自驾赏樱指南 探寻覆卮山春日花路 | 6:10 | 179 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1jEfKYwEV9 |
+| 国庆自驾出游，江浙皖4-5天，人少不堵车的路线，下雨都不怕 | 3:25 | 107 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1VDndzEEfH |
+| 在苏州太湖西山的24小时能做些什么？ | 3:25 | 1 | asr-paraformer | 2026-11-28 | https://www.bilibili.com/video/BV1v6ewzYEGp |
+| 太湖西山岛自驾治愈清单：湖边露营、民宿与星空电影院 | 6:10 | 213 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1iwobYWEPr |
+| 宁波最美盘山公路四明山，绍兴最美梯田油菜花覆卮山，自驾串联攻略 | 2:29 | 75 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1aZ421t7t4 |
+| 安徽、浙江顶级自驾最美公路：浙西天路+皖浙天路，周末两日攻略 | 3:44 | 109 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1ny411q7xw |
+| 安徽大别山，五一避堵自驾，马丁公路详细攻略 | 3:53 | 117 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1g1421X7Kc |
+| 安徽寿县这座宝藏小城，是豆腐的发源地，可以感受慢生活的松弛感 | 6:30 | 178 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1n8qfBtEUc |
+| 小众避堵自驾线路+江苏、浙江、安徽多地免票景区，就这样玩！ | 3:14 | 98 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1UC411a7aQ |
+| 平头哥推荐 江浙皖自驾油菜花地 赏花海吃美食不绕路 | 7:17 | 213 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1MvAaz8EbD |
+| 广德深藏不露！我挖到了三个无法导航的秘境：锁山古桥×官帽山观景台×小三线兵工厂 | 7:40 | 32 | asr-paraformer | 2026-11-28 | https://www.bilibili.com/video/BV1pVoXYPEgq |
+| 必去浙江舟山群岛自驾，选择哪个岛，每个岛玩什么，一篇攻略搞懂 | 4:10 | 129 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1Mi421a72f |
+| 快去看象山蓝色的大海，周末或国庆假期两天时间，详细版自驾攻略 | 7:01 | 188 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1cNJyz4ERR |
+| 探秘浙江最美公路，盐帮十八渡小众玩法，适合假期出行 | 4:00 | 117 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1nA4m1P7Nh |
+| 暑假带娃去哪玩？江浙皖4条避暑玩水短线，不挤人少更省心 | 2:21 | 73 | ai-zh | 2026-11-29 | https://www.bilibili.com/video/BV1eP7k6HENf |
+| 本地人都不知道的环太湖玩法，自驾、摩旅、骑行、房车均可 | 7:28 | 242 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1yed5BQEgL |
+| 杭州桐庐玩水，一键式打卡溯溪、游泳、露营、惊险漂流 | 4:56 | 155 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1fS421X798 |
+| 杭州桐庐，附详细玩水点，江浙沪1-3小时就能到的夏季玩水胜地 | 4:39 | 152 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1Pw4m1k7Mo |
+| 江浙沪不想堵？莫干山小众环线160公里，风车水库竹林全免费 | 2:17 | 66 | ai-zh | 2026-11-29 | https://www.bilibili.com/video/BV1icdgBZEec |
+| 江浙沪别只逛古镇｜家门口“小川藏”跑山总览 | 2:49 | 84 | ai-zh | 2026-11-29 | https://www.bilibili.com/video/BV1GQtk61Es6 |
+| 江浙沪周边人少景美不收费，广德自驾被严重低估，打卡广德三件套 | 3:01 | 90 | ai-zh | 2026-11-29 | https://www.bilibili.com/video/BV1nfRDB7EuG |
+| 江浙沪必打卡自驾线路，皖浙一号公路，串联皖浙新安江最美山水 | 6:33 | 174 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1b39jBtETB |
+| 江浙沪最能吃辣的城市，本地人周迅强烈推荐衢州美食，自驾之旅 | 5:24 | 170 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1SZ421T7Ws |
+| 江浙沪环太湖攻略，新手或老司机，看完直接出发，附详细导航点 | 11:33 | 354 | ai-zh | 2026-11-29 | https://www.bilibili.com/video/BV1FQ96BEEtf |
+| 江浙沪皖周边，适合清明假期小众的玩法，赶紧收藏出发吧 | 4:45 | 136 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1bx421D7j4 |
+| 江浙沪皖避暑胜地，周末桐庐玻璃水玩水圣地+峡谷漂流，轻松休闲 | 4:15 | 136 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV19H4y1c7Up |
+| 江浙皖四天三晚玩水线：沙滩、海岛、云海全打卡 | 5:11 | 170 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1As8RzSELV |
+| 江浙皖安徽徽派花海自驾攻略，推荐三条线路带你避开人潮 | 4:07 | 120 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1DbPLzpE6a |
+| 江浙皖自驾宝藏线！台州玉环龙脊线核心路段打卡攻略！ | 5:13 | 147 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1ZgC7BDEB2 |
+| 江苏最美公路环太湖，自驾、摩旅、骑行，一次性打卡全部美景 | 4:14 | 141 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1Zb421H7L8 |
+| 浙中川藏线自驾攻略｜磐安周末两天、约97公里主线｜风车、悬崖村与选路 | 7:15 | 234 | ai-zh | 2026-11-29 | https://www.bilibili.com/video/BV1kgxQ6mEix |
+| 浙江也有可以看到蓝色大海的景观公路，它就是温州东海岸一号公路 | 6:07 | 188 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1La4y1z7b9 |
+| 浙江千岛湖环湖，适合全家自驾、骑行，全程免费 | 2:12 | 65 | ai-zh | 2026-11-29 | https://www.bilibili.com/video/BV1NNo7BAEgq |
+| 浙江唯一蓝色海岛，胜过舟山东极岛、花鸟岛、枸杞岛，仅剩两个月，抓住最后登岛机会 | 1:20 | 46 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1Xw4m1r7i1 |
+| 浙江宁波象山自驾游攻略，沿着山海景观公路行驶，两天时间就足够 | 5:24 | 146 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1sDnwzUE2c |
+| 浙江安吉205省道、江南天池、大鱼线、深王线等自驾攻略详细版 | 5:23 | 161 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1hZ421H7fn |
+| 浙江无滤镜透彻蓝色大海，比东极岛更原生态，但即将不能登岛 | 1:53 | 61 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1yb42177XC |
+| 浙江最低调秘境！华东天路180公里发卡弯，五一人少可以冲 | 2:16 | 69 | ai-zh | 2026-11-29 | https://www.bilibili.com/video/BV1wg9hBxEpN |
+| 浙江最蓝渔山岛，银河与星空，亚洲第一钓场，最后的登岛机会 | 2:53 | 96 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1oZ42157jD |
+| 浙江桐庐县浦江县，自驾玩水攻略，平头哥来教你如何省钱避开人多 | 5:25 | 164 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1Yi421a7RH |
+| 浙江深山里的秘境之路，三市交界的盐帮古道 | 5:05 | 149 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1agL3zgEhG |
+| 浙江百年老茶馆，一元能喝一天，凌晨三点的江湖定格老时光 | 1:45 | 45 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1ef421q78j |
+| 浙江自驾线路｜新昌到宁海135公里主线｜十八渡停车徒步、古桥水库与茶山支线 | 7:29 | 228 | ai-zh | 2026-11-29 | https://www.bilibili.com/video/BV1eF4a62EcQ |
+| 浙江舟山岛、朱家尖岛，可以自驾到达的蓝色海边 | 3:51 | 124 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1TW421974x |
+| 浙江覆卮山+四明山，只有这样自驾，才能避开大量游客 | 2:46 | 82 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1hZ421B75c |
+| 浙江这个沿海小岛，距离宁波只有两小时车程，就能看到蔚蓝的大海 | 4:37 | 143 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1GJ4m1P7pN |
+| 浙西天路+皖浙天路一次性打卡，浙江、安徽最美公路自驾最全攻略 | 7:32 | 238 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1my411q778 |
+| 清凉峰自驾两大天路，浙西天路（华浪线）+皖浙天路（荆州公路） | 2:22 | 69 | ai-zh | 2026-11-29 | https://www.bilibili.com/video/BV1m5VP6xEjC |
+| 清明自驾，江浙沪皖下雨才必须要去的，皖南避堵小众最佳线路 | 3:46 | 102 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1TA4m1P7t1 |
+| 清明黄山自驾首选！一号风景道 3 天逛古村品徽菜环线全攻略 | 6:29 | 191 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV15K9uBUE9D |
+| 温州苍南东海岸一号公路，168黄金海岸线，这四个无死角全景视野，老司机也搜不到 | 3:46 | 117 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1rVZmYQE5E |
+| 游客不多，路程不远，风景绝美三者的优势，这个玩法适合五一出行 | 4:21 | 139 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1AH4y1V71m |
+| 环天目山一次跑遍浙江安吉205省道、深王线、大鱼线、浪白线等 | 4:53 | 152 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1EM4m1S743 |
+| 畅游盐帮十八渡，探秘千年盐帮奇境 | 6:53 | 208 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1h4jAzJEE7 |
+| 皖北小318龙脊天路 江浙皖徐州淮北周末自驾必打卡胜地！ | 1:13 | 40 | ai-zh | 2026-11-29 | https://www.bilibili.com/video/BV16sdSByEE9 |
+| 皖南刺激的盘山公路，你不会只知道皖南川藏线吧，这条也足够惊艳 | 3:52 | 123 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1WU411Z7uh |
+| 皖南古村落、新安江山水、土楼、千岛湖，这条自驾路线全包含 | 3:15 | 94 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1fj9JBDEcs |
+| 皖南玩水圣地牯牛降、仙寓山+红旗岭天路、石台天路这样串联 | 4:26 | 131 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1cx4y1W7m3 |
+| 皖浙一号公路小众玩法，周末2天自驾，皖南+千岛湖+新安江 | 5:48 | 153 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1VJXrBKEWX |
+| 皖浙天路、浙西天路，环清凉峰，安徽、浙江周末必跑自驾公路 | 4:22 | 139 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1n6421Z7UC |
+| 盘点｜安徽秋假去浙江，六类亲子自驾线路怎么选？新安江、千岛湖、海岛、廊桥与古村 | 11:22 | 317 | ai-zh | 2026-11-29 | https://www.bilibili.com/video/BV1U64q69EdL |
+| 端午节假期倒计时，带你前往小众景美秘境。 | 3:41 | 114 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1GMjBzJEMo |
+| 绍兴新昌到台州天台，周末2天自驾，全程无门票，人少山路随便跑 | 6:01 | 176 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1s82CByEPj |
+| 绍兴新昌盐帮十八渡，古时候的财富大道，可涉水自驾、徒步，远眺大海日落、小众露营地 | 2:35 | 82 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1RqHsegE5y |
+| 绍兴水上公路+宁波盘山公路，这个小众玩法推荐给大家 | 3:20 | 94 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1ni421R73v |
+| 绝对不能错过的自驾海岛，浙江舟山群岛怎么选择，怎么买轮渡攻略 | 4:01 | 121 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1Sr421T7AC |
+| 自驾环太湖必停！西山岛，一场逃离城市的岛居慢生活 | 5:33 | 180 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1SroaYWEi3 |
+| 舟山自驾避坑：这 3 个岛能开车直达！周末看海不折腾 | 1:27 | 44 | ai-zh | 2026-11-29 | https://www.bilibili.com/video/BV15D9eBREUD |
+| 苍南水霞线，串联浙江温州168+福建泰顺，自驾山海景观，赏风车云海，集山顶云海、环海风车公路、灵魂美食以及文化之旅的小众自驾线路 | 4:22 | 126 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1me411z7Gt |
+| 苏州东山岛环湖自驾总览篇｜湖光山色 + 江南烟火一站式慢游攻略 | 7:44 | 240 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1ATwqzcEiY |
+| 苏州东山岛环湖自驾第一天 沿太湖揽尽湖景园林古村江南烟火 | 11:12 | 44 | asr-paraformer | 2026-11-28 | https://www.bilibili.com/video/BV1oYQmBdEBq |
+| 苏州人实测吃阳澄湖大闸蟹，洗澡蟹？够全国人民吃?花多少能吃到? | 10:05 | 242 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1whngzvET5 |
+| 苏州太湖东山岛第二天自驾 品碧螺春逛古寺赏湖景玩露营全攻略 | 5:40 | 155 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1EWXKB2ESY |
+| 苏州西山上的隐世岛屿，被太湖藏在了最深处，环太湖自驾免费登岛 | 2:12 | 72 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1zW421R7Up |
+| 苏州阳澄湖自驾，都是洗澡蟹?带你吃到正宗阳澄湖大闸蟹必看攻略！ | 2:44 | 87 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1AKsZenENE |
+| 覆卮山野驾！平头哥探秘私藏路线 | 4:46 | 154 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1cFdSYpEte |
+| 说走就走的清明自驾线路！广德自驾玩法完结篇：小众的油菜花海到风车天路，废弃的矿坑到茶园险路 | 7:53 | 233 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV13kZhYZEmK |
+| 象山急速12小时，利用完整的白天时间，为江浙皖合集探索新线路 | 6:38 | 180 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1Y5HXzgEhs |
+| 象山自驾游攻略，大沙沙滩段的海景公路绝美，国庆绕远路才不堵车 | 7:00 | 29 | asr-paraformer | 2026-11-28 | https://www.bilibili.com/video/BV1hNnbzNEC1 |
+| 这个小岛拥有浙江的蓝色大海，可以自驾前往，而且全岛景点免费 | 3:14 | 100 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1zn4y1d7gB |
+| 这里的桥，不用一颗钉子却几百年不倒？中国廊桥之乡泰顺自驾攻略 | 3:59 | 107 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1cg4y1y7VR |
+| 避开90%人群的端午路线：莫干山自驾线路全攻略 | 5:57 | 191 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV19m7GzSE3T |
+| 避开热门景区，避开热门自驾线路，在浙南皖西这些线路人少不堵车 | 2:44 | 87 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV18t421c7nq |
+| 错开人流，浙江周末出行好线路，既有小众的湖泊，又有宁静的山顶 | 3:15 | 104 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1jF4m1F7o7 |
+| 阳澄湖自驾最佳时间已到！品绝对正宗阳澄湖大闸蟹，绝非洗澡蟹！ | 5:49 | 180 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV17UUPYqEoy |
+| 隐藏小众风车观景路 探秘天空之城逐步村 | 4:27 | 142 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1vtL2zyEd6 |
+| 雁荡山周末2天1晚自驾线路，含雁荡三绝及必玩景点：灵峰、灵岩、方洞、大龙湫 | 3:15 | 103 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1kpGRzuEqr |
+| 雁荡山，如此多的景点怎么选择，不走回头路的2天1晚自驾路线 | 4:52 | 161 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1yJGRz3E62 |
+| 马丁公路避堵环线攻略，安徽皖西大别山，被低估的五一经典自驾线路 | 4:41 | 139 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV16H4y1N7Qb |
+| 高邮湖自驾全攻略：江浙沪私藏周末，环湖吃美食，京杭大运河日落 | 5:12 | 162 | ai-zh | 2026-11-29 | https://www.bilibili.com/video/BV1JBdcBrEPE |
+| 黄山景区三大入口到底怎么选？选错排队两小时，看完这篇全讲透！ | 8:27 | 242 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV11KQ8BHEFq |
+| 黄山自驾不爬山！一号风景道访古村赏山水全程行程保姆级详解 | 9:12 | 290 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV15N9uBJEXp |
 
 ## 自驾攻略 / 海南环岛2026攻略
 来源合集：https://space.bilibili.com/353700880/lists/9562377?type=season （6 条，最近枚举 2026-11-28T12:22:41+00:00）

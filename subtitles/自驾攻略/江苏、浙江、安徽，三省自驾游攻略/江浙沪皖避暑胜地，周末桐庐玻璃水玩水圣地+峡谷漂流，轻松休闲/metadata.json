@@ -1,0 +1,56 @@
+{
+  "bvid": "BV19H4y1c7Up",
+  "url": "https://www.bilibili.com/video/BV19H4y1c7Up",
+  "title": "江浙沪皖避暑胜地，周末桐庐玻璃水玩水圣地+峡谷漂流，轻松休闲",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "江苏、浙江、安徽，三省自驾游攻略",
+  "part": null,
+  "duration_s": 255.744,
+  "upload_date": "20240730",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-11-28T15:02:04+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 136,
+  "files": [
+    "_audit/num_norm.jsonl",
+    "metadata.json",
+    "snap/0001_000035.jpg",
+    "snap/0002_000065.jpg",
+    "snap/0003_000070.jpg",
+    "snap/0004_000080.jpg",
+    "snap/0005_000200.jpg",
+    "snap/0006_000220.jpg",
+    "snap/shots.jsonl",
+    "snap/shots.md",
+    "江浙沪皖避暑胜地，周末桐庐玻璃水玩水圣地+峡谷漂流，轻松休闲.jsonl",
+    "江浙沪皖避暑胜地，周末桐庐玻璃水玩水圣地+峡谷漂流，轻松休闲.srt"
+  ],
+  "shots": 6,
+  "shot_step_s": 5.0,
+  "shot_height": 1080,
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  }
+}

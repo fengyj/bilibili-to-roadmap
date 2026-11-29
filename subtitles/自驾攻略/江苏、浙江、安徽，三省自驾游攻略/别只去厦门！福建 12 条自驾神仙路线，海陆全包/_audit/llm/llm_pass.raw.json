@@ -1,0 +1,36 @@
+{
+ "model": "deepseek-v4.1-flash",
+ "base_url": "https://opencode.ai/inference/go/openai/v1",
+ "chunks": [
+  {
+   "chunk": 1,
+   "prompt": "视频标题：别只去厦门！福建 12 条自驾神仙路线，海陆全包\n合集：江苏、浙江、安徽，三省自驾游攻略\nUP主：自驾攻略\n时长：91.486 秒\n专有名词标准写法（纠错时尽量对齐这些写法，但字幕里没出现过的不要硬塞）：福建、厦门、自驾、沿海、内陆、行程、海陆全包、神仙路线、跟着UP主看世界、江苏、浙江、安徽、三省自驾游、环岛路、鼓浪屿、武夷山、土楼、云水谣、东山岛、平潭岛、霞浦、太姥山、白水洋、鸳鸯溪、泰宁、大金湖、冠豸山、古田、湄洲岛、妈祖、泉州、西街、开元寺、清源山、崇武古城、洛阳桥、安溪、铁观音、沙县、小吃、福鼎、白茶、宁德、三都澳、白云山、九龙漈、鲤鱼溪、屏南、永定、南靖、田螺坑、曾厝垵、环岛骑行、观光车、摆渡车、包车、旺季\n注意：英文 AI 字幕是**译文**，不是原声。英文里的实体名要换成中文标准写法（Tibetan village→藏寨、Prayer Wheel House→转经房、Five Color Pond→五彩池），不要因为英文读法不同就认为中文写法没问题。\n注意：段落里若出现成串英文字母（ASR 语言误判，如 Lookatthestorage…），属于必须清理的垃圾，可在 new 里给出清理后的整句中文。\n\n【英文 AI 字幕·同一时间窗】这是 B 站把这段中文译成英文的结果，**不是**原声英文转写；专有名词多以英文出现，可信度较高，可用来判断中文里被听错的地名/人名：\nToday, I'm going to break down all the best road trips you can take across the entire province of Fujian. / Fujian, for short, is known as Min. / It's divided into several regions, starting with Northern Minnan, / Minnan, / Mindong, / Western and Central Fujian. / I, Pingtou Ge, have hand-picked 12 amazing routes for you all. / Seven coastal routes and four inland ones. / You can mix and match them to create itineraries lasting anywhere from 2 to 30 days. / First up, let's talk about Northern Fujian. / My top recommendations are the Wuyi Mountain High-Tech Highway and the Danxia Landforms of Taining. / Wuyi Mountain is a dual World Heritage site, recognized for both its cultural and natural significance. / The Gaoxin Highway connects the core scenic areas with Tongmu Pass. / Taining, on the other hand, is known as the place where the Danxia story of China began.\n\n【烧录字幕·同一时间窗】这是视频画面里烧录的字幕（人写），可信度高于语音识别，中文写法以它为准：\n给大家盘点一下福建全省的自驾玩法 / 福建呢简称闽 / 按区域分为闽北闽南闽东闽西和闽中 / 平头哥给大家精选了12条线路一漳州东山岛环岛 / 7条沿海加4条内陆漳州东山岛环岛 / 可以自由组合成230天的行程漳州东山岛环岛 / 武夷山高星公路和泰宁丹霞玩法 / 是世界文化和自然双遗产 / 高星公路串联了核心景区和桐木关 / 被称之为中国丹霞故事开始的地方 / 上清溪竹漂流 / 体验是非常棒的 / 闽南呢推荐三条 / 泉州G228公路场 / 海上丝绸之路的起点 / 路海湾沙滩 / 还有厦门环岛路 / 餐自驾这样玩呢 / 不可以避开鼓浪屿人潮汹涌的游客 / 海上公路加风车公路 / 逆时针走呢是顺的 / 霞浦东海号公路 / 沙滩渔村灯塔 / 还有连江好望角玩法 / 黄岐半岛的海水在福建沿海排第 / 还有平潭岛蓝眼泪和风车森林公路一 / 逆时针环岛一圈呢 / 风景可以全部收下 / 西呢是客家文化的发源地 / 推荐冠山客家长汀古城 / 夜游汀州特别有味道宝 / 还有南靖永定的福建土楼圆楼方楼 / 散落在青山绿水间 / 中推荐莆田湄洲岛 / 这里是妈祖的诞生地 / 被称为南国蓬莱 / 这12条线路的详细导航点 / 免费停靠点和各地的美食 / 平头哥都整理在这一本 / 福建自驾攻略里了 / 想跟着导航一站站打卡的朋友\n\n字幕（要纠错的对象）：\n[1] [00:00] 今天给大家盘点一下福建全省的自驾玩法。福建呢简称闽，按区域分为闽北、闽南、闽东、闽西和闽中。平头哥给大家精选了十二条线路，七条沿海加四条内陆，可以自由组合乘二到三十天的行程。先说闽北，最推\n[2] [00:17] 荐武夷山高新公路和泰宁丹霞玩法。武夷山呢是世界文化和自然双遗产，高新公路串联了核心景区和桐木观，泰宁呢被称之为中国丹霞故事开始的地方。上清溪竹筏漂流体验是非常棒的。闽南呢推荐三条\n[3] [00:34] 泉州g二二八公路，海上丝绸之路的起点，一路海湾沙滩，还有厦门环岛路自驾。这样玩呢可以避开鼓浪屿人潮汹涌的游客，漳州东山岛、海上公路加风车公路，逆时针走呢是最顺的。闽东的玩法最多，霞浦、东海\n[4] [00:51] 一号公路、沙滩、渔村、灯塔，随便拍都出片。还有连江好望角玩法，黄芪半岛的海水在福建沿海排第一。还有平潭岛蓝眼类和风车森林公路逆史珍环岛一圈呢风景可以全部收下。闽西呢是客家文化的发源地，推\n[5] [01:06] 荐冠寨山加长青古城，夜游听舟，特别有味道。还有南靖永定的福建土楼圆楼、方楼散落在青山绿水间。闽中推荐，莆田湄洲岛。这里是妈祖的诞生地，被称为南国蓬莱。这十二条线路的详细导航点免费停靠点和\n[6] [01:24] 各地的美食平头哥都整理在这一本福建自驾攻略里了，想跟着导航一站站打卡的朋友可以直接拿去用。",
+   "response": "{\"corrections\":[{\"line\":2,\"old\":\"桐木观\",\"new\":\"桐木关\",\"level\":\"H\",\"why\":\"英文 Tongmu Pass 与烧录字幕均作桐木关\"},{\"line\":4,\"old\":\"黄芪半岛\",\"new\":\"黄岐半岛\",\"level\":\"H\",\"why\":\"烧录字幕作黄岐半岛，连江黄岐半岛为地名\"},{\"line\":4,\"old\":\"蓝眼类\",\"new\":\"蓝眼泪\",\"level\":\"H\",\"why\":\"平潭蓝眼泪为固定说法，烧录字幕亦作蓝眼泪\"},{\"line\":4,\"old\":\"逆史珍\",\"new\":\"逆时针\",\"level\":\"H\",\"why\":\"烧录字幕作逆时针，与前文逆时针走一致\"},{\"line\":5,\"old\":\"冠寨山\",\"new\":\"冠豸山\",\"level\":\"H\",\"why\":\"标准写法冠豸山，烧录字幕作冠山为漏字\"},{\"line\":5,\"old\":\"长青古城\",\"new\":\"长汀古城\",\"level\":\"H\",\"why\":\"烧录字幕作长汀古城，长汀为客家首府\"},{\"line\":5,\"old\":\"听舟\",\"new\":\"汀州\",\"level\":\"H\",\"why\":\"烧录字幕作夜游汀州，汀州为长汀古称\"}],\"review\":[{\"line\":1,\"type\":\"漏字多字\",\"why\":\"自由组合乘二到三十天，乘疑为成，画面或字幕可确认\"},{\"line\":3,\"type\":\"术语不一致\",\"why\":\"泉州g二二八公路，字母与数字混写，疑为G228，需画面确认\"}],\"shots\":[{\"line\":1,\"cue\":\"按区域分为闽北、闽南、闽东、闽西和闽中\",\"expect\":\"地图\",\"note\":\"福建五大区域划分图\"},{\"line\":1,\"cue\":\"精选了十二条线路，七条沿海加四条内陆\",\"expect\":\"路线图\",\"note\":\"12条线路总览\"},{\"line\":6,\"cue\":\"都整理在这一本福建自驾攻略里了\",\"expect\":\"其他\",\"note\":\"攻略手册封面/内页\"}]}",
+   "usage": {
+    "prompt_tokens": 1991,
+    "completion_tokens": 446,
+    "total_tokens": 2437,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "cost": 0,
+    "opencode": {
+     "billing_source": "go",
+     "list_cost": 0.00056625,
+     "allowance": 0.00033975,
+     "tokens": {
+      "input": 1991,
+      "output": 446,
+      "reasoning": 0,
+      "cache_read": 0,
+      "cache_write_5m": 0,
+      "cache_write_1h": 0
+     }
+    }
+   }
+  }
+ ]
+}

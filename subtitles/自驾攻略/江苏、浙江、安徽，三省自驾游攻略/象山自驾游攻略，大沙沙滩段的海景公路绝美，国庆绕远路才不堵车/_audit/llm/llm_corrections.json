@@ -1,0 +1,245 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "环湖互通",
+   "new": "黄湖互通",
+   "level": "H",
+   "evidence": "00:14 烧录字幕与英文译文均为宁海黄湖互通",
+   "line": 2,
+   "t": 14.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "七渡船",
+   "new": "汽渡船",
+   "level": "H",
+   "evidence": "00:14 烧录字幕作汽渡船，与后文石鹤轮渡一致",
+   "line": 2,
+   "t": 14.6,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "合浦镇",
+   "new": "鹤浦镇",
+   "level": "H",
+   "evidence": "00:30 烧录字幕及英文译文均为鹤浦镇",
+   "line": 3,
+   "t": 30.46,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "花鳌",
+   "new": "花岙",
+   "level": "H",
+   "evidence": "00:30 标准写法为花岙岛/花岙一带",
+   "line": 3,
+   "t": 30.46,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "北门桥",
+   "new": "北门岙",
+   "level": "L",
+   "evidence": "00:51 疑为高塘岛乡入口地名，字幕音近，拿不准",
+   "line": 5,
+   "t": 51.97,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "东门道景区",
+   "new": "东门岛景区",
+   "level": "H",
+   "evidence": "01:08 烧录字幕作东门岛景区",
+   "line": 6,
+   "t": 68.17,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "田意荷花园",
+   "new": "恬逸荷花园",
+   "level": "H",
+   "evidence": "01:26 烧录字幕作恬逸荷花园",
+   "line": 8,
+   "t": 86.08,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "榆石庙",
+   "new": "渔师庙",
+   "level": "H",
+   "evidence": "01:51 烧录字幕作渔师庙观景露台",
+   "line": 10,
+   "t": 111.56,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "鹿台",
+   "new": "露台",
+   "level": "H",
+   "evidence": "01:51 烧录字幕作露台观景处",
+   "line": 10,
+   "t": 111.56,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "七渡船",
+   "new": "汽渡船",
+   "level": "H",
+   "evidence": "02:39 烧录字幕作汽渡船",
+   "line": 13,
+   "t": 159.97,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "十河轮渡",
+   "new": "石鹤轮渡",
+   "level": "H",
+   "evidence": "02:56 烧录字幕作石鹤轮渡，石浦至鹤浦",
+   "line": 14,
+   "t": 176.25,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "七、渡船",
+   "new": "汽渡船",
+   "level": "H",
+   "evidence": "02:56 同上，汽渡船",
+   "line": 14,
+   "t": 176.25,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "东盟岛",
+   "new": "东门岛",
+   "level": "H",
+   "evidence": "04:17 上下文指东门岛停车费",
+   "line": 19,
+   "t": 257.45,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "封门口",
+   "new": "风门口",
+   "level": "H",
+   "evidence": "04:48 象山风门口海边草坪露营地",
+   "line": 21,
+   "t": 288.95,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "封门口",
+   "new": "风门口",
+   "level": "H",
+   "evidence": "05:05 同上",
+   "line": 22,
+   "t": 305.01,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "封门口",
+   "new": "风门口",
+   "level": "H",
+   "evidence": "05:20 同上",
+   "line": 23,
+   "t": 320.93,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "樊坳村",
+   "new": "翻坳村",
+   "level": "L",
+   "evidence": "05:20 疑为绕行村落名，音近拿不准",
+   "line": 23,
+   "t": 320.93,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "花坳岛",
+   "new": "花岙岛",
+   "level": "H",
+   "evidence": "05:37 标准写法花岙岛",
+   "line": 24,
+   "t": 337.14,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "花鳌岛",
+   "new": "花岙岛",
+   "level": "H",
+   "evidence": "05:45 标准写法花岙岛",
+   "line": 25,
+   "t": 345.02,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "晒盐记忆",
+   "new": "晒盐技艺",
+   "level": "H",
+   "evidence": "05:45 国家级非遗为晒盐技艺",
+   "line": 25,
+   "t": 345.02,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "花坳岛",
+   "new": "花岙岛",
+   "level": "H",
+   "evidence": "06:01 标准写法花岙岛",
+   "line": 26,
+   "t": 361.64,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "小灵岩山",
+   "new": "灵岩山",
+   "level": "L",
+   "evidence": "06:01 后文导航作灵岩古寺/灵岩火山峰，疑多字",
+   "line": 26,
+   "t": 361.64,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "非铺庄",
+   "new": "非铺装",
+   "level": "H",
+   "evidence": "06:18 非铺装土路",
+   "line": 27,
+   "t": 378.45,
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "灵岩火山峰景区",
+   "new": "灵岩火山峰景区",
+   "level": "L",
+   "evidence": "06:33 景区名待核，暂标疑",
+   "line": 28,
+   "t": 393.37,
+   "valid": false,
+   "reject_reason": "空或未变"
+  }
+ ]
+}

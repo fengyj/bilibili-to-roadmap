@@ -1,0 +1,60 @@
+{
+  "bvid": "BV1MvAaz8EbD",
+  "url": "https://www.bilibili.com/video/BV1MvAaz8EbD",
+  "title": "平头哥推荐 江浙皖自驾油菜花地 赏花海吃美食不绕路",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "江苏、浙江、安徽，三省自驾游攻略",
+  "part": null,
+  "duration_s": 437.347,
+  "upload_date": "20260228",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-11-28T16:06:15+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 213,
+  "files": [
+    "_audit/num_norm.jsonl",
+    "metadata.json",
+    "snap/0001_000100.jpg",
+    "snap/0002_000180.jpg",
+    "snap/0003_000190.jpg",
+    "snap/0004_000240.jpg",
+    "snap/0005_000280.jpg",
+    "snap/0006_000335.jpg",
+    "snap/0007_000340.jpg",
+    "snap/0008_000370.jpg",
+    "snap/0009_000400.jpg",
+    "snap/0010_000415.jpg",
+    "snap/shots.jsonl",
+    "snap/shots.md",
+    "平头哥推荐 江浙皖自驾油菜花地 赏花海吃美食不绕路.jsonl",
+    "平头哥推荐 江浙皖自驾油菜花地 赏花海吃美食不绕路.srt"
+  ],
+  "shots": 10,
+  "shot_step_s": 5.0,
+  "shot_height": 1080,
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  }
+}

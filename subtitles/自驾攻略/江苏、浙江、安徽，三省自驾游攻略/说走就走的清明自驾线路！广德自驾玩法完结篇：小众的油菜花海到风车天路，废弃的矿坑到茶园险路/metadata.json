@@ -1,0 +1,59 @@
+{
+  "bvid": "BV13kZhYZEmK",
+  "url": "https://www.bilibili.com/video/BV13kZhYZEmK",
+  "title": "说走就走的清明自驾线路！广德自驾玩法完结篇：小众的油菜花海到风车天路，废弃的矿坑到茶园险路",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "江苏、浙江、安徽，三省自驾游攻略",
+  "part": null,
+  "duration_s": 473.64,
+  "upload_date": "20250401",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-11-28T15:24:01+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 233,
+  "files": [
+    "metadata.json",
+    "snap/0001_000015.jpg",
+    "snap/0002_000025.jpg",
+    "snap/0003_000055.jpg",
+    "snap/0004_000070.jpg",
+    "snap/0005_000145.jpg",
+    "snap/0006_000210.jpg",
+    "snap/0007_000220.jpg",
+    "snap/0008_000340.jpg",
+    "snap/0009_000400.jpg",
+    "snap/0010_000450.jpg",
+    "snap/shots.jsonl",
+    "snap/shots.md",
+    "说走就走的清明自驾线路！广德自驾玩法完结篇：小众的油菜花海到风车天路，废弃的矿坑到茶园险路.jsonl",
+    "说走就走的清明自驾线路！广德自驾玩法完结篇：小众的油菜花海到风车天路，废弃的矿坑到茶园险路.srt"
+  ],
+  "shots": 10,
+  "shot_step_s": 5.0,
+  "shot_height": 1080,
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  }
+}

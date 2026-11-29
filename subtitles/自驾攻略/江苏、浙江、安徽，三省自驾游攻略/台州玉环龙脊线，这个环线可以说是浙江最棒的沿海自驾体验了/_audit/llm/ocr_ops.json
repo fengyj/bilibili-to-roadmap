@@ -1,0 +1,24 @@
+{
+ "ops": [
+  {
+   "op": "replace",
+   "old": "三门县蛇盘岛",
+   "new": "三门县蛇蟠岛",
+   "level": "H",
+   "line": 4,
+   "t": 49.03,
+   "evidence": "OCR@48.0s 画面写着「自驾攻略 | 三门县蛇蟠岛 | 玉环市」",
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "自家",
+   "new": "自驾",
+   "level": "H",
+   "line": 13,
+   "t": 169.0,
+   "evidence": "OCR@168.0s 画面写着「自驾攻略」",
+   "valid": true
+  }
+ ]
+}

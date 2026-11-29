@@ -1,0 +1,24 @@
+{
+ "ops": [
+  {
+   "op": "replace-row-span",
+   "line": 12,
+   "t": 171.45,
+   "old": "它",
+   "new": "他",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@172s「启并不是他没有底蕴」"
+  },
+  {
+   "op": "replace-row-span",
+   "line": 19,
+   "t": 270.99,
+   "old": "戴新",
+   "new": "岱心",
+   "level": "H",
+   "valid": true,
+   "evidence": "hardsub@273s「顺着岱心湾往前开」"
+  }
+ ]
+}
