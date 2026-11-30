@@ -179,6 +179,18 @@ uv run python tools/bili_subs.py "<合集或视频链接>"
 --sleep-min 10 --sleep-max 20   # 每条之间的随机间隔（防风控）
 ```
 
+## 合集台账与增量检查
+
+`subtitles/index.json` 已经记了每个合集的来源链接与 BV 列表，`tools/kb_collections.py` 基于它出台账、查新增：
+
+```bash
+uv run python tools/kb_collections.py list --md    # 台账 → subtitles/collections.md
+uv run python tools/kb_collections.py check        # 每个合集 1 次列表请求，列出新增
+uv run python tools/kb_collections.py check --only 海南   # 只查名字含「海南」的合集
+```
+
+`check` 会按 3 年规则判断新视频会不会被处理；**退出码 1 = 有新增**，可以直接挂定时任务。
+
 ## ASR 引擎（v2：双引擎 + 热词）
 
 ```

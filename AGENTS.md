@@ -29,6 +29,8 @@ B 站视频 / 合集 → 带时间码的字幕（RAG 用）：`subtitles/<up主>
 2. 跑完只报告三件事：**成功/跳过/失败各几条**、失败原因、产物根目录。不要复述日志全文。
 
 3. 需要核对时看 `logs/download/run-*.log`、`logs/download/manifest.jsonl` 和 `subtitles/**/metadata.json`。
+4. 想知道已下载合集有没有新视频：`uv run python tools/kb_collections.py check`
+   （每个合集 1 次列表请求；有新增时退出码 1）。
 
 ## 硬规则（改代码或手工操作时也不要违反）
 
