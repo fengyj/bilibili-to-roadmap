@@ -1,0 +1,7 @@
+{"rule": "year2", "from": "二四年", "to": "24年"}
+{"rule": "year2", "from": "二三年", "to": "23年"}
+{"rule": "year2", "from": "二三年", "to": "23年"}
+{"rule": "approx_duo", "from": "一千两百多", "to": "1200多"}
+{"rule": "hundred", "from": "二百一十一", "to": "211"}
+{"rule": "big", "from": "一千五百二十五", "to": "1525"}
+{"rule": "hundred", "from": "一百零八", "to": "108"}

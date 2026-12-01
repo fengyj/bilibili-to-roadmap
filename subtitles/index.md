@@ -1,6 +1,6 @@
 # 字幕索引
 
-共 588 个视频 / 15 个分组；机器可读版见 `index.json`（主键 BV 号）。重跑同一合集只会处理新增条目。
+共 590 个视频 / 15 个分组；机器可读版见 `index.json`（主键 BV 号）。重跑同一合集只会处理新增条目。
 
 ## 开元心旅行 / -
 
@@ -9,7 +9,7 @@
 | 九寨沟怎么玩-极简版。方便看过完整版的查找关键信息 | 8:05 | 63 | asr+ai-en校正 | 2026-11-14 | https://www.bilibili.com/video/BV1boxD64E1Y |
 
 ## 开元心旅行 / 国内景区点评
-来源合集：https://space.bilibili.com/570095551/lists/7757243?type=season （133 条，最近枚举 2026-11-20T21:12:02+00:00）
+来源合集：https://space.bilibili.com/570095551/lists/7757243?type=season （61 条，最近枚举 2026-12-01T05:59:04+00:00）
 
 | 标题 | 时长 | 段数 | 来源 | 处理时间 | 链接 |
 |---|---|---|---|---|---|
@@ -94,6 +94,7 @@
 | 河北旅游攻略-保定、张家口 | 12:27 | 51 | asr-paraformer | 2026-11-17 | https://www.bilibili.com/video/BV1fG4y1u7cV |
 | 河北旅游攻略-石家庄，邢台，邯郸 | 10:28 | 39 | asr-paraformer | 2026-11-17 | https://www.bilibili.com/video/BV15v4y1X7TM |
 | 河北旅游攻略-秦皇岛，承德，唐山。 | 11:29 | 48 | asr-paraformer | 2026-11-17 | https://www.bilibili.com/video/BV1Ke411K7gA |
+| 河南攻略-安阳、平顶山。好多奇怪的小景区。 | 12:50 | 50 | asr-paraformer | 2026-12-01 | https://www.bilibili.com/video/BV17f1XzkEgA |
 | 河南旅游攻略-郑州 开封 焦作 | 9:04 | 41 | asr-paraformer | 2026-11-17 | https://www.bilibili.com/video/BV1L8411L7Tf |
 | 洛阳旅游攻略，居然有5个5A级景区，跟西藏一样多 | 9:36 | 41 | asr-paraformer | 2026-11-17 | https://www.bilibili.com/video/BV1n841167Zw |
 | 浙江11地市完整版-杭州、湖州、嘉兴、宁波、舟山、台州、绍兴、丽水、金华、温州、衢州 | 51:25 | 198 | asr-paraformer | 2026-11-20 | https://www.bilibili.com/video/BV1gc411675K |
@@ -148,7 +149,7 @@
 | 黑龙江旅游攻略-牡丹江、鸡西、双鸭山 | 10:23 | 42 | asr-paraformer | 2026-11-17 | https://www.bilibili.com/video/BV1mw411u7MM |
 
 ## 开元心旅行 / 百大&超小众景区怎么玩
-来源合集：https://space.bilibili.com/570095551/channel/collectiondetail?sid=7757141&spm_id_from=333.788.0.0 （8 条，最近枚举 2026-11-14T07:26:28+00:00）
+来源合集：https://space.bilibili.com/570095551/channel/collectiondetail?sid=7757141 （9 条，最近枚举 2026-12-01T06:02:42+00:00）
 
 | 标题 | 时长 | 段数 | 来源 | 处理时间 | 链接 |
 |---|---|---|---|---|---|
@@ -504,10 +505,11 @@
 | 黄山自驾不爬山！一号风景道访古村赏山水全程行程保姆级详解 | 9:12 | 290 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV15N9uBJEXp |
 
 ## 自驾攻略 / 海南环岛2026攻略
-来源合集：https://space.bilibili.com/353700880/lists/9562377?type=season （6 条，最近枚举 2026-11-28T12:22:41+00:00）
+来源合集：https://space.bilibili.com/353700880/lists/9562377?type=season （7 条，最近枚举 2026-12-01T06:01:44+00:00）
 
 | 标题 | 时长 | 段数 | 来源 | 处理时间 | 链接 |
 |---|---|---|---|---|---|
+| 三亚自驾攻略｜第一次来三亚一天怎么玩｜太阳湾路、凤凰岭、鹿回头、南山、天涯海角怎么选｜海南环岛自驾第5天 | 9:56 | 292 | ai-zh | 2026-12-01 | https://www.bilibili.com/video/BV1gj1WzUEyv |
 | 海南中线自驾攻略｜环热带雨林国家公园旅游公路466公里｜东线接中线、中线接西线，两个五指山怎么分 | 10:38 | 309 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV1QbyWz2EcF |
 | 海南环岛8天自驾｜东线、西线怎么安排？三亚留一天，第六天两种走法 | 10:59 | 328 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV19asf6QECy |
 | 海南环岛海口至文昌段｜铺前、木兰湾、铜鼓岭，155公里怎么选？ | 13:33 | 406 | ai-zh | 2026-11-28 | https://www.bilibili.com/video/BV12VW36iE7z |

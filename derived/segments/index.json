@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-29T01:17:34+00:00",
+  "updated_at": "2026-12-01T06:05:13+00:00",
   "root": "subtitles",
   "videos": {
     "BILI:BV1boxD64E1Y": {
@@ -21681,6 +21681,69 @@
         "short=181",
         "short=195",
         "short=226"
+      ]
+    },
+    "BILI:BV17f1XzkEgA": {
+      "video_id": "BILI:BV17f1XzkEgA",
+      "bvid": "BV17f1XzkEgA",
+      "title": "河南攻略-安阳、平顶山。好多奇怪的小景区。",
+      "uploader": "开元心旅行",
+      "collection": "国内景区点评",
+      "duration_s": 770.578,
+      "input": "subtitles/开元心旅行/国内景区点评/河南攻略-安阳、平顶山。好多奇怪的小景区。/河南攻略-安阳、平顶山。好多奇怪的小景区。.jsonl",
+      "output": "derived/segments/开元心旅行/国内景区点评/河南攻略-安阳、平顶山。好多奇怪的小景区。/segments.json",
+      "model": "deepseek-v4.1-flash",
+      "section_count": 13,
+      "passage_count": 13,
+      "source_hash": "72dd97680fc6113fd7913b322bd4cbe2d797de084ff16ba91cfcc651a3e89e9a",
+      "segmented_at": "2026-12-01T06:04:24+00:00",
+      "llm_usage": {
+        "calls": 14,
+        "prompt_tokens": 10876,
+        "completion_tokens": 4047,
+        "total_tokens": 14923,
+        "cost": 0.0081192
+      },
+      "status": "ok",
+      "warnings": [
+        "digits-diff raw=[] clean=['5']",
+        "fallback-raw",
+        "long=549",
+        "section-short=184",
+        "section-short=90",
+        "short=174",
+        "short=278",
+        "short=279",
+        "short=86"
+      ]
+    },
+    "BILI:BV1gj1WzUEyv": {
+      "video_id": "BILI:BV1gj1WzUEyv",
+      "bvid": "BV1gj1WzUEyv",
+      "title": "三亚自驾攻略｜第一次来三亚一天怎么玩｜太阳湾路、凤凰岭、鹿回头、南山、天涯海角怎么选｜海南环岛自驾第5天",
+      "uploader": "自驾攻略",
+      "collection": "海南环岛2026攻略",
+      "duration_s": 596.845,
+      "input": "subtitles/自驾攻略/海南环岛2026攻略/三亚自驾攻略｜第一次来三亚一天怎么玩｜太阳湾路、凤凰岭、鹿回头、南山、天涯海角怎么选｜海南环岛自驾第5天/三亚自驾攻略｜第一次来三亚一天怎么玩｜太阳湾路、凤凰岭、鹿回头、南山、天涯海角怎么选｜海南环岛自驾第5天.jsonl",
+      "output": "derived/segments/自驾攻略/海南环岛2026攻略/三亚自驾攻略｜第一次来三亚一天怎么玩｜太阳湾路、凤凰岭、鹿回头、南山、天涯海角怎么选｜海南环岛自驾第5天/segments.json",
+      "model": "deepseek-v4.1-flash",
+      "section_count": 7,
+      "passage_count": 7,
+      "source_hash": "a9aeaf36e14db7ed53c9c9c19bee4905908ab3afc0f096a0ea73e55852b7b56c",
+      "segmented_at": "2026-12-01T06:05:13+00:00",
+      "llm_usage": {
+        "calls": 8,
+        "prompt_tokens": 12030,
+        "completion_tokens": 2820,
+        "total_tokens": 14850,
+        "cost": 0.006993
+      },
+      "status": "ok",
+      "warnings": [
+        "long=519",
+        "long=534",
+        "long=557",
+        "short=288"
       ]
     }
   },

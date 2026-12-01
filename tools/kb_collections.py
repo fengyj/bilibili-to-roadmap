@@ -136,6 +136,21 @@ def too_old(upload_date: str, years: float = MAX_AGE_YEARS) -> bool:
     return (date.today() - d).days > years * 365.25
 
 
+def local_bvids(key: str, c: dict) -> set[str]:
+    """本地已处理的 BV：以磁盘 metadata.json 为准，再并上索引里的 bvid_list（索引可能滞后）。"""
+    s = {b for b in (c.get("bvid_list") or []) if b}
+    d = collection_dir(key)
+    if d.exists():
+        for p in d.glob("*/metadata.json"):
+            try:
+                b = json.loads(p.read_text(encoding="utf-8")).get("bvid") or ""
+            except Exception:  # noqa: BLE001
+                continue
+            if b:
+                s.add(b)
+    return s
+
+
 def cmd_check(args) -> int:
     idx = load_index()
     cols = idx.get("collections") or {}
@@ -160,7 +175,7 @@ def cmd_check(args) -> int:
                 log(f"{key}：✗ 枚举失败 {type(exc).__name__}: {exc}")
                 time.sleep(3)
                 continue
-            local = set(c.get("bvid_list") or [])
+            local = local_bvids(key, c)
             new = [e for e in remote if e["id"] not in local]
             gone = len(local - {e["id"] for e in remote})
             extra = ""
