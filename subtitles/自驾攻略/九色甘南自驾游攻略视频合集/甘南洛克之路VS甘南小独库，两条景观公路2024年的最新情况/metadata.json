@@ -1,0 +1,51 @@
+{
+  "bvid": "BV1gitWeyEHA",
+  "url": "https://www.bilibili.com/video/BV1gitWeyEHA",
+  "title": "甘南洛克之路VS甘南小独库，两条景观公路2024年的最新情况",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "九色甘南自驾游攻略视频合集",
+  "part": null,
+  "duration_s": 222.864,
+  "upload_date": "20240919",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-12-02T18:52:27+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 86,
+  "files": [
+    "metadata.json",
+    "snap/0001_000055.jpg",
+    "snap/0002_000105.jpg",
+    "snap/shots.jsonl",
+    "snap/shots.md",
+    "甘南洛克之路VS甘南小独库，两条景观公路2024年的最新情况.jsonl",
+    "甘南洛克之路VS甘南小独库，两条景观公路2024年的最新情况.srt"
+  ],
+  "shots": 2,
+  "shot_step_s": 5.0,
+  "shot_height": 1080,
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  }
+}

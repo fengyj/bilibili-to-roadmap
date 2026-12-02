@@ -1,0 +1,53 @@
+{
+  "bvid": "BV1zzDZYFEUj",
+  "url": "https://www.bilibili.com/video/BV1zzDZYFEUj",
+  "title": "天气已经转凉，现在适合去温暖的地方自驾，趁着酒店没涨价去海南",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "新版海南环岛自驾游攻略",
+  "part": null,
+  "duration_s": 262.338,
+  "upload_date": "20241108",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-12-02T18:47:48+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 129,
+  "files": [
+    "_audit/num_norm.jsonl",
+    "metadata.json",
+    "snap/0001_000070.jpg",
+    "snap/0002_000090.jpg",
+    "snap/0003_000240.jpg",
+    "snap/shots.jsonl",
+    "snap/shots.md",
+    "天气已经转凉，现在适合去温暖的地方自驾，趁着酒店没涨价去海南.jsonl",
+    "天气已经转凉，现在适合去温暖的地方自驾，趁着酒店没涨价去海南.srt"
+  ],
+  "shots": 3,
+  "shot_step_s": 5.0,
+  "shot_height": 1080,
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  }
+}

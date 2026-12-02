@@ -1,0 +1,58 @@
+{
+  "bvid": "BV1ym421377h",
+  "url": "https://www.bilibili.com/video/BV1ym421377h",
+  "title": "稻城亚丁和泸沽湖，其实有三段公路连接，知名泸亚三线如何导航？",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "西藏自驾游攻略川进青出住低海拔玩法",
+  "part": null,
+  "duration_s": 294.196,
+  "upload_date": "20240620",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-12-02T16:54:15+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 159,
+  "files": [
+    "metadata.json",
+    "snap/0001_000060.jpg",
+    "snap/0002_000115.jpg",
+    "snap/0004_000130.jpg",
+    "snap/0005_000170.jpg",
+    "snap/0006_000175.jpg",
+    "snap/0007_000235.jpg",
+    "snap/0008_000245.jpg",
+    "snap/0009_000255.jpg",
+    "snap/0010_000260.jpg",
+    "snap/shots.jsonl",
+    "snap/shots.md",
+    "稻城亚丁和泸沽湖，其实有三段公路连接，知名泸亚三线如何导航？.jsonl",
+    "稻城亚丁和泸沽湖，其实有三段公路连接，知名泸亚三线如何导航？.srt"
+  ],
+  "shots": 9,
+  "shot_step_s": 5.0,
+  "shot_height": 1080,
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  }
+}

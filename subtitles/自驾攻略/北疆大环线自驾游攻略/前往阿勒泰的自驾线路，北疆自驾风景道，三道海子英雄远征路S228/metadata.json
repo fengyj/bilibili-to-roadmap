@@ -1,0 +1,64 @@
+{
+  "bvid": "BV1L7421R7cB",
+  "url": "https://www.bilibili.com/video/BV1L7421R7cB",
+  "title": "前往阿勒泰的自驾线路，北疆自驾风景道，三道海子英雄远征路S228",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "北疆大环线自驾游攻略",
+  "part": null,
+  "duration_s": 318.763,
+  "upload_date": "20240606",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-12-02T18:57:16+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 157,
+  "files": [
+    "_audit/num_norm.jsonl",
+    "metadata.json",
+    "snap/0001_000010.jpg",
+    "snap/0002_000015.jpg",
+    "snap/0003_000020.jpg",
+    "snap/0004_000025.jpg",
+    "snap/0005_000035.jpg",
+    "snap/0006_000050.jpg",
+    "snap/0007_000070.jpg",
+    "snap/0008_000150.jpg",
+    "snap/0009_000170.jpg",
+    "snap/0010_000210.jpg",
+    "snap/0011_000215.jpg",
+    "snap/0012_000230.jpg",
+    "snap/0013_000235.jpg",
+    "snap/0014_000290.jpg",
+    "snap/shots.jsonl",
+    "snap/shots.md",
+    "前往阿勒泰的自驾线路，北疆自驾风景道，三道海子英雄远征路S228.jsonl",
+    "前往阿勒泰的自驾线路，北疆自驾风景道，三道海子英雄远征路S228.srt"
+  ],
+  "shots": 14,
+  "shot_step_s": 5.0,
+  "shot_height": 1080,
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  }
+}

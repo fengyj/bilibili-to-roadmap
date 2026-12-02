@@ -1,0 +1,60 @@
+{
+  "bvid": "BV1eg4y1Z7Cr",
+  "url": "https://www.bilibili.com/video/BV1eg4y1Z7Cr",
+  "title": "58公里的临高段海南环岛旅游公路，目前除文澜江大桥外可全线通行",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "2024海南岛环岛旅行自驾游攻略",
+  "part": null,
+  "duration_s": 203.638,
+  "upload_date": "20231211",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-12-02T19:08:49+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 100,
+  "files": [
+    "58公里的临高段海南环岛旅游公路，目前除文澜江大桥外可全线通行.jsonl",
+    "58公里的临高段海南环岛旅游公路，目前除文澜江大桥外可全线通行.srt",
+    "metadata.json",
+    "snap/0001_000010.jpg",
+    "snap/0002_000025.jpg",
+    "snap/0003_000055.jpg",
+    "snap/0004_000070.jpg",
+    "snap/0005_000085.jpg",
+    "snap/0006_000110.jpg",
+    "snap/0007_000145.jpg",
+    "snap/0008_000150.jpg",
+    "snap/0009_000160.jpg",
+    "snap/0010_000165.jpg",
+    "snap/0011_000170.jpg",
+    "snap/shots.jsonl",
+    "snap/shots.md"
+  ],
+  "shots": 11,
+  "shot_step_s": 5.0,
+  "shot_height": 1080,
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  }
+}

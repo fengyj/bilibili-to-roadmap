@@ -1,0 +1,60 @@
+{
+  "bvid": "BV1yYzGYjEb7",
+  "url": "https://www.bilibili.com/video/BV1yYzGYjEb7",
+  "title": "福建，闽北小环线，不走回头路的最美山海公路，9天自驾攻略",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "自驾、踩线、探索线活动回顾",
+  "part": null,
+  "duration_s": 452.602,
+  "upload_date": "20241126",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-12-02T17:15:08+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 226,
+  "files": [
+    "metadata.json",
+    "snap/0001_000025.jpg",
+    "snap/0002_000055.jpg",
+    "snap/0003_000085.jpg",
+    "snap/0004_000190.jpg",
+    "snap/0005_000250.jpg",
+    "snap/0006_000265.jpg",
+    "snap/0007_000355.jpg",
+    "snap/0008_000370.jpg",
+    "snap/0009_000390.jpg",
+    "snap/0010_000400.jpg",
+    "snap/0011_000415.jpg",
+    "snap/shots.jsonl",
+    "snap/shots.md",
+    "福建，闽北小环线，不走回头路的最美山海公路，9天自驾攻略.jsonl",
+    "福建，闽北小环线，不走回头路的最美山海公路，9天自驾攻略.srt"
+  ],
+  "shots": 11,
+  "shot_step_s": 5.0,
+  "shot_height": 1080,
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  }
+}

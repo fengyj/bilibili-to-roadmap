@@ -1,0 +1,54 @@
+{
+  "bvid": "BV11w4m1d7vE",
+  "url": "https://www.bilibili.com/video/BV11w4m1d7vE",
+  "title": "去新疆自驾，一定不要错过的三条最美天山观景公路",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "北疆大环线自驾游攻略",
+  "part": null,
+  "duration_s": 200.062,
+  "upload_date": "20240313",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-12-02T18:54:15+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 93,
+  "files": [
+    "metadata.json",
+    "snap/0001_000115.jpg",
+    "snap/0002_000145.jpg",
+    "snap/0003_000150.jpg",
+    "snap/0004_000175.jpg",
+    "snap/0005_000180.jpg",
+    "snap/shots.jsonl",
+    "snap/shots.md",
+    "去新疆自驾，一定不要错过的三条最美天山观景公路.jsonl",
+    "去新疆自驾，一定不要错过的三条最美天山观景公路.srt"
+  ],
+  "shots": 5,
+  "shot_step_s": 5.0,
+  "shot_height": 1080,
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  }
+}

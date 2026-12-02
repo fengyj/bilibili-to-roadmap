@@ -1,0 +1,52 @@
+{
+  "bvid": "BV1SKGXzGEEn",
+  "url": "https://www.bilibili.com/video/BV1SKGXzGEEn",
+  "title": "白沙湖机位骗局？免费vs收费vs网红机位全拆解！硬核导航攻略",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "南疆大环线自驾游攻略",
+  "part": null,
+  "duration_s": 315.512,
+  "upload_date": "20250430",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-12-02T18:05:33+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 142,
+  "files": [
+    "metadata.json",
+    "snap/0001_000145.jpg",
+    "snap/0002_000150.jpg",
+    "snap/0003_000250.jpg",
+    "snap/shots.jsonl",
+    "snap/shots.md",
+    "白沙湖机位骗局？免费vs收费vs网红机位全拆解！硬核导航攻略.jsonl",
+    "白沙湖机位骗局？免费vs收费vs网红机位全拆解！硬核导航攻略.srt"
+  ],
+  "shots": 3,
+  "shot_step_s": 5.0,
+  "shot_height": 1080,
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  }
+}

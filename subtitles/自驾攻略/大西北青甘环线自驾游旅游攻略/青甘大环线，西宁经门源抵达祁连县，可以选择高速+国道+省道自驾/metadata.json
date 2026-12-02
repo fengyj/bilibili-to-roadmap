@@ -1,0 +1,54 @@
+{
+  "bvid": "BV1yM4m1C7Qw",
+  "url": "https://www.bilibili.com/video/BV1yM4m1C7Qw",
+  "title": "青甘大环线，西宁经门源抵达祁连县，可以选择高速+国道+省道自驾",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "大西北青甘环线自驾游旅游攻略",
+  "part": null,
+  "duration_s": 181.3,
+  "upload_date": "20240513",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-12-02T18:14:31+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 95,
+  "files": [
+    "_audit/num_norm.jsonl",
+    "metadata.json",
+    "snap/0001_000010.jpg",
+    "snap/0002_000040.jpg",
+    "snap/0003_000070.jpg",
+    "snap/0004_000175.jpg",
+    "snap/shots.jsonl",
+    "snap/shots.md",
+    "青甘大环线，西宁经门源抵达祁连县，可以选择高速+国道+省道自驾.jsonl",
+    "青甘大环线，西宁经门源抵达祁连县，可以选择高速+国道+省道自驾.srt"
+  ],
+  "shots": 4,
+  "shot_step_s": 5.0,
+  "shot_height": 1080,
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  }
+}

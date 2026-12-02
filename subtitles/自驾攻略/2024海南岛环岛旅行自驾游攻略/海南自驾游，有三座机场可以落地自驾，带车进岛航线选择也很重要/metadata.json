@@ -1,0 +1,63 @@
+{
+  "bvid": "BV14Q4y1E7xc",
+  "url": "https://www.bilibili.com/video/BV14Q4y1E7xc",
+  "title": "海南自驾游，有三座机场可以落地自驾，带车进岛航线选择也很重要",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "2024海南岛环岛旅行自驾游攻略",
+  "part": null,
+  "duration_s": 200.712,
+  "upload_date": "20231227",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-12-02T19:17:26+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 89,
+  "files": [
+    "metadata.json",
+    "snap/0001_000010.jpg",
+    "snap/0002_000025.jpg",
+    "snap/0003_000035.jpg",
+    "snap/0004_000050.jpg",
+    "snap/0005_000055.jpg",
+    "snap/0006_000065.jpg",
+    "snap/0007_000070.jpg",
+    "snap/0008_000075.jpg",
+    "snap/0009_000080.jpg",
+    "snap/0010_000085.jpg",
+    "snap/0011_000130.jpg",
+    "snap/0012_000160.jpg",
+    "snap/0013_000165.jpg",
+    "snap/0014_000175.jpg",
+    "snap/shots.jsonl",
+    "snap/shots.md",
+    "海南自驾游，有三座机场可以落地自驾，带车进岛航线选择也很重要.jsonl",
+    "海南自驾游，有三座机场可以落地自驾，带车进岛航线选择也很重要.srt"
+  ],
+  "shots": 14,
+  "shot_step_s": 5.0,
+  "shot_height": 1080,
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  }
+}

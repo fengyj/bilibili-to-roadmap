@@ -1,8 +1,44 @@
 {
   "version": 1,
-  "updated_at": "2026-12-01T06:02:42+00:00",
-  "video_count": 590,
+  "updated_at": "2026-12-02T19:32:08+00:00",
+  "video_count": 727,
   "videos": {
+    "BV11282zaELi": {
+      "bvid": "BV11282zaELi",
+      "url": "https://www.bilibili.com/video/BV11282zaELi",
+      "title": "青甘大环线自驾游，一年比一年火爆，五点情况分析下背后的原因",
+      "uploader": "自驾攻略",
+      "collection": "青甘大环线2025最新攻略",
+      "duration_s": 257.802,
+      "subtitle_source": "ai-zh",
+      "segments": 121,
+      "ocr_frames": null,
+      "path": "自驾攻略/青甘大环线2025最新攻略/青甘大环线自驾游，一年比一年火爆，五点情况分析下背后的原因",
+      "processed_at": "2026-12-02T17:53:47+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV11H4y1F7xi": {
       "bvid": "BV11H4y1F7xi",
       "url": "https://www.bilibili.com/video/BV11H4y1F7xi",
@@ -183,6 +219,42 @@
         }
       }
     },
+    "BV11hy3Y4EnA": {
+      "bvid": "BV11hy3Y4EnA",
+      "url": "https://www.bilibili.com/video/BV11hy3Y4EnA",
+      "title": "青甘大环线上的祁连县，新开发的天境山伦布夏果，到底好不好玩？",
+      "uploader": "自驾攻略",
+      "collection": "大西北青甘环线自驾游旅游攻略",
+      "duration_s": 254.536,
+      "subtitle_source": "ai-zh",
+      "segments": 115,
+      "ocr_frames": null,
+      "path": "自驾攻略/大西北青甘环线自驾游旅游攻略/青甘大环线上的祁连县，新开发的天境山伦布夏果，到底好不好玩？",
+      "processed_at": "2026-12-02T18:39:18+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV11oKPzHEs7": {
       "bvid": "BV11oKPzHEs7",
       "url": "https://www.bilibili.com/video/BV11oKPzHEs7",
@@ -231,6 +303,42 @@
       "ocr_frames": null,
       "path": "自驾攻略/福建山海玩法自驾游攻略/十一自驾，浙江+福建8天山路+海景，避开人群，拒绝审美疲劳",
       "processed_at": "2026-11-28T05:24:41+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
+    "BV11w4m1d7vE": {
+      "bvid": "BV11w4m1d7vE",
+      "url": "https://www.bilibili.com/video/BV11w4m1d7vE",
+      "title": "去新疆自驾，一定不要错过的三条最美天山观景公路",
+      "uploader": "自驾攻略",
+      "collection": "北疆大环线自驾游攻略",
+      "duration_s": 200.062,
+      "subtitle_source": "ai-zh",
+      "segments": 93,
+      "ocr_frames": null,
+      "path": "自驾攻略/北疆大环线自驾游攻略/去新疆自驾，一定不要错过的三条最美天山观景公路",
+      "processed_at": "2026-12-02T18:55:03+00:00",
       "llm_usage": {
         "hotwords": {
           "calls": 0,
@@ -399,6 +507,42 @@
         }
       }
     },
+    "BV12QAzeHELe": {
+      "bvid": "BV12QAzeHELe",
+      "url": "https://www.bilibili.com/video/BV12QAzeHELe",
+      "title": "福建，闽南部小环线，串联海景公路、土楼、游神，8天自驾攻略",
+      "uploader": "自驾攻略",
+      "collection": "自驾、踩线、探索线活动回顾",
+      "duration_s": 352.855,
+      "subtitle_source": "ai-zh",
+      "segments": 166,
+      "ocr_frames": null,
+      "path": "自驾攻略/自驾、踩线、探索线活动回顾/福建，闽南部小环线，串联海景公路、土楼、游神，8天自驾攻略",
+      "processed_at": "2026-12-02T17:17:00+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV12VW36iE7z": {
       "bvid": "BV12VW36iE7z",
       "url": "https://www.bilibili.com/video/BV12VW36iE7z",
@@ -543,6 +687,42 @@
         }
       }
     },
+    "BV12xSJYhEGr": {
+      "bvid": "BV12xSJYhEGr",
+      "url": "https://www.bilibili.com/video/BV12xSJYhEGr",
+      "title": "秦岭最美自驾公路，沿途跨越南北，太洋公路自驾游攻略",
+      "uploader": "自驾攻略",
+      "collection": "秦岭赏秋自驾游攻略",
+      "duration_s": 215.015,
+      "subtitle_source": "ai-zh",
+      "segments": 111,
+      "ocr_frames": null,
+      "path": "自驾攻略/秦岭赏秋自驾游攻略/秦岭最美自驾公路，沿途跨越南北，太洋公路自驾游攻略",
+      "processed_at": "2026-12-02T18:44:45+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV12xpteuErS": {
       "bvid": "BV12xpteuErS",
       "url": "https://www.bilibili.com/video/BV12xpteuErS",
@@ -579,6 +759,42 @@
         }
       }
     },
+    "BV12zuqz9Ezk": {
+      "bvid": "BV12zuqz9Ezk",
+      "url": "https://www.bilibili.com/video/BV12zuqz9Ezk",
+      "title": "自驾青甘大环线小众旅游公路，天默公路+盘大公路自驾游攻略",
+      "uploader": "自驾攻略",
+      "collection": "青甘大环线2025最新攻略",
+      "duration_s": 309.768,
+      "subtitle_source": "ai-zh",
+      "segments": 141,
+      "ocr_frames": null,
+      "path": "自驾攻略/青甘大环线2025最新攻略/自驾青甘大环线小众旅游公路，天默公路+盘大公路自驾游攻略",
+      "processed_at": "2026-12-02T17:45:30+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV138yUBAEhw": {
       "bvid": "BV138yUBAEhw",
       "url": "https://www.bilibili.com/video/BV138yUBAEhw",
@@ -591,6 +807,42 @@
       "ocr_frames": null,
       "path": "自驾攻略/鄂西大环线/自驾去宜昌，想免费看三峡大坝全景？盘点不花钱的8处观景台攻略",
       "processed_at": "2026-11-28T10:01:37+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
+    "BV13C4y1v7cw": {
+      "bvid": "BV13C4y1v7cw",
+      "url": "https://www.bilibili.com/video/BV13C4y1v7cw",
+      "title": "2024年在海南岛自驾游，如何选择性价比高的酒店，这期视频告诉你",
+      "uploader": "自驾攻略",
+      "collection": "2024海南岛环岛旅行自驾游攻略",
+      "duration_s": 278.777,
+      "subtitle_source": "ai-zh",
+      "segments": 130,
+      "ocr_frames": null,
+      "path": "自驾攻略/2024海南岛环岛旅行自驾游攻略/2024年在海南岛自驾游，如何选择性价比高的酒店，这期视频告诉你",
+      "processed_at": "2026-12-02T19:30:39+00:00",
       "llm_usage": {
         "hotwords": {
           "calls": 0,
@@ -939,6 +1191,42 @@
         }
       }
     },
+    "BV13ngNz6ENH": {
+      "bvid": "BV13ngNz6ENH",
+      "url": "https://www.bilibili.com/video/BV13ngNz6ENH",
+      "title": "青甘大环线自驾游，还在到处捡攻略？成熟的攻略+线路图+便捷导航",
+      "uploader": "自驾攻略",
+      "collection": "青甘大环线2025最新攻略",
+      "duration_s": 430.234,
+      "subtitle_source": "ai-zh",
+      "segments": 201,
+      "ocr_frames": null,
+      "path": "自驾攻略/青甘大环线2025最新攻略/青甘大环线自驾游，还在到处捡攻略？成熟的攻略+线路图+便捷导航",
+      "processed_at": "2026-12-02T17:47:53+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV13qnC68EGt": {
       "bvid": "BV13qnC68EGt",
       "url": "https://www.bilibili.com/video/BV13qnC68EGt",
@@ -1023,6 +1311,42 @@
       "ocr_frames": null,
       "path": "自驾攻略/海南环岛2026攻略/海南环岛自驾第3天｜博鳌→陵水香水湾｜正门岭、大花角到日月湾，哪些点停哪些路过",
       "processed_at": "2026-11-28T12:19:18+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
+    "BV13yq3BkEVg": {
+      "bvid": "BV13yq3BkEVg",
+      "url": "https://www.bilibili.com/video/BV13yq3BkEVg",
+      "title": "安徽大别山马丁公路、安徽青藏线天妙公路，4天3晚自驾玩法",
+      "uploader": "自驾攻略",
+      "collection": "自驾、踩线、探索线活动回顾",
+      "duration_s": 327.1,
+      "subtitle_source": "ai-zh",
+      "segments": 161,
+      "ocr_frames": null,
+      "path": "自驾攻略/自驾、踩线、探索线活动回顾/安徽大别山马丁公路、安徽青藏线天妙公路，4天3晚自驾玩法",
+      "processed_at": "2026-12-02T17:24:03+00:00",
       "llm_usage": {
         "hotwords": {
           "calls": 0,
@@ -1155,6 +1479,42 @@
         }
       }
     },
+    "BV143muBXEmU": {
+      "bvid": "BV143muBXEmU",
+      "url": "https://www.bilibili.com/video/BV143muBXEmU",
+      "title": "广德周末2天自驾，三省交界小众路线，广德不是只有三件套！",
+      "uploader": "自驾攻略",
+      "collection": "自驾、踩线、探索线活动回顾",
+      "duration_s": 341.379,
+      "subtitle_source": "ai-zh",
+      "segments": 176,
+      "ocr_frames": null,
+      "path": "自驾攻略/自驾、踩线、探索线活动回顾/广德周末2天自驾，三省交界小众路线，广德不是只有三件套！",
+      "processed_at": "2026-12-02T17:23:09+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV149jmzzEfQ": {
       "bvid": "BV149jmzzEfQ",
       "url": "https://www.bilibili.com/video/BV149jmzzEfQ",
@@ -1227,6 +1587,42 @@
         }
       }
     },
+    "BV14Q4y1E7xc": {
+      "bvid": "BV14Q4y1E7xc",
+      "url": "https://www.bilibili.com/video/BV14Q4y1E7xc",
+      "title": "海南自驾游，有三座机场可以落地自驾，带车进岛航线选择也很重要",
+      "uploader": "自驾攻略",
+      "collection": "2024海南岛环岛旅行自驾游攻略",
+      "duration_s": 200.712,
+      "subtitle_source": "ai-zh",
+      "segments": 89,
+      "ocr_frames": null,
+      "path": "自驾攻略/2024海南岛环岛旅行自驾游攻略/海南自驾游，有三座机场可以落地自驾，带车进岛航线选择也很重要",
+      "processed_at": "2026-12-02T19:20:06+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV14XKo6REDZ": {
       "bvid": "BV14XKo6REDZ",
       "url": "https://www.bilibili.com/video/BV14XKo6REDZ",
@@ -1239,6 +1635,42 @@
       "ocr_frames": null,
       "path": "自驾攻略/蒙东大环线2026攻略/蒙东大环线自驾保姆级路书，多种玩法可选择，新手也能轻松出发",
       "processed_at": "2026-11-28T10:14:48+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
+    "BV14aKqzmE5X": {
+      "bvid": "BV14aKqzmE5X",
+      "url": "https://www.bilibili.com/video/BV14aKqzmE5X",
+      "title": "青甘大环线最详细实在的路书攻略，第一天西宁-祁连，300公里",
+      "uploader": "自驾攻略",
+      "collection": "青甘大环线2025最新攻略",
+      "duration_s": 285.814,
+      "subtitle_source": "ai-zh",
+      "segments": 142,
+      "ocr_frames": null,
+      "path": "自驾攻略/青甘大环线2025最新攻略/青甘大环线最详细实在的路书攻略，第一天西宁-祁连，300公里",
+      "processed_at": "2026-12-02T17:37:25+00:00",
       "llm_usage": {
         "hotwords": {
           "calls": 0,
@@ -1440,6 +1872,42 @@
           "completion_tokens": 1590,
           "total_tokens": 5951,
           "cost": 0.00132079
+        }
+      }
+    },
+    "BV154igBGEXe": {
+      "bvid": "BV154igBGEXe",
+      "url": "https://www.bilibili.com/video/BV154igBGEXe",
+      "title": "2025年自驾攻略公路旅行，我们带大家都去了哪里",
+      "uploader": "自驾攻略",
+      "collection": "自驾、踩线、探索线活动回顾",
+      "duration_s": 429.174,
+      "subtitle_source": "ai-zh",
+      "segments": 205,
+      "ocr_frames": null,
+      "path": "自驾攻略/自驾、踩线、探索线活动回顾/2025年自驾攻略公路旅行，我们带大家都去了哪里",
+      "processed_at": "2026-12-02T17:18:54+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
         }
       }
     },
@@ -1731,6 +2199,42 @@
         }
       }
     },
+    "BV15f421X7ti": {
+      "bvid": "BV15f421X7ti",
+      "url": "https://www.bilibili.com/video/BV15f421X7ti",
+      "title": "祁连山腹地中的这条景观公路，自驾沿途风光无限，含轻度越野线路",
+      "uploader": "自驾攻略",
+      "collection": "大西北青甘环线自驾游旅游攻略",
+      "duration_s": 405.605,
+      "subtitle_source": "ai-zh",
+      "segments": 220,
+      "ocr_frames": null,
+      "path": "自驾攻略/大西北青甘环线自驾游旅游攻略/祁连山腹地中的这条景观公路，自驾沿途风光无限，含轻度越野线路",
+      "processed_at": "2026-12-02T18:17:39+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV15jkdYZEWt": {
       "bvid": "BV15jkdYZEWt",
       "url": "https://www.bilibili.com/video/BV15jkdYZEWt",
@@ -1983,6 +2487,78 @@
         }
       }
     },
+    "BV15w411t78r": {
+      "bvid": "BV15w411t78r",
+      "url": "https://www.bilibili.com/video/BV15w411t78r",
+      "title": "海南环岛旅游公路-澄迈段，已经全线开通，选择前半部分自驾就好",
+      "uploader": "自驾攻略",
+      "collection": "2024海南岛环岛旅行自驾游攻略",
+      "duration_s": 278.034,
+      "subtitle_source": "ai-zh",
+      "segments": 132,
+      "ocr_frames": null,
+      "path": "自驾攻略/2024海南岛环岛旅行自驾游攻略/海南环岛旅游公路-澄迈段，已经全线开通，选择前半部分自驾就好",
+      "processed_at": "2026-12-02T19:11:41+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
+    "BV161421b71X": {
+      "bvid": "BV161421b71X",
+      "url": "https://www.bilibili.com/video/BV161421b71X",
+      "title": "前往中国最孤独的城市，茫崖自驾游玩，看翡翠湖和恶魔之眼的攻略",
+      "uploader": "自驾攻略",
+      "collection": "大西北青甘环线自驾游旅游攻略",
+      "duration_s": 228.205,
+      "subtitle_source": "ai-zh",
+      "segments": 103,
+      "ocr_frames": null,
+      "path": "自驾攻略/大西北青甘环线自驾游旅游攻略/前往中国最孤独的城市，茫崖自驾游玩，看翡翠湖和恶魔之眼的攻略",
+      "processed_at": "2026-12-02T18:31:06+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1614y137Eb": {
       "bvid": "BV1614y137Eb",
       "url": "https://www.bilibili.com/video/BV1614y137Eb",
@@ -2016,6 +2592,42 @@
           "completion_tokens": 835,
           "total_tokens": 4390,
           "cost": 0.0017043
+        }
+      }
+    },
+    "BV1621kYzEVb": {
+      "bvid": "BV1621kYzEVb",
+      "url": "https://www.bilibili.com/video/BV1621kYzEVb",
+      "title": "秦岭，赏秋天花板之一，最惊艳的色彩即将绽放，自驾穿越华夏文明的龙脉",
+      "uploader": "自驾攻略",
+      "collection": "秦岭赏秋自驾游攻略",
+      "duration_s": 77.972,
+      "subtitle_source": "ai-zh",
+      "segments": 39,
+      "ocr_frames": null,
+      "path": "自驾攻略/秦岭赏秋自驾游攻略/秦岭，赏秋天花板之一，最惊艳的色彩即将绽放，自驾穿越华夏文明的龙脉",
+      "processed_at": "2026-12-02T18:42:20+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
         }
       }
     },
@@ -2067,6 +2679,42 @@
       "ocr_frames": null,
       "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/马丁公路避堵环线攻略，安徽皖西大别山，被低估的五一经典自驾线路",
       "processed_at": "2026-11-28T14:40:19+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
+    "BV16UgnziEth": {
+      "bvid": "BV16UgnziEth",
+      "url": "https://www.bilibili.com/video/BV16UgnziEth",
+      "title": "川西大环线第一天：中国熊猫大道，175 公里藏尽川西秘境！",
+      "uploader": "自驾攻略",
+      "collection": "2025川西自驾攻略合集",
+      "duration_s": 511.527,
+      "subtitle_source": "ai-zh",
+      "segments": 254,
+      "ocr_frames": null,
+      "path": "自驾攻略/2025川西自驾攻略合集/川西大环线第一天：中国熊猫大道，175 公里藏尽川西秘境！",
+      "processed_at": "2026-12-02T16:22:27+00:00",
       "llm_usage": {
         "hotwords": {
           "calls": 0,
@@ -2523,6 +3171,42 @@
         }
       }
     },
+    "BV17TxxesEQa": {
+      "bvid": "BV17TxxesEQa",
+      "url": "https://www.bilibili.com/video/BV17TxxesEQa",
+      "title": "中国最心脏的地方，藏着秦岭绝美的秋，探秘秦岭最震撼的秋景！",
+      "uploader": "自驾攻略",
+      "collection": "秦岭赏秋自驾游攻略",
+      "duration_s": 163.096,
+      "subtitle_source": "ai-zh",
+      "segments": 88,
+      "ocr_frames": null,
+      "path": "自驾攻略/秦岭赏秋自驾游攻略/中国最心脏的地方，藏着秦岭绝美的秋，探秘秦岭最震撼的秋景！",
+      "processed_at": "2026-12-02T18:41:50+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV17UUPYqEoy": {
       "bvid": "BV17UUPYqEoy",
       "url": "https://www.bilibili.com/video/BV17UUPYqEoy",
@@ -2739,6 +3423,42 @@
         }
       }
     },
+    "BV18C4y1Q7ZA": {
+      "bvid": "BV18C4y1Q7ZA",
+      "url": "https://www.bilibili.com/video/BV18C4y1Q7ZA",
+      "title": "海南环岛旅游公路，已经全线通车",
+      "uploader": "自驾攻略",
+      "collection": "2024海南岛环岛旅行自驾游攻略",
+      "duration_s": 197.229,
+      "subtitle_source": "ai-zh",
+      "segments": 90,
+      "ocr_frames": null,
+      "path": "自驾攻略/2024海南岛环岛旅行自驾游攻略/海南环岛旅游公路，已经全线通车",
+      "processed_at": "2026-12-02T19:13:32+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV18CBNYYEFy": {
       "bvid": "BV18CBNYYEFy",
       "url": "https://www.bilibili.com/video/BV18CBNYYEFy",
@@ -2807,6 +3527,42 @@
           "prompt_tokens": 472,
           "completion_tokens": 270,
           "total_tokens": 742,
+          "cost": 0.0
+        }
+      }
+    },
+    "BV18H4y1u76h": {
+      "bvid": "BV18H4y1u76h",
+      "url": "https://www.bilibili.com/video/BV18H4y1u76h",
+      "title": "我的阿勒泰？前往新疆，首先都会错过的就是轿车也能走的东天山",
+      "uploader": "自驾攻略",
+      "collection": "北疆大环线自驾游攻略",
+      "duration_s": 204.428,
+      "subtitle_source": "ai-zh",
+      "segments": 89,
+      "ocr_frames": null,
+      "path": "自驾攻略/北疆大环线自驾游攻略/我的阿勒泰？前往新疆，首先都会错过的就是轿车也能走的东天山",
+      "processed_at": "2026-12-02T18:57:05+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
           "cost": 0.0
         }
       }
@@ -2955,6 +3711,78 @@
         }
       }
     },
+    "BV18dtdz8EXH": {
+      "bvid": "BV18dtdz8EXH",
+      "url": "https://www.bilibili.com/video/BV18dtdz8EXH",
+      "title": "自驾青甘大环线，暑假旺季9天，几万人用过的实用攻略",
+      "uploader": "自驾攻略",
+      "collection": "青甘大环线2025最新攻略",
+      "duration_s": 362.602,
+      "subtitle_source": "ai-zh",
+      "segments": 184,
+      "ocr_frames": null,
+      "path": "自驾攻略/青甘大环线2025最新攻略/自驾青甘大环线，暑假旺季9天，几万人用过的实用攻略",
+      "processed_at": "2026-12-02T17:55:16+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
+    "BV18igVzaEao": {
+      "bvid": "BV18igVzaEao",
+      "url": "https://www.bilibili.com/video/BV18igVzaEao",
+      "title": "川西大环线（下）： 7 条景观公路，每段都是仙境！",
+      "uploader": "自驾攻略",
+      "collection": "2025川西自驾攻略合集",
+      "duration_s": 457.099,
+      "subtitle_source": "ai-zh",
+      "segments": 219,
+      "ocr_frames": null,
+      "path": "自驾攻略/2025川西自驾攻略合集/川西大环线（下）： 7 条景观公路，每段都是仙境！",
+      "processed_at": "2026-12-02T16:20:48+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV18sTXzaEKJ": {
       "bvid": "BV18sTXzaEKJ",
       "url": "https://www.bilibili.com/video/BV18sTXzaEKJ",
@@ -3003,6 +3831,42 @@
       "ocr_frames": null,
       "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/避开热门景区，避开热门自驾线路，在浙南皖西这些线路人少不堵车",
       "processed_at": "2026-11-28T14:41:21+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
+    "BV18xmaYAEdG": {
+      "bvid": "BV18xmaYAEdG",
+      "url": "https://www.bilibili.com/video/BV18xmaYAEdG",
+      "title": "光雾山赏秋，不只有人挤人的景区，不要错过最美的川陕公路",
+      "uploader": "自驾攻略",
+      "collection": "秦岭赏秋自驾游攻略",
+      "duration_s": 294.522,
+      "subtitle_source": "ai-zh",
+      "segments": 143,
+      "ocr_frames": null,
+      "path": "自驾攻略/秦岭赏秋自驾游攻略/光雾山赏秋，不只有人挤人的景区，不要错过最美的川陕公路",
+      "processed_at": "2026-12-02T18:47:05+00:00",
       "llm_usage": {
         "hotwords": {
           "calls": 0,
@@ -3819,6 +4683,42 @@
         }
       }
     },
+    "BV1AY46zTEk5": {
+      "bvid": "BV1AY46zTEk5",
+      "url": "https://www.bilibili.com/video/BV1AY46zTEk5",
+      "title": "川西11天深度自驾，2200公里，不挑车型、不走回头路，带导航点",
+      "uploader": "自驾攻略",
+      "collection": "自驾、踩线、探索线活动回顾",
+      "duration_s": 769.533,
+      "subtitle_source": "ai-zh",
+      "segments": 362,
+      "ocr_frames": null,
+      "path": "自驾攻略/自驾、踩线、探索线活动回顾/川西11天深度自驾，2200公里，不挑车型、不走回头路，带导航点",
+      "processed_at": "2026-12-02T17:22:01+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1AoKozAENq": {
       "bvid": "BV1AoKozAENq",
       "url": "https://www.bilibili.com/video/BV1AoKozAENq",
@@ -4287,6 +5187,42 @@
         }
       }
     },
+    "BV1CCaozwEUq": {
+      "bvid": "BV1CCaozwEUq",
+      "url": "https://www.bilibili.com/video/BV1CCaozwEUq",
+      "title": "西藏自驾游第五天攻略，如美镇前往八宿县，沿途小众游玩点太多了",
+      "uploader": "自驾攻略",
+      "collection": "西藏自驾游攻略川进青出住低海拔玩法",
+      "duration_s": 450.188,
+      "subtitle_source": "ai-zh",
+      "segments": 203,
+      "ocr_frames": null,
+      "path": "自驾攻略/西藏自驾游攻略川进青出住低海拔玩法/西藏自驾游第五天攻略，如美镇前往八宿县，沿途小众游玩点太多了",
+      "processed_at": "2026-12-02T17:04:44+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1CH4y1c7Na": {
       "bvid": "BV1CH4y1c7Na",
       "url": "https://www.bilibili.com/video/BV1CH4y1c7Na",
@@ -4503,6 +5439,42 @@
         }
       }
     },
+    "BV1CtKJz4E3x": {
+      "bvid": "BV1CtKJz4E3x",
+      "url": "https://www.bilibili.com/video/BV1CtKJz4E3x",
+      "title": "青甘大环线2025年避坑指南，自驾不挑车型、不走回头路，不怕高反",
+      "uploader": "自驾攻略",
+      "collection": "青甘大环线2025最新攻略",
+      "duration_s": 405.698,
+      "subtitle_source": "ai-zh",
+      "segments": 217,
+      "ocr_frames": null,
+      "path": "自驾攻略/青甘大环线2025最新攻略/青甘大环线2025年避坑指南，自驾不挑车型、不走回头路，不怕高反",
+      "processed_at": "2026-12-02T17:35:20+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1Cy411q73v": {
       "bvid": "BV1Cy411q73v",
       "url": "https://www.bilibili.com/video/BV1Cy411q73v",
@@ -4611,6 +5583,42 @@
         }
       }
     },
+    "BV1DT421k7Bi": {
+      "bvid": "BV1DT421k7Bi",
+      "url": "https://www.bilibili.com/video/BV1DT421k7Bi",
+      "title": "自驾走完火星一号公路，进入315国道，沿途都有什么风景可以看？",
+      "uploader": "自驾攻略",
+      "collection": "大西北青甘环线自驾游旅游攻略",
+      "duration_s": 246.038,
+      "subtitle_source": "ai-zh",
+      "segments": 121,
+      "ocr_frames": null,
+      "path": "自驾攻略/大西北青甘环线自驾游旅游攻略/自驾走完火星一号公路，进入315国道，沿途都有什么风景可以看？",
+      "processed_at": "2026-12-02T18:33:59+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1DbPLzpE6a": {
       "bvid": "BV1DbPLzpE6a",
       "url": "https://www.bilibili.com/video/BV1DbPLzpE6a",
@@ -4683,6 +5691,42 @@
         }
       }
     },
+    "BV1Di421k73U": {
+      "bvid": "BV1Di421k73U",
+      "url": "https://www.bilibili.com/video/BV1Di421k73U",
+      "title": "轿车都可以全程穿越的秦岭林场公路，秦岭月太路自驾游攻略",
+      "uploader": "自驾攻略",
+      "collection": "秦岭大环线自驾游攻略",
+      "duration_s": 137.926,
+      "subtitle_source": "ai-zh",
+      "segments": 76,
+      "ocr_frames": null,
+      "path": "自驾攻略/秦岭大环线自驾游攻略/轿车都可以全程穿越的秦岭林场公路，秦岭月太路自驾游攻略",
+      "processed_at": "2026-12-02T19:06:28+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1DiBeBgEGh": {
       "bvid": "BV1DiBeBgEGh",
       "url": "https://www.bilibili.com/video/BV1DiBeBgEGh",
@@ -4695,6 +5739,78 @@
       "ocr_frames": null,
       "path": "自驾攻略/鄂西大环线/这片适合自驾的区域，有神农架、长江三峡风光、恩施天坑地缝",
       "processed_at": "2026-11-28T10:03:44+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
+    "BV1Dm421p71G": {
+      "bvid": "BV1Dm421p71G",
+      "url": "https://www.bilibili.com/video/BV1Dm421p71G",
+      "title": "成都出发，自驾游玩川藏线第一天攻略，过二郎山看泸定桥翻雅家梗",
+      "uploader": "自驾攻略",
+      "collection": "西藏自驾游攻略川进青出住低海拔玩法",
+      "duration_s": 400.636,
+      "subtitle_source": "ai-zh",
+      "segments": 199,
+      "ocr_frames": null,
+      "path": "自驾攻略/西藏自驾游攻略川进青出住低海拔玩法/成都出发，自驾游玩川藏线第一天攻略，过二郎山看泸定桥翻雅家梗",
+      "processed_at": "2026-12-02T16:51:39+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
+    "BV1Dp421S7hi": {
+      "bvid": "BV1Dp421S7hi",
+      "url": "https://www.bilibili.com/video/BV1Dp421S7hi",
+      "title": "这条公路翻越帕米尔高原，有一半在我国境内，很少有人能走完全程",
+      "uploader": "自驾攻略",
+      "collection": "南疆大环线自驾游攻略",
+      "duration_s": 382.896,
+      "subtitle_source": "ai-zh",
+      "segments": 187,
+      "ocr_frames": null,
+      "path": "自驾攻略/南疆大环线自驾游攻略/这条公路翻越帕米尔高原，有一半在我国境内，很少有人能走完全程",
+      "processed_at": "2026-12-02T18:00:06+00:00",
       "llm_usage": {
         "hotwords": {
           "calls": 0,
@@ -5079,6 +6195,42 @@
         }
       }
     },
+    "BV1EZ421e7Zb": {
+      "bvid": "BV1EZ421e7Zb",
+      "url": "https://www.bilibili.com/video/BV1EZ421e7Zb",
+      "title": "2024年川藏南线G318国道进，青藏线G109国道出，自驾游可以这样走，肯定不会高反",
+      "uploader": "自驾攻略",
+      "collection": "西藏自驾游攻略川进青出住低海拔玩法",
+      "duration_s": 465.791,
+      "subtitle_source": "ai-zh",
+      "segments": 227,
+      "ocr_frames": null,
+      "path": "自驾攻略/西藏自驾游攻略川进青出住低海拔玩法/2024年川藏南线G318国道进，青藏线G109国道出，自驾游可以这样走，肯定不会高反",
+      "processed_at": "2026-12-02T16:46:27+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1Eg4y1g73F": {
       "bvid": "BV1Eg4y1g73F",
       "url": "https://www.bilibili.com/video/BV1Eg4y1g73F",
@@ -5259,6 +6411,42 @@
         }
       }
     },
+    "BV1FN4y1v78Q": {
+      "bvid": "BV1FN4y1v78Q",
+      "url": "https://www.bilibili.com/video/BV1FN4y1v78Q",
+      "title": "自驾在海南环岛公路上，西线上也有三处，值得打卡的海景公路",
+      "uploader": "自驾攻略",
+      "collection": "2024海南岛环岛旅行自驾游攻略",
+      "duration_s": 160.449,
+      "subtitle_source": "ai-zh",
+      "segments": 77,
+      "ocr_frames": null,
+      "path": "自驾攻略/2024海南岛环岛旅行自驾游攻略/自驾在海南环岛公路上，西线上也有三处，值得打卡的海景公路",
+      "processed_at": "2026-12-02T19:28:17+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1FPuh65ELx": {
       "bvid": "BV1FPuh65ELx",
       "url": "https://www.bilibili.com/video/BV1FPuh65ELx",
@@ -5364,6 +6552,42 @@
           "completion_tokens": 1520,
           "total_tokens": 6616,
           "cost": 0.0029091
+        }
+      }
+    },
+    "BV1FwSdY9E1L": {
+      "bvid": "BV1FwSdY9E1L",
+      "url": "https://www.bilibili.com/video/BV1FwSdY9E1L",
+      "title": "南太行赏秋自驾游推荐，一天时间也可以感受红叶漫山，不走回头路",
+      "uploader": "自驾攻略",
+      "collection": "南太行挂壁公路自驾攻略",
+      "duration_s": 187.802,
+      "subtitle_source": "ai-zh",
+      "segments": 99,
+      "ocr_frames": null,
+      "path": "自驾攻略/南太行挂壁公路自驾攻略/南太行赏秋自驾游推荐，一天时间也可以感受红叶漫山，不走回头路",
+      "processed_at": "2026-12-02T18:51:45+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
         }
       }
     },
@@ -6015,6 +7239,42 @@
         }
       }
     },
+    "BV1Hx4y1s7NN": {
+      "bvid": "BV1Hx4y1s7NN",
+      "url": "https://www.bilibili.com/video/BV1Hx4y1s7NN",
+      "title": "入门级进藏路线和骨灰级进藏线路线，滇藏公路自驾游攻略总览篇",
+      "uploader": "自驾攻略",
+      "collection": "西藏自驾游攻略川进青出住低海拔玩法",
+      "duration_s": 315.93,
+      "subtitle_source": "ai-zh",
+      "segments": 164,
+      "ocr_frames": null,
+      "path": "自驾攻略/西藏自驾游攻略川进青出住低海拔玩法/入门级进藏路线和骨灰级进藏线路线，滇藏公路自驾游攻略总览篇",
+      "processed_at": "2026-12-02T16:59:34+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1J24y1g7ap": {
       "bvid": "BV1J24y1g7ap",
       "url": "https://www.bilibili.com/video/BV1J24y1g7ap",
@@ -6303,6 +7563,42 @@
         }
       }
     },
+    "BV1JSyfYSE2V": {
+      "bvid": "BV1JSyfYSE2V",
+      "url": "https://www.bilibili.com/video/BV1JSyfYSE2V",
+      "title": "秦岭，不只定义南北，其实还藏着中国最美的秋景",
+      "uploader": "自驾攻略",
+      "collection": "秦岭赏秋自驾游攻略",
+      "duration_s": 167.786,
+      "subtitle_source": "ai-zh",
+      "segments": 78,
+      "ocr_frames": null,
+      "path": "自驾攻略/秦岭赏秋自驾游攻略/秦岭，不只定义南北，其实还藏着中国最美的秋景",
+      "processed_at": "2026-12-02T18:43:11+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1JV4y1y7vX": {
       "bvid": "BV1JV4y1y7vX",
       "url": "https://www.bilibili.com/video/BV1JV4y1y7vX",
@@ -6483,6 +7779,78 @@
         }
       }
     },
+    "BV1Jw411b7rg": {
+      "bvid": "BV1Jw411b7rg",
+      "url": "https://www.bilibili.com/video/BV1Jw411b7rg",
+      "title": "海南环岛旅游公路-昌江段自驾游攻略，可以了解本土海神文化",
+      "uploader": "自驾攻略",
+      "collection": "2024海南岛环岛旅行自驾游攻略",
+      "duration_s": 280.542,
+      "subtitle_source": "ai-zh",
+      "segments": 128,
+      "ocr_frames": null,
+      "path": "自驾攻略/2024海南岛环岛旅行自驾游攻略/海南环岛旅游公路-昌江段自驾游攻略，可以了解本土海神文化",
+      "processed_at": "2026-12-02T19:08:34+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
+    "BV1K1421y7m4": {
+      "bvid": "BV1K1421y7m4",
+      "url": "https://www.bilibili.com/video/BV1K1421y7m4",
+      "title": "青甘大环线自驾游攻略，祁连县至张掖丹霞方向，有三种不同的走法",
+      "uploader": "自驾攻略",
+      "collection": "大西北青甘环线自驾游旅游攻略",
+      "duration_s": 361.441,
+      "subtitle_source": "ai-zh",
+      "segments": 183,
+      "ocr_frames": null,
+      "path": "自驾攻略/大西北青甘环线自驾游旅游攻略/青甘大环线自驾游攻略，祁连县至张掖丹霞方向，有三种不同的走法",
+      "processed_at": "2026-12-02T18:16:35+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1K4421S7Dz": {
       "bvid": "BV1K4421S7Dz",
       "url": "https://www.bilibili.com/video/BV1K4421S7Dz",
@@ -6495,6 +7863,42 @@
       "ocr_frames": null,
       "path": "自驾攻略/蒙东大环线自驾游攻略/阿尔山前往满洲里，穿越呼伦贝尔大草原，国道G331自驾游攻略",
       "processed_at": "2026-11-28T11:42:29+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
+    "BV1K4D5YJEtE": {
+      "bvid": "BV1K4D5YJEtE",
+      "url": "https://www.bilibili.com/video/BV1K4D5YJEtE",
+      "title": "别错过“中华龙脉”秦岭最佳赏秋时间，自驾穿越秦岭最美秋景",
+      "uploader": "自驾攻略",
+      "collection": "自驾、踩线、探索线活动回顾",
+      "duration_s": 464.12,
+      "subtitle_source": "ai-zh",
+      "segments": 234,
+      "ocr_frames": null,
+      "path": "自驾攻略/自驾、踩线、探索线活动回顾/别错过“中华龙脉”秦岭最佳赏秋时间，自驾穿越秦岭最美秋景",
+      "processed_at": "2026-12-02T17:14:55+00:00",
       "llm_usage": {
         "hotwords": {
           "calls": 0,
@@ -6879,6 +8283,78 @@
         }
       }
     },
+    "BV1L4jEzvEGL": {
+      "bvid": "BV1L4jEzvEGL",
+      "url": "https://www.bilibili.com/video/BV1L4jEzvEGL",
+      "title": "告别渔山岛，绝版风景永久性关闭，后会无期",
+      "uploader": "自驾攻略",
+      "collection": "自驾、踩线、探索线活动回顾",
+      "duration_s": 407.324,
+      "subtitle_source": "ai-zh",
+      "segments": 168,
+      "ocr_frames": null,
+      "path": "自驾攻略/自驾、踩线、探索线活动回顾/告别渔山岛，绝版风景永久性关闭，后会无期",
+      "processed_at": "2026-12-02T17:20:19+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
+    "BV1L7421R7cB": {
+      "bvid": "BV1L7421R7cB",
+      "url": "https://www.bilibili.com/video/BV1L7421R7cB",
+      "title": "前往阿勒泰的自驾线路，北疆自驾风景道，三道海子英雄远征路S228",
+      "uploader": "自驾攻略",
+      "collection": "北疆大环线自驾游攻略",
+      "duration_s": 318.763,
+      "subtitle_source": "ai-zh",
+      "segments": 157,
+      "ocr_frames": null,
+      "path": "自驾攻略/北疆大环线自驾游攻略/前往阿勒泰的自驾线路，北疆自驾风景道，三道海子英雄远征路S228",
+      "processed_at": "2026-12-02T18:59:48+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1L8411L7Tf": {
       "bvid": "BV1L8411L7Tf",
       "url": "https://www.bilibili.com/video/BV1L8411L7Tf",
@@ -6948,6 +8424,42 @@
           "completion_tokens": 2133,
           "total_tokens": 7186,
           "cost": 0.00183675
+        }
+      }
+    },
+    "BV1LE421A7Wh": {
+      "bvid": "BV1LE421A7Wh",
+      "url": "https://www.bilibili.com/video/BV1LE421A7Wh",
+      "title": "第二期环清凉峰踩线活动 |浙西天路、皖浙天路、牵牛岗、太子尖",
+      "uploader": "自驾攻略",
+      "collection": "自驾、踩线、探索线活动回顾",
+      "duration_s": 61.253,
+      "subtitle_source": "ai-zh",
+      "segments": 14,
+      "ocr_frames": null,
+      "path": "自驾攻略/自驾、踩线、探索线活动回顾/第二期环清凉峰踩线活动 _浙西天路、皖浙天路、牵牛岗、太子尖",
+      "processed_at": "2026-12-02T17:11:03+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
         }
       }
     },
@@ -7815,6 +9327,42 @@
         }
       }
     },
+    "BV1NT421y7j8": {
+      "bvid": "BV1NT421y7j8",
+      "url": "https://www.bilibili.com/video/BV1NT421y7j8",
+      "title": "新疆自驾游，特别是南疆自驾游一定要办理这个证件",
+      "uploader": "自驾攻略",
+      "collection": "南疆大环线自驾游攻略",
+      "duration_s": 246.502,
+      "subtitle_source": "ai-zh",
+      "segments": 115,
+      "ocr_frames": null,
+      "path": "自驾攻略/南疆大环线自驾游攻略/新疆自驾游，特别是南疆自驾游一定要办理这个证件",
+      "processed_at": "2026-12-02T17:59:03+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1NU2gBWEvX": {
       "bvid": "BV1NU2gBWEvX",
       "url": "https://www.bilibili.com/video/BV1NU2gBWEvX",
@@ -7884,6 +9432,78 @@
           "completion_tokens": 1344,
           "total_tokens": 6616,
           "cost": 0.0013938
+        }
+      }
+    },
+    "BV1NW421R75n": {
+      "bvid": "BV1NW421R75n",
+      "url": "https://www.bilibili.com/video/BV1NW421R75n",
+      "title": "青甘环线上的二尕公路穿越玩法，路况到底怎么样，什么车可以走",
+      "uploader": "自驾攻略",
+      "collection": "大西北青甘环线自驾游旅游攻略",
+      "duration_s": 371.1,
+      "subtitle_source": "ai-zh",
+      "segments": 197,
+      "ocr_frames": null,
+      "path": "自驾攻略/大西北青甘环线自驾游旅游攻略/青甘环线上的二尕公路穿越玩法，路况到底怎么样，什么车可以走",
+      "processed_at": "2026-12-02T18:38:39+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
+    "BV1Nd6JYBEKH": {
+      "bvid": "BV1Nd6JYBEKH",
+      "url": "https://www.bilibili.com/video/BV1Nd6JYBEKH",
+      "title": "2024年自驾攻略公路旅行，我们带大家都去了哪里",
+      "uploader": "自驾攻略",
+      "collection": "自驾、踩线、探索线活动回顾",
+      "duration_s": 256.626,
+      "subtitle_source": "ai-zh",
+      "segments": 134,
+      "ocr_frames": null,
+      "path": "自驾攻略/自驾、踩线、探索线活动回顾/2024年自驾攻略公路旅行，我们带大家都去了哪里",
+      "processed_at": "2026-12-02T17:09:42+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
         }
       }
     },
@@ -7959,6 +9579,42 @@
         }
       }
     },
+    "BV1NzTozBE2S": {
+      "bvid": "BV1NzTozBE2S",
+      "url": "https://www.bilibili.com/video/BV1NzTozBE2S",
+      "title": "探索你不知道的小众景美的东天山景观公路",
+      "uploader": "自驾攻略",
+      "collection": "北疆大环线2025最新攻略",
+      "duration_s": 531.411,
+      "subtitle_source": "ai-zh",
+      "segments": 264,
+      "ocr_frames": null,
+      "path": "自驾攻略/北疆大环线2025最新攻略/探索你不知道的小众景美的东天山景观公路",
+      "processed_at": "2026-12-02T16:11:12+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1NzwVerEGD": {
       "bvid": "BV1NzwVerEGD",
       "url": "https://www.bilibili.com/video/BV1NzwVerEGD",
@@ -7995,6 +9651,42 @@
         }
       }
     },
+    "BV1P3uEzcEuy": {
+      "bvid": "BV1P3uEzcEuy",
+      "url": "https://www.bilibili.com/video/BV1P3uEzcEuy",
+      "title": "一日经历四季，比西藏更易抵达的人间仙境！",
+      "uploader": "自驾攻略",
+      "collection": "2025川西自驾攻略合集",
+      "duration_s": 351.982,
+      "subtitle_source": "ai-zh",
+      "segments": 177,
+      "ocr_frames": null,
+      "path": "自驾攻略/2025川西自驾攻略合集/一日经历四季，比西藏更易抵达的人间仙境！",
+      "processed_at": "2026-12-02T16:18:22+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1P7b96aENW": {
       "bvid": "BV1P7b96aENW",
       "url": "https://www.bilibili.com/video/BV1P7b96aENW",
@@ -8028,6 +9720,42 @@
           "completion_tokens": 1211,
           "total_tokens": 5337,
           "cost": 0.0022806
+        }
+      }
+    },
+    "BV1PD421p7zS": {
+      "bvid": "BV1PD421p7zS",
+      "url": "https://www.bilibili.com/video/BV1PD421p7zS",
+      "title": "这两条挂壁公路，一条或将永久关闭，一条至少要到6月份才能通车",
+      "uploader": "自驾攻略",
+      "collection": "南太行挂壁公路自驾攻略",
+      "duration_s": 299.397,
+      "subtitle_source": "ai-zh",
+      "segments": 48,
+      "ocr_frames": null,
+      "path": "自驾攻略/南太行挂壁公路自驾攻略/这两条挂壁公路，一条或将永久关闭，一条至少要到6月份才能通车",
+      "processed_at": "2026-12-02T18:50:20+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
         }
       }
     },
@@ -8244,6 +9972,42 @@
           "completion_tokens": 926,
           "total_tokens": 9475,
           "cost": 0.0032253
+        }
+      }
+    },
+    "BV1PrgXzaEK1": {
+      "bvid": "BV1PrgXzaEK1",
+      "url": "https://www.bilibili.com/video/BV1PrgXzaEK1",
+      "title": "暑假旺季，青甘大环线逆时针自驾，第一天西宁-祁连，300公里",
+      "uploader": "自驾攻略",
+      "collection": "青甘大环线2025最新攻略",
+      "duration_s": 199.598,
+      "subtitle_source": "ai-zh",
+      "segments": 100,
+      "ocr_frames": null,
+      "path": "自驾攻略/青甘大环线2025最新攻略/暑假旺季，青甘大环线逆时针自驾，第一天西宁-祁连，300公里",
+      "processed_at": "2026-12-02T17:38:16+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
         }
       }
     },
@@ -8499,6 +10263,78 @@
         }
       }
     },
+    "BV1QYa4z4EFW": {
+      "bvid": "BV1QYa4z4EFW",
+      "url": "https://www.bilibili.com/video/BV1QYa4z4EFW",
+      "title": "川西小众自驾线路推荐，九寨沟至若尔盖，九若公路最新自驾游攻略",
+      "uploader": "自驾攻略",
+      "collection": "2025川西自驾攻略合集",
+      "duration_s": 436.604,
+      "subtitle_source": "ai-zh",
+      "segments": 201,
+      "ocr_frames": null,
+      "path": "自驾攻略/2025川西自驾攻略合集/川西小众自驾线路推荐，九寨沟至若尔盖，九若公路最新自驾游攻略",
+      "processed_at": "2026-12-02T16:26:05+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
+    "BV1QZ421M7vg": {
+      "bvid": "BV1QZ421M7vg",
+      "url": "https://www.bilibili.com/video/BV1QZ421M7vg",
+      "title": "2024去敦煌旅游攻略，多次自驾青甘环线总结，玩好敦煌得先了解它",
+      "uploader": "自驾攻略",
+      "collection": "大西北青甘环线自驾游旅游攻略",
+      "duration_s": 325.45,
+      "subtitle_source": "ai-zh",
+      "segments": 162,
+      "ocr_frames": null,
+      "path": "自驾攻略/大西北青甘环线自驾游旅游攻略/2024去敦煌旅游攻略，多次自驾青甘环线总结，玩好敦煌得先了解它",
+      "processed_at": "2026-12-02T18:20:12+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1QbyWz2EcF": {
       "bvid": "BV1QbyWz2EcF",
       "url": "https://www.bilibili.com/video/BV1QbyWz2EcF",
@@ -8643,6 +10479,78 @@
         }
       }
     },
+    "BV1Qx4y1t78Z": {
+      "bvid": "BV1Qx4y1t78Z",
+      "url": "https://www.bilibili.com/video/BV1Qx4y1t78Z",
+      "title": "青甘环线敦煌至大柴旦这里，酒店的选择攻略，能避开这些区域最好",
+      "uploader": "自驾攻略",
+      "collection": "大西北青甘环线自驾游旅游攻略",
+      "duration_s": 176.006,
+      "subtitle_source": "ai-zh",
+      "segments": 88,
+      "ocr_frames": null,
+      "path": "自驾攻略/大西北青甘环线自驾游旅游攻略/青甘环线敦煌至大柴旦这里，酒店的选择攻略，能避开这些区域最好",
+      "processed_at": "2026-12-02T18:28:13+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
+    "BV1R142147cx": {
+      "bvid": "BV1R142147cx",
+      "url": "https://www.bilibili.com/video/BV1R142147cx",
+      "title": "青甘大环线自驾游，环线一圈，到底看什么样的自然和人文景观",
+      "uploader": "自驾攻略",
+      "collection": "大西北青甘环线自驾游旅游攻略",
+      "duration_s": 278.406,
+      "subtitle_source": "ai-zh",
+      "segments": 125,
+      "ocr_frames": null,
+      "path": "自驾攻略/大西北青甘环线自驾游旅游攻略/青甘大环线自驾游，环线一圈，到底看什么样的自然和人文景观",
+      "processed_at": "2026-12-02T18:33:16+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1R3BbY6EXQ": {
       "bvid": "BV1R3BbY6EXQ",
       "url": "https://www.bilibili.com/video/BV1R3BbY6EXQ",
@@ -8676,6 +10584,42 @@
           "completion_tokens": 1281,
           "total_tokens": 6490,
           "cost": 0.0013494
+        }
+      }
+    },
+    "BV1R4421U7kV": {
+      "bvid": "BV1R4421U7kV",
+      "url": "https://www.bilibili.com/video/BV1R4421U7kV",
+      "title": "大柴旦翡翠湖交通车可以不坐，茶卡盐湖要避开堵车，来看这期攻略",
+      "uploader": "自驾攻略",
+      "collection": "大西北青甘环线自驾游旅游攻略",
+      "duration_s": 257.601,
+      "subtitle_source": "ai-zh",
+      "segments": 124,
+      "ocr_frames": null,
+      "path": "自驾攻略/大西北青甘环线自驾游旅游攻略/大柴旦翡翠湖交通车可以不坐，茶卡盐湖要避开堵车，来看这期攻略",
+      "processed_at": "2026-12-02T18:34:58+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
         }
       }
     },
@@ -8859,6 +10803,42 @@
         }
       }
     },
+    "BV1RmNiz9ExW": {
+      "bvid": "BV1RmNiz9ExW",
+      "url": "https://www.bilibili.com/video/BV1RmNiz9ExW",
+      "title": "江布拉克自驾攻略：探秘圣水之源的奇幻之旅",
+      "uploader": "自驾攻略",
+      "collection": "北疆大环线2025最新攻略",
+      "duration_s": 308.778,
+      "subtitle_source": "ai-zh",
+      "segments": 154,
+      "ocr_frames": null,
+      "path": "自驾攻略/北疆大环线2025最新攻略/江布拉克自驾攻略：探秘圣水之源的奇幻之旅",
+      "processed_at": "2026-12-02T16:13:15+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1RqHsegE5y": {
       "bvid": "BV1RqHsegE5y",
       "url": "https://www.bilibili.com/video/BV1RqHsegE5y",
@@ -8895,6 +10875,42 @@
         }
       }
     },
+    "BV1RvGuzYEZB": {
+      "bvid": "BV1RvGuzYEZB",
+      "url": "https://www.bilibili.com/video/BV1RvGuzYEZB",
+      "title": "青甘大环线，大西北极致景观的代表，现在不去绝对遗憾！",
+      "uploader": "自驾攻略",
+      "collection": "青甘大环线2025最新攻略",
+      "duration_s": 329.63,
+      "subtitle_source": "ai-zh",
+      "segments": 171,
+      "ocr_frames": null,
+      "path": "自驾攻略/青甘大环线2025最新攻略/青甘大环线，大西北极致景观的代表，现在不去绝对遗憾！",
+      "processed_at": "2026-12-02T17:43:30+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1S6t36QEYu": {
       "bvid": "BV1S6t36QEYu",
       "url": "https://www.bilibili.com/video/BV1S6t36QEYu",
@@ -8907,6 +10923,42 @@
       "ocr_frames": null,
       "path": "自驾攻略/甘南环线2026攻略/甘南第六天｜玛曲到夏河怎么走",
       "processed_at": "2026-11-28T10:48:17+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
+    "BV1S7421o7Fv": {
+      "bvid": "BV1S7421o7Fv",
+      "url": "https://www.bilibili.com/video/BV1S7421o7Fv",
+      "title": "川藏线318国道自驾游，康定至雅江段，这两个地方看看雪山就足够",
+      "uploader": "自驾攻略",
+      "collection": "西藏自驾游攻略川进青出住低海拔玩法",
+      "duration_s": 294.567,
+      "subtitle_source": "ai-zh",
+      "segments": 153,
+      "ocr_frames": null,
+      "path": "自驾攻略/西藏自驾游攻略川进青出住低海拔玩法/川藏线318国道自驾游，康定至雅江段，这两个地方看看雪山就足够",
+      "processed_at": "2026-12-02T16:52:35+00:00",
       "llm_usage": {
         "hotwords": {
           "calls": 0,
@@ -9000,6 +11052,78 @@
           "completion_tokens": 3009,
           "total_tokens": 8664,
           "cost": 0.00478264
+        }
+      }
+    },
+    "BV1SKGXzGEEn": {
+      "bvid": "BV1SKGXzGEEn",
+      "url": "https://www.bilibili.com/video/BV1SKGXzGEEn",
+      "title": "白沙湖机位骗局？免费vs收费vs网红机位全拆解！硬核导航攻略",
+      "uploader": "自驾攻略",
+      "collection": "南疆大环线自驾游攻略",
+      "duration_s": 315.512,
+      "subtitle_source": "ai-zh",
+      "segments": 142,
+      "ocr_frames": null,
+      "path": "自驾攻略/南疆大环线自驾游攻略/白沙湖机位骗局？免费vs收费vs网红机位全拆解！硬核导航攻略",
+      "processed_at": "2026-12-02T18:06:07+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
+    "BV1SM4m117kB": {
+      "bvid": "BV1SM4m117kB",
+      "url": "https://www.bilibili.com/video/BV1SM4m117kB",
+      "title": "青甘大环线8天自驾玩法，对着线路图，方便了解每一天的线路情况",
+      "uploader": "自驾攻略",
+      "collection": "大西北青甘环线自驾游旅游攻略",
+      "duration_s": 298.84,
+      "subtitle_source": "ai-zh",
+      "segments": 150,
+      "ocr_frames": null,
+      "path": "自驾攻略/大西北青甘环线自驾游旅游攻略/青甘大环线8天自驾玩法，对着线路图，方便了解每一天的线路情况",
+      "processed_at": "2026-12-02T18:25:43+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
         }
       }
     },
@@ -9579,6 +11703,42 @@
         }
       }
     },
+    "BV1TH4y1A7c7": {
+      "bvid": "BV1TH4y1A7c7",
+      "url": "https://www.bilibili.com/video/BV1TH4y1A7c7",
+      "title": "青海火星一号公路自驾游，全网最全攻略，不是越野车切勿离开主路",
+      "uploader": "自驾攻略",
+      "collection": "大西北青甘环线自驾游旅游攻略",
+      "duration_s": 276.734,
+      "subtitle_source": "ai-zh",
+      "segments": 137,
+      "ocr_frames": null,
+      "path": "自驾攻略/大西北青甘环线自驾游旅游攻略/青海火星一号公路自驾游，全网最全攻略，不是越野车切勿离开主路",
+      "processed_at": "2026-12-02T18:22:15+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1TM9vBVEBv": {
       "bvid": "BV1TM9vBVEBv",
       "url": "https://www.bilibili.com/video/BV1TM9vBVEBv",
@@ -9612,6 +11772,42 @@
           "completion_tokens": 676,
           "total_tokens": 3116,
           "cost": 0.00056625
+        }
+      }
+    },
+    "BV1TTbyztEvV": {
+      "bvid": "BV1TTbyztEvV",
+      "url": "https://www.bilibili.com/video/BV1TTbyztEvV",
+      "title": "川藏线老司机告诉你，从巴塘进西藏，不走318可以收获莽措湖美景",
+      "uploader": "自驾攻略",
+      "collection": "西藏自驾游攻略川进青出住低海拔玩法",
+      "duration_s": 348.732,
+      "subtitle_source": "ai-zh",
+      "segments": 159,
+      "ocr_frames": null,
+      "path": "自驾攻略/西藏自驾游攻略川进青出住低海拔玩法/川藏线老司机告诉你，从巴塘进西藏，不走318可以收获莽措湖美景",
+      "processed_at": "2026-12-02T17:02:02+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
         }
       }
     },
@@ -9720,6 +11916,42 @@
           "completion_tokens": 1709,
           "total_tokens": 6373,
           "cost": 0.0015063
+        }
+      }
+    },
+    "BV1Tbugz2E7Y": {
+      "bvid": "BV1Tbugz2E7Y",
+      "url": "https://www.bilibili.com/video/BV1Tbugz2E7Y",
+      "title": "盘点门源赏油菜花海的四处观花点，青甘大环线自驾游必看攻略",
+      "uploader": "自驾攻略",
+      "collection": "青甘大环线2025最新攻略",
+      "duration_s": 351.402,
+      "subtitle_source": "ai-zh",
+      "segments": 159,
+      "ocr_frames": null,
+      "path": "自驾攻略/青甘大环线2025最新攻略/盘点门源赏油菜花海的四处观花点，青甘大环线自驾游必看攻略",
+      "processed_at": "2026-12-02T17:44:39+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
         }
       }
     },
@@ -9879,6 +12111,42 @@
       "ocr_frames": null,
       "path": "自驾攻略/蒙东大环线2026攻略/霍林郭勒到阿尔山只有310公里，为什么这一天反而最容易玩不完？",
       "processed_at": "2026-11-28T10:21:20+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
+    "BV1Tr3JzjE9b": {
+      "bvid": "BV1Tr3JzjE9b",
+      "url": "https://www.bilibili.com/video/BV1Tr3JzjE9b",
+      "title": "青甘大环线全网最实用攻略，祁连至张掖，自驾七彩丹霞、卓尔山",
+      "uploader": "自驾攻略",
+      "collection": "青甘大环线2025最新攻略",
+      "duration_s": 388.817,
+      "subtitle_source": "ai-zh",
+      "segments": 198,
+      "ocr_frames": null,
+      "path": "自驾攻略/青甘大环线2025最新攻略/青甘大环线全网最实用攻略，祁连至张掖，自驾七彩丹霞、卓尔山",
+      "processed_at": "2026-12-02T17:40:29+00:00",
       "llm_usage": {
         "hotwords": {
           "calls": 0,
@@ -10080,6 +12348,42 @@
           "completion_tokens": 1554,
           "total_tokens": 6665,
           "cost": 0.0029748
+        }
+      }
+    },
+    "BV1UH4y1n7qC": {
+      "bvid": "BV1UH4y1n7qC",
+      "url": "https://www.bilibili.com/video/BV1UH4y1n7qC",
+      "title": "有这样一个玩法，将新疆的美景浓缩在一条环线，自驾北疆不留遗憾",
+      "uploader": "自驾攻略",
+      "collection": "北疆大环线自驾游攻略",
+      "duration_s": 422.37,
+      "subtitle_source": "ai-zh",
+      "segments": 216,
+      "ocr_frames": null,
+      "path": "自驾攻略/北疆大环线自驾游攻略/有这样一个玩法，将新疆的美景浓缩在一条环线，自驾北疆不留遗憾",
+      "processed_at": "2026-12-02T18:56:01+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
         }
       }
     },
@@ -10515,6 +12819,42 @@
         }
       }
     },
+    "BV1Ve411D7TD": {
+      "bvid": "BV1Ve411D7TD",
+      "url": "https://www.bilibili.com/video/BV1Ve411D7TD",
+      "title": "盘点海南环岛旅游公路，东线自驾时，必打卡的七段海景公路",
+      "uploader": "自驾攻略",
+      "collection": "2024海南岛环岛旅行自驾游攻略",
+      "duration_s": 156.873,
+      "subtitle_source": "ai-zh",
+      "segments": 75,
+      "ocr_frames": null,
+      "path": "自驾攻略/2024海南岛环岛旅行自驾游攻略/盘点海南环岛旅游公路，东线自驾时，必打卡的七段海景公路",
+      "processed_at": "2026-12-02T19:27:00+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1Vh4y1n7Gv": {
       "bvid": "BV1Vh4y1n7Gv",
       "url": "https://www.bilibili.com/video/BV1Vh4y1n7Gv",
@@ -10623,6 +12963,42 @@
         }
       }
     },
+    "BV1Vm421T7u3": {
+      "bvid": "BV1Vm421T7u3",
+      "url": "https://www.bilibili.com/video/BV1Vm421T7u3",
+      "title": "川藏线自驾游，雅江至巴塘段攻略，理塘不完全走318国道风景更好",
+      "uploader": "自驾攻略",
+      "collection": "西藏自驾游攻略川进青出住低海拔玩法",
+      "duration_s": 321.177,
+      "subtitle_source": "ai-zh",
+      "segments": 173,
+      "ocr_frames": null,
+      "path": "自驾攻略/西藏自驾游攻略川进青出住低海拔玩法/川藏线自驾游，雅江至巴塘段攻略，理塘不完全走318国道风景更好",
+      "processed_at": "2026-12-02T16:53:56+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1Vm4y137aL": {
       "bvid": "BV1Vm4y137aL",
       "url": "https://www.bilibili.com/video/BV1Vm4y137aL",
@@ -10656,6 +13032,42 @@
           "completion_tokens": 1232,
           "total_tokens": 5405,
           "cost": 0.00115755
+        }
+      }
+    },
+    "BV1VvXKBMETo": {
+      "bvid": "BV1VvXKBMETo",
+      "url": "https://www.bilibili.com/video/BV1VvXKBMETo",
+      "title": "广西的自驾魅力在于其极致的多样性，丰富远超你的想象",
+      "uploader": "自驾攻略",
+      "collection": "自驾、踩线、探索线活动回顾",
+      "duration_s": 658.471,
+      "subtitle_source": "ai-zh",
+      "segments": 308,
+      "ocr_frames": null,
+      "path": "自驾攻略/自驾、踩线、探索线活动回顾/广西的自驾魅力在于其极致的多样性，丰富远超你的想象",
+      "processed_at": "2026-12-02T17:27:39+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
         }
       }
     },
@@ -10743,6 +13155,42 @@
       "ocr_frames": null,
       "path": "自驾攻略/秦岭攻略2026/9月30日秦岭小众公路推荐（7号）",
       "processed_at": "2026-11-28T11:06:15+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
+    "BV1WN4y1i75U": {
+      "bvid": "BV1WN4y1i75U",
+      "url": "https://www.bilibili.com/video/BV1WN4y1i75U",
+      "title": "海南环岛旅游公路，近1000公里长，你总要知道哪些路段有海景看吧",
+      "uploader": "自驾攻略",
+      "collection": "2024海南岛环岛旅行自驾游攻略",
+      "duration_s": 484.599,
+      "subtitle_source": "ai-zh",
+      "segments": 236,
+      "ocr_frames": null,
+      "path": "自驾攻略/2024海南岛环岛旅行自驾游攻略/海南环岛旅游公路，近1000公里长，你总要知道哪些路段有海景看吧",
+      "processed_at": "2026-12-02T19:25:47+00:00",
       "llm_usage": {
         "hotwords": {
           "calls": 0,
@@ -11055,6 +13503,42 @@
         }
       }
     },
+    "BV1XNEtztELU": {
+      "bvid": "BV1XNEtztELU",
+      "url": "https://www.bilibili.com/video/BV1XNEtztELU",
+      "title": "南疆自驾游攻略克州篇，白沙湖木吉火山西极塔，这些统统在克州",
+      "uploader": "自驾攻略",
+      "collection": "南疆大环线自驾游攻略",
+      "duration_s": 267.958,
+      "subtitle_source": "ai-zh",
+      "segments": 133,
+      "ocr_frames": null,
+      "path": "自驾攻略/南疆大环线自驾游攻略/南疆自驾游攻略克州篇，白沙湖木吉火山西极塔，这些统统在克州",
+      "processed_at": "2026-12-02T18:10:19+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1XNX1YQEAG": {
       "bvid": "BV1XNX1YQEAG",
       "url": "https://www.bilibili.com/video/BV1XNX1YQEAG",
@@ -11307,6 +13791,42 @@
         }
       }
     },
+    "BV1Xy411e7cv": {
+      "bvid": "BV1Xy411e7cv",
+      "url": "https://www.bilibili.com/video/BV1Xy411e7cv",
+      "title": "晚上十一点只是刚刚天黑，南疆自驾游，中国西极自驾游攻略",
+      "uploader": "自驾攻略",
+      "collection": "南疆大环线自驾游攻略",
+      "duration_s": 322.153,
+      "subtitle_source": "ai-zh",
+      "segments": 162,
+      "ocr_frames": null,
+      "path": "自驾攻略/南疆大环线自驾游攻略/晚上十一点只是刚刚天黑，南疆自驾游，中国西极自驾游攻略",
+      "processed_at": "2026-12-02T18:01:42+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1Y5HXzgEhs": {
       "bvid": "BV1Y5HXzgEhs",
       "url": "https://www.bilibili.com/video/BV1Y5HXzgEhs",
@@ -11375,6 +13895,114 @@
           "prompt_tokens": 503,
           "completion_tokens": 238,
           "total_tokens": 741,
+          "cost": 0.0
+        }
+      }
+    },
+    "BV1YD3XzEE18": {
+      "bvid": "BV1YD3XzEE18",
+      "url": "https://www.bilibili.com/video/BV1YD3XzEE18",
+      "title": "自驾可可托海！闯入上帝私藏的山水秘境",
+      "uploader": "自驾攻略",
+      "collection": "北疆大环线2025最新攻略",
+      "duration_s": 206.448,
+      "subtitle_source": "ai-zh",
+      "segments": 104,
+      "ocr_frames": null,
+      "path": "自驾攻略/北疆大环线2025最新攻略/自驾可可托海！闯入上帝私藏的山水秘境",
+      "processed_at": "2026-12-02T16:15:26+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
+    "BV1YEBjBfEKY": {
+      "bvid": "BV1YEBjBfEKY",
+      "url": "https://www.bilibili.com/video/BV1YEBjBfEKY",
+      "title": "甘南8天，精华自驾路线，体验感超过市面上90％的玩法",
+      "uploader": "自驾攻略",
+      "collection": "自驾、踩线、探索线活动回顾",
+      "duration_s": 763.867,
+      "subtitle_source": "ai-zh",
+      "segments": 370,
+      "ocr_frames": null,
+      "path": "自驾攻略/自驾、踩线、探索线活动回顾/甘南8天，精华自驾路线，体验感超过市面上90％的玩法",
+      "processed_at": "2026-12-02T17:25:49+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
+    "BV1YEhAzdEoD": {
+      "bvid": "BV1YEhAzdEoD",
+      "url": "https://www.bilibili.com/video/BV1YEhAzdEoD",
+      "title": "川西大环线：红军翻越的第一座雪山，隐藏在深山之中的小独库！",
+      "uploader": "自驾攻略",
+      "collection": "2025川西自驾攻略合集",
+      "duration_s": 400.535,
+      "subtitle_source": "ai-zh",
+      "segments": 203,
+      "ocr_frames": null,
+      "path": "自驾攻略/2025川西自驾攻略合集/川西大环线：红军翻越的第一座雪山，隐藏在深山之中的小独库！",
+      "processed_at": "2026-12-02T16:23:37+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
           "cost": 0.0
         }
       }
@@ -11667,6 +14295,42 @@
         }
       }
     },
+    "BV1Z64y1n7Zx": {
+      "bvid": "BV1Z64y1n7Zx",
+      "url": "https://www.bilibili.com/video/BV1Z64y1n7Zx",
+      "title": "自驾在海南环岛旅游公路上的导航方式，看这期视频就对了",
+      "uploader": "自驾攻略",
+      "collection": "2024海南岛环岛旅行自驾游攻略",
+      "duration_s": 356.471,
+      "subtitle_source": "ai-zh",
+      "segments": 180,
+      "ocr_frames": null,
+      "path": "自驾攻略/2024海南岛环岛旅行自驾游攻略/自驾在海南环岛旅游公路上的导航方式，看这期视频就对了",
+      "processed_at": "2026-12-02T19:17:10+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1Z6y6BpEBR": {
       "bvid": "BV1Z6y6BpEBR",
       "url": "https://www.bilibili.com/video/BV1Z6y6BpEBR",
@@ -11811,6 +14475,42 @@
         }
       }
     },
+    "BV1Zf42127Cg": {
+      "bvid": "BV1Zf42127Cg",
+      "url": "https://www.bilibili.com/video/BV1Zf42127Cg",
+      "title": "青甘环线上小众景观公路G338国道，天祝县前往门源县段自驾游攻略",
+      "uploader": "自驾攻略",
+      "collection": "大西北青甘环线自驾游旅游攻略",
+      "duration_s": 188.174,
+      "subtitle_source": "ai-zh",
+      "segments": 94,
+      "ocr_frames": null,
+      "path": "自驾攻略/大西北青甘环线自驾游旅游攻略/青甘环线上小众景观公路G338国道，天祝县前往门源县段自驾游攻略",
+      "processed_at": "2026-12-02T18:14:12+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1ZgC7BDEB2": {
       "bvid": "BV1ZgC7BDEB2",
       "url": "https://www.bilibili.com/video/BV1ZgC7BDEB2",
@@ -11919,6 +14619,42 @@
         }
       }
     },
+    "BV1Zvu4z1Edp": {
+      "bvid": "BV1Zvu4z1Edp",
+      "url": "https://www.bilibili.com/video/BV1Zvu4z1Edp",
+      "title": "川西自驾必看！川西景观公路自驾攻略（上）",
+      "uploader": "自驾攻略",
+      "collection": "2025川西自驾攻略合集",
+      "duration_s": 356.324,
+      "subtitle_source": "ai-zh",
+      "segments": 178,
+      "ocr_frames": null,
+      "path": "自驾攻略/2025川西自驾攻略合集/川西自驾必看！川西景观公路自驾攻略（上）",
+      "processed_at": "2026-12-02T16:19:24+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1Zx4y1p7oR": {
       "bvid": "BV1Zx4y1p7oR",
       "url": "https://www.bilibili.com/video/BV1Zx4y1p7oR",
@@ -11931,6 +14667,78 @@
       "ocr_frames": null,
       "path": "自驾攻略/蒙东大环线自驾游攻略/夏天最美的草原公路，还是在呼伦贝尔，前往呼伦贝尔的小建议",
       "processed_at": "2026-11-28T11:27:21+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
+    "BV1a4421S73S": {
+      "bvid": "BV1a4421S73S",
+      "url": "https://www.bilibili.com/video/BV1a4421S73S",
+      "title": "泸亚线这条连接泸沽湖至稻城亚丁的经典线路，如何导航，如何游玩？",
+      "uploader": "自驾攻略",
+      "collection": "西藏自驾游攻略川进青出住低海拔玩法",
+      "duration_s": 326.239,
+      "subtitle_source": "ai-zh",
+      "segments": 170,
+      "ocr_frames": null,
+      "path": "自驾攻略/西藏自驾游攻略川进青出住低海拔玩法/泸亚线这条连接泸沽湖至稻城亚丁的经典线路，如何导航，如何游玩？",
+      "processed_at": "2026-12-02T16:57:33+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
+    "BV1a4mmY2EUq": {
+      "bvid": "BV1a4mmY2EUq",
+      "url": "https://www.bilibili.com/video/BV1a4mmY2EUq",
+      "title": "光雾山赏秋总览攻略，三大景区如何选择，如何游玩，一目了然",
+      "uploader": "自驾攻略",
+      "collection": "秦岭赏秋自驾游攻略",
+      "duration_s": 297.688,
+      "subtitle_source": "ai-zh",
+      "segments": 141,
+      "ocr_frames": null,
+      "path": "自驾攻略/秦岭赏秋自驾游攻略/光雾山赏秋总览攻略，三大景区如何选择，如何游玩，一目了然",
+      "processed_at": "2026-12-02T18:46:03+00:00",
       "llm_usage": {
         "hotwords": {
           "calls": 0,
@@ -11991,6 +14799,42 @@
         }
       }
     },
+    "BV1aFopYhEu6": {
+      "bvid": "BV1aFopYhEu6",
+      "url": "https://www.bilibili.com/video/BV1aFopYhEu6",
+      "title": "苏州采碧螺春，环西山岛，湖景民宿烤全羊、精酿，徒步休闲自驾",
+      "uploader": "自驾攻略",
+      "collection": "自驾、踩线、探索线活动回顾",
+      "duration_s": 322.571,
+      "subtitle_source": "ai-zh",
+      "segments": 171,
+      "ocr_frames": null,
+      "path": "自驾攻略/自驾、踩线、探索线活动回顾/苏州采碧螺春，环西山岛，湖景民宿烤全羊、精酿，徒步休闲自驾",
+      "processed_at": "2026-12-02T17:19:37+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1aV3uzRENt": {
       "bvid": "BV1aV3uzRENt",
       "url": "https://www.bilibili.com/video/BV1aV3uzRENt",
@@ -12003,6 +14847,42 @@
       "ocr_frames": null,
       "path": "自驾攻略/蒙东大环线自驾游攻略/博克图前往柴河自驾攻略，一条铁路线上六处国保，沿G301全能看到",
       "processed_at": "2026-11-28T12:02:23+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
+    "BV1aW42197pW": {
+      "bvid": "BV1aW42197pW",
+      "url": "https://www.bilibili.com/video/BV1aW42197pW",
+      "title": "桐庐210省道、柴雅线，夏天就是要溯溪、漂流、游泳，泡在溪水里",
+      "uploader": "自驾攻略",
+      "collection": "自驾、踩线、探索线活动回顾",
+      "duration_s": 128.405,
+      "subtitle_source": "ai-zh",
+      "segments": 59,
+      "ocr_frames": null,
+      "path": "自驾攻略/自驾、踩线、探索线活动回顾/桐庐210省道、柴雅线，夏天就是要溯溪、漂流、游泳，泡在溪水里",
+      "processed_at": "2026-12-02T17:11:34+00:00",
       "llm_usage": {
         "hotwords": {
           "calls": 0,
@@ -12132,6 +15012,42 @@
           "completion_tokens": 4716,
           "total_tokens": 12409,
           "cost": 0.0037878
+        }
+      }
+    },
+    "BV1ac1MB9Etf": {
+      "bvid": "BV1ac1MB9Etf",
+      "url": "https://www.bilibili.com/video/BV1ac1MB9Etf",
+      "title": "川西大环线色达自驾攻略：3 条进出色达路线详解，轻松游玩色达",
+      "uploader": "自驾攻略",
+      "collection": "2025川西自驾攻略合集",
+      "duration_s": 279.267,
+      "subtitle_source": "ai-zh",
+      "segments": 126,
+      "ocr_frames": null,
+      "path": "自驾攻略/2025川西自驾攻略合集/川西大环线色达自驾攻略：3 条进出色达路线详解，轻松游玩色达",
+      "processed_at": "2026-12-02T16:30:18+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
         }
       }
     },
@@ -12567,6 +15483,42 @@
         }
       }
     },
+    "BV1c3XoBoEgN": {
+      "bvid": "BV1c3XoBoEgN",
+      "url": "https://www.bilibili.com/video/BV1c3XoBoEgN",
+      "title": "广西9天自驾玩法，深入广西山水秘境",
+      "uploader": "自驾攻略",
+      "collection": "自驾、踩线、探索线活动回顾",
+      "duration_s": 510.606,
+      "subtitle_source": "ai-zh",
+      "segments": 215,
+      "ocr_frames": null,
+      "path": "自驾攻略/自驾、踩线、探索线活动回顾/广西9天自驾玩法，深入广西山水秘境",
+      "processed_at": "2026-12-02T17:29:28+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1c4421S7Y2": {
       "bvid": "BV1c4421S7Y2",
       "url": "https://www.bilibili.com/video/BV1c4421S7Y2",
@@ -12708,6 +15660,42 @@
           "completion_tokens": 2536,
           "total_tokens": 7935,
           "cost": 0.0021306
+        }
+      }
+    },
+    "BV1cK2LBtEw7": {
+      "bvid": "BV1cK2LBtEw7",
+      "url": "https://www.bilibili.com/video/BV1cK2LBtEw7",
+      "title": "稻城亚丁超全游玩攻略：避坑不绕路+三线游玩选择+VIP购票指南",
+      "uploader": "自驾攻略",
+      "collection": "2025川西自驾攻略合集",
+      "duration_s": 580.637,
+      "subtitle_source": "ai-zh",
+      "segments": 271,
+      "ocr_frames": null,
+      "path": "自驾攻略/2025川西自驾攻略合集/稻城亚丁超全游玩攻略：避坑不绕路+三线游玩选择+VIP购票指南",
+      "processed_at": "2026-12-02T16:33:09+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
         }
       }
     },
@@ -13647,6 +16635,42 @@
         }
       }
     },
+    "BV1ee41127Dj": {
+      "bvid": "BV1ee41127Dj",
+      "url": "https://www.bilibili.com/video/BV1ee41127Dj",
+      "title": "海南环岛自驾游，除了海景公路和酒店以外，沿途的美食也不容忽视",
+      "uploader": "自驾攻略",
+      "collection": "2024海南岛环岛旅行自驾游攻略",
+      "duration_s": 187.662,
+      "subtitle_source": "ai-zh",
+      "segments": 88,
+      "ocr_frames": null,
+      "path": "自驾攻略/2024海南岛环岛旅行自驾游攻略/海南环岛自驾游，除了海景公路和酒店以外，沿途的美食也不容忽视",
+      "processed_at": "2026-12-02T19:31:51+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1ef421q78j": {
       "bvid": "BV1ef421q78j",
       "url": "https://www.bilibili.com/video/BV1ef421q78j",
@@ -13659,6 +16683,42 @@
       "ocr_frames": null,
       "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/浙江百年老茶馆，一元能喝一天，凌晨三点的江湖定格老时光",
       "processed_at": "2026-11-28T14:59:56+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
+    "BV1eg4y1Z7Cr": {
+      "bvid": "BV1eg4y1Z7Cr",
+      "url": "https://www.bilibili.com/video/BV1eg4y1Z7Cr",
+      "title": "58公里的临高段海南环岛旅游公路，目前除文澜江大桥外可全线通行",
+      "uploader": "自驾攻略",
+      "collection": "2024海南岛环岛旅行自驾游攻略",
+      "duration_s": 203.638,
+      "subtitle_source": "ai-zh",
+      "segments": 100,
+      "ocr_frames": null,
+      "path": "自驾攻略/2024海南岛环岛旅行自驾游攻略/58公里的临高段海南环岛旅游公路，目前除文澜江大桥外可全线通行",
+      "processed_at": "2026-12-02T19:10:00+00:00",
       "llm_usage": {
         "hotwords": {
           "calls": 0,
@@ -13719,6 +16779,42 @@
         }
       }
     },
+    "BV1ex4y1s7TQ": {
+      "bvid": "BV1ex4y1s7TQ",
+      "url": "https://www.bilibili.com/video/BV1ex4y1s7TQ",
+      "title": "分享青海湖二郎剑、洛合垭口、黑马河、圣泉湾（断崖）的游玩攻略",
+      "uploader": "自驾攻略",
+      "collection": "大西北青甘环线自驾游旅游攻略",
+      "duration_s": 309.196,
+      "subtitle_source": "ai-zh",
+      "segments": 143,
+      "ocr_frames": null,
+      "path": "自驾攻略/大西北青甘环线自驾游旅游攻略/分享青海湖二郎剑、洛合垭口、黑马河、圣泉湾（断崖）的游玩攻略",
+      "processed_at": "2026-12-02T18:35:55+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1ez4y1x7ny": {
       "bvid": "BV1ez4y1x7ny",
       "url": "https://www.bilibili.com/video/BV1ez4y1x7ny",
@@ -13752,6 +16848,42 @@
           "completion_tokens": 2215,
           "total_tokens": 7229,
           "cost": 0.00178954
+        }
+      }
+    },
+    "BV1f3MMzxEC4": {
+      "bvid": "BV1f3MMzxEC4",
+      "url": "https://www.bilibili.com/video/BV1f3MMzxEC4",
+      "title": "探秘 228 省道：北疆千里画廊自驾全攻略",
+      "uploader": "自驾攻略",
+      "collection": "北疆大环线2025最新攻略",
+      "duration_s": 384.243,
+      "subtitle_source": "ai-zh",
+      "segments": 182,
+      "ocr_frames": null,
+      "path": "自驾攻略/北疆大环线2025最新攻略/探秘 228 省道：北疆千里画廊自驾全攻略",
+      "processed_at": "2026-12-02T16:12:25+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
         }
       }
     },
@@ -14019,6 +17151,78 @@
       "ocr_frames": null,
       "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/皖南古村落、新安江山水、土楼、千岛湖，这条自驾路线全包含",
       "processed_at": "2026-11-28T16:24:53+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
+    "BV1fk2FB2EUz": {
+      "bvid": "BV1fk2FB2EUz",
+      "url": "https://www.bilibili.com/video/BV1fk2FB2EUz",
+      "title": "川西赏秋，推荐四条精华自驾线路，串联彩林雪山畅玩无压力",
+      "uploader": "自驾攻略",
+      "collection": "2025川西自驾攻略合集",
+      "duration_s": 244.041,
+      "subtitle_source": "ai-zh",
+      "segments": 115,
+      "ocr_frames": null,
+      "path": "自驾攻略/2025川西自驾攻略合集/川西赏秋，推荐四条精华自驾线路，串联彩林雪山畅玩无压力",
+      "processed_at": "2026-12-02T16:30:56+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
+    "BV1fm411q7UG": {
+      "bvid": "BV1fm411q7UG",
+      "url": "https://www.bilibili.com/video/BV1fm411q7UG",
+      "title": "盘点西藏的七条自驾线路，对于第一次去的游客，还是推荐318国道",
+      "uploader": "自驾攻略",
+      "collection": "西藏自驾游攻略川进青出住低海拔玩法",
+      "duration_s": 504.801,
+      "subtitle_source": "ai-zh",
+      "segments": 232,
+      "ocr_frames": null,
+      "path": "自驾攻略/西藏自驾游攻略川进青出住低海拔玩法/盘点西藏的七条自驾线路，对于第一次去的游客，还是推荐318国道",
+      "processed_at": "2026-12-02T16:43:47+00:00",
       "llm_usage": {
         "hotwords": {
           "calls": 0,
@@ -14331,6 +17535,42 @@
         }
       }
     },
+    "BV1gS42197sm": {
+      "bvid": "BV1gS42197sm",
+      "url": "https://www.bilibili.com/video/BV1gS42197sm",
+      "title": "衢州+千岛湖，反向旅游小众自驾城市，美食、水杉公路、白小线",
+      "uploader": "自驾攻略",
+      "collection": "自驾、踩线、探索线活动回顾",
+      "duration_s": 272.555,
+      "subtitle_source": "ai-zh",
+      "segments": 134,
+      "ocr_frames": null,
+      "path": "自驾攻略/自驾、踩线、探索线活动回顾/衢州+千岛湖，反向旅游小众自驾城市，美食、水杉公路、白小线",
+      "processed_at": "2026-12-02T17:12:45+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1gY9hB6EDD": {
       "bvid": "BV1gY9hB6EDD",
       "url": "https://www.bilibili.com/video/BV1gY9hB6EDD",
@@ -14435,6 +17675,42 @@
           "prompt_tokens": 461,
           "completion_tokens": 214,
           "total_tokens": 675,
+          "cost": 0.0
+        }
+      }
+    },
+    "BV1gitWeyEHA": {
+      "bvid": "BV1gitWeyEHA",
+      "url": "https://www.bilibili.com/video/BV1gitWeyEHA",
+      "title": "甘南洛克之路VS甘南小独库，两条景观公路2024年的最新情况",
+      "uploader": "自驾攻略",
+      "collection": "九色甘南自驾游攻略视频合集",
+      "duration_s": 222.864,
+      "subtitle_source": "ai-zh",
+      "segments": 86,
+      "ocr_frames": null,
+      "path": "自驾攻略/九色甘南自驾游攻略视频合集/甘南洛克之路VS甘南小独库，两条景观公路2024年的最新情况",
+      "processed_at": "2026-12-02T18:52:52+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
           "cost": 0.0
         }
       }
@@ -14799,6 +18075,42 @@
         }
       }
     },
+    "BV1hW5RzxENg": {
+      "bvid": "BV1hW5RzxENg",
+      "url": "https://www.bilibili.com/video/BV1hW5RzxENg",
+      "title": "南疆赏杏花自驾游，塔莎古道+班迪尔蓝湖+杏花岛杏花村",
+      "uploader": "自驾攻略",
+      "collection": "南疆大环线自驾游攻略",
+      "duration_s": 463.795,
+      "subtitle_source": "ai-zh",
+      "segments": 210,
+      "ocr_frames": null,
+      "path": "自驾攻略/南疆大环线自驾游攻略/南疆赏杏花自驾游，塔莎古道+班迪尔蓝湖+杏花岛杏花村",
+      "processed_at": "2026-12-02T18:04:40+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1hZ421B75c": {
       "bvid": "BV1hZ421B75c",
       "url": "https://www.bilibili.com/video/BV1hZ421B75c",
@@ -15048,6 +18360,78 @@
           "completion_tokens": 1009,
           "total_tokens": 5821,
           "cost": 0.0011226
+        }
+      }
+    },
+    "BV1hz421i7Sw": {
+      "bvid": "BV1hz421i7Sw",
+      "url": "https://www.bilibili.com/video/BV1hz421i7Sw",
+      "title": "浙江杭州桐庐、浦江周末玩水，又找到一处人少的地方，包不堵车",
+      "uploader": "自驾攻略",
+      "collection": "自驾、踩线、探索线活动回顾",
+      "duration_s": 128.452,
+      "subtitle_source": "ai-zh",
+      "segments": 63,
+      "ocr_frames": null,
+      "path": "自驾攻略/自驾、踩线、探索线活动回顾/浙江杭州桐庐、浦江周末玩水，又找到一处人少的地方，包不堵车",
+      "processed_at": "2026-12-02T17:13:16+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
+    "BV1hz421m7fL": {
+      "bvid": "BV1hz421m7fL",
+      "url": "https://www.bilibili.com/video/BV1hz421m7fL",
+      "title": "小众跑山线路推荐，秦岭山路自驾游攻略总览篇",
+      "uploader": "自驾攻略",
+      "collection": "秦岭大环线自驾游攻略",
+      "duration_s": 218.406,
+      "subtitle_source": "ai-zh",
+      "segments": 117,
+      "ocr_frames": null,
+      "path": "自驾攻略/秦岭大环线自驾游攻略/小众跑山线路推荐，秦岭山路自驾游攻略总览篇",
+      "processed_at": "2026-12-02T19:06:01+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
         }
       }
     },
@@ -15447,6 +18831,78 @@
         }
       }
     },
+    "BV1j7EBzcE3H": {
+      "bvid": "BV1j7EBzcE3H",
+      "url": "https://www.bilibili.com/video/BV1j7EBzcE3H",
+      "title": "假装境外自驾成功！南疆自驾游前往乌恰县，游玩中国西极详细攻略",
+      "uploader": "自驾攻略",
+      "collection": "南疆大环线自驾游攻略",
+      "duration_s": 320.853,
+      "subtitle_source": "ai-zh",
+      "segments": 157,
+      "ocr_frames": null,
+      "path": "自驾攻略/南疆大环线自驾游攻略/假装境外自驾成功！南疆自驾游前往乌恰县，游玩中国西极详细攻略",
+      "processed_at": "2026-12-02T18:09:37+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
+    "BV1jANizREFV": {
+      "bvid": "BV1jANizREFV",
+      "url": "https://www.bilibili.com/video/BV1jANizREFV",
+      "title": "可可托海自驾全攻略，驰骋山水间揽尽美景",
+      "uploader": "自驾攻略",
+      "collection": "北疆大环线2025最新攻略",
+      "duration_s": 359.467,
+      "subtitle_source": "ai-zh",
+      "segments": 168,
+      "ocr_frames": null,
+      "path": "自驾攻略/北疆大环线2025最新攻略/可可托海自驾全攻略，驰骋山水间揽尽美景",
+      "processed_at": "2026-12-02T16:14:35+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1jBcJekEcg": {
       "bvid": "BV1jBcJekEcg",
       "url": "https://www.bilibili.com/video/BV1jBcJekEcg",
@@ -15555,6 +19011,78 @@
         }
       }
     },
+    "BV1jH4y1T7nH": {
+      "bvid": "BV1jH4y1T7nH",
+      "url": "https://www.bilibili.com/video/BV1jH4y1T7nH",
+      "title": "川藏线抵达拉萨后，别着急走青藏线离开，自驾这条小环线体验不错",
+      "uploader": "自驾攻略",
+      "collection": "西藏自驾游攻略川进青出住低海拔玩法",
+      "duration_s": 368.36,
+      "subtitle_source": "ai-zh",
+      "segments": 183,
+      "ocr_frames": null,
+      "path": "自驾攻略/西藏自驾游攻略川进青出住低海拔玩法/川藏线抵达拉萨后，别着急走青藏线离开，自驾这条小环线体验不错",
+      "processed_at": "2026-12-02T16:49:00+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
+    "BV1jVu2zYE6J": {
+      "bvid": "BV1jVu2zYE6J",
+      "url": "https://www.bilibili.com/video/BV1jVu2zYE6J",
+      "title": "自驾青甘大环线，没有这份攻略等于白去了，张掖-嘉峪关这么走",
+      "uploader": "自驾攻略",
+      "collection": "青甘大环线2025最新攻略",
+      "duration_s": 434.97,
+      "subtitle_source": "ai-zh",
+      "segments": 209,
+      "ocr_frames": null,
+      "path": "自驾攻略/青甘大环线2025最新攻略/自驾青甘大环线，没有这份攻略等于白去了，张掖-嘉峪关这么走",
+      "processed_at": "2026-12-02T17:49:21+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1jWHP6fEnY": {
       "bvid": "BV1jWHP6fEnY",
       "url": "https://www.bilibili.com/video/BV1jWHP6fEnY",
@@ -15567,6 +19095,42 @@
       "ocr_frames": null,
       "path": "自驾攻略/秦岭攻略2026/【秦岭环线自驾游】留坝到汉中怎么安排？高江路、褒河沿线与勉县武侯墓",
       "processed_at": "2026-11-28T11:11:27+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
+    "BV1jWVazPEew": {
+      "bvid": "BV1jWVazPEew",
+      "url": "https://www.bilibili.com/video/BV1jWVazPEew",
+      "title": "南疆自驾游，来到克孜勒苏柯尔克孜自治州阿图什，参观克州博物馆",
+      "uploader": "自驾攻略",
+      "collection": "南疆大环线自驾游攻略",
+      "duration_s": 147.353,
+      "subtitle_source": "ai-zh",
+      "segments": 63,
+      "ocr_frames": null,
+      "path": "自驾攻略/南疆大环线自驾游攻略/南疆自驾游，来到克孜勒苏柯尔克孜自治州阿图什，参观克州博物馆",
+      "processed_at": "2026-12-02T18:07:50+00:00",
       "llm_usage": {
         "hotwords": {
           "calls": 0,
@@ -15660,6 +19224,78 @@
           "completion_tokens": 2308,
           "total_tokens": 6757,
           "cost": 0.00176569
+        }
+      }
+    },
+    "BV1jhHYzoE3j": {
+      "bvid": "BV1jhHYzoE3j",
+      "url": "https://www.bilibili.com/video/BV1jhHYzoE3j",
+      "title": "川西自驾秘境：若尔盖至阿坝县公路，藏着最野的草原诗意",
+      "uploader": "自驾攻略",
+      "collection": "2025川西自驾攻略合集",
+      "duration_s": 307.2,
+      "subtitle_source": "ai-zh",
+      "segments": 152,
+      "ocr_frames": null,
+      "path": "自驾攻略/2025川西自驾攻略合集/川西自驾秘境：若尔盖至阿坝县公路，藏着最野的草原诗意",
+      "processed_at": "2026-12-02T16:28:19+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
+    "BV1jik1YNEpv": {
+      "bvid": "BV1jik1YNEpv",
+      "url": "https://www.bilibili.com/video/BV1jik1YNEpv",
+      "title": "沿着黄河自驾游，青海省果洛州万里黄河第一峡，官仓峡自驾游攻略",
+      "uploader": "自驾攻略",
+      "collection": "大西北青甘环线自驾游旅游攻略",
+      "duration_s": 370.915,
+      "subtitle_source": "ai-zh",
+      "segments": 172,
+      "ocr_frames": null,
+      "path": "自驾攻略/大西北青甘环线自驾游旅游攻略/沿着黄河自驾游，青海省果洛州万里黄河第一峡，官仓峡自驾游攻略",
+      "processed_at": "2026-12-02T18:40:42+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
         }
       }
     },
@@ -15987,6 +19623,42 @@
         }
       }
     },
+    "BV1kuStY5Eww": {
+      "bvid": "BV1kuStY5Eww",
+      "url": "https://www.bilibili.com/video/BV1kuStY5Eww",
+      "title": "秦岭最美自驾公路，沿途跨越南北，太洋公路总览篇",
+      "uploader": "自驾攻略",
+      "collection": "秦岭赏秋自驾游攻略",
+      "duration_s": 164.535,
+      "subtitle_source": "ai-zh",
+      "segments": 78,
+      "ocr_frames": null,
+      "path": "自驾攻略/秦岭赏秋自驾游攻略/秦岭最美自驾公路，沿途跨越南北，太洋公路总览篇",
+      "processed_at": "2026-12-02T18:43:55+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1kv7Nz1EmP": {
       "bvid": "BV1kv7Nz1EmP",
       "url": "https://www.bilibili.com/video/BV1kv7Nz1EmP",
@@ -16167,6 +19839,42 @@
         }
       }
     },
+    "BV1m6bSzgEwd": {
+      "bvid": "BV1m6bSzgEwd",
+      "url": "https://www.bilibili.com/video/BV1m6bSzgEwd",
+      "title": "自驾青甘大环线，全网最详细攻略，9天避堵车、避人、避坑",
+      "uploader": "自驾攻略",
+      "collection": "青甘大环线2025最新攻略",
+      "duration_s": 303.244,
+      "subtitle_source": "ai-zh",
+      "segments": 153,
+      "ocr_frames": null,
+      "path": "自驾攻略/青甘大环线2025最新攻略/自驾青甘大环线，全网最详细攻略，9天避堵车、避人、避坑",
+      "processed_at": "2026-12-02T17:52:30+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1m84y1X7uc": {
       "bvid": "BV1m84y1X7uc",
       "url": "https://www.bilibili.com/video/BV1m84y1X7uc",
@@ -16239,6 +19947,78 @@
         }
       }
     },
+    "BV1mETxzDE4a": {
+      "bvid": "BV1mETxzDE4a",
+      "url": "https://www.bilibili.com/video/BV1mETxzDE4a",
+      "title": "自驾青甘大环线2025最新版攻略，看完不走冤枉路不踩坑！",
+      "uploader": "自驾攻略",
+      "collection": "青甘大环线2025最新攻略",
+      "duration_s": 236.936,
+      "subtitle_source": "ai-zh",
+      "segments": 123,
+      "ocr_frames": null,
+      "path": "自驾攻略/青甘大环线2025最新攻略/自驾青甘大环线2025最新版攻略，看完不走冤枉路不踩坑！",
+      "processed_at": "2026-12-02T17:31:20+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
+    "BV1mS411c7iB": {
+      "bvid": "BV1mS411c7iB",
+      "url": "https://www.bilibili.com/video/BV1mS411c7iB",
+      "title": "青甘大环线为什么推荐逆时针，至少有三个理由，尤其是能避开堵车",
+      "uploader": "自驾攻略",
+      "collection": "大西北青甘环线自驾游旅游攻略",
+      "duration_s": 177.028,
+      "subtitle_source": "ai-zh",
+      "segments": 91,
+      "ocr_frames": null,
+      "path": "自驾攻略/大西北青甘环线自驾游旅游攻略/青甘大环线为什么推荐逆时针，至少有三个理由，尤其是能避开堵车",
+      "processed_at": "2026-12-02T18:29:55+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1me411z7Gt": {
       "bvid": "BV1me411z7Gt",
       "url": "https://www.bilibili.com/video/BV1me411z7Gt",
@@ -16287,6 +20067,42 @@
       "ocr_frames": null,
       "path": "自驾攻略/青甘环线2026攻略/青甘大环线区域总览：8到10天，河西走廊和青海怎么取舍？",
       "processed_at": "2026-11-28T11:16:26+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
+    "BV1mm42137sx": {
+      "bvid": "BV1mm42137sx",
+      "url": "https://www.bilibili.com/video/BV1mm42137sx",
+      "title": "自驾青甘大环线从敦煌进入青海，小心陷车，三个方向可以选择游玩",
+      "uploader": "自驾攻略",
+      "collection": "大西北青甘环线自驾游旅游攻略",
+      "duration_s": 336.27,
+      "subtitle_source": "ai-zh",
+      "segments": 166,
+      "ocr_frames": null,
+      "path": "自驾攻略/大西北青甘环线自驾游旅游攻略/自驾青甘大环线从敦煌进入青海，小心陷车，三个方向可以选择游玩",
+      "processed_at": "2026-12-02T18:21:19+00:00",
       "llm_usage": {
         "hotwords": {
           "calls": 0,
@@ -16923,6 +20739,42 @@
         }
       }
     },
+    "BV1nm421s7oa": {
+      "bvid": "BV1nm421s7oa",
+      "url": "https://www.bilibili.com/video/BV1nm421s7oa",
+      "title": "暑期推荐的自驾玩法，青甘大环线自驾游攻略，今年出现的四点变化",
+      "uploader": "自驾攻略",
+      "collection": "大西北青甘环线自驾游旅游攻略",
+      "duration_s": 317.973,
+      "subtitle_source": "ai-zh",
+      "segments": 147,
+      "ocr_frames": null,
+      "path": "自驾攻略/大西北青甘环线自驾游旅游攻略/暑期推荐的自驾玩法，青甘大环线自驾游攻略，今年出现的四点变化",
+      "processed_at": "2026-12-02T18:12:35+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1nmpJzaERU": {
       "bvid": "BV1nmpJzaERU",
       "url": "https://www.bilibili.com/video/BV1nmpJzaERU",
@@ -16956,6 +20808,42 @@
           "completion_tokens": 1050,
           "total_tokens": 6005,
           "cost": 0.00109849
+        }
+      }
+    },
+    "BV1nr421K77E": {
+      "bvid": "BV1nr421K77E",
+      "url": "https://www.bilibili.com/video/BV1nr421K77E",
+      "title": "北疆大环线自驾游，经典16天全景玩法，一次性游玩北疆知名景点",
+      "uploader": "自驾攻略",
+      "collection": "北疆大环线自驾游攻略",
+      "duration_s": 427.524,
+      "subtitle_source": "ai-zh",
+      "segments": 208,
+      "ocr_frames": null,
+      "path": "自驾攻略/北疆大环线自驾游攻略/北疆大环线自驾游，经典16天全景玩法，一次性游玩北疆知名景点",
+      "processed_at": "2026-12-02T19:04:33+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
         }
       }
     },
@@ -17007,6 +20895,42 @@
       "ocr_frames": null,
       "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/安徽、浙江顶级自驾最美公路：浙西天路+皖浙天路，周末两日攻略",
       "processed_at": "2026-11-28T14:51:08+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
+    "BV1nyTuzfET2": {
+      "bvid": "BV1nyTuzfET2",
+      "url": "https://www.bilibili.com/video/BV1nyTuzfET2",
+      "title": "青甘大环线2025版，3500公里，8-10天，适合全家自驾",
+      "uploader": "自驾攻略",
+      "collection": "青甘大环线2025最新攻略",
+      "duration_s": 225.094,
+      "subtitle_source": "ai-zh",
+      "segments": 107,
+      "ocr_frames": null,
+      "path": "自驾攻略/青甘大环线2025最新攻略/青甘大环线2025版，3500公里，8-10天，适合全家自驾",
+      "processed_at": "2026-12-02T17:33:04+00:00",
       "llm_usage": {
         "hotwords": {
           "calls": 0,
@@ -17499,6 +21423,42 @@
         }
       }
     },
+    "BV1ow4m1r7Pw": {
+      "bvid": "BV1ow4m1r7Pw",
+      "url": "https://www.bilibili.com/video/BV1ow4m1r7Pw",
+      "title": "西宁青海湖自驾攻略，别走导航线路了，走龙羊峡看青海湖免费全景",
+      "uploader": "自驾攻略",
+      "collection": "大西北青甘环线自驾游旅游攻略",
+      "duration_s": 299.072,
+      "subtitle_source": "ai-zh",
+      "segments": 150,
+      "ocr_frames": null,
+      "path": "自驾攻略/大西北青甘环线自驾游旅游攻略/西宁青海湖自驾攻略，别走导航线路了，走龙羊峡看青海湖免费全景",
+      "processed_at": "2026-12-02T18:37:19+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1p14y17723": {
       "bvid": "BV1p14y17723",
       "url": "https://www.bilibili.com/video/BV1p14y17723",
@@ -17679,6 +21639,42 @@
         }
       }
     },
+    "BV1pV2pYxEES": {
+      "bvid": "BV1pV2pYxEES",
+      "url": "https://www.bilibili.com/video/BV1pV2pYxEES",
+      "title": "这是一条严重被低估的自驾线路，中国最美的胡杨林，还得看南疆",
+      "uploader": "自驾攻略",
+      "collection": "南疆大环线自驾游攻略",
+      "duration_s": 174.195,
+      "subtitle_source": "ai-zh",
+      "segments": 86,
+      "ocr_frames": null,
+      "path": "自驾攻略/南疆大环线自驾游攻略/这是一条严重被低估的自驾线路，中国最美的胡杨林，还得看南疆",
+      "processed_at": "2026-12-02T18:02:57+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1pVoXYPEgq": {
       "bvid": "BV1pVoXYPEgq",
       "url": "https://www.bilibili.com/video/BV1pVoXYPEgq",
@@ -17799,6 +21795,42 @@
       "ocr_frames": null,
       "path": "自驾攻略/福建山海玩法自驾游攻略/《国家地理》“中国最美海岛”之一，妈祖信仰，湄洲岛自驾总览",
       "processed_at": "2026-11-28T05:17:43+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
+    "BV1qJG2zuEGs": {
+      "bvid": "BV1qJG2zuEGs",
+      "url": "https://www.bilibili.com/video/BV1qJG2zuEGs",
+      "title": "在帕米尔高原上，45元就可以解锁两座超7000米的雪山-喀拉库勒湖",
+      "uploader": "自驾攻略",
+      "collection": "南疆大环线自驾游攻略",
+      "duration_s": 103.746,
+      "subtitle_source": "ai-zh",
+      "segments": 48,
+      "ocr_frames": null,
+      "path": "自驾攻略/南疆大环线自驾游攻略/在帕米尔高原上，45元就可以解锁两座超7000米的雪山-喀拉库勒湖",
+      "processed_at": "2026-12-02T18:05:13+00:00",
       "llm_usage": {
         "hotwords": {
           "calls": 0,
@@ -18000,6 +22032,78 @@
           "completion_tokens": 2214,
           "total_tokens": 7763,
           "cost": 0.0043215
+        }
+      }
+    },
+    "BV1qv1MBhEg1": {
+      "bvid": "BV1qv1MBhEg1",
+      "url": "https://www.bilibili.com/video/BV1qv1MBhEg1",
+      "title": "阿坝至色达尚蓝天路自驾攻略，赏景+佛学院游玩预约攻略",
+      "uploader": "自驾攻略",
+      "collection": "2025川西自驾攻略合集",
+      "duration_s": 302.718,
+      "subtitle_source": "ai-zh",
+      "segments": 145,
+      "ocr_frames": null,
+      "path": "自驾攻略/2025川西自驾攻略合集/阿坝至色达尚蓝天路自驾攻略，赏景+佛学院游玩预约攻略",
+      "processed_at": "2026-12-02T16:29:17+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
+    "BV1r2d8BZE7t": {
+      "bvid": "BV1r2d8BZE7t",
+      "url": "https://www.bilibili.com/video/BV1r2d8BZE7t",
+      "title": "川西5天小环线，海拔渐进不高反，四姑娘山到泸定桥一次走遍",
+      "uploader": "自驾攻略",
+      "collection": "2025川西自驾攻略合集",
+      "duration_s": 433.168,
+      "subtitle_source": "ai-zh",
+      "segments": 245,
+      "ocr_frames": null,
+      "path": "自驾攻略/2025川西自驾攻略合集/川西5天小环线，海拔渐进不高反，四姑娘山到泸定桥一次走遍",
+      "processed_at": "2026-12-02T16:37:53+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
         }
       }
     },
@@ -18216,6 +22320,42 @@
           "completion_tokens": 1644,
           "total_tokens": 6218,
           "cost": 0.00139024
+        }
+      }
+    },
+    "BV1rYDeBxEhh": {
+      "bvid": "BV1rYDeBxEhh",
+      "url": "https://www.bilibili.com/video/BV1rYDeBxEhh",
+      "title": "【保姆级攻略】成都到拉萨 8 天自驾路线！每天景点 + 住宿全解析，新手进藏必看",
+      "uploader": "自驾攻略",
+      "collection": "西藏自驾游攻略川进青出住低海拔玩法",
+      "duration_s": 381.921,
+      "subtitle_source": "ai-zh",
+      "segments": 191,
+      "ocr_frames": null,
+      "path": "自驾攻略/西藏自驾游攻略川进青出住低海拔玩法/【保姆级攻略】成都到拉萨 8 天自驾路线！每天景点 + 住宿全解析，新手进藏必看",
+      "processed_at": "2026-12-02T17:06:22+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
         }
       }
     },
@@ -18468,6 +22608,114 @@
           "completion_tokens": 2398,
           "total_tokens": 8190,
           "cost": 0.00208845
+        }
+      }
+    },
+    "BV1sQ3yz1ECe": {
+      "bvid": "BV1sQ3yz1ECe",
+      "url": "https://www.bilibili.com/video/BV1sQ3yz1ECe",
+      "title": "纯干货无废话，2025青甘大环线自驾线路，第二天祁连至张掖攻略",
+      "uploader": "自驾攻略",
+      "collection": "青甘大环线2025最新攻略",
+      "duration_s": 334.46,
+      "subtitle_source": "ai-zh",
+      "segments": 168,
+      "ocr_frames": null,
+      "path": "自驾攻略/青甘大环线2025最新攻略/纯干货无废话，2025青甘大环线自驾线路，第二天祁连至张掖攻略",
+      "processed_at": "2026-12-02T17:41:43+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
+    "BV1sS23YwEzt": {
+      "bvid": "BV1sS23YwEzt",
+      "url": "https://www.bilibili.com/video/BV1sS23YwEzt",
+      "title": "南疆大环线自驾保姆级攻略，第一次去南疆，这样最省心",
+      "uploader": "自驾攻略",
+      "collection": "南疆大环线自驾游攻略",
+      "duration_s": 215.108,
+      "subtitle_source": "ai-zh",
+      "segments": 106,
+      "ocr_frames": null,
+      "path": "自驾攻略/南疆大环线自驾游攻略/南疆大环线自驾保姆级攻略，第一次去南疆，这样最省心",
+      "processed_at": "2026-12-02T18:03:35+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
+    "BV1sW4y1w7hE": {
+      "bvid": "BV1sW4y1w7hE",
+      "url": "https://www.bilibili.com/video/BV1sW4y1w7hE",
+      "title": "海南环岛自驾游，游客基本都是走环岛东线+西线，其实中线也不错",
+      "uploader": "自驾攻略",
+      "collection": "2024海南岛环岛旅行自驾游攻略",
+      "duration_s": 259.969,
+      "subtitle_source": "ai-zh",
+      "segments": 116,
+      "ocr_frames": null,
+      "path": "自驾攻略/2024海南岛环岛旅行自驾游攻略/海南环岛自驾游，游客基本都是走环岛东线+西线，其实中线也不错",
+      "processed_at": "2026-12-02T19:32:08+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
         }
       }
     },
@@ -18831,6 +23079,42 @@
         }
       }
     },
+    "BV1tmptzeEhK": {
+      "bvid": "BV1tmptzeEhK",
+      "url": "https://www.bilibili.com/video/BV1tmptzeEhK",
+      "title": "十一国庆青甘大环线自驾，3-5天就够了？这样玩才算没白来！",
+      "uploader": "自驾攻略",
+      "collection": "青甘大环线2025最新攻略",
+      "duration_s": 301.743,
+      "subtitle_source": "ai-zh",
+      "segments": 146,
+      "ocr_frames": null,
+      "path": "自驾攻略/青甘大环线2025最新攻略/十一国庆青甘大环线自驾，3-5天就够了？这样玩才算没白来！",
+      "processed_at": "2026-12-02T17:57:30+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1tt4y1M7dj": {
       "bvid": "BV1tt4y1M7dj",
       "url": "https://www.bilibili.com/video/BV1tt4y1M7dj",
@@ -18972,6 +23256,42 @@
           "completion_tokens": 1581,
           "total_tokens": 6425,
           "cost": 0.00145935
+        }
+      }
+    },
+    "BV1uCDxB2Enz": {
+      "bvid": "BV1uCDxB2Enz",
+      "url": "https://www.bilibili.com/video/BV1uCDxB2Enz",
+      "title": "【西藏自驾 D6】八宿→波密 217km 全记录｜然乌湖蓝冰季+来古冰川最新政策+小众机位休登寺",
+      "uploader": "自驾攻略",
+      "collection": "西藏自驾游攻略川进青出住低海拔玩法",
+      "duration_s": 370.567,
+      "subtitle_source": "ai-zh",
+      "segments": 189,
+      "ocr_frames": null,
+      "path": "自驾攻略/西藏自驾游攻略川进青出住低海拔玩法/【西藏自驾 D6】八宿→波密 217km 全记录｜然乌湖蓝冰季+来古冰川最新政策+小众机位休登寺",
+      "processed_at": "2026-12-02T17:07:31+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
         }
       }
     },
@@ -19188,6 +23508,78 @@
           "completion_tokens": 1111,
           "total_tokens": 5618,
           "cost": 0.0011262
+        }
+      }
+    },
+    "BV1uf9aBrEjM": {
+      "bvid": "BV1uf9aBrEjM",
+      "url": "https://www.bilibili.com/video/BV1uf9aBrEjM",
+      "title": "【新路线】暑期北疆自驾别直飞乌鲁木齐了！库尔勒落地省一半钱",
+      "uploader": "自驾攻略",
+      "collection": "北疆大环线2025最新攻略",
+      "duration_s": 120.116,
+      "subtitle_source": "ai-zh",
+      "segments": 59,
+      "ocr_frames": null,
+      "path": "自驾攻略/北疆大环线2025最新攻略/【新路线】暑期北疆自驾别直飞乌鲁木齐了！库尔勒落地省一半钱",
+      "processed_at": "2026-12-02T16:16:07+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
+    "BV1ujbDz1EAG": {
+      "bvid": "BV1ujbDz1EAG",
+      "url": "https://www.bilibili.com/video/BV1ujbDz1EAG",
+      "title": "二尕公路，祁连山轻度越野最美景观，张掖-嘉峪关自驾强烈推荐！",
+      "uploader": "自驾攻略",
+      "collection": "青甘大环线2025最新攻略",
+      "duration_s": 386.0,
+      "subtitle_source": "ai-zh",
+      "segments": 205,
+      "ocr_frames": null,
+      "path": "自驾攻略/青甘大环线2025最新攻略/二尕公路，祁连山轻度越野最美景观，张掖-嘉峪关自驾强烈推荐！",
+      "processed_at": "2026-12-02T17:50:45+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
         }
       }
     },
@@ -19443,6 +23835,42 @@
         }
       }
     },
+    "BV1vS411A784": {
+      "bvid": "BV1vS411A784",
+      "url": "https://www.bilibili.com/video/BV1vS411A784",
+      "title": "南疆暑期最高温达到了四十度，而这个县城的最高温只有二十度，最适合暑期游玩",
+      "uploader": "自驾攻略",
+      "collection": "南疆大环线自驾游攻略",
+      "duration_s": 207.632,
+      "subtitle_source": "ai-zh",
+      "segments": 101,
+      "ocr_frames": null,
+      "path": "自驾攻略/南疆大环线自驾游攻略/南疆暑期最高温达到了四十度，而这个县城的最高温只有二十度，最适合暑期游玩",
+      "processed_at": "2026-12-02T18:00:51+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1vX2ZY1EV4": {
       "bvid": "BV1vX2ZY1EV4",
       "url": "https://www.bilibili.com/video/BV1vX2ZY1EV4",
@@ -19548,6 +23976,42 @@
           "completion_tokens": 1603,
           "total_tokens": 6941,
           "cost": 0.00153705
+        }
+      }
+    },
+    "BV1vi421U7J2": {
+      "bvid": "BV1vi421U7J2",
+      "url": "https://www.bilibili.com/video/BV1vi421U7J2",
+      "title": "安吉、临安，环天目山踩线活动，经典省道205、大鱼线、深王线等",
+      "uploader": "自驾攻略",
+      "collection": "自驾、踩线、探索线活动回顾",
+      "duration_s": 191.981,
+      "subtitle_source": "ai-zh",
+      "segments": 101,
+      "ocr_frames": null,
+      "path": "自驾攻略/自驾、踩线、探索线活动回顾/安吉、临安，环天目山踩线活动，经典省道205、大鱼线、深王线等",
+      "processed_at": "2026-12-02T17:10:35+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
         }
       }
     },
@@ -19692,6 +24156,42 @@
           "completion_tokens": 864,
           "total_tokens": 5612,
           "cost": 0.00093259
+        }
+      }
+    },
+    "BV1wC4y1i7Ab": {
+      "bvid": "BV1wC4y1i7Ab",
+      "url": "https://www.bilibili.com/video/BV1wC4y1i7Ab",
+      "title": "12月28日海南环岛自驾游顺时针",
+      "uploader": "自驾攻略",
+      "collection": "2024海南岛环岛旅行自驾游攻略",
+      "duration_s": 172.662,
+      "subtitle_source": "ai-zh",
+      "segments": 88,
+      "ocr_frames": null,
+      "path": "自驾攻略/2024海南岛环岛旅行自驾游攻略/12月28日海南环岛自驾游顺时针",
+      "processed_at": "2026-12-02T19:22:29+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
         }
       }
     },
@@ -20235,6 +24735,42 @@
         }
       }
     },
+    "BV1x8V2zxEuT": {
+      "bvid": "BV1x8V2zxEuT",
+      "url": "https://www.bilibili.com/video/BV1x8V2zxEuT",
+      "title": "南疆自驾解锁帕米尔之眼！木吉火山游玩攻略｜骑马/无人机能看见",
+      "uploader": "自驾攻略",
+      "collection": "南疆大环线自驾游攻略",
+      "duration_s": 289.691,
+      "subtitle_source": "ai-zh",
+      "segments": 140,
+      "ocr_frames": null,
+      "path": "自驾攻略/南疆大环线自驾游攻略/南疆自驾解锁帕米尔之眼！木吉火山游玩攻略｜骑马_无人机能看见",
+      "processed_at": "2026-12-02T18:06:52+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1xBGJ6wEi8": {
       "bvid": "BV1xBGJ6wEi8",
       "url": "https://www.bilibili.com/video/BV1xBGJ6wEi8",
@@ -20376,6 +24912,42 @@
           "completion_tokens": 3662,
           "total_tokens": 12054,
           "cost": 0.00322455
+        }
+      }
+    },
+    "BV1xn4y1f7ne": {
+      "bvid": "BV1xn4y1f7ne",
+      "url": "https://www.bilibili.com/video/BV1xn4y1f7ne",
+      "title": "滇藏公路G214，轻松入门的进藏攻略，香格里拉至德钦段自驾游攻略",
+      "uploader": "自驾攻略",
+      "collection": "西藏自驾游攻略川进青出住低海拔玩法",
+      "duration_s": 290.249,
+      "subtitle_source": "ai-zh",
+      "segments": 148,
+      "ocr_frames": null,
+      "path": "自驾攻略/西藏自驾游攻略川进青出住低海拔玩法/滇藏公路G214，轻松入门的进藏攻略，香格里拉至德钦段自驾游攻略",
+      "processed_at": "2026-12-02T17:00:37+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
         }
       }
     },
@@ -20559,6 +25131,42 @@
         }
       }
     },
+    "BV1yC5VzhE51": {
+      "bvid": "BV1yC5VzhE51",
+      "url": "https://www.bilibili.com/video/BV1yC5VzhE51",
+      "title": "中字头的旅游目的地，国之大道G219上的阿合奇县，是中国猎鹰之乡",
+      "uploader": "自驾攻略",
+      "collection": "南疆大环线自驾游攻略",
+      "duration_s": 194.861,
+      "subtitle_source": "ai-zh",
+      "segments": 66,
+      "ocr_frames": null,
+      "path": "自驾攻略/南疆大环线自驾游攻略/中字头的旅游目的地，国之大道G219上的阿合奇县，是中国猎鹰之乡",
+      "processed_at": "2026-12-02T18:08:28+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1yJGRz3E62": {
       "bvid": "BV1yJGRz3E62",
       "url": "https://www.bilibili.com/video/BV1yJGRz3E62",
@@ -20628,6 +25236,42 @@
           "completion_tokens": 1676,
           "total_tokens": 6430,
           "cost": 0.0014979
+        }
+      }
+    },
+    "BV1yM4m1C7Qw": {
+      "bvid": "BV1yM4m1C7Qw",
+      "url": "https://www.bilibili.com/video/BV1yM4m1C7Qw",
+      "title": "青甘大环线，西宁经门源抵达祁连县，可以选择高速+国道+省道自驾",
+      "uploader": "自驾攻略",
+      "collection": "大西北青甘环线自驾游旅游攻略",
+      "duration_s": 181.3,
+      "subtitle_source": "ai-zh",
+      "segments": 95,
+      "ocr_frames": null,
+      "path": "自驾攻略/大西北青甘环线自驾游旅游攻略/青甘大环线，西宁经门源抵达祁连县，可以选择高速+国道+省道自驾",
+      "processed_at": "2026-12-02T18:15:09+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
         }
       }
     },
@@ -20703,6 +25347,78 @@
         }
       }
     },
+    "BV1ySBsBzEfE": {
+      "bvid": "BV1ySBsBzEfE",
+      "url": "https://www.bilibili.com/video/BV1ySBsBzEfE",
+      "title": "蜀山之王贡嘎雪山多角度观景攻略！东西两侧30+点位带你看贡嘎",
+      "uploader": "自驾攻略",
+      "collection": "2025川西自驾攻略合集",
+      "duration_s": 535.405,
+      "subtitle_source": "ai-zh",
+      "segments": 258,
+      "ocr_frames": null,
+      "path": "自驾攻略/2025川西自驾攻略合集/蜀山之王贡嘎雪山多角度观景攻略！东西两侧30+点位带你看贡嘎",
+      "processed_at": "2026-12-02T16:35:43+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
+    "BV1yYzGYjEb7": {
+      "bvid": "BV1yYzGYjEb7",
+      "url": "https://www.bilibili.com/video/BV1yYzGYjEb7",
+      "title": "福建，闽北小环线，不走回头路的最美山海公路，9天自驾攻略",
+      "uploader": "自驾攻略",
+      "collection": "自驾、踩线、探索线活动回顾",
+      "duration_s": 452.602,
+      "subtitle_source": "ai-zh",
+      "segments": 226,
+      "ocr_frames": null,
+      "path": "自驾攻略/自驾、踩线、探索线活动回顾/福建，闽北小环线，不走回头路的最美山海公路，9天自驾攻略",
+      "processed_at": "2026-12-02T17:16:07+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1yb42177XC": {
       "bvid": "BV1yb42177XC",
       "url": "https://www.bilibili.com/video/BV1yb42177XC",
@@ -20715,6 +25431,42 @@
       "ocr_frames": null,
       "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/浙江无滤镜透彻蓝色大海，比东极岛更原生态，但即将不能登岛",
       "processed_at": "2026-11-28T15:07:40+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
+    "BV1ycAHeYExX": {
+      "bvid": "BV1ycAHeYExX",
+      "url": "https://www.bilibili.com/video/BV1ycAHeYExX",
+      "title": "福建闽南，自驾《国家地理》安利的小众宝藏地，8天不走回头路",
+      "uploader": "自驾攻略",
+      "collection": "自驾、踩线、探索线活动回顾",
+      "duration_s": 356.286,
+      "subtitle_source": "ai-zh",
+      "segments": 178,
+      "ocr_frames": null,
+      "path": "自驾攻略/自驾、踩线、探索线活动回顾/福建闽南，自驾《国家地理》安利的小众宝藏地，8天不走回头路",
+      "processed_at": "2026-12-02T17:18:05+00:00",
       "llm_usage": {
         "hotwords": {
           "calls": 0,
@@ -20847,6 +25599,42 @@
         }
       }
     },
+    "BV1ym421377h": {
+      "bvid": "BV1ym421377h",
+      "url": "https://www.bilibili.com/video/BV1ym421377h",
+      "title": "稻城亚丁和泸沽湖，其实有三段公路连接，知名泸亚三线如何导航？",
+      "uploader": "自驾攻略",
+      "collection": "西藏自驾游攻略川进青出住低海拔玩法",
+      "duration_s": 294.196,
+      "subtitle_source": "ai-zh",
+      "segments": 159,
+      "ocr_frames": null,
+      "path": "自驾攻略/西藏自驾游攻略川进青出住低海拔玩法/稻城亚丁和泸沽湖，其实有三段公路连接，知名泸亚三线如何导航？",
+      "processed_at": "2026-12-02T16:55:55+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1ymEb6BEQ8": {
       "bvid": "BV1ymEb6BEQ8",
       "url": "https://www.bilibili.com/video/BV1ymEb6BEQ8",
@@ -20895,6 +25683,42 @@
       "ocr_frames": null,
       "path": "自驾攻略/海南环岛2026攻略/海南环岛自驾第4天｜陵水香水湾→三亚海棠湾｜南湾猴岛、新村渔排、自由灯塔、免税城怎么安排",
       "processed_at": "2026-11-28T12:20:54+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
+    "BV1yy411B7RD": {
+      "bvid": "BV1yy411B7RD",
+      "url": "https://www.bilibili.com/video/BV1yy411B7RD",
+      "title": "自驾青甘大环线游玩攻略，分享一个可以免费看嘉峪关关城的地方",
+      "uploader": "自驾攻略",
+      "collection": "大西北青甘环线自驾游旅游攻略",
+      "duration_s": 267.864,
+      "subtitle_source": "ai-zh",
+      "segments": 136,
+      "ocr_frames": null,
+      "path": "自驾攻略/大西北青甘环线自驾游旅游攻略/自驾青甘大环线游玩攻略，分享一个可以免费看嘉峪关关城的地方",
+      "processed_at": "2026-12-02T18:18:56+00:00",
       "llm_usage": {
         "hotwords": {
           "calls": 0,
@@ -21207,6 +26031,42 @@
         }
       }
     },
+    "BV1zmxjeKEeC": {
+      "bvid": "BV1zmxjeKEeC",
+      "url": "https://www.bilibili.com/video/BV1zmxjeKEeC",
+      "title": "南疆最美的季节马上就要来了，错过又要等一年",
+      "uploader": "自驾攻略",
+      "collection": "南疆大环线自驾游攻略",
+      "duration_s": 163.932,
+      "subtitle_source": "ai-zh",
+      "segments": 89,
+      "ocr_frames": null,
+      "path": "自驾攻略/南疆大环线自驾游攻略/南疆最美的季节马上就要来了，错过又要等一年",
+      "processed_at": "2026-12-02T18:02:24+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
     "BV1zn4y1d7gB": {
       "bvid": "BV1zn4y1d7gB",
       "url": "https://www.bilibili.com/video/BV1zn4y1d7gB",
@@ -21219,6 +26079,78 @@
       "ocr_frames": null,
       "path": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略/这个小岛拥有浙江的蓝色大海，可以自驾前往，而且全岛景点免费",
       "processed_at": "2026-11-28T14:45:52+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
+    "BV1zt421A7WE": {
+      "bvid": "BV1zt421A7WE",
+      "url": "https://www.bilibili.com/video/BV1zt421A7WE",
+      "title": "青甘大环线自驾游，15天时间深度感受河西走廊和祁连山脉，非常规",
+      "uploader": "自驾攻略",
+      "collection": "大西北青甘环线自驾游旅游攻略",
+      "duration_s": 290.898,
+      "subtitle_source": "ai-zh",
+      "segments": 158,
+      "ocr_frames": null,
+      "path": "自驾攻略/大西北青甘环线自驾游旅游攻略/青甘大环线自驾游，15天时间深度感受河西走廊和祁连山脉，非常规",
+      "processed_at": "2026-12-02T18:13:30+00:00",
+      "llm_usage": {
+        "hotwords": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "correction": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        },
+        "total": {
+          "calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "cost": 0.0
+        }
+      }
+    },
+    "BV1zzDZYFEUj": {
+      "bvid": "BV1zzDZYFEUj",
+      "url": "https://www.bilibili.com/video/BV1zzDZYFEUj",
+      "title": "天气已经转凉，现在适合去温暖的地方自驾，趁着酒店没涨价去海南",
+      "uploader": "自驾攻略",
+      "collection": "新版海南环岛自驾游攻略",
+      "duration_s": 262.338,
+      "subtitle_source": "ai-zh",
+      "segments": 129,
+      "ocr_frames": null,
+      "path": "自驾攻略/新版海南环岛自驾游攻略/天气已经转凉，现在适合去温暖的地方自驾，趁着酒店没涨价去海南",
+      "processed_at": "2026-12-02T18:48:20+00:00",
       "llm_usage": {
         "hotwords": {
           "calls": 0,
@@ -21555,6 +26487,94 @@
       ],
       "last_checked": "2026-11-16T16:42:56+00:00"
     },
+    "自驾攻略/2024海南岛环岛旅行自驾游攻略": {
+      "key": "自驾攻略/2024海南岛环岛旅行自驾游攻略",
+      "uploader": "自驾攻略",
+      "collection": "2024海南岛环岛旅行自驾游攻略",
+      "source_url": "https://space.bilibili.com/353700880/lists/2753025?type=season",
+      "video_count": 13,
+      "bvid_list": [
+        "BV1Jw411b7rg",
+        "BV1eg4y1Z7Cr",
+        "BV15w411t78r",
+        "BV18C4y1Q7ZA",
+        "BV1Z64y1n7Zx",
+        "BV14Q4y1E7xc",
+        "BV1wC4y1i7Ab",
+        "BV1WN4y1i75U",
+        "BV1Ve411D7TD",
+        "BV1FN4y1v78Q",
+        "BV13C4y1v7cw",
+        "BV1ee41127Dj",
+        "BV1sW4y1w7hE"
+      ],
+      "last_checked": "2026-12-02T19:32:08+00:00"
+    },
+    "自驾攻略/2025川西自驾攻略合集": {
+      "key": "自驾攻略/2025川西自驾攻略合集",
+      "uploader": "自驾攻略",
+      "collection": "2025川西自驾攻略合集",
+      "source_url": "https://space.bilibili.com/353700880/lists/5866465?type=season",
+      "video_count": 13,
+      "bvid_list": [
+        "BV1P3uEzcEuy",
+        "BV1Zvu4z1Edp",
+        "BV18igVzaEao",
+        "BV16UgnziEth",
+        "BV1YEhAzdEoD",
+        "BV1QYa4z4EFW",
+        "BV1jhHYzoE3j",
+        "BV1qv1MBhEg1",
+        "BV1ac1MB9Etf",
+        "BV1fk2FB2EUz",
+        "BV1cK2LBtEw7",
+        "BV1ySBsBzEfE",
+        "BV1r2d8BZE7t"
+      ],
+      "last_checked": "2026-12-02T16:37:53+00:00"
+    },
+    "自驾攻略/九色甘南自驾游攻略视频合集": {
+      "key": "自驾攻略/九色甘南自驾游攻略视频合集",
+      "uploader": "自驾攻略",
+      "collection": "九色甘南自驾游攻略视频合集",
+      "source_url": "https://space.bilibili.com/353700880/lists/210434?type=season",
+      "video_count": 1,
+      "bvid_list": [
+        "BV1gitWeyEHA"
+      ],
+      "last_checked": "2026-12-02T18:52:52+00:00"
+    },
+    "自驾攻略/北疆大环线2025最新攻略": {
+      "key": "自驾攻略/北疆大环线2025最新攻略",
+      "uploader": "自驾攻略",
+      "collection": "北疆大环线2025最新攻略",
+      "source_url": "https://space.bilibili.com/353700880/lists/5624158?type=season",
+      "video_count": 6,
+      "bvid_list": [
+        "BV1NzTozBE2S",
+        "BV1f3MMzxEC4",
+        "BV1RmNiz9ExW",
+        "BV1jANizREFV",
+        "BV1YD3XzEE18",
+        "BV1uf9aBrEjM"
+      ],
+      "last_checked": "2026-12-02T16:16:07+00:00"
+    },
+    "自驾攻略/北疆大环线自驾游攻略": {
+      "key": "自驾攻略/北疆大环线自驾游攻略",
+      "uploader": "自驾攻略",
+      "collection": "北疆大环线自驾游攻略",
+      "source_url": "https://space.bilibili.com/353700880/lists/484314?type=season",
+      "video_count": 5,
+      "bvid_list": [
+        "BV11w4m1d7vE",
+        "BV1UH4y1n7qC",
+        "BV18H4y1u76h",
+        "BV1L7421R7cB",
+        "BV1nr421K77E"
+      ],
+      "last_checked": "2026-12-02T19:04:33+00:00"
+    },
     "自驾攻略/北疆自驾出行攻略": {
       "key": "自驾攻略/北疆自驾出行攻略",
       "uploader": "自驾攻略",
@@ -21569,6 +26589,86 @@
         "BV1d7b36hEcJ"
       ],
       "last_checked": "2026-11-28T11:01:58+00:00"
+    },
+    "自驾攻略/南太行挂壁公路自驾攻略": {
+      "key": "自驾攻略/南太行挂壁公路自驾攻略",
+      "uploader": "自驾攻略",
+      "collection": "南太行挂壁公路自驾攻略",
+      "source_url": "https://space.bilibili.com/353700880/lists/1364097?type=season",
+      "video_count": 2,
+      "bvid_list": [
+        "BV1PD421p7zS",
+        "BV1FwSdY9E1L"
+      ],
+      "last_checked": "2026-12-02T18:51:45+00:00"
+    },
+    "自驾攻略/南疆大环线自驾游攻略": {
+      "key": "自驾攻略/南疆大环线自驾游攻略",
+      "uploader": "自驾攻略",
+      "collection": "南疆大环线自驾游攻略",
+      "source_url": "https://space.bilibili.com/353700880/lists/1451955?type=season",
+      "video_count": 15,
+      "bvid_list": [
+        "BV1NT421y7j8",
+        "BV1Dp421S7hi",
+        "BV1vS411A784",
+        "BV1Xy411e7cv",
+        "BV1zmxjeKEeC",
+        "BV1pV2pYxEES",
+        "BV1sS23YwEzt",
+        "BV1hW5RzxENg",
+        "BV1qJG2zuEGs",
+        "BV1SKGXzGEEn",
+        "BV1x8V2zxEuT",
+        "BV1jWVazPEew",
+        "BV1yC5VzhE51",
+        "BV1j7EBzcE3H",
+        "BV1XNEtztELU"
+      ],
+      "last_checked": "2026-12-02T18:10:19+00:00"
+    },
+    "自驾攻略/大西北青甘环线自驾游旅游攻略": {
+      "key": "自驾攻略/大西北青甘环线自驾游旅游攻略",
+      "uploader": "自驾攻略",
+      "collection": "大西北青甘环线自驾游旅游攻略",
+      "source_url": "https://space.bilibili.com/353700880/lists/210439?type=season",
+      "video_count": 22,
+      "bvid_list": [
+        "BV1nm421s7oa",
+        "BV1zt421A7WE",
+        "BV1Zf42127Cg",
+        "BV1yM4m1C7Qw",
+        "BV1K1421y7m4",
+        "BV15f421X7ti",
+        "BV1yy411B7RD",
+        "BV1QZ421M7vg",
+        "BV1mm42137sx",
+        "BV1TH4y1A7c7",
+        "BV1SM4m117kB",
+        "BV1Qx4y1t78Z",
+        "BV1mS411c7iB",
+        "BV161421b71X",
+        "BV1R142147cx",
+        "BV1DT421k7Bi",
+        "BV1R4421U7kV",
+        "BV1ex4y1s7TQ",
+        "BV1ow4m1r7Pw",
+        "BV1NW421R75n",
+        "BV11hy3Y4EnA",
+        "BV1jik1YNEpv"
+      ],
+      "last_checked": "2026-12-02T18:40:42+00:00"
+    },
+    "自驾攻略/新版海南环岛自驾游攻略": {
+      "key": "自驾攻略/新版海南环岛自驾游攻略",
+      "uploader": "自驾攻略",
+      "collection": "新版海南环岛自驾游攻略",
+      "source_url": "https://space.bilibili.com/353700880/lists/910300?type=season",
+      "video_count": 1,
+      "bvid_list": [
+        "BV1zzDZYFEUj"
+      ],
+      "last_checked": "2026-12-02T18:48:20+00:00"
     },
     "自驾攻略/江苏、浙江、安徽，三省自驾游攻略": {
       "key": "自驾攻略/江苏、浙江、安徽，三省自驾游攻略",
@@ -21796,6 +26896,18 @@
       ],
       "last_checked": "2026-11-28T05:45:35+00:00"
     },
+    "自驾攻略/秦岭大环线自驾游攻略": {
+      "key": "自驾攻略/秦岭大环线自驾游攻略",
+      "uploader": "自驾攻略",
+      "collection": "秦岭大环线自驾游攻略",
+      "source_url": "https://space.bilibili.com/353700880/lists/1285379?type=season",
+      "video_count": 2,
+      "bvid_list": [
+        "BV1hz421m7fL",
+        "BV1Di421k73U"
+      ],
+      "last_checked": "2026-12-02T19:06:28+00:00"
+    },
     "自驾攻略/秦岭攻略2026": {
       "key": "自驾攻略/秦岭攻略2026",
       "uploader": "自驾攻略",
@@ -21814,6 +26926,52 @@
         "BV1jWHP6fEnY"
       ],
       "last_checked": "2026-11-28T11:11:27+00:00"
+    },
+    "自驾攻略/秦岭赏秋自驾游攻略": {
+      "key": "自驾攻略/秦岭赏秋自驾游攻略",
+      "uploader": "自驾攻略",
+      "collection": "秦岭赏秋自驾游攻略",
+      "source_url": "https://space.bilibili.com/353700880/lists/2752162?type=season",
+      "video_count": 7,
+      "bvid_list": [
+        "BV17TxxesEQa",
+        "BV1621kYzEVb",
+        "BV1JSyfYSE2V",
+        "BV1kuStY5Eww",
+        "BV12xSJYhEGr",
+        "BV1a4mmY2EUq",
+        "BV18xmaYAEdG"
+      ],
+      "last_checked": "2026-12-02T18:47:05+00:00"
+    },
+    "自驾攻略/自驾、踩线、探索线活动回顾": {
+      "key": "自驾攻略/自驾、踩线、探索线活动回顾",
+      "uploader": "自驾攻略",
+      "collection": "自驾、踩线、探索线活动回顾",
+      "source_url": "https://space.bilibili.com/353700880/lists/6893296?type=season",
+      "video_count": 19,
+      "bvid_list": [
+        "BV1Nd6JYBEKH",
+        "BV1vi421U7J2",
+        "BV1LE421A7Wh",
+        "BV1aW42197pW",
+        "BV1gS42197sm",
+        "BV1hz421i7Sw",
+        "BV1K4D5YJEtE",
+        "BV1yYzGYjEb7",
+        "BV12QAzeHELe",
+        "BV1ycAHeYExX",
+        "BV154igBGEXe",
+        "BV1aFopYhEu6",
+        "BV1L4jEzvEGL",
+        "BV1AY46zTEk5",
+        "BV143muBXEmU",
+        "BV13yq3BkEVg",
+        "BV1YEBjBfEKY",
+        "BV1VvXKBMETo",
+        "BV1c3XoBoEgN"
+      ],
+      "last_checked": "2026-12-02T17:29:28+00:00"
     },
     "自驾攻略/蒙东大环线2026攻略": {
       "key": "自驾攻略/蒙东大环线2026攻略",
@@ -21867,6 +27025,30 @@
       ],
       "last_checked": "2026-11-28T12:06:18+00:00"
     },
+    "自驾攻略/西藏自驾游攻略川进青出住低海拔玩法": {
+      "key": "自驾攻略/西藏自驾游攻略川进青出住低海拔玩法",
+      "uploader": "自驾攻略",
+      "collection": "西藏自驾游攻略川进青出住低海拔玩法",
+      "source_url": "https://space.bilibili.com/353700880/lists/2788801?type=season",
+      "video_count": 14,
+      "bvid_list": [
+        "BV1fm411q7UG",
+        "BV1EZ421e7Zb",
+        "BV1jH4y1T7nH",
+        "BV1Dm421p71G",
+        "BV1S7421o7Fv",
+        "BV1Vm421T7u3",
+        "BV1ym421377h",
+        "BV1a4421S73S",
+        "BV1Hx4y1s7NN",
+        "BV1xn4y1f7ne",
+        "BV1TTbyztEvV",
+        "BV1CCaozwEUq",
+        "BV1rYDeBxEhh",
+        "BV1uCDxB2Enz"
+      ],
+      "last_checked": "2026-12-02T17:07:31+00:00"
+    },
     "自驾攻略/鄂西大环线": {
       "key": "自驾攻略/鄂西大环线",
       "uploader": "自驾攻略",
@@ -21883,6 +27065,33 @@
         "BV1HuJH6LENv"
       ],
       "last_checked": "2026-11-28T10:11:23+00:00"
+    },
+    "自驾攻略/青甘大环线2025最新攻略": {
+      "key": "自驾攻略/青甘大环线2025最新攻略",
+      "uploader": "自驾攻略",
+      "collection": "青甘大环线2025最新攻略",
+      "source_url": "https://space.bilibili.com/353700880/lists/5726917?type=season",
+      "video_count": 17,
+      "bvid_list": [
+        "BV1mETxzDE4a",
+        "BV1nyTuzfET2",
+        "BV1CtKJz4E3x",
+        "BV14aKqzmE5X",
+        "BV1PrgXzaEK1",
+        "BV1Tr3JzjE9b",
+        "BV1sQ3yz1ECe",
+        "BV1RvGuzYEZB",
+        "BV1Tbugz2E7Y",
+        "BV12zuqz9Ezk",
+        "BV13ngNz6ENH",
+        "BV1jVu2zYE6J",
+        "BV1ujbDz1EAG",
+        "BV1m6bSzgEwd",
+        "BV11282zaELi",
+        "BV18dtdz8EXH",
+        "BV1tmptzeEhK"
+      ],
+      "last_checked": "2026-12-02T17:57:30+00:00"
     },
     "自驾攻略/青甘环线2026攻略": {
       "key": "自驾攻略/青甘环线2026攻略",

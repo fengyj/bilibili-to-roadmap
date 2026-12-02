@@ -1,0 +1,53 @@
+{
+  "bvid": "BV1UH4y1n7qC",
+  "url": "https://www.bilibili.com/video/BV1UH4y1n7qC",
+  "title": "有这样一个玩法，将新疆的美景浓缩在一条环线，自驾北疆不留遗憾",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "北疆大环线自驾游攻略",
+  "part": null,
+  "duration_s": 422.37,
+  "upload_date": "20240329",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-12-02T18:55:14+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 216,
+  "files": [
+    "metadata.json",
+    "snap/0001_000070.jpg",
+    "snap/0002_000250.jpg",
+    "snap/0003_000280.jpg",
+    "snap/0004_000400.jpg",
+    "snap/shots.jsonl",
+    "snap/shots.md",
+    "有这样一个玩法，将新疆的美景浓缩在一条环线，自驾北疆不留遗憾.jsonl",
+    "有这样一个玩法，将新疆的美景浓缩在一条环线，自驾北疆不留遗憾.srt"
+  ],
+  "shots": 4,
+  "shot_step_s": 5.0,
+  "shot_height": 1080,
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  }
+}

@@ -258,10 +258,25 @@ def llm_sections(base_url: str, key: str, model: str, rows: list[dict]) -> tuple
                               "summary": str(s.get("summary") or "").strip(),
                               "start_line": a, "end_line": b})
             clean.sort(key=lambda x: (x["start_line"], x["end_line"]))
-            dropped = [int(x) for x in (data.get("dropped_lines") or [])]
-            bad_drop = [x for x in dropped if not (x <= 3 or x > n - 3)]
-            if bad_drop or len(dropped) > 6:
-                raise ValueError(f"dropped_lines 只能丢开头/结尾少量行，收到 {sorted(dropped)}")
+            dropped = sorted({int(x) for x in (data.get("dropped_lines") or [])})
+            # 只允许丢开头/结尾少量行；中段被标成 dropped 的，补成 section，别把正文丢掉
+            edge = [x for x in dropped if x <= 3 or x > n - 3]
+            if len(edge) > 6:
+                edge = []
+            mid = [i for i in dropped if i not in set(edge)]
+            if mid:
+                run_start = prev = mid[0]
+                for i in mid[1:] + [None]:
+                    if i is not None and i == prev + 1:
+                        prev = i
+                        continue
+                    clean.append({"title": "补充", "summary": "（模型未归章的部分，按原文保留）",
+                                  "start_line": run_start, "end_line": prev})
+                    if i is not None:
+                        run_start = prev = i
+                clean.sort(key=lambda x: (x["start_line"], x["end_line"]))
+                log(f"  dropped 中段 {len(mid)} 行 → 补成 section")
+            dropped = edge
             _, missing = coverage([(s["start_line"], s["end_line"]) for s in clean], n)
             real_missing = [i for i in missing if i not in set(dropped)]
             if real_missing:

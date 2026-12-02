@@ -1,0 +1,54 @@
+{
+  "bvid": "BV1f3MMzxEC4",
+  "url": "https://www.bilibili.com/video/BV1f3MMzxEC4",
+  "title": "探秘 228 省道：北疆千里画廊自驾全攻略",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "北疆大环线2025最新攻略",
+  "part": null,
+  "duration_s": 384.243,
+  "upload_date": "20250613",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-12-02T16:11:27+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 182,
+  "files": [
+    "_audit/num_norm.jsonl",
+    "metadata.json",
+    "snap/0001_000040.jpg",
+    "snap/0002_000160.jpg",
+    "snap/0003_000235.jpg",
+    "snap/0004_000360.jpg",
+    "snap/shots.jsonl",
+    "snap/shots.md",
+    "探秘 228 省道：北疆千里画廊自驾全攻略.jsonl",
+    "探秘 228 省道：北疆千里画廊自驾全攻略.srt"
+  ],
+  "shots": 4,
+  "shot_step_s": 5.0,
+  "shot_height": 1080,
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  }
+}

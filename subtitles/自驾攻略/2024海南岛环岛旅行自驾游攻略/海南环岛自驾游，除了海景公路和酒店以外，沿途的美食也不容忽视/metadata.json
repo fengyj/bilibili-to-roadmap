@@ -1,0 +1,56 @@
+{
+  "bvid": "BV1ee41127Dj",
+  "url": "https://www.bilibili.com/video/BV1ee41127Dj",
+  "title": "海南环岛自驾游，除了海景公路和酒店以外，沿途的美食也不容忽视",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "2024海南岛环岛旅行自驾游攻略",
+  "part": null,
+  "duration_s": 187.662,
+  "upload_date": "20240111",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-12-02T19:30:56+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 88,
+  "files": [
+    "metadata.json",
+    "snap/0001_000070.jpg",
+    "snap/0002_000100.jpg",
+    "snap/0003_000115.jpg",
+    "snap/0004_000130.jpg",
+    "snap/0005_000145.jpg",
+    "snap/0006_000160.jpg",
+    "snap/0007_000175.jpg",
+    "snap/shots.jsonl",
+    "snap/shots.md",
+    "海南环岛自驾游，除了海景公路和酒店以外，沿途的美食也不容忽视.jsonl",
+    "海南环岛自驾游，除了海景公路和酒店以外，沿途的美食也不容忽视.srt"
+  ],
+  "shots": 7,
+  "shot_step_s": 5.0,
+  "shot_height": 1080,
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  }
+}

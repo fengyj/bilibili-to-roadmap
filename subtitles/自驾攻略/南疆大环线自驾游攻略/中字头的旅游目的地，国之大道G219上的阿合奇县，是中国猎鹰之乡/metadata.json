@@ -1,0 +1,48 @@
+{
+  "bvid": "BV1yC5VzhE51",
+  "url": "https://www.bilibili.com/video/BV1yC5VzhE51",
+  "title": "中字头的旅游目的地，国之大道G219上的阿合奇县，是中国猎鹰之乡",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "南疆大环线自驾游攻略",
+  "part": null,
+  "duration_s": 194.861,
+  "upload_date": "20250509",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-12-02T18:08:09+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 66,
+  "files": [
+    "metadata.json",
+    "snap/shots.jsonl",
+    "中字头的旅游目的地，国之大道G219上的阿合奇县，是中国猎鹰之乡.jsonl",
+    "中字头的旅游目的地，国之大道G219上的阿合奇县，是中国猎鹰之乡.srt"
+  ],
+  "shots": 0,
+  "shot_step_s": 5.0,
+  "shot_height": 1080,
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  }
+}

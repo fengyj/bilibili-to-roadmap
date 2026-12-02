@@ -1,0 +1,69 @@
+{
+  "bvid": "BV1CCaozwEUq",
+  "url": "https://www.bilibili.com/video/BV1CCaozwEUq",
+  "title": "西藏自驾游第五天攻略，如美镇前往八宿县，沿途小众游玩点太多了",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "西藏自驾游攻略川进青出住低海拔玩法",
+  "part": null,
+  "duration_s": 450.188,
+  "upload_date": "20250908",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-12-02T17:02:13+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 203,
+  "files": [
+    "_audit/num_norm.jsonl",
+    "metadata.json",
+    "snap/0002_000030.jpg",
+    "snap/0003_000035.jpg",
+    "snap/0004_000040.jpg",
+    "snap/0005_000045.jpg",
+    "snap/0006_000050.jpg",
+    "snap/0007_000055.jpg",
+    "snap/0008_000090.jpg",
+    "snap/0009_000095.jpg",
+    "snap/0010_000100.jpg",
+    "snap/0011_000110.jpg",
+    "snap/0013_000145.jpg",
+    "snap/0014_000180.jpg",
+    "snap/0015_000205.jpg",
+    "snap/0016_000260.jpg",
+    "snap/0017_000280.jpg",
+    "snap/0018_000290.jpg",
+    "snap/0019_000305.jpg",
+    "snap/0020_000310.jpg",
+    "snap/0021_000430.jpg",
+    "snap/shots.jsonl",
+    "snap/shots.md",
+    "西藏自驾游第五天攻略，如美镇前往八宿县，沿途小众游玩点太多了.jsonl",
+    "西藏自驾游第五天攻略，如美镇前往八宿县，沿途小众游玩点太多了.srt"
+  ],
+  "shots": 19,
+  "shot_step_s": 5.0,
+  "shot_height": 1080,
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  }
+}

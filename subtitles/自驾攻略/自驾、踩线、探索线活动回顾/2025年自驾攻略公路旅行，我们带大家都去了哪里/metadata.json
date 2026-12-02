@@ -1,0 +1,50 @@
+{
+  "bvid": "BV154igBGEXe",
+  "url": "https://www.bilibili.com/video/BV154igBGEXe",
+  "title": "2025年自驾攻略公路旅行，我们带大家都去了哪里",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "自驾、踩线、探索线活动回顾",
+  "part": null,
+  "duration_s": 429.174,
+  "upload_date": "20251231",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-12-02T17:18:18+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 205,
+  "files": [
+    "2025年自驾攻略公路旅行，我们带大家都去了哪里.jsonl",
+    "2025年自驾攻略公路旅行，我们带大家都去了哪里.srt",
+    "metadata.json",
+    "snap/0001_000130.jpg",
+    "snap/shots.jsonl",
+    "snap/shots.md"
+  ],
+  "shots": 1,
+  "shot_step_s": 5.0,
+  "shot_height": 1080,
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  }
+}

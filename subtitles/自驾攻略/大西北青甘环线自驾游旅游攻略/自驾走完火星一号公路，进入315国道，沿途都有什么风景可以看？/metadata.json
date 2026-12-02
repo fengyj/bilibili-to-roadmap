@@ -1,0 +1,51 @@
+{
+  "bvid": "BV1DT421k7Bi",
+  "url": "https://www.bilibili.com/video/BV1DT421k7Bi",
+  "title": "自驾走完火星一号公路，进入315国道，沿途都有什么风景可以看？",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "大西北青甘环线自驾游旅游攻略",
+  "part": null,
+  "duration_s": 246.038,
+  "upload_date": "20240720",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-12-02T18:33:30+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 121,
+  "files": [
+    "metadata.json",
+    "snap/0002_000110.jpg",
+    "snap/0003_000205.jpg",
+    "snap/shots.jsonl",
+    "snap/shots.md",
+    "自驾走完火星一号公路，进入315国道，沿途都有什么风景可以看？.jsonl",
+    "自驾走完火星一号公路，进入315国道，沿途都有什么风景可以看？.srt"
+  ],
+  "shots": 2,
+  "shot_step_s": 5.0,
+  "shot_height": 1080,
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  }
+}

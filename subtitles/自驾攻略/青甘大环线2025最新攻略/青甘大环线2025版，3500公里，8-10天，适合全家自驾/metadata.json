@@ -1,0 +1,57 @@
+{
+  "bvid": "BV1nyTuzfET2",
+  "url": "https://www.bilibili.com/video/BV1nyTuzfET2",
+  "title": "青甘大环线2025版，3500公里，8-10天，适合全家自驾",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "青甘大环线2025最新攻略",
+  "part": null,
+  "duration_s": 225.094,
+  "upload_date": "20250606",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-12-02T17:31:31+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 107,
+  "files": [
+    "metadata.json",
+    "snap/0002_000070.jpg",
+    "snap/0003_000100.jpg",
+    "snap/0004_000135.jpg",
+    "snap/0005_000140.jpg",
+    "snap/0006_000160.jpg",
+    "snap/0007_000175.jpg",
+    "snap/0008_000190.jpg",
+    "snap/0009_000205.jpg",
+    "snap/shots.jsonl",
+    "snap/shots.md",
+    "青甘大环线2025版，3500公里，8-10天，适合全家自驾.jsonl",
+    "青甘大环线2025版，3500公里，8-10天，适合全家自驾.srt"
+  ],
+  "shots": 8,
+  "shot_step_s": 5.0,
+  "shot_height": 1080,
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  }
+}

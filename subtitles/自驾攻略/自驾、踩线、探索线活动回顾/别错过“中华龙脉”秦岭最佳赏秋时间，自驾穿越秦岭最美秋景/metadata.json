@@ -1,0 +1,59 @@
+{
+  "bvid": "BV1K4D5YJEtE",
+  "url": "https://www.bilibili.com/video/BV1K4D5YJEtE",
+  "title": "别错过“中华龙脉”秦岭最佳赏秋时间，自驾穿越秦岭最美秋景",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "自驾、踩线、探索线活动回顾",
+  "part": null,
+  "duration_s": 464.12,
+  "upload_date": "20241106",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-12-02T17:13:35+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 234,
+  "files": [
+    "_audit/num_norm.jsonl",
+    "metadata.json",
+    "snap/0001_000020.jpg",
+    "snap/0002_000025.jpg",
+    "snap/0003_000055.jpg",
+    "snap/0004_000265.jpg",
+    "snap/0005_000285.jpg",
+    "snap/0006_000290.jpg",
+    "snap/0007_000355.jpg",
+    "snap/0008_000400.jpg",
+    "snap/0009_000460.jpg",
+    "snap/shots.jsonl",
+    "snap/shots.md",
+    "别错过“中华龙脉”秦岭最佳赏秋时间，自驾穿越秦岭最美秋景.jsonl",
+    "别错过“中华龙脉”秦岭最佳赏秋时间，自驾穿越秦岭最美秋景.srt"
+  ],
+  "shots": 9,
+  "shot_step_s": 5.0,
+  "shot_height": 1080,
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  }
+}

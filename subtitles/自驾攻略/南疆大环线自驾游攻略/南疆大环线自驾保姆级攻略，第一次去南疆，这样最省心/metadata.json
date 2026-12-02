@@ -1,0 +1,48 @@
+{
+  "bvid": "BV1sS23YwEzt",
+  "url": "https://www.bilibili.com/video/BV1sS23YwEzt",
+  "title": "南疆大环线自驾保姆级攻略，第一次去南疆，这样最省心",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "南疆大环线自驾游攻略",
+  "part": null,
+  "duration_s": 215.108,
+  "upload_date": "20241010",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-12-02T18:03:15+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 106,
+  "files": [
+    "metadata.json",
+    "snap/shots.jsonl",
+    "南疆大环线自驾保姆级攻略，第一次去南疆，这样最省心.jsonl",
+    "南疆大环线自驾保姆级攻略，第一次去南疆，这样最省心.srt"
+  ],
+  "shots": 0,
+  "shot_step_s": 5.0,
+  "shot_height": 1080,
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  }
+}

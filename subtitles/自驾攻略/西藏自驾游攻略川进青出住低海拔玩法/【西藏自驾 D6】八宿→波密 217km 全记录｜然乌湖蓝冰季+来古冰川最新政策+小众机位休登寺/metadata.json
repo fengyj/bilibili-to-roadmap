@@ -1,0 +1,53 @@
+{
+  "bvid": "BV1uCDxB2Enz",
+  "url": "https://www.bilibili.com/video/BV1uCDxB2Enz",
+  "title": "【西藏自驾 D6】八宿→波密 217km 全记录｜然乌湖蓝冰季+来古冰川最新政策+小众机位休登寺",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "西藏自驾游攻略川进青出住低海拔玩法",
+  "part": null,
+  "duration_s": 370.567,
+  "upload_date": "20260409",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-12-02T17:06:41+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 189,
+  "files": [
+    "metadata.json",
+    "snap/0001_000040.jpg",
+    "snap/0002_000100.jpg",
+    "snap/0003_000145.jpg",
+    "snap/0006_000355.jpg",
+    "snap/shots.jsonl",
+    "snap/shots.md",
+    "【西藏自驾 D6】八宿→波密 217km 全记录｜然乌湖蓝冰季+来古冰川最新政策+小众机位休登寺.jsonl",
+    "【西藏自驾 D6】八宿→波密 217km 全记录｜然乌湖蓝冰季+来古冰川最新政策+小众机位休登寺.srt"
+  ],
+  "shots": 4,
+  "shot_step_s": 5.0,
+  "shot_height": 1080,
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  }
+}

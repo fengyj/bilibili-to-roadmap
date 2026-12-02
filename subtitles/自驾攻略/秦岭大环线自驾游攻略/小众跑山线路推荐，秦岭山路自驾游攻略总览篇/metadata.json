@@ -1,0 +1,55 @@
+{
+  "bvid": "BV1hz421m7fL",
+  "url": "https://www.bilibili.com/video/BV1hz421m7fL",
+  "title": "小众跑山线路推荐，秦岭山路自驾游攻略总览篇",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "秦岭大环线自驾游攻略",
+  "part": null,
+  "duration_s": 218.406,
+  "upload_date": "20240508",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-12-02T19:05:21+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 117,
+  "files": [
+    "metadata.json",
+    "snap/0001_000070.jpg",
+    "snap/0002_000085.jpg",
+    "snap/0003_000100.jpg",
+    "snap/0004_000130.jpg",
+    "snap/0005_000160.jpg",
+    "snap/0006_000175.jpg",
+    "snap/shots.jsonl",
+    "snap/shots.md",
+    "小众跑山线路推荐，秦岭山路自驾游攻略总览篇.jsonl",
+    "小众跑山线路推荐，秦岭山路自驾游攻略总览篇.srt"
+  ],
+  "shots": 6,
+  "shot_step_s": 5.0,
+  "shot_height": 1080,
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  }
+}

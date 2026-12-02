@@ -1,0 +1,58 @@
+{
+  "bvid": "BV16UgnziEth",
+  "url": "https://www.bilibili.com/video/BV16UgnziEth",
+  "title": "川西大环线第一天：中国熊猫大道，175 公里藏尽川西秘境！",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "2025川西自驾攻略合集",
+  "part": null,
+  "duration_s": 511.527,
+  "upload_date": "20250722",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-12-02T16:21:06+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 254,
+  "files": [
+    "metadata.json",
+    "snap/0001_000025.jpg",
+    "snap/0002_000055.jpg",
+    "snap/0003_000085.jpg",
+    "snap/0004_000235.jpg",
+    "snap/0005_000310.jpg",
+    "snap/0006_000315.jpg",
+    "snap/0007_000340.jpg",
+    "snap/0008_000370.jpg",
+    "snap/0009_000485.jpg",
+    "snap/shots.jsonl",
+    "snap/shots.md",
+    "川西大环线第一天：中国熊猫大道，175 公里藏尽川西秘境！.jsonl",
+    "川西大环线第一天：中国熊猫大道，175 公里藏尽川西秘境！.srt"
+  ],
+  "shots": 9,
+  "shot_step_s": 5.0,
+  "shot_height": 1080,
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  }
+}

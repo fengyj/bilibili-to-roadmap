@@ -1,0 +1,61 @@
+{
+  "bvid": "BV1tmptzeEhK",
+  "url": "https://www.bilibili.com/video/BV1tmptzeEhK",
+  "title": "十一国庆青甘大环线自驾，3-5天就够了？这样玩才算没白来！",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "青甘大环线2025最新攻略",
+  "part": null,
+  "duration_s": 301.743,
+  "upload_date": "20250917",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-12-02T17:55:31+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 146,
+  "files": [
+    "metadata.json",
+    "snap/0001_000020.jpg",
+    "snap/0002_000025.jpg",
+    "snap/0003_000050.jpg",
+    "snap/0004_000070.jpg",
+    "snap/0005_000090.jpg",
+    "snap/0006_000130.jpg",
+    "snap/0007_000175.jpg",
+    "snap/0008_000200.jpg",
+    "snap/0009_000230.jpg",
+    "snap/0010_000255.jpg",
+    "snap/0011_000260.jpg",
+    "snap/0012_000265.jpg",
+    "snap/shots.jsonl",
+    "snap/shots.md",
+    "十一国庆青甘大环线自驾，3-5天就够了？这样玩才算没白来！.jsonl",
+    "十一国庆青甘大环线自驾，3-5天就够了？这样玩才算没白来！.srt"
+  ],
+  "shots": 12,
+  "shot_step_s": 5.0,
+  "shot_height": 1080,
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  }
+}

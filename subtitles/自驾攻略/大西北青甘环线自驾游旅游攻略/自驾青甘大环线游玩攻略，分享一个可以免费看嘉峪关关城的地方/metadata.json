@@ -1,0 +1,55 @@
+{
+  "bvid": "BV1yy411B7RD",
+  "url": "https://www.bilibili.com/video/BV1yy411B7RD",
+  "title": "自驾青甘大环线游玩攻略，分享一个可以免费看嘉峪关关城的地方",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "大西北青甘环线自驾游旅游攻略",
+  "part": null,
+  "duration_s": 267.864,
+  "upload_date": "20240611",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-12-02T18:17:57+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 136,
+  "files": [
+    "metadata.json",
+    "snap/0001_000025.jpg",
+    "snap/0002_000040.jpg",
+    "snap/0003_000085.jpg",
+    "snap/0004_000165.jpg",
+    "snap/0005_000175.jpg",
+    "snap/0006_000265.jpg",
+    "snap/shots.jsonl",
+    "snap/shots.md",
+    "自驾青甘大环线游玩攻略，分享一个可以免费看嘉峪关关城的地方.jsonl",
+    "自驾青甘大环线游玩攻略，分享一个可以免费看嘉峪关关城的地方.srt"
+  ],
+  "shots": 6,
+  "shot_step_s": 5.0,
+  "shot_height": 1080,
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  }
+}

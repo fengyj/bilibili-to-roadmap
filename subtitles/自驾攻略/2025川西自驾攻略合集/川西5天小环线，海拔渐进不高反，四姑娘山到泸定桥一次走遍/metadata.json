@@ -1,0 +1,62 @@
+{
+  "bvid": "BV1r2d8BZE7t",
+  "url": "https://www.bilibili.com/video/BV1r2d8BZE7t",
+  "title": "川西5天小环线，海拔渐进不高反，四姑娘山到泸定桥一次走遍",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "2025川西自驾攻略合集",
+  "part": null,
+  "duration_s": 433.168,
+  "upload_date": "20260416",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-12-02T16:35:56+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 245,
+  "files": [
+    "_audit/num_norm.jsonl",
+    "metadata.json",
+    "snap/0001_000010.jpg",
+    "snap/0002_000020.jpg",
+    "snap/0003_000030.jpg",
+    "snap/0004_000035.jpg",
+    "snap/0005_000070.jpg",
+    "snap/0006_000145.jpg",
+    "snap/0007_000180.jpg",
+    "snap/0008_000280.jpg",
+    "snap/0010_000385.jpg",
+    "snap/0011_000400.jpg",
+    "snap/0012_000405.jpg",
+    "snap/0013_000425.jpg",
+    "snap/shots.jsonl",
+    "snap/shots.md",
+    "川西5天小环线，海拔渐进不高反，四姑娘山到泸定桥一次走遍.jsonl",
+    "川西5天小环线，海拔渐进不高反，四姑娘山到泸定桥一次走遍.srt"
+  ],
+  "shots": 12,
+  "shot_step_s": 5.0,
+  "shot_height": 1080,
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  }
+}

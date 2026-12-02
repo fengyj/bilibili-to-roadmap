@@ -1,0 +1,69 @@
+{
+  "bvid": "BV1WN4y1i75U",
+  "url": "https://www.bilibili.com/video/BV1WN4y1i75U",
+  "title": "海南环岛旅游公路，近1000公里长，你总要知道哪些路段有海景看吧",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "2024海南岛环岛旅行自驾游攻略",
+  "part": null,
+  "duration_s": 484.599,
+  "upload_date": "20240103",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-12-02T19:22:41+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 236,
+  "files": [
+    "metadata.json",
+    "snap/0001_000025.jpg",
+    "snap/0002_000040.jpg",
+    "snap/0003_000055.jpg",
+    "snap/0004_000100.jpg",
+    "snap/0005_000130.jpg",
+    "snap/0006_000145.jpg",
+    "snap/0007_000205.jpg",
+    "snap/0008_000220.jpg",
+    "snap/0009_000250.jpg",
+    "snap/0010_000280.jpg",
+    "snap/0011_000310.jpg",
+    "snap/0012_000325.jpg",
+    "snap/0013_000330.jpg",
+    "snap/0014_000340.jpg",
+    "snap/0015_000355.jpg",
+    "snap/0016_000370.jpg",
+    "snap/0017_000375.jpg",
+    "snap/0018_000385.jpg",
+    "snap/0019_000400.jpg",
+    "snap/0020_000445.jpg",
+    "snap/shots.jsonl",
+    "snap/shots.md",
+    "海南环岛旅游公路，近1000公里长，你总要知道哪些路段有海景看吧.jsonl",
+    "海南环岛旅游公路，近1000公里长，你总要知道哪些路段有海景看吧.srt"
+  ],
+  "shots": 20,
+  "shot_step_s": 5.0,
+  "shot_height": 1080,
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  }
+}

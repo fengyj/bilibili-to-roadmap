@@ -1,0 +1,59 @@
+{
+  "bvid": "BV1Hx4y1s7NN",
+  "url": "https://www.bilibili.com/video/BV1Hx4y1s7NN",
+  "title": "入门级进藏路线和骨灰级进藏线路线，滇藏公路自驾游攻略总览篇",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "西藏自驾游攻略川进青出住低海拔玩法",
+  "part": null,
+  "duration_s": 315.93,
+  "upload_date": "20240810",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-12-02T16:57:44+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 164,
+  "files": [
+    "metadata.json",
+    "snap/0001_000055.jpg",
+    "snap/0002_000130.jpg",
+    "snap/0003_000205.jpg",
+    "snap/0004_000245.jpg",
+    "snap/0005_000250.jpg",
+    "snap/0006_000270.jpg",
+    "snap/0007_000275.jpg",
+    "snap/0008_000280.jpg",
+    "snap/0009_000285.jpg",
+    "snap/0010_000295.jpg",
+    "snap/shots.jsonl",
+    "snap/shots.md",
+    "入门级进藏路线和骨灰级进藏线路线，滇藏公路自驾游攻略总览篇.jsonl",
+    "入门级进藏路线和骨灰级进藏线路线，滇藏公路自驾游攻略总览篇.srt"
+  ],
+  "shots": 10,
+  "shot_step_s": 5.0,
+  "shot_height": 1080,
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  }
+}

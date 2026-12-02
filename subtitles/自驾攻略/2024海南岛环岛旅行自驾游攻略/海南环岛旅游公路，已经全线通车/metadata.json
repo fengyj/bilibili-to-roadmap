@@ -1,0 +1,58 @@
+{
+  "bvid": "BV18C4y1Q7ZA",
+  "url": "https://www.bilibili.com/video/BV18C4y1Q7ZA",
+  "title": "海南环岛旅游公路，已经全线通车",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "2024海南岛环岛旅行自驾游攻略",
+  "part": null,
+  "duration_s": 197.229,
+  "upload_date": "20231218",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-12-02T19:11:52+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 90,
+  "files": [
+    "metadata.json",
+    "snap/0001_000010.jpg",
+    "snap/0002_000025.jpg",
+    "snap/0003_000070.jpg",
+    "snap/0004_000100.jpg",
+    "snap/0005_000130.jpg",
+    "snap/0006_000145.jpg",
+    "snap/0007_000160.jpg",
+    "snap/0008_000175.jpg",
+    "snap/0009_000190.jpg",
+    "snap/shots.jsonl",
+    "snap/shots.md",
+    "海南环岛旅游公路，已经全线通车.jsonl",
+    "海南环岛旅游公路，已经全线通车.srt"
+  ],
+  "shots": 9,
+  "shot_step_s": 5.0,
+  "shot_height": 1080,
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  }
+}

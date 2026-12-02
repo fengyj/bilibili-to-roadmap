@@ -1,0 +1,59 @@
+{
+  "bvid": "BV1FwSdY9E1L",
+  "url": "https://www.bilibili.com/video/BV1FwSdY9E1L",
+  "title": "南太行赏秋自驾游推荐，一天时间也可以感受红叶漫山，不走回头路",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "南太行挂壁公路自驾攻略",
+  "part": null,
+  "duration_s": 187.802,
+  "upload_date": "20241101",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-12-02T18:50:34+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 99,
+  "files": [
+    "metadata.json",
+    "snap/0001_000030.jpg",
+    "snap/0002_000035.jpg",
+    "snap/0003_000040.jpg",
+    "snap/0004_000070.jpg",
+    "snap/0005_000080.jpg",
+    "snap/0006_000100.jpg",
+    "snap/0007_000115.jpg",
+    "snap/0008_000130.jpg",
+    "snap/0009_000160.jpg",
+    "snap/0010_000165.jpg",
+    "snap/shots.jsonl",
+    "snap/shots.md",
+    "南太行赏秋自驾游推荐，一天时间也可以感受红叶漫山，不走回头路.jsonl",
+    "南太行赏秋自驾游推荐，一天时间也可以感受红叶漫山，不走回头路.srt"
+  ],
+  "shots": 10,
+  "shot_step_s": 5.0,
+  "shot_height": 1080,
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "bvid": "BV1EZ421e7Zb",
+  "url": "https://www.bilibili.com/video/BV1EZ421e7Zb",
+  "title": "2024年川藏南线G318国道进，青藏线G109国道出，自驾游可以这样走，肯定不会高反",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "西藏自驾游攻略川进青出住低海拔玩法",
+  "part": null,
+  "duration_s": 465.791,
+  "upload_date": "20240419",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-12-02T16:44:07+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 227,
+  "files": [
+    "2024年川藏南线G318国道进，青藏线G109国道出，自驾游可以这样走，肯定不会高反.jsonl",
+    "2024年川藏南线G318国道进，青藏线G109国道出，自驾游可以这样走，肯定不会高反.srt",
+    "metadata.json",
+    "snap/0002_000055.jpg",
+    "snap/0003_000075.jpg",
+    "snap/0004_000080.jpg",
+    "snap/0005_000090.jpg",
+    "snap/0006_000100.jpg",
+    "snap/0007_000105.jpg",
+    "snap/0008_000125.jpg",
+    "snap/0010_000140.jpg",
+    "snap/0011_000145.jpg",
+    "snap/0012_000150.jpg",
+    "snap/0013_000175.jpg",
+    "snap/0014_000180.jpg",
+    "snap/0015_000185.jpg",
+    "snap/0016_000210.jpg",
+    "snap/0017_000240.jpg",
+    "snap/0018_000245.jpg",
+    "snap/0019_000270.jpg",
+    "snap/0020_000300.jpg",
+    "snap/0021_000310.jpg",
+    "snap/0022_000315.jpg",
+    "snap/0023_000395.jpg",
+    "snap/0025_000450.jpg",
+    "snap/shots.jsonl",
+    "snap/shots.md"
+  ],
+  "shots": 22,
+  "shot_step_s": 5.0,
+  "shot_height": 1080,
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  }
+}

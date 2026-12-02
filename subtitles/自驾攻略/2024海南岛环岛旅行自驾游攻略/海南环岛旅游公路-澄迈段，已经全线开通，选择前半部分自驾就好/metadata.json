@@ -1,0 +1,62 @@
+{
+  "bvid": "BV15w411t78r",
+  "url": "https://www.bilibili.com/video/BV15w411t78r",
+  "title": "海南环岛旅游公路-澄迈段，已经全线开通，选择前半部分自驾就好",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "2024海南岛环岛旅行自驾游攻略",
+  "part": null,
+  "duration_s": 278.034,
+  "upload_date": "20231212",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-12-02T19:10:19+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 132,
+  "files": [
+    "_audit/num_norm.jsonl",
+    "metadata.json",
+    "snap/0001_000040.jpg",
+    "snap/0002_000045.jpg",
+    "snap/0003_000055.jpg",
+    "snap/0004_000175.jpg",
+    "snap/0005_000190.jpg",
+    "snap/0006_000205.jpg",
+    "snap/0007_000220.jpg",
+    "snap/0008_000240.jpg",
+    "snap/0009_000255.jpg",
+    "snap/0010_000260.jpg",
+    "snap/0011_000270.jpg",
+    "snap/0012_000275.jpg",
+    "snap/shots.jsonl",
+    "snap/shots.md",
+    "海南环岛旅游公路-澄迈段，已经全线开通，选择前半部分自驾就好.jsonl",
+    "海南环岛旅游公路-澄迈段，已经全线开通，选择前半部分自驾就好.srt"
+  ],
+  "shots": 12,
+  "shot_step_s": 5.0,
+  "shot_height": 1080,
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "bvid": "BV1jH4y1T7nH",
+  "url": "https://www.bilibili.com/video/BV1jH4y1T7nH",
+  "title": "川藏线抵达拉萨后，别着急走青藏线离开，自驾这条小环线体验不错",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "西藏自驾游攻略川进青出住低海拔玩法",
+  "part": null,
+  "duration_s": 368.36,
+  "upload_date": "20240420",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-12-02T16:46:45+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 183,
+  "files": [
+    "_audit/num_norm.jsonl",
+    "metadata.json",
+    "snap/0001_000010.jpg",
+    "snap/0002_000015.jpg",
+    "snap/0003_000040.jpg",
+    "snap/0004_000070.jpg",
+    "snap/0005_000090.jpg",
+    "snap/0006_000120.jpg",
+    "snap/0007_000135.jpg",
+    "snap/0008_000140.jpg",
+    "snap/0009_000190.jpg",
+    "snap/0010_000215.jpg",
+    "snap/0011_000280.jpg",
+    "snap/0012_000285.jpg",
+    "snap/0013_000295.jpg",
+    "snap/0014_000300.jpg",
+    "snap/0015_000305.jpg",
+    "snap/0016_000320.jpg",
+    "snap/0017_000325.jpg",
+    "snap/0018_000330.jpg",
+    "snap/0019_000335.jpg",
+    "snap/0020_000355.jpg",
+    "snap/shots.jsonl",
+    "snap/shots.md",
+    "川藏线抵达拉萨后，别着急走青藏线离开，自驾这条小环线体验不错.jsonl",
+    "川藏线抵达拉萨后，别着急走青藏线离开，自驾这条小环线体验不错.srt"
+  ],
+  "shots": 20,
+  "shot_step_s": 5.0,
+  "shot_height": 1080,
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  }
+}

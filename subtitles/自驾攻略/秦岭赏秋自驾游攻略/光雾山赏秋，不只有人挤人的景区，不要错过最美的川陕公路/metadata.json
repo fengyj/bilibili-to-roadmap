@@ -1,0 +1,58 @@
+{
+  "bvid": "BV18xmaYAEdG",
+  "url": "https://www.bilibili.com/video/BV18xmaYAEdG",
+  "title": "光雾山赏秋，不只有人挤人的景区，不要错过最美的川陕公路",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "秦岭赏秋自驾游攻略",
+  "part": null,
+  "duration_s": 294.522,
+  "upload_date": "20241112",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-12-02T18:46:18+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 143,
+  "files": [
+    "_audit/num_norm.jsonl",
+    "metadata.json",
+    "snap/0001_000055.jpg",
+    "snap/0002_000145.jpg",
+    "snap/0003_000175.jpg",
+    "snap/0004_000190.jpg",
+    "snap/0005_000205.jpg",
+    "snap/0006_000210.jpg",
+    "snap/0007_000250.jpg",
+    "snap/0008_000290.jpg",
+    "snap/shots.jsonl",
+    "snap/shots.md",
+    "光雾山赏秋，不只有人挤人的景区，不要错过最美的川陕公路.jsonl",
+    "光雾山赏秋，不只有人挤人的景区，不要错过最美的川陕公路.srt"
+  ],
+  "shots": 8,
+  "shot_step_s": 5.0,
+  "shot_height": 1080,
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  }
+}

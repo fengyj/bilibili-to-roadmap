@@ -1,0 +1,50 @@
+{
+  "bvid": "BV1qJG2zuEGs",
+  "url": "https://www.bilibili.com/video/BV1qJG2zuEGs",
+  "title": "在帕米尔高原上，45元就可以解锁两座超7000米的雪山-喀拉库勒湖",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "南疆大环线自驾游攻略",
+  "part": null,
+  "duration_s": 103.746,
+  "upload_date": "20250429",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-12-02T18:04:59+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 48,
+  "files": [
+    "metadata.json",
+    "snap/0001_000020.jpg",
+    "snap/shots.jsonl",
+    "snap/shots.md",
+    "在帕米尔高原上，45元就可以解锁两座超7000米的雪山-喀拉库勒湖.jsonl",
+    "在帕米尔高原上，45元就可以解锁两座超7000米的雪山-喀拉库勒湖.srt"
+  ],
+  "shots": 1,
+  "shot_step_s": 5.0,
+  "shot_height": 1080,
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  }
+}

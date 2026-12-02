@@ -1,0 +1,62 @@
+{
+  "bvid": "BV1CtKJz4E3x",
+  "url": "https://www.bilibili.com/video/BV1CtKJz4E3x",
+  "title": "青甘大环线2025年避坑指南，自驾不挑车型、不走回头路，不怕高反",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "青甘大环线2025最新攻略",
+  "part": null,
+  "duration_s": 405.698,
+  "upload_date": "20250625",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-12-02T17:33:16+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 217,
+  "files": [
+    "_audit/num_norm.jsonl",
+    "metadata.json",
+    "snap/0001_000030.jpg",
+    "snap/0002_000055.jpg",
+    "snap/0003_000070.jpg",
+    "snap/0004_000085.jpg",
+    "snap/0005_000130.jpg",
+    "snap/0006_000220.jpg",
+    "snap/0007_000235.jpg",
+    "snap/0008_000310.jpg",
+    "snap/0009_000325.jpg",
+    "snap/0010_000340.jpg",
+    "snap/0011_000370.jpg",
+    "snap/0012_000385.jpg",
+    "snap/shots.jsonl",
+    "snap/shots.md",
+    "青甘大环线2025年避坑指南，自驾不挑车型、不走回头路，不怕高反.jsonl",
+    "青甘大环线2025年避坑指南，自驾不挑车型、不走回头路，不怕高反.srt"
+  ],
+  "shots": 12,
+  "shot_step_s": 5.0,
+  "shot_height": 1080,
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  }
+}

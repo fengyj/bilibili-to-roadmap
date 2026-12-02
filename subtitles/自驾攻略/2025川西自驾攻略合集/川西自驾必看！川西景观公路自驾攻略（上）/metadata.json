@@ -1,0 +1,55 @@
+{
+  "bvid": "BV1Zvu4z1Edp",
+  "url": "https://www.bilibili.com/video/BV1Zvu4z1Edp",
+  "title": "川西自驾必看！川西景观公路自驾攻略（上）",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "2025川西自驾攻略合集",
+  "part": null,
+  "duration_s": 356.324,
+  "upload_date": "20250716",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-12-02T16:18:36+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 178,
+  "files": [
+    "metadata.json",
+    "snap/0001_000025.jpg",
+    "snap/0003_000100.jpg",
+    "snap/0004_000145.jpg",
+    "snap/0005_000235.jpg",
+    "snap/0006_000325.jpg",
+    "snap/0007_000340.jpg",
+    "snap/shots.jsonl",
+    "snap/shots.md",
+    "川西自驾必看！川西景观公路自驾攻略（上）.jsonl",
+    "川西自驾必看！川西景观公路自驾攻略（上）.srt"
+  ],
+  "shots": 6,
+  "shot_step_s": 5.0,
+  "shot_height": 1080,
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  }
+}

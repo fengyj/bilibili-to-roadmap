@@ -1,0 +1,51 @@
+{
+  "bvid": "BV1hW5RzxENg",
+  "url": "https://www.bilibili.com/video/BV1hW5RzxENg",
+  "title": "南疆赏杏花自驾游，塔莎古道+班迪尔蓝湖+杏花岛杏花村",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "南疆大环线自驾游攻略",
+  "part": null,
+  "duration_s": 463.795,
+  "upload_date": "20250422",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-12-02T18:03:48+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 210,
+  "files": [
+    "metadata.json",
+    "snap/0001_000075.jpg",
+    "snap/0002_000175.jpg",
+    "snap/shots.jsonl",
+    "snap/shots.md",
+    "南疆赏杏花自驾游，塔莎古道+班迪尔蓝湖+杏花岛杏花村.jsonl",
+    "南疆赏杏花自驾游，塔莎古道+班迪尔蓝湖+杏花岛杏花村.srt"
+  ],
+  "shots": 2,
+  "shot_step_s": 5.0,
+  "shot_height": 1080,
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  }
+}

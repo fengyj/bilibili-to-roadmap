@@ -1,0 +1,55 @@
+{
+  "bvid": "BV1Vm421T7u3",
+  "url": "https://www.bilibili.com/video/BV1Vm421T7u3",
+  "title": "川藏线自驾游，雅江至巴塘段攻略，理塘不完全走318国道风景更好",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "西藏自驾游攻略川进青出住低海拔玩法",
+  "part": null,
+  "duration_s": 321.177,
+  "upload_date": "20240529",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-12-02T16:52:51+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 173,
+  "files": [
+    "metadata.json",
+    "snap/0001_000025.jpg",
+    "snap/0002_000030.jpg",
+    "snap/0003_000050.jpg",
+    "snap/0004_000115.jpg",
+    "snap/0005_000130.jpg",
+    "snap/0006_000165.jpg",
+    "snap/shots.jsonl",
+    "snap/shots.md",
+    "川藏线自驾游，雅江至巴塘段攻略，理塘不完全走318国道风景更好.jsonl",
+    "川藏线自驾游，雅江至巴塘段攻略，理塘不完全走318国道风景更好.srt"
+  ],
+  "shots": 6,
+  "shot_step_s": 5.0,
+  "shot_height": 1080,
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "bvid": "BV1vi421U7J2",
+  "url": "https://www.bilibili.com/video/BV1vi421U7J2",
+  "title": "安吉、临安，环天目山踩线活动，经典省道205、大鱼线、深王线等",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "自驾、踩线、探索线活动回顾",
+  "part": null,
+  "duration_s": 191.981,
+  "upload_date": "20240601",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-12-02T17:09:59+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 101,
+  "files": [
+    "metadata.json",
+    "snap/0001_000110.jpg",
+    "snap/0002_000125.jpg",
+    "snap/0003_000130.jpg",
+    "snap/shots.jsonl",
+    "snap/shots.md",
+    "安吉、临安，环天目山踩线活动，经典省道205、大鱼线、深王线等.jsonl",
+    "安吉、临安，环天目山踩线活动，经典省道205、大鱼线、深王线等.srt"
+  ],
+  "shots": 3,
+  "shot_step_s": 5.0,
+  "shot_height": 1080,
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  }
+}

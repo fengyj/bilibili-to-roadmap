@@ -1,0 +1,53 @@
+{
+  "bvid": "BV1NT421y7j8",
+  "url": "https://www.bilibili.com/video/BV1NT421y7j8",
+  "title": "新疆自驾游，特别是南疆自驾游一定要办理这个证件",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "南疆大环线自驾游攻略",
+  "part": null,
+  "duration_s": 246.502,
+  "upload_date": "20240502",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-12-02T17:58:26+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 115,
+  "files": [
+    "metadata.json",
+    "snap/0001_000040.jpg",
+    "snap/0002_000085.jpg",
+    "snap/0003_000160.jpg",
+    "snap/0004_000235.jpg",
+    "snap/shots.jsonl",
+    "snap/shots.md",
+    "新疆自驾游，特别是南疆自驾游一定要办理这个证件.jsonl",
+    "新疆自驾游，特别是南疆自驾游一定要办理这个证件.srt"
+  ],
+  "shots": 4,
+  "shot_step_s": 5.0,
+  "shot_height": 1080,
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "bvid": "BV11hy3Y4EnA",
+  "url": "https://www.bilibili.com/video/BV11hy3Y4EnA",
+  "title": "青甘大环线上的祁连县，新开发的天境山伦布夏果，到底好不好玩？",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "大西北青甘环线自驾游旅游攻略",
+  "part": null,
+  "duration_s": 254.536,
+  "upload_date": "20241018",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-12-02T18:38:57+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 115,
+  "files": [
+    "metadata.json",
+    "snap/shots.jsonl",
+    "青甘大环线上的祁连县，新开发的天境山伦布夏果，到底好不好玩？.jsonl",
+    "青甘大环线上的祁连县，新开发的天境山伦布夏果，到底好不好玩？.srt"
+  ],
+  "shots": 0,
+  "shot_step_s": 5.0,
+  "shot_height": 1080,
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "bvid": "BV1YEhAzdEoD",
+  "url": "https://www.bilibili.com/video/BV1YEhAzdEoD",
+  "title": "川西大环线：红军翻越的第一座雪山，隐藏在深山之中的小独库！",
+  "uploader": "自驾攻略",
+  "uploader_id": "353700880",
+  "collection": "2025川西自驾攻略合集",
+  "part": null,
+  "duration_s": 400.535,
+  "upload_date": "20250730",
+  "deep_link_template": "https://www.bilibili.com/video/{bvid}?t={t}",
+  "fetched_at": "2026-12-02T16:22:40+00:00",
+  "degraded": [],
+  "subtitle_source": "ai-zh",
+  "segment_count": 203,
+  "files": [
+    "metadata.json",
+    "snap/0001_000025.jpg",
+    "snap/0002_000030.jpg",
+    "snap/0003_000060.jpg",
+    "snap/0004_000150.jpg",
+    "snap/0005_000175.jpg",
+    "snap/0006_000370.jpg",
+    "snap/shots.jsonl",
+    "snap/shots.md",
+    "川西大环线：红军翻越的第一座雪山，隐藏在深山之中的小独库！.jsonl",
+    "川西大环线：红军翻越的第一座雪山，隐藏在深山之中的小独库！.srt"
+  ],
+  "shots": 6,
+  "shot_step_s": 5.0,
+  "shot_height": 1080,
+  "llm_usage": {
+    "hotwords": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "correction": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    },
+    "total": {
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "cost": 0.0
+    }
+  }
+}
