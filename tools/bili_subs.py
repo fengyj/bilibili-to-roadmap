@@ -15,7 +15,6 @@
         [--out subtitles]           输出根目录（默认仓库下 subtitles/）
         [--cookies ~/.cookies/bilibili.txt]
         [--height 480]              无烧录字幕时那份视频的高度（只服务截图检测；ASR 用音频轨）
-        [--model small]             faster-whisper 模型（small/medium）
         [--ocr]                     低清全帧抽帧 OCR（默认关；画面文字证据用 720p 烧录字幕）
         [--ocr-step 60]             抽帧间隔（秒）
         [--txt]                     额外输出纯文本（去时间码，按段合并）
@@ -672,7 +671,7 @@ def download_media(job: Job, workdir: Path, args, log) -> tuple[Path, Path | Non
     video = vids[0]
     rc, out, err = run(yt_dlp_base(args) + ["-f", "ba/bestaudio/30280", "-o", str(workdir / "audio.%(ext)s"), job.url], timeout=900)
     auds = [p for p in workdir.glob("audio.*") if p.stat().st_size > 100_000]
-    audio = auds[0] if auds else video  # 音频轨拿不到时让 whisper 直接吃视频容器
+    audio = auds[0] if auds else video  # 音频轨拿不到时退回视频容器（PyAV 也能解）
     log(f"  媒体：{video.name} {video.stat().st_size // 1024}KB / {audio.name} {audio.stat().st_size // 1024}KB")
     return video, audio
 
@@ -684,28 +683,6 @@ def srt_ts(t: float) -> str:
     m, ms = divmod(ms, 60_000)
     s, ms = divmod(ms, 1000)
     return f"{h:02d}:{m:02d}:{s:02d},{ms:03d}"
-
-
-def transcribe(audio: Path, model_name: str, log, threads: int = 8) -> list[dict]:
-    os.environ.setdefault("HF_ENDPOINT", "https://hf-mirror.com")
-    from faster_whisper import WhisperModel
-    t0 = time.time()
-    log(f"  ASR(whisper {model_name}, {threads} 线程) 加载模型 …")
-    model = WhisperModel(model_name, device="cpu", compute_type="int8", cpu_threads=threads,
-                         download_root=os.path.expanduser(os.environ.get("FW_CACHE_DIR", "~/.cache/fw")))
-    # initial_prompt：不加时 whisper 有概率整篇输出繁体；用普通话提示词把输出锁成简体
-    segs, info = model.transcribe(str(audio), language="zh", beam_size=5, vad_filter=True,
-                                 initial_prompt="以下是普通话的句子，请用简体中文转写。",
-                                 vad_parameters=dict(min_silence_duration_ms=300))
-    rows = []
-    for s in segs:
-        txt = (s.text or "").strip()
-        if txt:
-            rows.append({"start": round(float(s.start), 2), "end": round(float(s.end), 2), "text": txt})
-            if len(rows) % 100 == 0:
-                log(f"  … 已转写 {len(rows)} 段（进度 {s.end / max(1.0, info.duration) * 100:.0f}%）")
-    log(f"  ASR 完成：{len(rows)} 段 / {info.duration:.0f}s（{time.time() - t0:.0f}s）")
-    return rows
 
 
 def to_wav16k(audio: Path, work: Path, log) -> Path:
@@ -884,25 +861,24 @@ def auto_hotwords(job: Job, work: Path, args, log) -> Path | None:
     return out
 
 
-def run_paraformer(audio: Path, work: Path, args, log) -> list[dict]:
-    """调独立 venv 里的 FunASR 脚本（主 venv 不装 torch）。"""
+def run_funasr(audio: Path, work: Path, args, log) -> list[dict]:
+    """调独立 venv 里的 FunASR 脚本（主 venv 不装 torch）。引擎由 --engine 决定。"""
     script = Path(__file__).with_name("asr_funasr.py")
     py = os.path.expanduser(args.funasr_python)
     if not Path(py).exists() and py not in ("python3", "python"):
-        raise RuntimeError(f"funasr 解释器不存在：{py}（用 --funasr-python 指定，或 --engine whisper）")
+        raise RuntimeError(f"funasr 解释器不存在：{py}（用 --funasr-python 指定）")
     wav = to_wav16k(audio, work, log)
-    out = work / "paraformer.json"
+    out = work / f"{args.engine}.json"
     cmd = [py, str(script), "--audio", str(wav), "--out", str(out), "--threads", str(args.threads),
-           "--max-gap", str(args.max_gap)]
+           "--max-gap", str(args.max_gap), "--engine", args.engine]
     if args.hotwords:
         cmd += ["--hotwords", args.hotwords]
-    if args.punc:
+    if args.punc and args.engine == "paraformer":
         cmd += ["--punc"]
-    # 看门狗：按音频时长算预算（实测 16–23×实时，给 3× 已经很宽），超时/失败就降线程重试。
-    # 踩过的坑：FunASR 偶发死锁（0% CPU、RSS 近 900MB、挂了 2 小时不返回），
-    # 之前 --asr-timeout 默认 7200 让它一直等下去，整条合集停摆。
+    # 看门狗：按音频时长算预算（nano 实测 ~2.6x 实时，paraformer 16-23x；给 1.2x 已经很宽），
+    # 超时/失败就降线程重试。踩过的坑：FunASR 偶发死锁（0% CPU、RSS 近 900MB、挂 2 小时不返回）。
     dur = max(60, int(wav.stat().st_size / 32000))
-    budget = min(args.asr_timeout, max(180, int(dur * 0.6)))   # 实测 14–23×实时，0.6× 已是 20 倍余量
+    budget = min(args.asr_timeout, max(300, int(dur * 1.2)))
     t0 = time.time()
     last_err = ""
     for threads in (args.threads, max(1, args.threads // 4), 1):
@@ -922,26 +898,12 @@ def run_paraformer(audio: Path, work: Path, args, log) -> list[dict]:
         last_err = f"失败（{rc}, threads={threads}）：{(e or o).strip()[-200:]}"
         log(f"  ASR {last_err}，重试")
     else:
-        raise RuntimeError(f"paraformer {last_err}")
+        raise RuntimeError(f"{args.engine} {last_err}")
     d = json.loads(out.read_text(encoding="utf-8"))
     rows = [{"start": s["start"], "end": s["end"], "text": s["text"]} for s in d["segments"]]
-    log(f"  ASR(paraformer) {len(rows)} 段 / {d['audio_s']}s，耗时 {d['elapsed_s']}s"
+    log(f"  ASR({d['engine']}) {len(rows)} 段 / {d['audio_s']}s，耗时 {d['elapsed_s']}s"
         f"（{d['rtf']}x），热词 {len(d['hotwords'])} 个，总 {time.time() - t0:.0f}s")
     return rows
-
-
-def transcribe_engines(audio: Path, work: Path, args, log) -> tuple[list[dict], dict[str, list[dict]]]:
-    """按 --engine 跑一个或两个引擎，返回 (主结果, 各引擎结果)。"""
-    results: dict[str, list[dict]] = {}
-    if args.engine in ("paraformer", "both"):
-        try:
-            results["paraformer"] = run_paraformer(audio, work, args, log)
-        except Exception as exc:
-            log(f"  paraformer 不可用，回退 whisper：{exc}")
-    if args.engine in ("whisper", "both") or not results:
-        results["whisper"] = transcribe(audio, args.model, log, threads=args.threads)
-    primary = results.get("paraformer") or results.get("whisper") or []
-    return primary, results
 
 
 def ocr_frames(video: Path, step: float, log) -> list[tuple[float, str]]:
@@ -1582,7 +1544,7 @@ def process(job: Job, out_root: Path, args, log, index: "Index | None" = None) -
         hw_txt = auto_hotwords(job, work, args, log)
         if getattr(args, "_stats", None) is not None:
             args._stats["asr"] += 1
-        rows, engine_results = transcribe_engines(audio, work, args, log)
+        rows = run_funasr(audio, work, args, log)
         # ASR 偶发语言误判：段落里混进成串英文，写盘前就清掉（明细进 _audit）
         # 重复吐字不在这里合并：只在模型标了「漏字多字」的行上做（见 correct_apply.dedup_flagged）
         n_lat, lat_log, lat_keep = clean_latin_runs(rows)
@@ -1612,10 +1574,8 @@ def process(job: Job, out_root: Path, args, log, index: "Index | None" = None) -
             meta["video_role"] = "无（不需要视频：无烧录字幕且不做截图）"
             log("  不需要视频：无烧录字幕、也未开截图 → 只保留音频跑 ASR")
         ocr_rows = ocr_frames(video, args.ocr_step, log) if (args.ocr and video) else []
-        engines = "+".join(engine_results.keys())
         meta.update({
-            "subtitle_source": f"asr-{engines}", "asr_engines": list(engine_results.keys()),
-            "asr_model": args.model if "whisper" in engine_results else None,
+            "subtitle_source": f"asr-{args.engine}", "asr_engine": args.engine,
             "hotwords": (args.hotwords.split() if args.hotwords else []),
             "hotwords_source": ("file" if args.hotwords_file else
                                 ("llm:title+desc+tags" if hw_txt else "manual")),
@@ -1683,10 +1643,6 @@ def process(job: Job, out_root: Path, args, log, index: "Index | None" = None) -
                 log(f"  截图失败（不影响字幕）：{exc}")
         if degraded:
             log(f"  ⚠ 降级：{', '.join(degraded)}")
-        if len(engine_results) > 1:  # 双引擎：把两版原始转写都留下来，供不一致性比较
-            for name, rs in engine_results.items():
-                dump_jsonl(audit_dir(vdir) / f"{safe_name(job.title, 100)}.engine-{name}.jsonl", rs, job)
-            log(f"  已保留两版原始转写（_audit/*.engine-*.jsonl）供对比")
         if en_sub:  # 标记有 ai-en 参考（文件已在上面落盘）
             mf = vdir / "metadata.json"
             m2 = json.loads(mf.read_text(encoding="utf-8"))
@@ -1700,8 +1656,8 @@ def process(job: Job, out_root: Path, args, log, index: "Index | None" = None) -
         m2["llm_usage"] = usage
         m2["files"] = list_files(vdir)
         mf.write_text(json.dumps(m2, ensure_ascii=False, indent=2), encoding="utf-8")
-        record_index(index, out_root, job, vdir, f"asr-{engines}", len(rows), len(ocr_rows))
-        return {"status": "ok", "bvid": job.bvid, "source": f"asr-{engines}",
+        record_index(index, out_root, job, vdir, f"asr-{args.engine}", len(rows), len(ocr_rows))
+        return {"status": "ok", "bvid": job.bvid, "source": f"asr-{args.engine}",
                 "segments": len(rows), "ocr_frames": len(ocr_rows), "path": str(vdir),
                 "degraded": degraded, "llm_usage": usage,
                 "shots": (json.loads((vdir / "metadata.json").read_text(encoding="utf-8")).get("shots")
@@ -1726,9 +1682,9 @@ def main() -> int:
                     help="无烧录字幕时那份视频的高度（只服务截图检测；ASR 用音频轨）")
     ap.add_argument("--max-age-years", type=float, default=3.0,
                     help="只处理最近 N 年发布的视频（默认 3；0=不限；合集条目会逐条补发布日期）")
-    ap.add_argument("--model", default="small")
-    ap.add_argument("--engine", default="paraformer", choices=["paraformer", "whisper", "both"],
-                    help="ASR 引擎：paraformer(FunASR,16x,支持热词) / whisper / both(双引擎留两版)")
+
+    ap.add_argument("--engine", default="nano", choices=["nano", "paraformer"],
+                    help="ASR 引擎：nano=Fun-ASR-Nano（默认，更准，~2.6x 实时）/ paraformer(~16x 实时，旧版)")
     ap.add_argument("--funasr-python",
                     default=os.environ.get("FUNASR_PYTHON", str(Path.home() / ".venvs/asr-test/bin/python")),
                     help="装了 funasr+torch 的 Python 解释器（默认 ~/.venvs/asr-test/bin/python 或 $FUNASR_PYTHON）")

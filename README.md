@@ -165,7 +165,7 @@ uv run python tools/bili_subs.py "<合集或视频链接>"
 ```bash
 --out subtitles         # 输出根目录（默认仓库下 subtitles/）
 --height 480            # 无烧录字幕时那份视频的高度（只服务截图检测；ASR 用音频轨）
---model small           # faster-whisper 档位：small / medium（地名密集换 medium）
+--engine nano           # ASR 引擎：nano(默认,更准,~2.6x) / paraformer(~16x,旧版)
 --ocr                   # 低清全帧抽帧 OCR（默认关；画面文字证据优先用 720p 硬字幕）
 --no-ocr                # 显式关闭低清 OCR（默认已是关）
 --txt                   # 额外输出纯文本（去时间码）
@@ -191,34 +191,34 @@ uv run python tools/kb_collections.py check --only 海南   # 只查名字含「
 
 `check` 会按 3 年规则判断新视频会不会被处理；**退出码 1 = 有新增**，可以直接挂定时任务。
 
-## ASR 引擎（v2：双引擎 + 热词）
+## ASR 引擎
 
 ```
---engine paraformer   FunASR paraformer-zh（默认）：CPU 13–16x 实时，支持热词，段落带标点
---engine whisper      faster-whisper：多语视频/需要英文时用
---engine both         两个都跑，保留两版原始转写（.engine-paraformer.jsonl / .engine-whisper.jsonl）
+--engine nano         Fun-ASR-Nano（默认）：CPU ~2.6x 实时，自带标点 + 字级时间戳，支持热词
+--engine paraformer   paraformer-zh（保留）：CPU 13–16x 实时，需 ct-punc 补标点
 --hotwords "九寨沟 箭竹海 …"     直接给热词
 --hotwords-file hw.txt          一行一个/空格分隔，支持 # 注释（推荐：同合集共用一份）
 --funasr-python PATH            装了 funasr+torch 的解释器（默认 ~/.venvs/asr-test/bin/python
                                  或 $FUNASR_PYTHON；这个 bin/python 是软链，断了只重指软链别重装）
 --threads N                     ASR 线程数（默认 min(4, CPU)）
---max-gap 600                   paraformer 切段间隙（毫秒）
---punc / --no-punc              paraformer 段落加标点（默认开）
+--max-gap 600                   切段间隙（毫秒）
+--punc / --no-punc              paraformer 加标点（默认开；nano 自带标点，忽略此参数）
 ```
 
-实测（九寨沟极简，486 秒音频，16 线程 CPU，同一段音频）：
+两个引擎都跑在 `~/.venvs/asr-test` 的 FunASR 里，主 venv 不装 torch。
 
-| 引擎 | 耗时 | 实时倍率 | 标点/百字 | 地名命中 |
-|---|---|---|---|---|
-| whisper small（旧默认，2 线程） | 239s | 2.0x | 0.0 | 8/21 |
-| whisper small，8 线程 | 123s | 4.0x | 0.0 | 8/21 |
-| whisper large-v3-turbo int8 | 162s | 3.0x | 1.6 | 8/21 |
-| paraformer-zh | 29s | 16.5x | 9.5 | 11/21 |
-| **paraformer-zh + 热词** | **30s** | **16.1x** | **9.5** | **16/21** |
+2026-12 用 10 条视频（2–8 分钟，参考 B 站 `ai-zh` 字幕）复测：
 
-结论：whisper 换大模型救不了中文专名（turbo 仍 8/21），真正的杠杆是中文原生模型 + 热词。
-paraformer 的短板是数字输出为中文（“一点七公里”），whisper 输出阿拉伯数字（“1.7公里”）——
-双引擎时保留阿拉伯数字，热词与 ai-en 负责纠名。
+| 引擎 | CER 中位 | CER 均值 | 速度 | 备注 |
+|---|---:|---:|---:|---|
+| **Fun-ASR-Nano** | **4.18%** | **4.61%** | ~2.6x | 默认；自带标点/时间戳 |
+| paraformer-zh | 5.43% | 5.98% | ~16x | 保留，纯速度优先时用 |
+| SenseVoiceSmall | 6.22% | 6.37% | ~16x | 不支持热词，已弃用 |
+| Qwen3-ASR-0.6B（本地） | 5.46% | 5.71% | ~0.9x | 慢 18 倍且无时间戳，已弃用 |
+
+复测命令：`uv run python tools/asr_bench.py --sample 10`
+
+早期的 whisper 对比（换大模型救不了中文专名）保留在 [`docs/name-correction.md`](docs/name-correction.md)。
 
 热词表怎么来：**自动生成，每条视频一份**。`hotwords_gen.py` 把 标题 + 简介 + tags + UP + 合集名
 喂给模型（一次约 400 in / 220 out token，实测 5–6 秒），让它按“地名/景点 → 系列名/票务说法 → 菜品物产”
@@ -227,7 +227,7 @@ paraformer 的短板是数字输出为中文（“一点七公里”），whispe
 
 ```bash
 # 默认开：无字幕、要 ASR 时自动生成，无需任何参数
-tools/bili_subs.py "<链接>" --engine paraformer
+tools/bili_subs.py "<链接>"
 # 关掉，或改用人工词表（给了 --hotwords-file 就不再自动生成）
 --no-hotwords-auto   |   --hotwords-file <合集>/hotwords.txt
 ```
@@ -475,7 +475,6 @@ subtitles/
         _audit/                    # 审计与中间产物，RAG 忽略
           subtitle.ai-en.srt       #   B站英文字幕（地名校对参考）
           ocr.txt                  #   抽帧 OCR 文字（60 秒一帧）
-          *.engine-*.jsonl         #   双引擎各自的原始转写（不一致性比较）
           <视频标题>.txt           #   --txt 导出的纯文本
           snap_debug.jsonl         #   cue 窗口状态分段决策（每状态 d/静止/字数/去留）
           llm/                     #   LLM 通读产物
@@ -562,7 +561,7 @@ uv run python tools/export_bundle.py --out export/knowledge-20261126
 
 ## 依赖与网络
 
-- Python 3.10+，`uv sync` 会装 `yt-dlp` / `faster-whisper` / `av==16.0.0` / `rapidocr-onnxruntime` / `pillow` / `numpy`
+- Python 3.10+，`uv sync` 会装 `yt-dlp` / `av==16.0.0` / `rapidocr-onnxruntime` / `pillow` / `numpy` / `jieba`
 - **不需要 ffmpeg**：视频轨、音频轨分开下载，ASR 吃音频轨、OCR 用 PyAV 解码视频轨
 - B 站访问需要**关闭 VPN**（国内直连）；trip/海外源才需要开
 - `ai-zh` 字幕需要 cookie：`~/.cookies/bilibili.txt`（Netscape 格式，第一行 `# Netscape HTTP Cookie File`）。

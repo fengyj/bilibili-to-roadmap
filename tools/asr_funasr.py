@@ -1,17 +1,20 @@
 #!/usr/bin/env python3
-"""asr_funasr.py — 用 FunASR paraformer-zh 转写（可选热词），供 bili_subs.py 调用。
+"""asr_funasr.py — FunASR 转写，供 bili_subs.py 调用。
+
+默认引擎 **Fun-ASR-Nano**（更准，约 2.6x 实时，自带标点与字级时间戳）；
+`--engine paraformer` 可退回 paraformer-zh（约 16x 实时，需要 ct-punc 补标点）。
 
 必须跑在装了 funasr+torch 的 Python 里（项目主 venv 不装 torch）：
     /home/eric/.venvs/asr-test/bin/python tools/asr_funasr.py --audio a.wav --out out.json \
-        --hotwords "九寨沟 箭竹海 镜海" --threads 8 --punc
+        --hotwords "九寨沟 箭竹海 镜海" --threads 8
 
 输出 JSON：
-    {"engine": "paraformer-zh", "hotwords": [...], "elapsed_s": 23.9, "rtf": 16.5,
+    {"engine": "funasr-nano", "hotwords": [...], "elapsed_s": 23.9, "rtf": 2.6,
      "segments": [{"start": 0.05, "end": 3.2, "text": "大家好，我们百大景区怎么玩…"}, ...]}
 
-分段策略：paraformer 不给句子边界，只给每个 token 的毫秒时间戳。
-先按 token 间静音间隙（默认 >600ms）切，再按最大字数（默认 42 字）二次切分，
-最后可选 ct-punc 给每段加标点（标点只用于可读性，不参与时间对齐）。
+分段策略：
+- paraformer 只给 token 时间戳：先按静音间隙（>600ms）切，再按最大字数切，最后 ct-punc 整篇打标点。
+- nano 给整段文本 + 逐字时间戳（含标点）：按其自带标点断句，按间隙/字数二次切。
 """
 from __future__ import annotations
 
@@ -23,6 +26,9 @@ import time
 
 import numpy as np
 import soundfile as sf
+
+NANO_MODEL = "FunAudioLLM/Fun-ASR-Nano-2512"
+SENT_END = "。！？!?"
 
 
 def load_audio(path: str) -> str:
@@ -43,7 +49,7 @@ def load_audio(path: str) -> str:
 
 
 def split_tokens(tokens: list[str], ts: list[list[int]], max_gap_ms: int, max_chars: int):
-    """按间隙 + 最大字数切段，返回 [(start_s, end_s, text)]。"""
+    """paraformer：按间隙 + 最大字数切段，返回 [(start_s, end_s, text)]。"""
     segs, cur, cur_start = [], [], None
     prev_end = None
     for tok, (s, e) in zip(tokens, ts):
@@ -59,6 +65,74 @@ def split_tokens(tokens: list[str], ts: list[list[int]], max_gap_ms: int, max_ch
             cur, cur_start = [], None
     if cur:
         segs.append((cur_start / 1000.0, prev_end / 1000.0, "".join(cur)))
+    return segs
+
+
+def split_nano(text: str, ts: list[list[int]], offset_ms: int,
+               max_gap_ms: int, max_chars: int):
+    """nano：逐字时间戳可能比字数少几个（标点占位差异），按比例映射。
+
+    三步：① 按句末标点/长间隙切句；② 超长句在靠近上限的逗号处二次切；③ 过短段并入下一段。
+    """
+    n_c, n_t = len(text), len(ts)
+
+    def t_at(i: int) -> tuple[int, int]:
+        j = 0 if n_c <= 1 else round(i * (n_t - 1) / (n_c - 1))
+        s, e = ts[min(n_t - 1, max(0, j))]
+        return s + offset_ms, e + offset_ms
+
+    chars: list[tuple[str, int, int]] = []
+    for i, ch in enumerate(text):
+        if ch.isspace():
+            continue
+        s, e = t_at(i)
+        chars.append((ch, s, e))
+    if not chars:
+        return []
+
+    # ① 句末 / 长间隙
+    blocks: list[list[tuple[str, int, int]]] = []
+    cur: list[tuple[str, int, int]] = []
+    for k, item in enumerate(chars):
+        if cur and item[1] - chars[k - 1][2] > max_gap_ms:
+            blocks.append(cur)
+            cur = []
+        cur.append(item)
+        if item[0] in SENT_END and len(cur) >= 6:
+            blocks.append(cur)
+            cur = []
+    if cur:
+        blocks.append(cur)
+
+    # ② 超长句按标点切
+    pieces: list[list[tuple[str, int, int]]] = []
+    for blk in blocks:
+        while len(blk) > max_chars:
+            cut = max_chars
+            for j in range(max_chars, max(4, int(max_chars * 0.5)) - 1, -1):
+                if blk[j - 1][0] in "，、；,;":
+                    cut = j
+                    break
+            pieces.append(blk[:cut])
+            blk = blk[cut:]
+        if blk:
+            pieces.append(blk)
+
+    # ③ 过短段并入**下一段**（避免把「接下来」拆成「接」+「下来」）
+    merged: list[list[tuple[str, int, int]]] = []
+    for piece in pieces:
+        if merged:
+            prev = merged[-1]
+            prev_dur = (prev[-1][2] - prev[0][1]) / 1000.0
+            if len(prev) < 4 or prev_dur < 0.6:
+                piece = merged.pop() + piece
+        merged.append(piece)
+
+    segs = []
+    for piece in merged:
+        start = piece[0][1] / 1000.0
+        end = max(piece[-1][2] / 1000.0, start + 0.2)
+        segs.append((start, end, "".join(c[0] for c in piece)))
     return segs
 
 
@@ -84,21 +158,26 @@ def redistribute_punc(punct_text: str, segs: list[tuple]) -> list[tuple]:
     return [(s, e, "".join(b).strip()) for (s, e, _), b in zip(segs, bufs)]
 
 
-def main() -> int:
-    ap = argparse.ArgumentParser()
-    ap.add_argument("--audio", required=True)
-    ap.add_argument("--out", required=True)
-    ap.add_argument("--hotwords", default="", help="空格分隔的热词表")
-    ap.add_argument("--threads", type=int, default=8)
-    ap.add_argument("--max-gap", type=int, default=600, help="切段间隙（毫秒）")
-    ap.add_argument("--max-chars", type=int, default=42)
-    ap.add_argument("--punc", action="store_true", help="用 ct-punc 给每段加标点")
-    args = ap.parse_args()
+def merge_short(segs: list[tuple], max_chars: int) -> list[tuple]:
+    """段尾没有句末标点就并到下一段（避免“熊猫。海”这种把专名劈开）。"""
+    if not segs:
+        return segs
+    merged, buf = [], None
+    for s, e, t in segs:
+        if buf is None:
+            buf = [s, e, t]
+        else:
+            buf[1], buf[2] = e, buf[2] + t
+        if re.search(r"[。！？；!?;]$", buf[2]) or len(buf[2]) >= max_chars * 2:
+            merged.append(tuple(buf))
+            buf = None
+    if buf:
+        merged.append(tuple(buf))
+    return merged
 
+
+def gen_paraformer(wav: str, hot: list[str], args) -> tuple[list[tuple], float, str]:
     from funasr import AutoModel
-
-    wav = load_audio(args.audio)
-    hot = [w for w in args.hotwords.split() if w]
 
     t0 = time.time()
     model = AutoModel(model="paraformer-zh", vad_model="fsmn-vad", disable_update=True,
@@ -119,9 +198,8 @@ def main() -> int:
             continue
         n = min(len(toks), len(ts))
         toks, ts = toks[:n], ts[:n]
-        base = offset
-        if base:
-            ts = [[s + base, e + base] for s, e in ts]
+        if offset:
+            ts = [[s + offset, e + offset] for s, e in ts]
         tokens += toks
         stamps += ts
         offset = max(e for _, e in ts) + 1
@@ -147,25 +225,62 @@ def main() -> int:
         except Exception as exc:  # 标点失败不影响主流程
             print(f"[warn] punc 失败：{exc}", file=sys.stderr)
 
-    # 合并被切开的句子：段尾没有句末标点就并到下一段（避免“熊猫。海”这种把专名劈开）
-    if segs:
-        merged, buf = [], None
-        for s, e, t in segs:
-            if buf is None:
-                buf = [s, e, t]
-            else:
-                buf[1], buf[2] = e, buf[2] + t
-            if re.search(r"[。！？；!?;]$", buf[2]) or len(buf[2]) >= args.max_chars * 2:
-                merged.append(tuple(buf))
-                buf = None
-        if buf:
-            merged.append(tuple(buf))
-        segs = merged
+    desc = "paraformer-zh + fsmn-vad" + (" + ct-punc" if args.punc else "")
+    return segs, elapsed, desc
+
+
+def gen_nano(wav: str, hot: list[str], args) -> tuple[list[tuple], float, str]:
+    from funasr import AutoModel
+
+    t0 = time.time()
+    model = AutoModel(model=NANO_MODEL, vad_model="fsmn-vad", device="cpu",
+                      ncpu=args.threads, disable_update=True)
+    res = model.generate(input=wav, batch_size_s=300,
+                         hotword=" ".join(hot) if hot else None)
+    elapsed = time.time() - t0
+
+    segs: list[tuple] = []
+    abs_last = 0
+    for item in res:
+        text = (item.get("text") or "").strip()
+        ts = item.get("timestamp") or []
+        if not text or not ts:
+            continue
+        # 多块时：若本块时间戳明显回退，说明是重新计时，要接在上一块后面
+        offset = abs_last if ts[0][0] + 1000 < abs_last else 0
+        part = split_nano(text, ts, offset, args.max_gap, args.max_chars)
+        if part:
+            segs += part
+            abs_last = max(abs_last, int(part[-1][1] * 1000))
+    return segs, elapsed, "Fun-ASR-Nano + fsmn-vad"
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--audio", required=True)
+    ap.add_argument("--out", required=True)
+    ap.add_argument("--engine", default="nano", choices=["nano", "paraformer"])
+    ap.add_argument("--hotwords", default="", help="空格分隔的热词表")
+    ap.add_argument("--threads", type=int, default=8)
+    ap.add_argument("--max-gap", type=int, default=600, help="切段间隙（毫秒）")
+    ap.add_argument("--max-chars", type=int, default=42)
+    ap.add_argument("--punc", action="store_true", help="paraformer 用 ct-punc 补标点（nano 自带）")
+    args = ap.parse_args()
+
+    wav = load_audio(args.audio)
+    hot = [w for w in args.hotwords.split() if w]
+
+    gen = gen_nano if args.engine == "nano" else gen_paraformer
+    segs, elapsed, model_desc = gen(wav, hot, args)
+    if args.engine == "paraformer":
+        # paraformer 没有句子边界，靠合并把被间隙切开的专名接回去；
+        # nano 自带标点、句子完整，再合并只会让一格字幕过长。
+        segs = merge_short(segs, args.max_chars)
 
     total = segs[-1][1] if segs else 0
     payload = {
-        "engine": "paraformer-zh",
-        "model": "paraformer-zh + fsmn-vad" + (" + ct-punc" if args.punc else ""),
+        "engine": args.engine,
+        "model": model_desc,
         "hotwords": hot,
         "elapsed_s": round(elapsed, 1),
         "rtf": round(total / elapsed, 2) if elapsed else None,
@@ -175,7 +290,8 @@ def main() -> int:
     }
     with open(args.out, "w", encoding="utf-8") as f:
         json.dump(payload, f, ensure_ascii=False, indent=1)
-    print(f"[paraformer] {len(segs)} 段 / {total:.0f}s，耗时 {elapsed:.0f}s（{payload['rtf']}x），热词 {len(hot)} 个")
+    print(f"[{args.engine}] {len(segs)} 段 / {total:.0f}s，耗时 {elapsed:.0f}s"
+          f"（{payload['rtf']}x），热词 {len(hot)} 个")
     return 0
 
 
