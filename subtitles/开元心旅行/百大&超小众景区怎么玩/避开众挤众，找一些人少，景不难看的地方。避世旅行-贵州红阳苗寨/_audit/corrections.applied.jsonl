@@ -1,1 +1,3 @@
-{"op": "replace", "old": "瘦生厂", "new": "芦笙场", "level": "H", "evidence": "04:50 上下文反复出现芦笙场", "line": 46, "t": 290.12, "valid": true, "applied_at": 46, "occurrences": 1}
+{"op": "replace-row-span", "line": 38, "t": 150.97, "old": "闭市", "new": "避世", "level": "H", "valid": true, "evidence": "hardsub@151s「我都到贵州避世了」", "applied_at": 38, "occurrences": 1}
+{"op": "replace-row-span", "line": 44, "t": 167.0, "old": "得", "new": "的", "level": "H", "valid": true, "evidence": "hardsub@167s「价格卖的太贵了关掉了」", "applied_at": 44, "occurrences": 1}
+{"op": "replace-row-span", "line": 45, "t": 169.28, "old": "他", "new": "它", "level": "H", "valid": true, "evidence": "hardsub@168s「对它那个帐篷600块钱个晚上」", "applied_at": 45, "occurrences": 1}

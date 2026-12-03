@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-02T20:38:03+00:00",
+  "updated_at": "2026-12-03T12:46:12+00:00",
   "root": "subtitles",
   "videos": {
     "BILI:BV1boxD64E1Y": {
@@ -5979,28 +5979,22 @@
       "input": "subtitles/开元心旅行/百大&超小众景区怎么玩/避开众挤众，找一些人少，景不难看的地方。避世旅行-贵州红阳苗寨/避开众挤众，找一些人少，景不难看的地方。避世旅行-贵州红阳苗寨.jsonl",
       "output": "derived/segments/开元心旅行/百大&超小众景区怎么玩/避开众挤众，找一些人少，景不难看的地方。避世旅行-贵州红阳苗寨/segments.json",
       "model": "deepseek-v4.1-flash",
-      "section_count": 9,
-      "passage_count": 9,
-      "source_hash": "e9298be2d8e204db0d57734b44e22766fd97268c08cb7da99364a6d0f5dbaa32",
-      "segmented_at": "2026-11-24T01:04:47+00:00",
+      "section_count": 5,
+      "passage_count": 7,
+      "source_hash": "87f5ac3c963353ca7f912b112ef8615df600041735717e9639ba0057a57a0eec",
+      "segmented_at": "2026-12-03T12:45:14+00:00",
       "llm_usage": {
-        "calls": 10,
-        "prompt_tokens": 7660,
-        "completion_tokens": 2134,
-        "total_tokens": 9794,
-        "cost": 0.0048588
+        "calls": 6,
+        "prompt_tokens": 7371,
+        "completion_tokens": 1968,
+        "total_tokens": 9339,
+        "cost": 0.0022864499999999998
       },
       "status": "ok",
       "warnings": [
-        "section-short=186",
-        "short=191",
-        "short=198",
-        "short=217",
-        "short=227",
-        "short=244",
-        "short=264",
-        "short=296",
-        "short=297"
+        "short=156",
+        "short=161",
+        "short=293"
       ]
     },
     "BILI:BV1hLpiztE73": {
@@ -10587,30 +10581,33 @@
       "input": "subtitles/开元心旅行/线路产品/成人：3960元起，高黎贡山轻徒步，适合闲逛的滇西小城-腾冲芒市/成人：3960元起，高黎贡山轻徒步，适合闲逛的滇西小城-腾冲芒市.jsonl",
       "output": "derived/segments/开元心旅行/线路产品/成人：3960元起，高黎贡山轻徒步，适合闲逛的滇西小城-腾冲芒市/segments.json",
       "model": "deepseek-v4.1-flash",
-      "section_count": 9,
-      "passage_count": 9,
-      "source_hash": "06d6ce5e681609cb4574dfa1e634651d863f76a9bb69f77cf05bdd3e26eaef5c",
-      "segmented_at": "2026-11-27T13:56:50+00:00",
+      "section_count": 7,
+      "passage_count": 15,
+      "source_hash": "fc16fb90e6c4b8f958f426a3c9d0bd9a38ad6864431bc69de29b7f7895f8263e",
+      "segmented_at": "2026-12-03T12:46:12+00:00",
       "llm_usage": {
-        "calls": 10,
-        "prompt_tokens": 8405,
-        "completion_tokens": 2971,
-        "total_tokens": 11376,
-        "cost": 0.00304335
+        "calls": 8,
+        "prompt_tokens": 9451,
+        "completion_tokens": 2995,
+        "total_tokens": 12446,
+        "cost": 0.0032146500000000003
       },
       "status": "ok",
       "warnings": [
-        "digits-diff raw=['3000906', '4260'] clean=['3000', '4260', '906']",
-        "digits-diff raw=['4260', '906'] clean=['3906', '4260']",
-        "digits-diff raw=[] clean=['5']",
-        "fallback-raw",
-        "long=551",
-        "long=559",
-        "section-short=148",
-        "short=148",
-        "short=256",
-        "short=279",
-        "short=294"
+        "section-short=124",
+        "short=126",
+        "short=151",
+        "short=154",
+        "short=167",
+        "short=212",
+        "short=213",
+        "short=222",
+        "short=253",
+        "short=258",
+        "short=266",
+        "short=268",
+        "short=287",
+        "short=55"
       ]
     },
     "BILI:BV1RBqpBLE37": {

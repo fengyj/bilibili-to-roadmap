@@ -149,7 +149,7 @@
 | 黑龙江旅游攻略-牡丹江、鸡西、双鸭山 | 10:23 | 42 | asr-paraformer | 2026-11-17 | https://www.bilibili.com/video/BV1mw411u7MM |
 
 ## 开元心旅行 / 百大&超小众景区怎么玩
-来源合集：https://space.bilibili.com/570095551/channel/collectiondetail?sid=7757141 （9 条，最近枚举 2026-12-01T06:02:42+00:00）
+来源合集：https://www.bilibili.com/video/BV1P7b96aENW （1 条，最近枚举 2026-12-03T12:36:59+00:00）
 
 | 标题 | 时长 | 段数 | 来源 | 处理时间 | 链接 |
 |---|---|---|---|---|---|
@@ -160,10 +160,10 @@
 | 探泸沽湖，10个人，40天做出来的攻略【百大景区怎么玩】 | 20:17 | 159 | asr+ai-en校正 | 2026-11-14 | https://www.bilibili.com/video/BV1MVNFzGE6v |
 | 能看得懂，也能用得上的正经攻略。张家界国家森林公园【百大景区怎么玩】 | 35:03 | 305 | asr+ai-en校正 | 2026-11-14 | https://www.bilibili.com/video/BV1gY9hB6EDD |
 | 超超小众，介绍些犄角旮旯，人少的地方-云南宝山石头城避世旅行 | 10:03 | 91 | asr-paraformer | 2026-11-14 | https://www.bilibili.com/video/BV1dCojBjEGE |
-| 避开众挤众，找一些人少，景不难看的地方。避世旅行-贵州红阳苗寨 | 8:56 | 84 | asr+ai-en校正 | 2026-11-14 | https://www.bilibili.com/video/BV1P7b96aENW |
+| 避开众挤众，找一些人少，景不难看的地方。避世旅行-贵州红阳苗寨 | 8:56 | 130 | asr-nano | 2026-12-03 | https://www.bilibili.com/video/BV1P7b96aENW |
 
 ## 开元心旅行 / 线路产品
-来源合集：https://space.bilibili.com/570095551/lists/7757484?type=season （179 条，最近枚举 2026-11-27T06:08:02+00:00）
+来源合集：https://www.bilibili.com/video/BV1f4HQ6wEAU （1 条，最近枚举 2026-12-03T12:44:26+00:00）
 
 | 标题 | 时长 | 段数 | 来源 | 处理时间 | 链接 |
 |---|---|---|---|---|---|
@@ -259,7 +259,7 @@
 | 成人：3880元，经典打卡地，桂林12人精品团 | 9:46 | 40 | asr-paraformer | 2026-11-26 | https://www.bilibili.com/video/BV1qn4y1X7uo |
 | 成人：3890元，比较综艺的探洞体验，加黄果树、小七孔 贵州5天 | 8:36 | 35 | asr-paraformer | 2026-11-26 | https://www.bilibili.com/video/BV1ZdXWYTEUt |
 | 成人：3920元，川北的光雾山红叶，金牛古道徒步，也是秋景天花板之一 | 10:05 | 41 | asr-paraformer | 2026-11-26 | https://www.bilibili.com/video/BV13mJ1z2EGV |
-| 成人：3960元起，高黎贡山轻徒步，适合闲逛的滇西小城-腾冲芒市 | 9:38 | 40 | asr-paraformer | 2026-11-27 | https://www.bilibili.com/video/BV1f4HQ6wEAU |
+| 成人：3960元起，高黎贡山轻徒步，适合闲逛的滇西小城-腾冲芒市 | 9:38 | 136 | asr-nano | 2026-12-03 | https://www.bilibili.com/video/BV1f4HQ6wEAU |
 | 成人：3980元，冬季版滇东南，小城，小美食+大梯田，哀牢山 | 10:43 | 44 | asr-paraformer | 2026-11-26 | https://www.bilibili.com/video/BV1RBqpBLE37 |
 | 成人：3980元，暑期海拔最高的一个产品，中、小娃不适合 | 8:54 | 37 | asr-paraformer | 2026-11-26 | https://www.bilibili.com/video/BV1EP411v7dH |
 | 成人：3980元，有一晚住在沙漠里。 | 8:53 | 36 | asr-paraformer | 2026-11-26 | https://www.bilibili.com/video/BV1GD421p7tY |

@@ -1,65 +1,56 @@
 [
  {
-  "line": 9,
+  "line": 19,
   "cue": "草场面积约50000亩，相当于五个西湖",
   "expect": "其他",
   "note": "草场面积数据",
-  "t": 88.18,
-  "cue_full": "山顶海拔1700米，草场面积约50000亩，相当于五个西湖。",
+  "t": 88.31,
+  "cue_full": "草甸，山顶海拔1700米，草场面积约50000亩，相当于五个",
   "url": "https://www.bilibili.com/video/BV1P7b96aENW?t=88"
  },
  {
-  "line": 22,
-  "cue": "帐篷600块钱，一个晚上",
+  "line": 45,
+  "cue": "他那个帐篷，600块钱一个晚上",
   "expect": "价格表",
   "note": "帐篷营地价格",
-  "t": 165.23,
-  "cue_full": "没人管你了，价格卖的太贵了，关掉了，对他那个帐篷600块钱，一个晚上啊，到处都搞帐篷，租这个地方",
-  "url": "https://www.bilibili.com/video/BV1P7b96aENW?t=165"
+  "t": 169.28,
+  "cue_full": "对他那个帐篷，600块钱一个晚上",
+  "url": "https://www.bilibili.com/video/BV1P7b96aENW?t=169"
  },
  {
-  "line": 32,
-  "cue": "给大家拍一下昨晚的住宿条件",
+  "line": 48,
+  "cue": "这里是三个摊位",
   "expect": "其他",
-  "note": "房间内景",
-  "t": 215.02,
-  "cue_full": "给大家拍一下昨晚的住宿条件，房间里只有两张床，还有一个空调。然后卫生间的话，它是在那边是有一",
-  "url": "https://www.bilibili.com/video/BV1P7b96aENW?t=215"
+  "note": "摊位租金1080元每月",
+  "t": 176.0,
+  "cue_full": "这里是三个摊",
+  "url": "https://www.bilibili.com/video/BV1P7b96aENW?t=176"
  },
  {
-  "line": 39,
-  "cue": "住宿主要是两个区域",
-  "expect": "其他",
-  "note": "住宿分区示意",
-  "t": 243.89,
-  "cue_full": "寨子里的民宿和寨子口对面的写生部落",
+  "line": 66,
+  "cue": "寨子里的民宿和寨子口对面的写生部落",
+  "expect": "地图",
+  "note": "住宿区域分布",
+  "t": 243.9,
+  "cue_full": "区域，寨子里的民宿和寨子口对面的写生部",
   "url": "https://www.bilibili.com/video/BV1P7b96aENW?t=243"
  },
  {
-  "line": 55,
-  "cue": "不是天龙塘的这个简介",
-  "expect": "其他",
-  "note": "天龙塘简介牌",
-  "t": 335.28,
-  "cue_full": "寨子还剩下一个自然小景点，就是天龙塘，不是天龙塘的这个简介，好难崩呀。他说有一条龙让村民在这",
-  "url": "https://www.bilibili.com/video/BV1P7b96aENW?t=335"
- },
- {
-  "line": 73,
-  "cue": "散客单次吃简餐是三十元",
+  "line": 115,
+  "cue": "散客单次吃简餐是三十元一位",
   "expect": "价格表",
-  "note": "餐费价格",
-  "t": 459.56,
-  "cue_full": "办理民宿的时候，可以问老板加三餐的价格。如果是散客单次吃简餐是三十元，一位就是米饭炒菜口味",
-  "url": "https://www.bilibili.com/video/BV1P7b96aENW?t=459"
+  "note": "简餐价格",
+  "t": 463.33,
+  "cue_full": "如果是散客单次吃简餐是三十元一位，就是米饭炒菜口味偏家常，也可以在民宿单点。",
+  "url": "https://www.bilibili.com/video/BV1P7b96aENW?t=463"
  },
  {
-  "line": 74,
+  "line": 116,
   "cue": "这俩菜加上米饭是八十",
   "expect": "价格表",
   "note": "点菜价格",
-  "t": 468.08,
-  "cue_full": "偏家常，也可以在民宿单点。这俩菜加上米饭是八十",
-  "url": "https://www.bilibili.com/video/BV1P7b96aENW?t=468"
+  "t": 471.31,
+  "cue_full": "这俩菜加上米饭是八",
+  "url": "https://www.bilibili.com/video/BV1P7b96aENW?t=471"
  }
 ]

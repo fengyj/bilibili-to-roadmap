@@ -1,20 +1,92 @@
 [
  {
-  "line": 3,
+  "line": 8,
   "cue": "价格是4260",
   "expect": "价格表",
-  "note": "淡季旺季成人价",
-  "t": 31.73,
-  "cue_full": "千906。十一月中旬开始，一进记大小是个热点，价格是4260娃的费用，根据身高年龄各不相同，感兴趣的朋友可以戳一下这个视频的置顶链接，开始介绍，具体安排第一天集合日，大家各自出发。我们",
-  "url": "https://www.bilibili.com/video/BV1f4HQ6wEAU?t=31"
+  "note": "十月平季成人价3960，银杏季4260",
+  "t": 29.58,
+  "cue_full": "十月平季成人价是3960，十一月中旬开始迎新季，大小是个热点，价格是4260。",
+  "url": "https://www.bilibili.com/video/BV1f4HQ6wEAU?t=29"
  },
  {
-  "line": 39,
-  "cue": "价格方面，十月淡季的成人价是3000",
+  "line": 12,
+  "cue": "我们在芒市金陵大酒店集合",
+  "expect": "其他",
+  "note": "酒店名称",
+  "t": 45.3,
+  "cue_full": "我们在芒市金陵大酒店集合。",
+  "url": "https://www.bilibili.com/video/BV1f4HQ6wEAU?t=45"
+ },
+ {
+  "line": 21,
+  "cue": "每人发二十块钱预算",
+  "expect": "其他",
+  "note": "预算金额",
+  "t": 74.7,
+  "cue_full": "能好怎讲的差不多了，会掏出一两道特色菜，菜谱每人发二十块钱预算。",
+  "url": "https://www.bilibili.com/video/BV1f4HQ6wEAU?t=74"
+ },
+ {
+  "line": 36,
+  "cue": "下午我们来逛芒市地标建筑——某幻大金塔",
+  "expect": "其他",
+  "note": "地标建筑名称",
+  "t": 135.68,
+  "cue_full": "下午我们来逛芒市地标建筑——某幻大金塔。",
+  "url": "https://www.bilibili.com/video/BV1f4HQ6wEAU?t=135"
+ },
+ {
+  "line": 53,
+  "cue": "热海有两种玩法",
+  "expect": "路线图",
+  "note": "热海游览路线",
+  "t": 201.18,
+  "cue_full": "说回热海，热海有两种玩法：一种是观光车直接到山上标志性的大滚锅；另一",
+  "url": "https://www.bilibili.com/video/BV1f4HQ6wEAU?t=201"
+ },
+ {
+  "line": 74,
+  "cue": "有云顶温泉酒店、御景潭温泉酒店、维也纳酒店等等",
+  "expect": "其他",
+  "note": "酒店列表",
+  "t": 283.38,
+  "cue_full": "有云顶温泉酒店、御景潭温泉酒店、维也纳酒店等等。",
+  "url": "https://www.bilibili.com/video/BV1f4HQ6wEAU?t=283"
+ },
+ {
+  "line": 79,
+  "cue": "高丽贡海拔差不多1600米",
+  "expect": "其他",
+  "note": "海拔数据",
+  "t": 304.22,
+  "cue_full": "早上先去高丽贡山徒步，高丽贡海拔差不多1600米，不会高反，总爬升大概120米。",
+  "url": "https://www.bilibili.com/video/BV1f4HQ6wEAU?t=304"
+ },
+ {
+  "line": 82,
+  "cue": "徒步全程3公里左右",
+  "expect": "其他",
+  "note": "徒步距离",
+  "t": 321.5,
+  "cue_full": "大家在深山老林里充分放飞自我，徒步全程3公里左右，拖拖拉拉走两个多小时",
+  "url": "https://www.bilibili.com/video/BV1f4HQ6wEAU?t=321"
+ },
+ {
+  "line": 132,
+  "cue": "用餐含了四顿午餐、一顿晚餐，餐标都是六十",
+  "expect": "其他",
+  "note": "餐标数据",
+  "t": 564.24,
+  "cue_full": "用餐含了四顿午餐、一顿晚餐，餐标都是六十。",
+  "url": "https://www.bilibili.com/video/BV1f4HQ6wEAU?t=564"
+ },
+ {
+  "line": 133,
+  "cue": "十月淡季的成人价是3960，十一月价格是4260",
   "expect": "价格表",
-  "note": "六日游价格汇总",
-  "t": 553.16,
-  "cue_full": "下，今天还是住在腾冲第六天赛团日行程介绍结束，简单总结一下，这个行程是比较悠闲的。滇西六日游酒店，全程五外携程四转，用餐含了四顿午餐一顿晚餐餐标都是六十。价格方面，十月淡季的成人价是3000",
-  "url": "https://www.bilibili.com/video/BV1f4HQ6wEAU?t=553"
+  "note": "价格对比",
+  "t": 567.54,
+  "cue_full": "价格方面，十月淡季的成人价是3960，十一月价格是4260。",
+  "url": "https://www.bilibili.com/video/BV1f4HQ6wEAU?t=567"
  }
 ]

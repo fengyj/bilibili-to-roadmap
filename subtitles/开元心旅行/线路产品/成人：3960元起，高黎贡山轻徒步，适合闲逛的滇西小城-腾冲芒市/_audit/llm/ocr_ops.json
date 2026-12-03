@@ -1,3 +1,24 @@
 {
- "ops": []
+ "ops": [
+  {
+   "op": "replace",
+   "old": "芒市金陵大酒",
+   "new": "芒市金伶大酒",
+   "level": "H",
+   "line": 12,
+   "t": 45.3,
+   "evidence": "OCR@46.8s 画面写着「芒市金伶大酒店」",
+   "valid": true
+  },
+  {
+   "op": "replace",
+   "old": "上井",
+   "new": "上景",
+   "level": "H",
+   "line": 27,
+   "t": 99.42,
+   "evidence": "OCR@103.4s 画面写着「上景坎独树成林」",
+   "valid": true
+  }
+ ]
 }
