@@ -546,8 +546,10 @@ logs/segments/
 给外部索引/发布项目的数据契约见 [`docs/data-handoff.md`](docs/data-handoff.md)：
 
 ```bash
-# 导出可发布包（向量不重新生成）
+# 导出可发布包（向量不重新生成；媒体默认只带 value >= 2）
 uv run python tools/export_bundle.py --out export/knowledge-20261126
+# 需要全部媒体（含 value 0/1）时：
+# uv run python tools/export_bundle.py --out export/knowledge-20261126 --min-media-value 0
 ```
 
 `*.jsonl` 每行就是一个 chunk，`url` 是可直接点开的深链（`...?t=123` → 第 123 秒）：

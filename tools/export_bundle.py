@@ -55,6 +55,8 @@ def main() -> int:
     ap.add_argument("--model", default=DEFAULT_MODEL)
     ap.add_argument("--dim", type=int, default=DEFAULT_DIM)
     ap.add_argument("--no-tokens", action="store_true", help="不导出 bigram tokens（消费端自己生成）")
+    ap.add_argument("--min-media-value", type=int, default=2,
+                    help="只导出 value ≥ N 的媒体（默认 2；0=全部）")
     args = ap.parse_args()
 
     db = Path(args.db).resolve()
@@ -122,7 +124,8 @@ def main() -> int:
             "m.local_path,m.caption,m.value,m.confidence,m.model,m.prompt_version,"
             "m.image_sha256,m.created_at,e.vector,e.norm "
             "FROM media m JOIN media_embeddings e ON e.media_id=m.media_id "
-            "WHERE e.model=? AND e.dim=? ORDER BY m.media_id", (args.model, args.dim)).fetchall()
+            "WHERE e.model=? AND e.dim=? AND COALESCE(m.value,0)>=? ORDER BY m.media_id",
+            (args.model, args.dim, args.min_media_value)).fetchall()
     except sqlite3.OperationalError:
         media_rows = []
     if media_rows:
@@ -175,9 +178,13 @@ def main() -> int:
         },
     }
     if media_rows:
+        media_counts: dict[str, int] = {}
+        for r in media_rows:
+            media_counts[r[1]] = media_counts.get(r[1], 0) + 1
         manifest["media"] = {
             "count": len(media_ids),
-            "by_source_type": dict(con.execute("SELECT source_type,COUNT(*) FROM media GROUP BY source_type")),
+            "min_value": args.min_media_value,
+            "by_source_type": media_counts,
             "files": {
                 "media.jsonl.gz": {
                     "size": media_path.stat().st_size,
@@ -193,6 +200,8 @@ def main() -> int:
     print(f"导出 {len(ids)} 条 → {out}")
     print(f"  passages {passages_path.stat().st_size/1024/1024:.1f} MB")
     print(f"  vectors  {vectors_path.stat().st_size/1024/1024:.1f} MB")
+    if media_rows:
+        print(f"  media    {len(media_ids)} 条（value ≥ {args.min_media_value}）")
     print("  manifest.json")
     return 0
 
